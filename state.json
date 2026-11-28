@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.m-i.kr/news/articleView.html?idxno=2024418",
-  "https://hbnpress.com/news/view/1065593594993384",
-  "https://www.ekn.kr/web/view.php?key=20261127025115820",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3765330",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3765334",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3765320",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718798",
   "https://www.busan.com/view/busan/view.php?code=2026112714450478872",
   "https://www.aitimes.com/news/articleView.html?idxno=217882",
   "https://www.mediaus.co.kr/news/articleView.html?idxno=319223",
@@ -2999,16 +2992,16 @@
   "https://www.g-enews.com/view.php?ud=20261129073604302e250e8e188_1",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065566357609302",
   "https://www.joongang.co.kr/article/25482817",
-  "https://www.g-enews.com/view.php?ud=2026112907540359309a1f309431_1"
+  "https://www.g-enews.com/view.php?ud=2026112907540359309a1f309431_1",
+  "https://biz.sbs.co.kr/article_hub/20000349380?division=NAVER",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088621",
+  "https://www.itbiznews.com/news/articleView.html?idxno=232964",
+  "https://news.bizwatch.co.kr/article/market/2026/11/27/0018",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261129075747iP1",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=904745",
+  "https://www.sisajournal.com/news/articleView.html?idxno=395255"
  ],
  "seen_titles": [
-  "영남이공대'귀뚤톡크'팀,AI드래프톤대상…심야귀가버스제안",
-  "KT,중소벤처협력성과공유…AI사업화지원확대",
-  "LG유플러스,배송로봇에5GSA적용...연내상용화추진",
-  "데이터센터에서잎담배밭까지…기업의자연자본공시,지도다음은무엇...",
-  "대구광역시,신천시민지킴이단워크숍...우수단원3명시장상",
-  "대구광역시,대구119특수대응단항공·지상합동산악구조훈련...연경동...",
-  "타이어뱅크,세종시저소득출산·양육가정에1000만원상당육아용품...",
   "인트,LGCNS와피지컬AI학습데이터구축·검증자동화추진",
   "트럼프\"내정보와믿음에비춰보면젠슨황전혀문제없어\"",
   "AI기반해킹확산에올해개인정보유출신고전년2배훌쩍",
@@ -6001,7 +5994,14 @@
   "브로드컴vs인텔,2027년AI반도체주도권승자누가될까?",
   "\"내통화녹음까지털렸나\"…에어프레미아고객정보유출우려,'12일공...",
   "美‘군수지원공군망’뚫린뒤이란때렸나…“해커,올해초침입”",
-  "트럼프의엔비디아개입,美증시신뢰까지흔드나"
+  "트럼프의엔비디아개입,美증시신뢰까지흔드나",
+  "뮤지컬·로밍·할인까지…통신3사연말혜택경쟁",
+  "[와이파이]12월1주,'블랙프라이데이'유튜브반값…LGU+외2가지통신...",
+  "프랜차이즈본사없는개인카페,메뉴·원가·운영은누구와상의할까…...",
+  "[공모주달력]IPO한파에도연말상장도전줄줄이...10곳수요예측",
+  "EBS차기사장최종후보3명압축…오늘면접심사",
+  "[주간증시전망]젠슨황리스크걷힐까…반도체반등'분수령'",
+  "벌써레임덕?…'트럼프와거리두기'나선공화당,인사·예산줄줄이제..."
  ],
  "recent_sigs": [
   [
@@ -6215,9 +6215,25 @@
   [
    "2026-11-29T07:58:15.525970+09:00",
    "트럼프의 개입 증시 흔드나 신뢰까지"
+  ],
+  [
+   "2026-11-29T08:01:01.931992+09:00",
+   "블랙프라이데이 반값 ~LGU 통신 LGU 유튜브 1주 2가지 12월"
+  ],
+  [
+   "2026-11-29T08:01:01.931992+09:00",
+   "할인까지 3사 통신 로밍 연말 혜택 경쟁 뮤지컬"
+  ],
+  [
+   "2026-11-29T08:01:01.931992+09:00",
+   "리스크 반등 젠슨 걷힐까 반도체 분수령"
+  ],
+  [
+   "2026-11-29T08:01:01.931992+09:00",
+   "공화당 인사 레임덕 거리두기 트럼프와 나선 벌써 예산 줄줄이"
   ]
  ],
- "last_run": "2026-11-29T07:58:31.417189+09:00",
+ "last_run": "2026-11-29T08:01:29.898413+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
