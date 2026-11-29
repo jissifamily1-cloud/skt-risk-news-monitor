@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.incheonilbo.com/news/articleView.html?idxno=1337933",
-  "https://www.techm.kr/news/articleView.html?idxno=157794",
-  "http://news.lghellovision.net/news/articleView.html?idxno=563682",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=717885",
   "https://www.joongdo.co.kr/web/view.php?key=20261125010008709",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=887078",
   "https://www.econovill.com/news/articleView.html?idxno=758471",
@@ -2999,13 +2995,13 @@
   "https://biz.heraldcorp.com/article/10952167",
   "http://www.ftoday.co.kr/news/articleView.html?idxno=370797",
   "https://www.webeconomy.co.kr/news/articleView.html?idxno=2395856",
-  "https://www.aitimes.com/news/articleView.html?idxno=217910"
+  "https://www.aitimes.com/news/articleView.html?idxno=217910",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=453200",
+  "https://view.asiae.co.kr/article/2026112916431073033",
+  "https://www.khan.co.kr/article/202611291643001",
+  "https://www.wikitree.co.kr/articles/1178775"
  ],
  "seen_titles": [
-  "[K-AI주권구축기]전화부터카톡까지…SKT·KT·카카오의'모두의AI'3...",
-  "[이용호의손에잡히는인공지능]계속일하는AI,누가멈추고누가이...",
-  "\"AIDC부족,韓에기회…성장·균형발전가져올것\"",
-  "경기도형통합돌봄안착해법찾는다",
   "KT스카이라이프'합병'LG헬로비전'송출중단'·방발기금'소송'...유료방...",
   "[서울을걷다]'경의선숲길에서한강까지'이민석서울시의회환경수자...",
   "실행형AI에이전트확산...외부서비스와연동쟁점으로",
@@ -6001,13 +5997,13 @@
   "“공포에일주일새48%나뛰었다”신고가까지…보안주줄줄이급등[투...",
   "SK,K-AI얼라이언스확대…'100개사·기업가치100조원'목표",
   "LG유플러스,11월30일부터5G단독모드전국상용화",
-  "'AI천재'아셴브레너의새예측...\"엔비디아쇠퇴하고앤트로픽급성장..."
+  "'AI천재'아셴브레너의새예측...\"엔비디아쇠퇴하고앤트로픽급성장...",
+  "[11월30일자]비즈니스포스트아침의주요기사",
+  "LG유플러스,5G단독모드전국상용화…\"품질향상·보안강화\"",
+  "밴스2028대선나올수있을까···젠슨황,트럼프변수에발목잡히...",
+  "‘가족계획’시즌2앞두고세계관가이드풀렸다…브레인해킹·특교대..."
  ],
  "recent_sigs": [
-  [
-   "2026-11-29T10:44:15.821242+09:00",
-   "데이터센터에 중국 뚫렸나 통제망"
-  ],
   [
    "2026-11-29T11:04:15.233952+09:00",
    "추운 기업 포근한 vs 햇살 맞아 칼바람에"
@@ -6367,9 +6363,17 @@
   [
    "2026-11-29T16:44:15.789332+09:00",
    "예측 천재 쇠퇴하고 급성장 앤트로픽 아셴브레너의"
+  ],
+  [
+   "2026-11-29T16:46:22.469793+09:00",
+   "나올 대선 변수에 밴스 트럼프 발목 잡히 젠슨 있을까"
+  ],
+  [
+   "2026-11-29T16:46:22.469793+09:00",
+   "브레인 세계관 가이드 앞두고 특교대 시즌2 풀렸다 가족계획"
   ]
  ],
- "last_run": "2026-11-29T16:44:34.563540+09:00",
+ "last_run": "2026-11-29T16:46:40.918169+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
