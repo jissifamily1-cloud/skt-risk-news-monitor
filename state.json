@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news2day.co.kr/article/20261127500357",
-  "http://www.inews24.com/view/2030945",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611261536459580831",
   "https://www.itdaily.kr/news/articleView.html?idxno=243240",
   "https://www.news1.kr/it-science/cc-newmedia/6367534",
   "http://www.newstomato.com/ReadNews.aspx?no=1322022&inflow=N",
@@ -2999,12 +2996,12 @@
   "https://www.dt.co.kr/article/12097835",
   "https://www.etoday.co.kr/news/view/2654339",
   "https://vop.co.kr/A00001697813.html",
-  "https://www.newsis.com/view/NISX20261129_0003887377"
+  "https://www.newsis.com/view/NISX20261129_0003887377",
+  "https://www.newsis.com/view/NISX20261129_0003887713",
+  "https://zdnet.co.kr/view/?no=20261129155347",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261129155350uiz"
  ],
  "seen_titles": [
-  "은행계좌도해킹위험?…암호화된비밀번호·인증서도'불안'",
-  "중앙대,생성형AI넘어에이전틱AI까지…실감미디어혁신모색",
-  "“수수해보였는데디올470만원재킷?”젠슨황복귀패션의반전",
   "라인메탈,루마니아전투차량66대추가수주…7억3800만유로규모",
   "\"KT이어SKT·LGU+가세\"⋯이통3사,5G단독모드서비스'본격화'(종합)",
   "‘진짜5G’통신3사전국망시대…이제‘맞춤품질’경쟁",
@@ -6001,7 +5998,10 @@
   "[오늘의DT인]김승주고려대교수“자산식별부터자동화해야AI해킹...",
   "젠슨황감싼트럼프⋯美의회청문회역풍맞나",
   "‘중간선거승리’미국민주당,과연AI산업‘폭주’멈출수있을까",
-  "삼성충청반도체이어GS동해데이터센터도첫삽…3대'메가프로젝트..."
+  "삼성충청반도체이어GS동해데이터센터도첫삽…3대'메가프로젝트...",
+  "200만원넘는스마트폰도불티…韓가계정보통신비월18만원첫돌파",
+  "오픈AI네트워킹코리아서대상LG전자·최우수삼성전자",
+  "'엔비디아복귀'젠슨황,GTC기조발표에선제외"
  ],
  "recent_sigs": [
   [
@@ -6351,9 +6351,13 @@
   [
    "2026-11-29T15:54:15.901338+09:00",
    "민주당 과연 미국 있을까 승리 중간선거 산업 폭주 멈출"
+  ],
+  [
+   "2026-11-29T15:56:15.242957+09:00",
+   "LG전자 최우수 오픈AI네트워킹코리아서 대상 삼성전자"
   ]
  ],
- "last_run": "2026-11-29T15:54:35.839151+09:00",
+ "last_run": "2026-11-29T15:56:34.394790+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
