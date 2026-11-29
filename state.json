@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.sbs.co.kr/article_hub/20000349429?division=NAVER",
-  "https://newscham.net/130233/",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3765464",
-  "https://www.dongascience.com/news/view/81115",
-  "http://www.issuenbiz.com/news/articleView.html?idxno=82109",
-  "https://www.news1.kr/local/daejeon-chungnam/6368742",
-  "https://daily.hankooki.com/news/articleView.html?idxno=1429963",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724608",
   "http://www.joseilbo.com/news/news_read.php?uid=580623&class=32",
   "http://www.thevaluenews.co.kr/news/view.php?idx=203772",
   "https://view.asiae.co.kr/article/2026112716442371044",
@@ -2999,17 +2991,17 @@
   "https://www.ddaily.co.kr/page/view/2026112909265499753",
   "http://www.worktoday.co.kr/news/articleView.html?idxno=92842",
   "http://www.inews24.com/view/2031560",
-  "https://www.ddaily.co.kr/page/view/2026112909023807146"
+  "https://www.ddaily.co.kr/page/view/2026112909023807146",
+  "http://www.newstomato.com/ReadNews.aspx?no=1322177&inflow=N",
+  "https://www.ddaily.co.kr/page/view/2026112909431496267",
+  "https://www.edaily.co.kr/News/Read?newsId=01371046645650640&mediaCodeNo=257",
+  "http://topclass.chosun.com/news/articleView.html?idxno=37111",
+  "https://www.ddaily.co.kr/page/view/2026112718434347414",
+  "http://www.newslock.co.kr/news/articleView.html?idxno=141251",
+  "https://www.cfnews.kr/news/article.html?no=113803",
+  "https://www.seoultimes.news/news/article.html?no=2000102834"
  ],
  "seen_titles": [
-  "[증시인사이트]증안펀드기대감에급등한국내증시…랠리이어갈까",
-  "세종시5-1생활권민영주택4개단지모집공고승인...전용84㎡총2191...",
-  "[속보]전북은행고객·직원467명개인정보유출",
-  "[뉴욕증시전략]엔비디아유통망,중국임대전면차단통보",
-  "최저임금보다낮은기본급,급식실이멈춘이유",
-  "세종충남대병원,감미로운음악선율로환우에위로전해",
-  "[사이언스게시판]우주청,유·무인드론시험소개소外",
-  "아모레퍼시픽,바이브코딩으로AI업무혁신",
   "ETRI,디지털트윈프레임워크'페딧'개발해오픈소스공개",
   "삼성증권\"개인정보유출추가검사결과피해규모1.2만명으로확대\"",
   "방미통위,긴급구조자위치‘정밀파악’협의체구성",
@@ -6001,7 +5993,15 @@
   "K-AI얼라이언스,회원사100곳·기업가치100조원생태계구축추진",
   "SK,K-AI얼라이언스100개사·기업가치100조원목표…AI생태계확장...",
   "SK,K-AI얼라이언스제대로…\"100개사·기업가치100조목표\"",
-  "HBM4·파운드리승진자몰아준삼성인사…젠슨황복귀속美대중규..."
+  "HBM4·파운드리승진자몰아준삼성인사…젠슨황복귀속美대중규...",
+  "IPTV점유율60%돌파…케이블TV반년새19만가입자이탈",
+  "채무감면·소송제외판단에AI…캠코,208억국민행복기금차세대발주",
+  "ETF이탈공포…美고용지표가관건[이정훈의코인위클리뷰]",
+  "[키워드로읽는경제]미리읽는2027년/대격변시대,인간고유의안...",
+  "[DD주간브리핑]통신3사5GSA상용화·AWS'리인벤트'개막…AI기업...",
+  "SK\"AI기업100개모아100조규모생태계구축\"",
+  "[법정24]SK그룹경영권도흔들릴까…영풍제지창업주'35세연하배우자...",
+  "KT,‘사장이지’에소마AI출시…소상공인홍보·매출관리지원"
  ],
  "recent_sigs": [
   [
@@ -6379,9 +6379,17 @@
   [
    "2026-11-29T10:14:17.077298+09:00",
    "긴장하는 투자자들 집단소송법 확산되나 산업으로"
+  ],
+  [
+   "2026-11-29T10:24:15.355741+09:00",
+   "연하 SK그룹 흔들릴까 경영권도 배우자 35세 창업주 영풍제지"
+  ],
+  [
+   "2026-11-29T10:24:15.355741+09:00",
+   "시대 2027년 인간 읽는 대격변 고유의 미리"
   ]
  ],
- "last_run": "2026-11-29T10:22:32.651427+09:00",
+ "last_run": "2026-11-29T10:24:38.078617+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
