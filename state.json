@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=01439926645649984&mediaCodeNo=257",
-  "https://www.tokenpost.kr/news/economy/445161",
-  "https://www.edaily.co.kr/News/Read?newsId=01374326645649984&mediaCodeNo=257",
-  "https://www.news2day.co.kr/article/20261126500034",
-  "https://www.newspim.com/news/view/20261127000121",
-  "https://www.m-i.kr/news/articleView.html?idxno=2024145",
   "https://www.etoday.co.kr/news/view/2653951",
   "https://www.etoday.co.kr/news/view/2654082",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008865292&plink=ORI&cooper=NAVER",
@@ -2999,15 +2993,15 @@
   "https://www.bloter.net/news/articleView.html?idxno=679820",
   "https://www.ajunews.com/view/20261130072328457",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509381",
-  "https://biz.sbs.co.kr/article_hub/20000349604?division=NAVER"
+  "https://biz.sbs.co.kr/article_hub/20000349604?division=NAVER",
+  "https://www.ziksir.com/news/articleView.html?idxno=154897",
+  "http://www.inews24.com/view/2030808",
+  "https://www.g-enews.com/view.php?ud=202611270844514456fbbec65dfb_1",
+  "https://www.edaily.co.kr/News/Read?newsId=01279206645650968&mediaCodeNo=257",
+  "http://coinreaders.com/274372",
+  "https://www.sedaily.com/article/20120413"
  ],
  "seen_titles": [
-  "[데스크칼럼]AI시대,다정함의경제학",
-  "AI가난제를푸는시대에인간에게수학이란,신간<수학은어떻게…>",
-  "\"375조기부먼저\"…'600조돈벼락'앤스로픽직원들계획보니",
-  "[국제금융브리핑]미과잉생산관세에중국·EU반발…브렌트유96.57달...",
-  "일본'흑자구조조정'·신입채용축소…AI가바꾼인력전략",
-  "[김동헌의AI패러다임(62)]지식을생산하는대학,지식을소비하는대학...",
   "[AIMY뉴스]27일중국증시'美관세압박·내수부진속업종별차별화...",
   "검색순위높아도AI답변선외면…국내대형여행플랫폼인용률0.06%",
   "[머니브리핑]연임이냐세대교체냐⋯주요은행장인선‘카운트다운’",
@@ -6001,7 +5995,13 @@
   "SKT·KT·LGU+,'5GSA'시대연다…맞춤형서비스로승부",
   "중간선거참패에도'마이웨이'트럼프…정책전환움직임없어",
   "구형RSA-1024약점찾은구글딥마인드…AI발보안대격변에국내외보...",
-  "댄아이브스\"반도체수요여전히강해\""
+  "댄아이브스\"반도체수요여전히강해\"",
+  "[이슈직썰]英BT,장비교체없이AI로5G속도26%↑…런던망상용화",
+  "이통3사,12월1일5G단독모드상용화...과기정통부\"통신서비스혁신...",
+  "일론머스크도애먹는D램확보전,중소기업은이베이뒤진다",
+  "[마켓무버]뉴욕증시,반도체저가매수에반등…이번주젠슨황·고용지...",
+  "[서학개미레이더]엔비디아(NVDA)주가31%폭등…머스크가반긴황의...",
+  "트럼프“블랙웰구식으로만들신제품2종곧나올것”"
  ],
  "recent_sigs": [
   [
@@ -6307,9 +6307,17 @@
   [
    "2026-11-30T07:28:16.089403+09:00",
    "아이브스 반도체 수요 강해 여전히"
+  ],
+  [
+   "2026-11-30T07:30:34.008150+09:00",
+   "머스크가 반긴 주가 폭등 황의 NVDA"
+  ],
+  [
+   "2026-11-30T07:30:34.008150+09:00",
+   "만들 신제품 구식으로 트럼프 2종 블랙웰 나올"
   ]
  ],
- "last_run": "2026-11-30T07:28:38.647368+09:00",
+ "last_run": "2026-11-30T07:30:54.944579+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
