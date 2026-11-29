@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.gukjenews.com/news/articleView.html?idxno=3765621",
-  "https://news.jtbc.co.kr/article/NB12330205?influxDiv=NAVER",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3765642",
   "https://www.pressian.com/pages/articles/2026112719133674584",
   "https://www.topstarnews.net/news/articleView.html?idxno=16288075",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065608660431619",
@@ -2999,12 +2996,12 @@
   "https://www.news1.kr/industry/general-industry/6369505",
   "https://kpenews.com/View.aspx?No=4334380",
   "https://www.sportsseoul.com/news/read/1652967",
-  "https://www.jemin.com/news/articleView.html?idxno=848825"
+  "https://www.jemin.com/news/articleView.html?idxno=848825",
+  "http://www.srtimes.kr/news/articleView.html?idxno=218921",
+  "https://www.wikitree.co.kr/articles/1178750",
+  "https://www.chosun.com/economy/tech_it/2026/11/29/F4LPQZNTOJHINM3UVUZIUM6YEU/"
  ],
  "seen_titles": [
-  "구자욱-원태인-노시환,전부무소식…FA시장너무조용하네→\"눈치싸...",
-  "\"사회연대경제가일상으로\"…제8회대한민국사회연대경제박람회개막",
-  "대전도시공사,적십자후원누적5000만원…'최고명예장'수상",
   "충남도,3력혁신기본계획연내확정…전력·용수·인력30개과제",
   "물가뛰는타이밍에'새관세'…\"자해행위\"미국부글",
   "허태정대전시장,트램8·7·5공구점검…\"시민불편현장에서답찾겠...",
@@ -6001,7 +5998,10 @@
   "젠슨황,엔비디아복귀에도GTC행사기조발표서제외",
   "GS그룹,동해1.2GWAI데이터센터첫삽..최대120조생태계시동",
   "합산14억뷰‘초인기IP’의힘!‘템빨:오버기어드’,출시3일만에...",
-  "美증시,12월고용지표에긴장…연준금리인상·젠슨황청문회분수..."
+  "美증시,12월고용지표에긴장…연준금리인상·젠슨황청문회분수...",
+  "SK,K-AI얼라이언스기업간역량결집으로생태계확장",
+  "트럼프,TSMC애리조나착공식참석…엔비디아칩만들2,650억달러투자...",
+  "‘시리동업자’애플·오픈AI,이번엔기밀탈취맞소송"
  ],
  "recent_sigs": [
   [
@@ -6351,9 +6351,17 @@
   [
    "2026-11-29T14:00:39.821303+09:00",
    "죽겠는데 투심 기다리는 개미 임박 증안펀드 말만 목마르게"
+  ],
+  [
+   "2026-11-29T14:12:15.609681+09:00",
+   "기밀 탈취 동업자 이번엔 시리 애플 맞소송"
+  ],
+  [
+   "2026-11-29T14:12:15.609681+09:00",
+   "투자 참석 650억 달러 만들 TSMC 착공식 트럼프 애리조나"
   ]
  ],
- "last_run": "2026-11-29T14:10:40.943650+09:00",
+ "last_run": "2026-11-29T14:12:37.202937+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
