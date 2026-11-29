@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.sbs.co.kr/article_hub/20000349189?division=NAVER",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611260166&t=NN",
   "https://www.delighti.co.kr/news/articleView.html?idxno=125750",
   "https://www.straightnews.co.kr/news/articleView.html?idxno=316332",
   "https://economist.co.kr/article/view/ecn202611260063",
@@ -2999,11 +2997,11 @@
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611290054&t=NN",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011255",
   "https://www.fnnews.com/news/202611291807277039",
-  "https://www.etnews.com/20261127000239"
+  "https://www.etnews.com/20261127000239",
+  "https://www.hankyung.com/article/2026112972591",
+  "https://www.edaily.co.kr/News/Read?newsId=02000806645650640&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "최태원\"노소영에9440억일주일내지급,늦으면하루1.3억이자\"",
-  "최태원회장,노소영관장에\"일주일안에9440억지급…5%지연이자부...",
   "최태원'화해확정후7일내9440억지급'제안…노소영측\"판결에없던...",
   "최태원,화해요청서에\"1주일내전액지급·5%지연이자\"제안",
   "\"일주일내전액지급\"한다는데…9,440억화해불발,왜?",
@@ -6001,7 +5999,9 @@
   "'전설적밴드'비치보이스보컬별세...'서핀USA'등히트곡남겨",
   "AI접목넘어인프라시장성장엔진…\"지역인재·기업에기회\"",
   "LGU+,5G단독모드30일상용화",
-  "KT스카이라이프·HCN결합계기...미디어규제재점검필요"
+  "KT스카이라이프·HCN결합계기...미디어규제재점검필요",
+  "삼성,CES서'사람같은손'단로봇공개한다",
+  "엔비디아에도전하는아마존…AWS리인벤트에샘올트먼도뜬다"
  ],
  "recent_sigs": [
   [
@@ -6411,9 +6411,13 @@
   [
    "2026-11-29T18:10:27.865312+09:00",
    "미디어 ~KT 계기 재점검 규제 필요 HCN 스카이라이프 결합"
+  ],
+  [
+   "2026-11-29T18:12:24.041241+09:00",
+   "아마존 엔비디아에 리인벤트에 도전하는 AWS 뜬다 올트먼도"
   ]
  ],
- "last_run": "2026-11-29T18:10:43.832904+09:00",
+ "last_run": "2026-11-29T18:12:39.755750+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
