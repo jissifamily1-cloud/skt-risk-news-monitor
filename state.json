@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.straightnews.co.kr/news/articleView.html?idxno=316332",
-  "https://economist.co.kr/article/view/ecn202611260063",
   "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261126.99099008647",
   "https://www.newsis.com/view/NISX20261126_0003885198",
   "https://www.kado.net/news/articleView.html?idxno=2087578",
@@ -2999,11 +2997,11 @@
   "https://www.etnews.com/20261127000239",
   "https://www.hankyung.com/article/2026112972591",
   "https://www.edaily.co.kr/News/Read?newsId=02000806645650640&mediaCodeNo=257",
-  "https://www.rcast.co.kr/news/articleView.html?idxno=32196"
+  "https://www.rcast.co.kr/news/articleView.html?idxno=32196",
+  "https://www.aitimes.com/news/articleView.html?idxno=217913",
+  "https://www.dt.co.kr/article/12097870"
  ],
  "seen_titles": [
-  "최태원,화해요청서에\"1주일내전액지급·5%지연이자\"제안",
-  "\"일주일내전액지급\"한다는데…9,440억화해불발,왜?",
   "최태원측\"화해권고확정7일내9440억전액지급,지연이자5%\"제안",
   "삼성전자·SK하이닉스\"오너만책임경영?\"…코스피고점이후임원자사...",
   "최태원'일주일내재산분할금9440억·지연이자지급'제안했다",
@@ -6001,7 +5999,9 @@
   "KT스카이라이프·HCN결합계기...미디어규제재점검필요",
   "삼성,CES서'사람같은손'단로봇공개한다",
   "엔비디아에도전하는아마존…AWS리인벤트에샘올트먼도뜬다",
-  "NH농협은행,금융권최초비정형데이터품질인증최고등급획득外"
+  "NH농협은행,금융권최초비정형데이터품질인증최고등급획득外",
+  "벤지오\"AI위험행동줄면오히려경계해야\"...'배신적전환'경고",
+  "[박정일칼럼]반도체로먹고사는나라,10년뒤에도그럴까"
  ],
  "recent_sigs": [
   [
@@ -6415,9 +6415,13 @@
   [
    "2026-11-29T18:12:24.041241+09:00",
    "아마존 엔비디아에 리인벤트에 도전하는 AWS 뜬다 올트먼도"
+  ],
+  [
+   "2026-11-29T18:16:16.263469+09:00",
+   "뒤에도 그럴까 10년 먹고사는 반도체로 나라"
   ]
  ],
- "last_run": "2026-11-29T18:14:34.381374+09:00",
+ "last_run": "2026-11-29T18:16:31.762908+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
