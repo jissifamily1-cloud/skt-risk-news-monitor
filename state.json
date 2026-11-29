@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pressman.kr/news/articleView.html?idxno=104685",
-  "https://www.g-enews.com/view.php?ud=202611271623522908923c501012_1",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611271404081760105528",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002032",
-  "https://www.ziksir.com/news/articleView.html?idxno=155013",
-  "https://www.obsnews.co.kr/news/articleView.html?idxno=1545193",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611270128&t=NN",
-  "https://www.newspost.kr/news/articleView.html?idxno=227876",
   "https://www.gameple.co.kr/news/articleView.html?idxno=217089",
   "https://www.gukjenews.com/news/articleView.html?idxno=3765443",
   "https://www.aitimes.kr/news/articleView.html?idxno=42925",
@@ -2999,16 +2991,17 @@
   "https://www.jnilbo.com/news/articleView.html?idxno=90000087641",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=303798",
   "https://it.chosun.com/news/articleView.html?idxno=3000000002074",
-  "https://www.edaily.co.kr/News/Read?newsId=01328406645650640&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=01328406645650640&mediaCodeNo=257",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3766345",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3766347",
+  "https://www.edaily.co.kr/News/Read?newsId=01348086645650640&mediaCodeNo=257",
+  "https://www.yna.co.kr/view/AKR20261129020300003?input=1195m",
+  "https://www.news1.kr/photos/8237923",
+  "https://www.news1.kr/photos/8237924",
+  "https://www.etoday.co.kr/news/view/2654285",
+  "https://www.seoul.co.kr/news/economy/securities/2026/11/29/20261129500020?wlog_tag3=naver"
  ],
  "seen_titles": [
-  "인스피언,라온시큐리티지분80%인수계약…브릿지코드M&A자문",
-  "김민석민주당대표“민생올인·사법책임”",
-  "GPU가돈되는시대...AI에미래건네이버",
-  "삼성증권,정보유출고객1.2만명넘어…2차검증서3927명추가확인",
-  "[더벨]한투저축,비대면채널보안체계재정비",
-  "정부,긴급구조위치정보개선…건물층수까지파악",
-  "LG유플러스,현대차·기아와5GSA통신실증…로봇운행안정성검증",
   "[OBS뉴스오늘]젠슨황복귀에도불확실성여전…추가관세우려까지",
   "\"트럼프에꼭전해달라\"…中화웨이창업자가기자에게한부탁",
   "삼성증권,고객정보유출규모1만2168명으로늘어",
@@ -6001,7 +5994,14 @@
   "이재명대통령30일마약범죄대응전략회의주재",
   "SK'K-AI얼라이언스'54개사로성장…기업가치100조원목표",
   "복귀하자마자美의회불려가는젠슨황…대중수출집중검증",
-  "16시간보안점검5시간으로…KT커머스5년차가보여준AX도전"
+  "16시간보안점검5시간으로…KT커머스5년차가보여준AX도전",
+  "[동정]추경호대구광역시장",
+  "추경호대구광역시장,삼성라이온즈선수단...자선행사수익금4천만원...",
+  "차기4대은행장이번주윤곽…KB·신한·하나최종후보발표",
+  "SK,AI기업100개모아100조원생태계구축한다",
+  "KT,소상공인대상AI마케팅서비스‘소마AI’출시",
+  "KT,AI마케팅서비스‘소마AI’출시…소상공인홍보부담낮춘다",
+  "“주식안한사람이승자”곳곳에서곡소리…AI뉴스하나에한국증시..."
  ],
  "recent_sigs": [
   [
@@ -6371,9 +6371,13 @@
   [
    "2026-11-29T10:04:15.909208+09:00",
    "보여준 5년차가 5시간으로 KT커머스 보안 16시간 도전 AX 점검 ~KT"
+  ],
+  [
+   "2026-11-29T10:08:17.365105+09:00",
+   "승자 곡소리 곳곳에서 주식 한국증시 하나에 안한 사람이"
   ]
  ],
- "last_run": "2026-11-29T10:06:30.065229+09:00",
+ "last_run": "2026-11-29T10:08:35.660477+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
