@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://news.bizwatch.co.kr/article/market/2026/11/27/0047",
-  "https://www.newspim.com/news/view/20261127001342",
-  "http://www.inews24.com/view/2031442",
-  "https://www.yna.co.kr/view/AKR20261127159000089?input=1195m",
   "https://futurechosun.com/?p=167910",
   "https://www.gukjenews.com/news/articleView.html?idxno=3765636",
   "https://www.jemin.com/news/articleView.html?idxno=848683",
@@ -2999,13 +2995,13 @@
   "https://www.m-i.kr/news/articleView.html?idxno=2024663",
   "https://www.segye.com/newsView/20261129504606?OutUrl=naver",
   "http://www.yonhapnewstv.co.kr/news/AKR20261129134503DDl",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=282435"
+  "https://www.businesskorea.co.kr/news/articleView.html?idxno=282435",
+  "http://www.osen.co.kr/article/G1112916531",
+  "https://www.edaily.co.kr/News/Read?newsId=01692486645650640&mediaCodeNo=257",
+  "https://www.news1.kr/world/usa-canada/6369501",
+  "https://zdnet.co.kr/view/?no=20261129095931"
  ],
  "seen_titles": [
-  "충남도·도의회,\"상급종합병원확대지정에힘모은다\"",
-  "글로벌SW기업SAP보안사고…해커AI에이전트내부에침투",
-  "[은행뉴스브리핑]KB금융,'올해의상생기업대상'대통령표창수상",
-  "삼성증권개인정보유출더있었다...피해자1만2168명",
   "[코인시황]비트코인ETF역대최대자금유출…장기보유물량증가는...",
   "파네시아,SK'K-AI얼라이언스'서메모리중심AI인프라전략논의",
   "대만,AI붐에올해성장전망13.28%로상향…48년만에최고",
@@ -6001,7 +5997,11 @@
   "SK,K-AI기업연합체100개사로확대…'100조원생태계'목표",
   "노소영“숨겨진재산있나”…최태원9440억전액지급화해권고거부",
   "SK,AI기업100개모아100조생태계구축한다",
-  "인천시-국정원,사이버보안협의회개최"
+  "인천시-국정원,사이버보안협의회개최",
+  "'이럴수가'슈퍼소닉잠실돌아오다...이대형,13년만에핀스트라이프...",
+  "[단독]금융사5곳중1곳은정보보호D등급",
+  "젠슨황,워싱턴개발자회의기조연설대신美의회증언대오른다",
+  "\"애플이기술훔쳤다\"…오픈AI,AI기기개발놓고맞소송"
  ],
  "recent_sigs": [
   [
@@ -6375,9 +6375,17 @@
   [
    "2026-11-29T13:46:15.041730+09:00",
    "생태계 100개 SK 구축한다 기업 100조 모아"
+  ],
+  [
+   "2026-11-29T13:52:15.593702+09:00",
+   "맞소송 개발 애플이 기술 기기 놓고 훔쳤다"
+  ],
+  [
+   "2026-11-29T13:52:15.593702+09:00",
+   "개발자회의 기조연설 젠슨 오른다 대신 의회 증언대 워싱턴"
   ]
  ],
- "last_run": "2026-11-29T13:50:42.855517+09:00",
+ "last_run": "2026-11-29T13:52:37.154957+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
