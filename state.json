@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=904931",
-  "http://www.worktoday.co.kr/news/articleView.html?idxno=92901",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011511",
   "https://www.aitimes.com/news/articleView.html?idxno=217724",
   "https://www.tokenpost.kr/news/blockchain/446330",
@@ -2999,11 +2997,11 @@
   "https://www.financialpost.co.kr/news/articleView.html?idxno=304131",
   "https://www.chosun.com/economy/int_economy/2026/12/01/VTHU3PJDRNARDKLFJGXN36EVYY/",
   "https://www.globale.co.kr/news/articleView.html?idxno=41943",
-  "https://www.chosun.com/economy/tech_it/2026/12/01/OWQAPDH6IVD4PC3ZXED43GAJ5I/"
+  "https://www.chosun.com/economy/tech_it/2026/12/01/OWQAPDH6IVD4PC3ZXED43GAJ5I/",
+  "https://www.mt.co.kr/world/2026/12/01/2026120106540268041",
+  "https://www.thefairnews.co.kr/news/articleView.html?idxno=96034"
  ],
  "seen_titles": [
-  "한경협,기업AI사회공헌분석…기술활용한공익활동확대",
-  "KT,최신인공지능모델'믿:음K3.0프로'발표",
   "[미국특징주]아마존,자체AI칩외부판매본격화…엔비디아에정면...",
   "한국거래소해킹…개인정보138건유출",
   "끊이지않는해킹위협...한국거래소마저개인정보유출사고",
@@ -6001,7 +5999,9 @@
   "[밤사이세계는]\"SK하이닉스는강화학습시대의엔비디아\"外",
   "AI주반등에나스닥1.45%상승…앤스로픽16%급등에도11월성적표는...",
   "뉴욕증시,AI기술주반등에상승···월간기준18년만의최대낙폭",
-  "IPO끝낸앤스로픽,“AI개발속도조절”...차기AI훈련6주연기"
+  "IPO끝낸앤스로픽,“AI개발속도조절”...차기AI훈련6주연기",
+  "트럼프행정부,자국기업에\"중국사업위험커졌다\"경고",
+  "[단독③]해킹난GS건설구FMCS·방치된자이웹,운영·관리사모두'디..."
  ],
  "recent_sigs": [
   [
@@ -6367,9 +6367,13 @@
   [
    "2026-12-01T07:36:17.319993+09:00",
    "SK하이닉스는 강화학습 시대의"
+  ],
+  [
+   "2026-12-01T07:38:17.110786+09:00",
+   "방치된 구FMCS 모두 관리사 자이웹 GS건설 운영"
   ]
  ],
- "last_run": "2026-12-01T07:36:37.489958+09:00",
+ "last_run": "2026-12-01T07:38:32.292656+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
