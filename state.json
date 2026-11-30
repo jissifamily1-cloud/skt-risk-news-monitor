@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kukinews.com/article/view/kuk202611300066",
-  "https://www.newspim.com/news/view/20261130000703",
   "https://www.aitimes.com/news/articleView.html?idxno=217921",
   "https://www.newstree.kr/article/view/ntr202611300008",
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498597",
@@ -2999,11 +2997,11 @@
   "https://www.yna.co.kr/view/AKR20261201005100017?input=1195m",
   "https://www.seoul.co.kr/news/economy/2026/12/01/20261201500005?wlog_tag3=naver",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870971&plink=ORI&cooper=NAVER",
-  "https://imnews.imbc.com/replay/2026/nwtoday/article/6869851_37012.html"
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/6869851_37012.html",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447316",
+  "https://view.asiae.co.kr/article/2026120105555620576"
  ],
  "seen_titles": [
-  "대북‘핵균형’시급성과유럽의결단[포럼]",
-  "애큐온저축銀,자체AI개발플랫폼구축…금융IT경쟁력강화",
   "윤성로\"현대차위기설,과거와달리'실체'가보인다\"",
   "AI가비트코인(BTC)위협?...아담백\"암호기술위협못할것\"",
   "日사카나AI,자체AI모델'사와라'개발착수…제조·방위시장동시...",
@@ -6001,7 +5999,9 @@
   "'답하는AI'넘어'일하는AI'…AWS리인벤트에빅테크총출동",
   "[서울데이터랩]미국증시,기술주강세에일제히상승마감…나스닥1...",
   "엔비디아,젠슨황의회출석앞두고'칩추적'강화",
-  "젠슨황'모의청문회'까지‥\"트럼프와10여건얽혀\""
+  "젠슨황'모의청문회'까지‥\"트럼프와10여건얽혀\"",
+  "의회검증대오르는젠슨황…공화당,질의의원축소로엄호",
+  "[속보]뉴욕증시,앤스로픽·테슬라강세에일제히상승마감"
  ],
  "recent_sigs": [
   [
@@ -6163,9 +6163,13 @@
   [
    "2026-12-01T06:12:18.978459+09:00",
    "의무 발표 KEM 양자내성암호 예고 보안 2029년 한국은"
+  ],
+  [
+   "2026-12-01T06:16:16.626111+09:00",
+   "검증대 공화당 젠슨 엄호 의회 질의 오르는 의원 축소로"
   ]
  ],
- "last_run": "2026-12-01T06:14:32.742626+09:00",
+ "last_run": "2026-12-01T06:16:37.322718+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
