@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etnews.com/20261124000409",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611191636433680107848",
-  "https://www.newsis.com/view/NISX20261123_0003879922",
-  "https://www.chosun.com/international/us/2026/11/24/J7JZ2QWLZJCMPMVMRVZBXGCOUQ/",
-  "https://www.yna.co.kr/view/AKR20261123150300011?input=1195m",
-  "https://biz.chosun.com/it-science/ict/2026/11/23/S7S5CORWXZCCFOAXDVS5TCX7MM/",
-  "https://news.bbsi.co.kr/news/articleView.html?idxno=4120345",
-  "https://www.newsis.com/view/NISX20261123_0003879758",
-  "https://www.etoday.co.kr/news/view/2651857",
-  "https://www.m-i.kr/news/articleView.html?idxno=2022305",
   "https://www.safetimes.co.kr/news/articleView.html?idxno=247820",
   "https://www.dailian.co.kr/news/view/1718596/?sc=Naver",
   "http://www.newstomato.com/ReadNews.aspx?no=1321509&inflow=N",
@@ -2999,19 +2989,19 @@
   "https://www.cbci.co.kr/news/articleView.html?idxno=631883",
   "https://biz.sbs.co.kr/article_hub/20000349686?division=NAVER",
   "http://www.breaknews.com/1255171",
-  "https://www.mk.co.kr/article/12221534"
+  "https://www.mk.co.kr/article/12221534",
+  "https://www.mbceg.co.kr/post/142476",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3767121",
+  "https://www.ddaily.co.kr/page/view/2026113011370001867",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=141036",
+  "https://www.ddaily.co.kr/page/view/2026113011255114196",
+  "https://biz.chosun.com/international/international_general/2026/11/30/HB3YEP3GLFBOHJBF7ZRQGA7YPY/",
+  "http://www.newstomato.com/ReadNews.aspx?no=1322308&inflow=N",
+  "https://biz.heraldcorp.com/article/10953849",
+  "https://www.newsis.com/view/NISX20261130_0003888693",
+  "https://www.newsis.com/view/NISX20261130_0003888694"
  ],
  "seen_titles": [
-  "[오늘의주요일정·25일]김성환장관'원전공론화'공개토론회",
-  "[오늘의주요일정]과기정통부·방미통위·개보위(11월25일수요일)",
-  "금융위·개보위·방미통위등22개기관1600명내년세종시이전…인권...",
-  "정부,2031년까지중앙행정기관등31개기관세종이전단계적추진",
-  "방미통위등31개기관5460명세종행확정고시…내년1600명이전",
-  "중앙행정기관공무원5460명,2031년까지세종이전…내년22곳먼저이동",
-  "KT,개보위과징금불복소송확정…법률대리인태평양선임",
-  "[더벨][BoardChange]쿠팡,감사위폐지1인감사체제로전환",
-  "[오늘의주요일정]과기정통부·방미통위·개보위(11월24일화요일)",
-  "“美무역대표부,한국겨냥한301조조사검토”…추가관세우려",
   "[연합뉴스이시각헤드라인]-18:00",
   "개인정보위,‘152만명개인정보유출’한전조사착수",
   "개보위,'152만명개인정보유출'한전조사착수",
@@ -6001,7 +5991,17 @@
   "뉴로모픽반도체관련주동반강세…앤씨앤·에이직랜드·네패스아크'...",
   "[이시각주요뉴스]",
   "한국거래소까지뚫렸다…자본시장보안신뢰도'흔들'",
-  "美SAT시행기관도AI사용한해킹…일부개인정보노출"
+  "美SAT시행기관도AI사용한해킹…일부개인정보노출",
+  "고성군,공공학습플랫폼'고성배움ON'만족도높아",
+  "금산바르게살기운동남일면위원회,고추장담가소외된이웃에따뜻한...",
+  "내폰도5GSA될까…기종·유심따져보니",
+  "KT,GPU한장으로구동하는1200억매개변수AI…'믿:음K3.0Pro'공개",
+  "KT스카이라이프개인정보유출…50여명이름·주소털렸다",
+  "中반도체수출놓고트럼프·공화당강경파충돌조짐",
+  "중국반출의혹부터청문회까지…젠슨황,복귀‘가시밭길’",
+  "덩치키우는증안펀드…“반등동력보단심리적안전판”[증안펀드자...",
+  "한국거래소공시시스템해킹에138명정보유출…금융당국\"현장점검진...",
+  "금융투자협회도해킹표적됐다…공격시도확인해금감원신고"
  ],
  "recent_sigs": [
   [
@@ -7011,9 +7011,13 @@
   [
    "2026-11-30T11:32:16.403273+09:00",
    "재승인 출근 재판 간부 TV조선 1일부터 무죄"
+  ],
+  [
+   "2026-11-30T11:40:26.573525+09:00",
+   "신고 금융투자협회도 표적 공격 금감원 확인해 시도 됐다"
   ]
  ],
- "last_run": "2026-11-30T11:38:34.379156+09:00",
+ "last_run": "2026-11-30T11:40:41.780552+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
