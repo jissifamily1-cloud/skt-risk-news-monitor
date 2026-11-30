@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.gukjenews.com/news/articleView.html?idxno=3767340",
-  "http://www.areyou.co.kr/news/articleView.html?idxno=96533",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=173635",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509559",
-  "https://www.joongang.co.kr/article/25483172",
-  "https://www.sentv.co.kr/article/view/sentv202611300134",
-  "http://www.metroseoul.co.kr/article/20261130500291",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011517",
-  "https://www.m-i.kr/news/articleView.html?idxno=2025020",
-  "https://www.hg-times.com/news/articleView.html?idxno=307450",
-  "https://www.hankyung.com/article/202611308977i",
   "http://www.popcornnews.net/news/articleView.html?idxno=142094",
   "https://www.ekn.kr/web/view.php?key=20261130027456537",
   "https://www.ajunews.com/view/20261130135029918",
@@ -2999,20 +2988,20 @@
   "https://www.hankyung.com/article/2026120106136",
   "http://coinreaders.com/274703",
   "http://www.beyondpost.co.kr/view.php?ud=20261201082842183346a9e4dd7f_30",
-  "https://www.donga.com/news/Inter/article/all/20261201/135119545/1"
+  "https://www.donga.com/news/Inter/article/all/20261201/135119545/1",
+  "https://zdnet.co.kr/view/?no=20261201083112",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16290110",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719447",
+  "http://coinreaders.com/274482",
+  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261426001120106447",
+  "https://www.tokenpost.kr/news/economy/446846",
+  "https://www.tokenpost.kr/news/insights/446844",
+  "https://www.jemin.com/news/articleView.html?idxno=849064",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509596",
+  "http://www.newsprime.co.kr/news/article.html?no=757156",
+  "https://www.newspim.com/news/view/20261130000955"
  ],
  "seen_titles": [
-  "SKT,12월1일부터5G단독모드상용화…특화네트워크서비스기반마련",
-  "KT,자체AI모델‘믿:음K3.0프로’공개…GPU1장으로구동",
-  "[종합]한국거래소도해킹피해…상장공시시스템서138명개인정보유출",
-  "[통신브리핑]SK텔레콤·KT·LG유플러스·SK브로드밴드",
-  "[전남광주소식]신종문KBC제작국장,방미통위공로상등",
-  "\"등본떼줘\"다음은\"주소바꿔줘\"?…AI비서의권한어디까지",
-  "[재계인사이드]삼성전자로봇사업본격화로엔비디아역할대체?",
-  "미블랙프라이데이매출17.5조역대최대…AI쇼핑영향력확대",
-  "코스피매수사이드카발동…5100선돌파,엔비디아불확실성진정여부...",
-  "돈더내면지하철서도인터넷'쌩쌩'…5GSA시대달라지는통신요금",
-  "창원해경,겨울철-해맞이대비유·도선3척·선착장3곳안전점검",
   "[아유경제_행정]강남구의회복지문화위원회,2026년행정사무감사마무...",
   "美훈풍속...장중한국·일본증시'활짝',삼성전자·SK하이닉스'껑충...",
   "LG이노텍13%급등에키움증권도'질풍노도'…코리아밸류업종목에무...",
@@ -6001,7 +5990,18 @@
   "\"HBM가격150%올린다\"…삼성전자,실적·주주환원쌍끌이기대",
   "[AI예측]B300임대료12%밀렸다…11달러확률48%,7%p↓",
   "kt밀리의서재,‘제철독서챌린지’12월추천도서공개",
-  "AI해킹에AI로맞서는美FBI…‘가짜구직자’위장침투막는다"
+  "AI해킹에AI로맞서는美FBI…‘가짜구직자’위장침투막는다",
+  "가온아이,법인공동인증서보안강화…관리솔루션수요증가",
+  "AEN,'MMA2026'비하인드영상공개",
+  "스페이스X에인수된커서,그록빌드로재탄생…속도3배향상",
+  "비트코인(BTC)ETF,100억달러유출...헤지펀드는던지고자문사는'줍...",
+  "[더벨][thebelldesk]관리의삼성을다시보다",
+  "[국제금융브리핑]美사이버먼데이매출전망157억달러로상향...독일...",
+  "[온체인주식선물]SK하이닉스,정규장종가보다2.01%웃돈",
+  "SK하이닉스,미국ADR강세…12월국내반도체주상승기대감",
+  "네이버,12월통합AI에이전트출시…자체플랫폼앞세워'피클'에도전...",
+  "[해외시황]뉴욕증시,AI기술주강세에'상승'…나스닥1.45%↑",
+  "[미중AI전쟁2.0]④중국도손놓고있지않다…토종AI칩자립총력..."
  ],
  "recent_sigs": [
   [
@@ -6559,9 +6559,17 @@
   [
    "2026-12-01T08:32:16.316567+09:00",
    "구직자 AI로 맞서는 막는다 FBI 위장 가짜 해킹에 침투"
+  ],
+  [
+   "2026-12-01T08:34:17.452344+09:00",
+   "사이버먼데이 달러로 상향 157억 전망 매출 독일"
+  ],
+  [
+   "2026-12-01T08:34:17.452344+09:00",
+   "놓고 있지 자립 중국도 않다 토종 총력"
   ]
  ],
- "last_run": "2026-12-01T08:32:40.336395+09:00",
+ "last_run": "2026-12-01T08:34:41.171053+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
