@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065562554609501",
-  "https://biz.sbs.co.kr/article_hub/20000349589?division=NAVER",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=147639",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509361",
-  "http://www.osen.co.kr/article/G1112916745",
-  "https://biz.sbs.co.kr/article_hub/20000349590?division=NAVER",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611251357537200103118",
   "https://dealsite.co.kr/articles/173431",
   "https://www.hankyung.com/article/2026113076447",
@@ -2999,15 +2993,15 @@
   "https://www.edaily.co.kr/News/Read?newsId=03916326645650968&mediaCodeNo=257",
   "https://www.ggilbo.com/news/articleView.html?idxno=1196509",
   "http://www.technoa.co.kr/news/articleView.html?idxno=101705",
-  "https://www.kyeonggi.com/article/20261130580729"
+  "https://www.kyeonggi.com/article/20261130580729",
+  "http://www.osen.co.kr/article/G1112917019",
+  "https://www.newsis.com/view/NISX20261130_0003889559",
+  "https://biz.heraldcorp.com/article/10954428",
+  "http://www.yonhapnewstv.co.kr/news/MYH202611301941516AG",
+  "http://www.yonhapnewstv.co.kr/news/AKR202611301942214Ya",
+  "https://www.artinsight.co.kr/news/view.php?no=83547"
  ],
  "seen_titles": [
-  "젠슨황증언벼르는미국의회대중매파…여당의원“황,신뢰없어”",
-  "젠슨황의회청문회줄줄이예정‥\"앨리스황에더관심\"",
-  "美백악관내부서“AI칩‘나쁜손’에갔다면통제강화해야”…공화...",
-  "“학폭가해자응징하는환생왕비”시의원당선…대만에서무슨일이...",
-  "동대문구,‘2026조직혁신대상’서울자치구유일수상…AI·현장결합...",
-  "젠슨황청문회벼르는미의회대중국강경파의원들",
   "[뉴욕주간전망]엔비디아불확실성해소여부에주목",
   "AI에이전트시대본격화…한미반도체·이수페타시스에쏠리는시선",
   "‘자선행사’도아닌‘예능프로그램’에골절부상선수까지참가하...",
@@ -6001,17 +5995,15 @@
   "인터넷우체국해킹…개인정보73만건털렸다",
   "[주식마감]'상장폐지요건완화'기대감에형지엘리트,세림B&G,예선테...",
   "솔트웨어,아파치소프트웨어재단공식후원사등재",
-  "[속보]우체국이름·주소·전화번호등개인정보유출총73만건"
+  "[속보]우체국이름·주소·전화번호등개인정보유출총73만건",
+  "[공식발표]“한국남고싶은데두산이막아”공개저격논란,1년만에...",
+  "인터넷우체국개인정보유출73만건육박…\"보이스피싱·스미싱주의해...",
+  "우체국개인정보유출총73만건…이름·주소·전화번호등",
+  "[이슈5]'한밤직원호출'논란…노동부,DL회장조사外",
+  "우체국해킹피해73만명넘어…이름·전화번호·주소유출",
+  "[에세이]목욕붐은왔다"
  ],
  "recent_sigs": [
-  [
-   "2026-11-30T13:44:15.425277+09:00",
-   "대한상의 경제외교 LS의장 구자열 회장 유력 민간 차기"
-  ],
-  [
-   "2026-11-30T13:44:15.425277+09:00",
-   "블랙웰마저 없어서 반도체 팔던 슈퍼사이클 매물로"
-  ],
   [
    "2026-11-30T13:48:16.045404+09:00",
    "짠다 경제협력 의회에 한일 양국 일본상의 대한상의 새판 공동"
@@ -6915,9 +6907,17 @@
   [
    "2026-11-30T19:40:29.833955+09:00",
    "개인정보 73만건 털렸다 인터넷우체국"
+  ],
+  [
+   "2026-11-30T19:44:21.008696+09:00",
+   "호출 노동부 직원 논란 DL회장 한밤 조사"
+  ],
+  [
+   "2026-11-30T19:44:21.008696+09:00",
+   "목욕 붐은 왔다"
   ]
  ],
- "last_run": "2026-11-30T19:42:31.152451+09:00",
+ "last_run": "2026-11-30T19:44:41.709677+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
@@ -7524,6 +7524,7 @@
   "nbntv.kr": "NBN미디어",
   "chiefexe.com": "KMAC",
   "farmnmarket.com": "농림축산식품정책, 농림축산유통, GAP, G마크, 청년",
-  "technoa.co.kr": "technoa.co.kr"
+  "technoa.co.kr": "technoa.co.kr",
+  "artinsight.co.kr": "아트인사이트"
  }
 }
