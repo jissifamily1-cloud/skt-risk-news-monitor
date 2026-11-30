@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ytn.co.kr/_ln/0104_202611291856074174",
-  "https://www.kmib.co.kr/article/20261129501420",
-  "https://www.kmib.co.kr/article/20261129501410",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=363411",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=363410",
-  "https://sateconomy.co.kr/news/view/1065604812319424",
-  "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?partner=naver",
-  "https://www.koit.co.kr/news/articleView.html?idxno=210142",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733348",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562174",
-  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261130.22021009201",
   "https://www.kmib.co.kr/article/20261129501434",
   "https://news.jtbc.co.kr/article/NB12330385?influxDiv=NAVER",
   "https://www.ebn.co.kr/news/articleView.html?idxno=1733349",
@@ -2999,20 +2988,20 @@
   "https://www.ziksir.com/news/articleView.html?idxno=155220",
   "https://idsn.co.kr/news/view/1065598746548099",
   "https://www.idaegu.co.kr/news/articleView.html?idxno=566867",
-  "https://www.hankookilbo.com/news/article/A2026113013370004539?did=NA"
+  "https://www.hankookilbo.com/news/article/A2026113013370004539?did=NA",
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562153",
+  "https://www.bloter.net/news/articleView.html?idxno=680007",
+  "https://www.goodkyung.com/news/articleView.html?idxno=294011",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=453287",
+  "https://www.khan.co.kr/article/202611301645001",
+  "https://www.kado.net/news/articleView.html?idxno=2088208",
+  "https://www.hidomin.com/news/articleView.html?idxno=731719",
+  "https://www.ntoday.co.kr/news/articleView.html?idxno=131249",
+  "http://www.the-biz.co.kr/news/articleView.html?idxno=732444",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000002178",
+  "https://zdnet.co.kr/view/?no=20261130155843"
  ],
  "seen_titles": [
-  "中판다'란란',벨기에새보금자리…다시이어지는판다인연",
-  "SK,AI스타트업해외진출지원…K-AI얼라이언스·VC2곳협약",
-  "LG유플러스,30일5G단독모드전국서비스…지원단말부터순차적용",
-  "GS,동해1.2GWAI데이터센터착공…허태수\"글로벌AI허브도약\"",
-  "미언론\"관세,경제적자해\"...중국,무역전쟁재개?",
-  "미공군핵심클라우드망도뚫렸다",
-  "“부족한실무교육,보안인력양성의가장큰병목…학생들경험쌓을...",
-  "LG유플러스,11월30일5G단독모드전국상용화…통신품질·보안강화",
-  "SKK-AI얼라이언스\"기업가치100조원목표…AI수익화협력확대\"",
-  "KT,‘소마AI’정식출시…홍보물제작·게시부터매출분석까지",
-  "A.I.IsHisWingman",
   "우체국인터넷우체국해킹…등기우편고객정보11만명유출",
   "LGU+,30일5GSA전국망연다…고척돔서슬라이싱체험",
   "노소영측“숨겨진재산분할막으려는의구심”",
@@ -6001,7 +5990,18 @@
   "거래소이어금융투자협회도해킹공격…회원사담당자16명피해",
   "혐오표현·허위조작정보예방나선정부…불법유포범죄수익환수추진",
   "경북대,생성형AI크누아이본격개통",
-  "北,‘해킹머니’덕에살만해졌나…\"평양등전역에고깃집개업붐\""
+  "北,‘해킹머니’덕에살만해졌나…\"평양등전역에고깃집개업붐\"",
+  "‘최태원제안’거절한노소영“세자녀와오래견뎠다”",
+  "[한국의CISO-권력지도]CEO직속에966억투자…LG보안1위홍관희의'...",
+  "세종시스마트시티첫대단지'엘수자인'2316가구분양…1인최대3번...",
+  "LF글로벌여행멤버십서비스'원더조이'제휴사참여,외국인마케팅...",
+  "등산하다조난됐는데휴대폰안터져…통신데이터시계열분석으로수...",
+  "고성군배움ON사교육비절감효과톡톡",
+  "구미대,지역사회통합돌봄'GU-웰케어센터'출범",
+  "[마켓펄스]\"증안펀드가살려낸투심\"...대규모외인수급에코스피6%...",
+  "틸셰어폭스바겐그룹코리아사장,서울시명예시민선정",
+  "25억해킹피해이나인페이\"고객돈아닌운영자금\"",
+  "KT,12월파리바게트·뚜레쥬르최대40%할인"
  ],
  "recent_sigs": [
   [
@@ -6851,9 +6851,17 @@
   [
    "2026-11-30T16:46:16.188145+09:00",
    "덕에 전역에 개업 머니 평양 고깃집 살만해졌나"
+  ],
+  [
+   "2026-11-30T16:48:17.641431+09:00",
+   "투자 1위 CEO 보안 직속에 홍관희의 LG 966억"
+  ],
+  [
+   "2026-11-30T16:48:17.641431+09:00",
+   "~KT 파리바게트 12월 뚜레쥬르 할인"
   ]
  ],
- "last_run": "2026-11-30T16:46:43.236005+09:00",
+ "last_run": "2026-11-30T16:48:36.071333+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
