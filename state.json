@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.sbs.co.kr/article_hub/20000349496?division=NAVER",
-  "https://www.dailian.co.kr/news/view/1720798/?sc=Naver",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16288268",
-  "https://www.geconomy.co.kr/news/article.html?no=326218",
-  "https://www.etoday.co.kr/news/view/2654171",
-  "https://www.seoul.co.kr/news/international/2026/11/28/20261128500008?wlog_tag3=naver",
-  "https://www.etoday.co.kr/news/view/2654170",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=888245",
-  "https://www.chosun.com/economy/money/2026/11/28/T3O5LC4ZTBFB5CC2AUYYZWQRQE/",
   "https://www.sedaily.com/article/20120107",
   "https://weekly.chosun.com/news/articleView.html?idxno=60196",
   "https://www.hankookilbo.com/news/article/A2026112809520002868?did=NA",
@@ -2999,18 +2990,18 @@
   "http://www.inews24.com/view/2031662",
   "https://daily.hankooki.com/news/articleView.html?idxno=1430187",
   "https://www.wikitree.co.kr/articles/1178886",
-  "https://www.koit.co.kr/news/articleView.html?idxno=210151"
+  "https://www.koit.co.kr/news/articleView.html?idxno=210151",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3766880",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3766883",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=904643",
+  "https://www.newsis.com/view/NISX20261130_0003888137",
+  "https://platum.kr/archives/299709",
+  "https://www.yna.co.kr/view/AKR20261130027800017?input=1195m",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719051",
+  "https://www.viva100.com/article/20261130500087",
+  "https://www.segye.com/newsView/20261130503283?OutUrl=naver"
  ],
  "seen_titles": [
-  "뉴욕증시,AI·기술주반등에일제히상승…나스닥2.3%급등",
-  "서울시공익활동지원센터개인정보유출가능성…더존비즈온해킹여파...",
-  "AI버금가네…美증시에너지업종올들어37%상승",
-  "‘최정302억·노시환307억’넘본다…구자욱잭팟터지면역대1위[머...",
-  "인터넷우체국,11만명개인정보유출→확인법?",
-  "인터넷우체국마저뚫렸다…하루치만11만3855명개인정보유출",
-  "오픈AI,애플에맞소송제기⋯“영업비밀탈취·하드웨어공급망압박”",
-  "젠슨황불륜녀연관中시설서‘엔비디아최첨단칩’발견…“덩치커...",
-  "조용히상승,미국증시에너지업종올해들어37%올라",
   "인터넷우체국도뚫렸다…하루치분석서11만명정보유출",
   "뉴욕증시AI기술주강세에상승마감...주간나스닥4월이후최대상승",
   "블랙프라이데이대목에도힘못쓴AI쇼핑에이전트…거래비중0.4%그...",
@@ -6001,7 +5992,16 @@
   "美SAT운영기관해킹⋯韓금융권노린'아르텍스'사용정황",
   "KT,'에이전틱AI'역량고도화한'믿:음K3.0프로'정식공개",
   "코스피5012.87출발…시총상위주일제히상승",
-  "눈앞에나타난AI의위험,지금호미로막아야"
+  "눈앞에나타난AI의위험,지금호미로막아야",
+  "[조간신문뉴스라인]대전∙충남∙세종30일(월)",
+  "전남광주통합특별시,12월1일기후테크육성포럼…지역대응방향모색",
+  "[IT라운지]카카오'하도급우수공정위표창'·팀스파르타'AXPI체험'·...",
+  "\"침해수습부터법률대응까지\"…SK쉴더스,법무법인동인과맞손",
+  "결제한도안이면정상일까,AI비서의'위임이탈'실행전에막는검증...",
+  "SKT,내일부터5G단독모드상용화…통신3사모두전국망완비",
+  "SKT,5G단독모드시대연다…맞춤형네트워크서비스추진",
+  "[통신업계소식]SKT,5G단독모드상용화⋯특화네트워크서비스기반...",
+  "트럼프“젠슨황은양키스의베이브루스”…美의회청문회앞두고엄..."
  ],
  "recent_sigs": [
   [
@@ -6633,7 +6633,7 @@
    "AI의 눈앞에 막아야 위험 나타난 지금 호미로"
   ]
  ],
- "last_run": "2026-11-30T09:08:39.888661+09:00",
+ "last_run": "2026-11-30T09:10:44.373928+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
