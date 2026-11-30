@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.thereport.co.kr/news/articleView.html?idxno=93842",
-  "http://www.paxetv.com/news/articleView.html?idxno=288231",
-  "http://www.financialreview.co.kr/news/articleView.html?idxno=46699",
-  "https://www.electimes.com/news/articleView.html?idxno=375471",
-  "https://www.mediaus.co.kr/news/articleView.html?idxno=319245",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16289504",
   "https://www.newspim.com/news/view/20261130000809",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065585240893855",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4447234",
@@ -2999,15 +2993,15 @@
   "https://biz.chosun.com/international/international_general/2026/12/01/GL7E4S4UVFCBFDKDNRQ6V2OUDA/",
   "https://view.asiae.co.kr/article/2026120107382592206",
   "https://www.ytn.co.kr/_ln/0104_202612010735391664",
-  "https://www.newspim.com/news/view/20261201000019"
+  "https://www.newspim.com/news/view/20261201000019",
+  "https://www.slist.kr/news/articleView.html?idxno=786044",
+  "https://news.bizwatch.co.kr/article/mobile/2026/11/26/0034",
+  "https://www.gametoc.co.kr/news/articleView.html?idxno=113572",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871108&plink=ORI&cooper=NAVER",
+  "https://www.m-i.kr/news/articleView.html?idxno=2025233",
+  "https://www.m-i.kr/news/articleView.html?idxno=2025234"
  ],
  "seen_titles": [
-  "한일상의,양국의회에경제협력공동제언…출입국간소화·청년채...",
-  "한일경제계,양국의회에'전용입국심사대상설화'공동건의",
-  "[11월24일]AI업계,초지능경고넘어개발제한방안까지…미국규제에...",
-  "[로빈후드온체인]AMD거래대금이하루만에4.2배로뛰어...캐시캣거...",
-  "\"과징금높일수록해커놀이터\"…AI해킹시대,처벌일변도규제의역...",
-  "美'AI칩우회및증류'이중봉쇄…중국AI굴기에제동",
   "대구로페이1조원확대놓고시정질문서공방…추경호\"약속못해\"",
   "트럼프가살린젠슨에공화도반기...반도체3법놓고충돌조짐[이태규...",
   "JTBC'김부장이야기',2026방미통위방송대상대상수상(종합)[K현장...",
@@ -6001,7 +5995,13 @@
   "뉴욕증시,AI주반등에나스닥1.45%↑…앤트로픽상장후최고가",
   "젠슨황,청문회앞두고방어전…모의청문회에조직개편까지(종합)",
   "젠슨황,민주당관련인사영입해대비...\"트럼프,엔비디아투자천억...",
-  "[채권/외환]美국채수익률혼조·달러20개월만에최고…AI株반등속..."
+  "[채권/외환]美국채수익률혼조·달러20개월만에최고…AI株반등속...",
+  "'신병더무비:군병원에귀신이산다'포스터·예고편공개",
+  "'아픈손가락'카카오엔터프라이즈,흑자는언제쯤",
+  "애플,시리AI답변에25개언론사'기사출처'링크표시",
+  "앤트로픽,'AI속도제한'선언에도주가16%급등",
+  "SK쉴더스,법무법인동인협력사이버보안공동대응체계구축",
+  "KT텔레캅,취약계층안전망강화…응급호출기3000여대기증"
  ],
  "recent_sigs": [
   [
@@ -6375,9 +6375,13 @@
   [
    "2026-12-01T07:40:36.184035+09:00",
    "수익률 반등 달러 최고 혼조 만에 20개월 국채"
+  ],
+  [
+   "2026-12-01T07:42:16.971284+09:00",
+   "~KT 안전망 기증 강화 응급호출기 3000여대 취약계층 KT텔레캅"
   ]
  ],
- "last_run": "2026-12-01T07:40:55.404413+09:00",
+ "last_run": "2026-12-01T07:42:36.079906+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
