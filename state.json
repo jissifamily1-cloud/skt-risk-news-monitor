@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261130004100071?input=1195m",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611291528580570102",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065561504969590",
   "https://biz.sbs.co.kr/article_hub/20000349575?division=NAVER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869017&plink=ORI&cooper=NAVER",
   "https://dailymedi.com/news/news_view.php?wr_id=943123",
@@ -2999,12 +2996,12 @@
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4121976",
   "https://www.busan.com/view/busan/view.php?code=2026113018183553134",
   "https://www.m-i.kr/news/articleView.html?idxno=2025285",
-  "https://www.joongang.co.kr/article/25483300"
+  "https://www.joongang.co.kr/article/25483300",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=102318",
+  "https://www.segye.com/newsView/20261130516263?OutUrl=naver",
+  "https://www.yna.co.kr/view/AKR20261130168400017?input=1195m"
  ],
  "seen_titles": [
-  "美SAT운영기관해킹에이름·이메일노출…AI도구악용한듯",
-  "이번주엔비디아사태청문회‥\"초점은엘리스황\"",
-  "미SAT시행기관,해킹에일부개인정보노출…AI이용공격정황",
   "“중국에넘어가도곧구형”…젠슨황감싸는백악관",
   "젠슨황증언벼르는美의회대중매파…與의원\"황,신뢰없어\"",
   "증안펀드카드에도4700선'제자리'…하루반등에그친기대감",
@@ -6001,17 +5998,12 @@
   "개보위,직원개발AI시제품6개선정…업무혁신추진",
   "정보공개포털‘먹통’에시민알권리‘깜깜’",
   "거래소이어금투협도해킹...회원사담당자16명개인정보유출",
-  "외교부이메일첨부파일내개인정보추가유출…“공군1호기유출건은..."
+  "외교부이메일첨부파일내개인정보추가유출…“공군1호기유출건은...",
+  "거래소·금투협이어에프앤가이드도뚫려…자본시장보안'비상'",
+  "투매억제안전판역할속…삼전닉스배당맞물려수급개선기대",
+  "인터넷우체국해킹에73만여명이름·주소·전화번호털려"
  ],
  "recent_sigs": [
-  [
-   "2026-11-30T13:34:15.273684+09:00",
-   "COP31 투자 전력기업 글로벌 에너지전환 합의 무산에도"
-  ],
-  [
-   "2026-11-30T13:34:15.273684+09:00",
-   "시장 NVDA 매출 될까 전문가 사도 날아가도 지금"
-  ],
   [
    "2026-11-30T13:44:15.425277+09:00",
    "대한상의 경제외교 LS의장 구자열 회장 유력 민간 차기"
@@ -6911,9 +6903,13 @@
   [
    "2026-11-30T19:32:17.944680+09:00",
    "추가 건은 개인정보 첨부파일 외교부 공군1호기 유출 이메일"
+  ],
+  [
+   "2026-11-30T19:34:25.102258+09:00",
+   "기대 억제 배당 맞물려 투매 개선 삼전닉스 역할 수급 안전판"
   ]
  ],
- "last_run": "2026-11-30T19:32:39.241039+09:00",
+ "last_run": "2026-11-30T19:34:40.851456+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
