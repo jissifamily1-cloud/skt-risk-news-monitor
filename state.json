@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ilovepc.co.kr/news/articleView.html?idxno=61482",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=904881",
-  "https://www.news1.kr/photos/8239497",
-  "https://www.dailian.co.kr/news/view/1721117/?sc=Naver",
-  "https://news.jtbc.co.kr/article/NB12330473?influxDiv=NAVER",
-  "https://www.munhwa.com/article/11635075",
-  "https://www.munhwa.com/article/11635077",
-  "https://news.bbsi.co.kr/news/articleView.html?idxno=4121729",
   "https://zdnet.co.kr/view/?no=20261130092942",
   "https://monthly.chosun.com/news/articleView.html?idxno=72152",
   "https://www.yna.co.kr/view/AKR20261130065800017?input=1195m",
@@ -2999,17 +2991,17 @@
   "https://biz.heraldcorp.com/article/10954546",
   "http://www.econonews.co.kr/news/articleView.html?idxno=447956",
   "https://www.ajunews.com/view/20261201065156599",
-  "https://www.sedaily.com/article/20120804"
+  "https://www.sedaily.com/article/20120804",
+  "https://sports.khan.co.kr/article/202612010700006?pt=nv",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=452564",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=140965",
+  "https://www.tfmedia.co.kr/news/article.html?no=209364",
+  "https://www.jasm.co.kr/news/view/326968/?sc=Naver",
+  "https://www.seoulfn.com/news/articleView.html?idxno=644411",
+  "https://www.aitimes.com/news/articleView.html?idxno=217922",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=140967"
  ],
  "seen_titles": [
-  "“최저가찾으랬더니더비싼제품을”…블랙프라이데이‘AI쇼핑비서...",
-  "삼성카메라앱에AI‘비전’모드추진…셔터눌러도사진저장안되...",
-  "EBS사장후보3명압축...29일이사회서최종후보선정",
-  "EBS사장최종후보3명확정…29일이사회면접심사",
-  "SK브로드밴드,'와이파이자가진단'특허출원…단말기교체없이OK",
-  "KT텔레캅,취약계층안전망강화위해응급안전안심서비스장비기증",
-  "KT,추론과AI에이전트역량높인AI모델내놨다",
-  "해킹피해입은한국거래소",
   "동대문구,'2026조직혁신대상'장려상수상…AI기반고독사예방성과...",
   "인천장애인복지관,인천세종병원갤러리서발달장애인작품전시회",
   "캡처보드와AI프레임보간으로즐기는'GTA6'60프레임으로플레이하기...",
@@ -6001,7 +5993,15 @@
   "‘증언녹취’젠슨황美하원청문회,외교·중국특위서주도",
   "뉴욕증시,기술주강세에힘입어상승⋯엔트로픽15%대폭등-마이크론...",
   "엔비디아,AI칩위치추적의무화…준법감시인·안보부사장신설",
-  "로봇연구80%중국의존하는데…뒤늦게칼빼든美[글로벌왓]"
+  "로봇연구80%중국의존하는데…뒤늦게칼빼든美[글로벌왓]",
+  "200안타밑밥깐롯데…홈런토핑이필요하다",
+  "[WhoIs?]김종출한국항공우주산업대표이사사장",
+  "두나무,미리준비한'업비트커스터디'…디지털자산법에보관업길열...",
+  "트럼프·엔비디아,1천억원대투자얽혀…10여건이해충돌고리",
+  "[뉴욕증시]엔스로픽15%폭등에AI반도체주'훨훨'…나스닥1.45%↑",
+  "[뉴욕증시]AI주강세지속,'속슬'8%↑·앤트로픽15%↑···황의입'...",
+  "[11월30일]\"인류는초지능탄생의디딤돌\"...실리콘밸리의'AI계승론'이...",
+  "FBI·CIA이어美공군까지해킹…AI공격·클라우드보안에비상"
  ],
  "recent_sigs": [
   [
@@ -6291,9 +6291,21 @@
   [
    "2026-12-01T06:58:24.016338+09:00",
    "중국 연구 의존하는데 빼든 뒤늦게 로봇"
+  ],
+  [
+   "2026-12-01T07:00:46.339842+09:00",
+   "인류는 실리콘밸리의 탄생의 초지능 계승론 디딤돌"
+  ],
+  [
+   "2026-12-01T07:00:46.339842+09:00",
+   "황의 강세 지속 속슬 AI주 앤트로픽"
+  ],
+  [
+   "2026-12-01T07:00:46.339842+09:00",
+   "공군까지 비상 클라우드 CIA 공격 이어 FBI 보안에"
   ]
  ],
- "last_run": "2026-12-01T06:58:43.785449+09:00",
+ "last_run": "2026-12-01T07:01:11.929767+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
