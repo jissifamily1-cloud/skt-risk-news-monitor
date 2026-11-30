@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261126_0003884434",
-  "https://zdnet.co.kr/view/?no=20261126003020",
-  "https://www.dailian.co.kr/news/view/1719994/?sc=Naver",
-  "https://www.joongang.co.kr/article/25482061",
-  "https://zdnet.co.kr/view/?no=20261125195833",
-  "https://www.joongboo.com/news/articleView.html?idxno=363743633",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575982385352",
   "https://www.safetimes.co.kr/news/articleView.html?idxno=247837",
   "https://www.newsis.com/view/NISX20261124_0003881555",
@@ -2999,15 +2993,15 @@
   "http://www.sisacast.kr/news/articleView.html?idxno=102512",
   "https://www.businesskorea.co.kr/news/articleView.html?idxno=282489",
   "https://www.gqkorea.co.kr/2026/11/30/%ec%a0%a0%ec%8a%a8-%ed%99%a9%ec%9d%98-%ed%8c%8c%ea%b2%a9%ec%a0%81%ec%9d%b8-%ec%8b%9c%ea%b3%84-%eb%ac%b4%eb%a0%a4-50%ec%96%b5-%ec%9b%90%ec%a7%9c%eb%a6%ac%eb%8b%a4/",
-  "https://www.mk.co.kr/article/12221527"
+  "https://www.mk.co.kr/article/12221527",
+  "https://www.kukinews.com/article/view/kuk202611300066",
+  "https://www.newspim.com/news/view/20261130000703",
+  "https://www.aitimes.com/news/articleView.html?idxno=217921",
+  "https://www.newstree.kr/article/view/ntr202611300008",
+  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498597",
+  "https://imnews.imbc.com/news/2026/econo/article/6869656_36932.html"
  ],
  "seen_titles": [
-  "송출중단사태피했다…LG헬로비전·CJENM,콘텐츠사용료합의",
-  "'블랙아웃'피한LG헬로비전·CJENM…갈등불씨는여전",
-  "국조실,한전개인정보유출에'공직복무점검'검토",
-  "국조실\"'개인정보유출'한전,복무점검검토…일벌백계할것\"",
-  "국조실\"개인정보두달연속유출된한전'공직복무점검'검토\"",
-  "국조실,개인정보유출사고관련\"한전공직복무점검검토\"",
   "쿠팡정보유출1년…시민단체\"책임회피말고재발방지책마련\"",
   "이용자정보무분별수집멈춰!…정부,'안전전송'전환나선다",
   "개보위\"지마켓·알리고객정보분리운영\"…기업결합3곳점검",
@@ -6001,7 +5995,13 @@
   "SK,K-AI얼라이언스100개사·기업가치100조생태계키운다",
   "KTOffersTwoHoursFreeDataDailytoForeigners",
   "젠슨황의파격적인시계,무려50억원짜리다",
-  "“코스피진짜바닥맞나요”…LS證“5500선까지반등”"
+  "“코스피진짜바닥맞나요”…LS證“5500선까지반등”",
+  "염홍철“충청권하계U대회,대한민국의대회…중앙정부지원절실”",
+  "합참의장에김규하육군총장…55년만에해병대4성장군나왔다",
+  "차이나텔레콤,화웨이칩8192개로2850억매개변수모델학습",
+  "거래소공시시스템도뚫렸다…138명이름·유선‘줄줄’",
+  "거래소상장공시시스템'해킹'···개인정보유출",
+  "금융투자협회에도해킹시도‥\"피해여부점검중\""
  ],
  "recent_sigs": [
   [
@@ -7013,7 +7013,7 @@
    "재승인 출근 재판 간부 TV조선 1일부터 무죄"
   ]
  ],
- "last_run": "2026-11-30T11:34:34.172241+09:00",
+ "last_run": "2026-11-30T11:36:29.554959+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
