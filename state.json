@@ -1,17 +1,5 @@
 {
  "seen_urls": [
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000087740",
-  "https://www.ccdn.co.kr/news/articleView.html?idxno=1114179",
-  "https://www.imaeil.com/page/view/2026112914121856023",
-  "https://www.wikitree.co.kr/articles/1178761",
-  "https://www.kgnews.co.kr/news/article.html?no=921541",
-  "https://www.delighti.co.kr/news/articleView.html?idxno=125854",
-  "https://www.mt.co.kr/politics/2026/11/29/2026112912593038263",
-  "https://www.kgnews.co.kr/news/article.html?no=921256",
-  "https://sports.donga.com/it/article/all/20261129/135109095/1",
-  "https://www.vegannews.co.kr/news/article.html?no=413275",
-  "https://www.etoday.co.kr/news/view/2654333",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509311",
   "https://www.edaily.co.kr/News/Read?newsId=01777766645650640&mediaCodeNo=257",
   "https://www.g-enews.com/view.php?ud=202611291513443599e250e8e188_1",
   "https://www.nocutnews.co.kr/news/6614145",
@@ -2999,21 +2987,21 @@
   "http://www.newskr.kr/news/articleView.html?idxno=108412",
   "https://www.joongang.co.kr/article/25483222",
   "https://www.businesspost.co.kr/BP?command=article_view&num=453273",
-  "https://www.mk.co.kr/article/12221771"
+  "https://www.mk.co.kr/article/12221771",
+  "https://www.yna.co.kr/view/AKR20261129034300011?input=1195m",
+  "http://www.doctorstimes.com/news/articleView.html?idxno=241329",
+  "http://www.metroseoul.co.kr/article/20261130500539",
+  "https://www.mk.co.kr/article/12221780",
+  "https://www.mydaily.co.kr/page/view/2026113010462700457",
+  "https://www.lawleader.co.kr/news/articleView.html?idxno=20528",
+  "https://www.kfenews.co.kr/news/articleView.html?idxno=669040",
+  "http://www.ftoday.co.kr/news/articleView.html?idxno=370908",
+  "http://www.biztribune.co.kr/news/articleView.html?idxno=363446",
+  "https://www.newsis.com/view/NISX20261130_0003889233",
+  "https://www.mk.co.kr/article/12221782",
+  "https://www.public25.com/news/articleView.html?idxno=59368"
  ],
  "seen_titles": [
-  "젠슨황의회출석앞두고벼르는美민주당",
-  "[외환-주간]젠슨황에게마이크를…美고용숫자는",
-  "중국AI관련주폭락에도신생연구소에뭉칫돈...역대최대5조투자",
-  "'비치보이스'마이크러브사망,향년85세…\"전설의퇴장\"[해외이슈]",
-  "엔비디아복귀한젠슨황,GTC기조발표빠지나…일정삭제",
-  "DSC공유대학·KT,AI로지역문제해결할실전인재키운다",
-  "'우승기쁨도지역사회와함께나눠'삼성라이온즈의선행",
-  "엑스부모통제,자녀동의해야연결되고해제는부모승인…메시지내...",
-  "LG유플러스5G,LTE없이접속…30일부터지원단말순차적용나서",
-  "KT,소상공인플랫폼'사장이지'에AI마케팅서비스정식출시",
-  "[단독]정무위82.6%'반대·신중'·찬성은'0명'…디지털자산기본법수...",
-  "[알림]경기언론인클럽,‘경기도형통합돌봄의성공적안착방안’토...",
   "이통사,5GSA시대연다",
   "“전화로택시부르려면”…서울120누르고6번",
   "북한,어떻게세계최강해커부대키웠나",
@@ -6001,7 +5989,19 @@
   "LG유플러스데이터센터서근로자사망…384일만에'중대재해'공시",
   "美민주당“젠슨황·머스크등억만장자절세수단손본다…신탁폐지...",
   "신세계프라퍼티건축기술연구개발전담조직신설,복합개발사업경쟁...",
-  "\"취약점공개전에AI로해킹…보안경보신속대응중요해져\""
+  "\"취약점공개전에AI로해킹…보안경보신속대응중요해져\"",
+  "[연합뉴스이시각헤드라인]-15:00",
+  "[제약업계소식]11월30일",
+  "내년초출격하는갤럭시S27…전작과얼마나달라지나",
+  "이안,디지털트윈기술로산업용로봇교육",
+  "캐즘에도배터리에1.2조원투자…현대차·기아,안성캠퍼스내달준공",
+  "군인권센터활동가\"경고성계엄논리,민주주의위기불러오는서사\"",
+  "KT,외국인요금제데이터혜택확대",
+  "KT,AI모델'믿:음K3.0프로'공개...추론·코딩역량강화",
+  "SK브로드밴드,와이파이장애대응방식바꾼다…자가진단·조치기술...",
+  "거래소이어금융투자협회도해킹…16명개인정보유출(종합)",
+  "LG유플러스,AI입은아트공간…고객경험넓혀",
+  "[이슈분석]금융권해외법인도'비상'...신한은행베트남법인서해킹사..."
  ],
  "recent_sigs": [
   [
@@ -6815,9 +6815,21 @@
   [
    "2026-11-30T16:04:18.772547+09:00",
    "공개 취약점 대응 보안경보 전에 신속 AI로 중요해져"
+  ],
+  [
+   "2026-11-30T16:06:16.986141+09:00",
+   "와이파이 조치 대응 장애 진단 바꾼다 자가 기술"
+  ],
+  [
+   "2026-11-30T16:06:16.986141+09:00",
+   "넓혀 ~LGU LG유플러스 고객경험 아트공간 입은"
+  ],
+  [
+   "2026-11-30T16:06:16.986141+09:00",
+   "베트남법인서 금융권 신한은행 해외법인도 비상"
   ]
  ],
- "last_run": "2026-11-30T16:04:39.725245+09:00",
+ "last_run": "2026-11-30T16:06:41.136581+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
