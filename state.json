@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/world/usa-canada/6370399",
-  "https://www.segye.com/newsView/20261130509387?OutUrl=naver",
-  "https://www.autodaily.co.kr/news/articleView.html?idxno=602559",
-  "https://www.ytn.co.kr/_ln/0104_202611301205017658",
-  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261758",
-  "https://biz.chosun.com/industry/company/2026/11/30/CFQWB6XDRZEYTK74ZE54TZNNNM/",
-  "https://biz.heraldcorp.com/article/10953908",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=328005",
-  "https://imnews.imbc.com/replay/2026/nw1200/article/6869671_36967.html",
-  "https://www.aitimes.com/news/articleView.html?idxno=217933",
   "https://www.thereport.co.kr/news/articleView.html?idxno=93838",
   "https://www.globalepic.co.kr/view.php?ud=20261130122534768248439a4874_29",
   "https://www.xportsnews.com/article/2224344",
@@ -2999,19 +2989,19 @@
   "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562375",
   "https://www.public25.com/news/articleView.html?idxno=59401",
   "https://www.ziksir.com/news/articleView.html?idxno=155249",
-  "https://www.bigtanews.co.kr/article/view/big202612010002"
+  "https://www.bigtanews.co.kr/article/view/big202612010002",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=141060",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003287977&CMPT_CD=P0010",
+  "https://www.joongang.co.kr/article/25483440",
+  "https://zdnet.co.kr/view/?no=20261126175841",
+  "https://www.fntimes.com/html/view.php?ud=202612010709484667141825007d_18",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719230",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719218",
+  "https://view.asiae.co.kr/article/2026113010410648430",
+  "https://biz.sbs.co.kr/article_hub/20000349892?division=NAVER",
+  "https://biz.sbs.co.kr/article_hub/20000349893?division=NAVER"
  ],
  "seen_titles": [
-  "[AI신곡]웬디·키오프·키라스·하이파이유니콘까지…11월마지막주...",
-  "‘36만건개인정보유출’노란우산조사착수",
-  "KISA이관후첫BoB컨퍼런스성료...\"교육·동문지원강화\"",
-  "\"쿠팡에1조2천억원과징금?과도하다\"경영학교수의지적",
-  "SKAI위원회,'K-AI얼라이언스서울밋업2026'개최…100조원AI생태계...",
-  "JTBC위기속류승룡‘김부장’또웃었다‘방미통위방송대상’대상...",
-  "한국거래소해킹뚫리고도'꼼수공지'논란⋯사과문마저사라졌다",
-  "LGU+,협력사와'사랑의꾸러미'13년째개최",
-  "SK,K-AI얼라이언스기업가치100조로키운다",
-  "SKT,12월1일5GSA상용서비스시작",
   "美민주,억만장자상속세회피'구멍'막는다…머스크등정조준",
   "반도체는레버리지,코스닥은인버스…고수들의엇갈린베팅[주식고수...",
   "SK텔레콤,12월부터'5G'단독모드상용화⋯LTE망의존없는서비스시작",
@@ -6001,7 +5991,17 @@
   "우체국등기개인정보73만명유출…보이스피싱등2차피해우려",
   "뉴욕증시,AI주강세앤트로픽급등·나스닥1.45%↑...국제유가하락W...",
   "나스닥1.45%반등…테슬라·스페이스X합병설에3%동반강세",
-  "[데일리머니마켓]뉴욕증시일제히상승"
+  "[데일리머니마켓]뉴욕증시일제히상승",
+  "SK브로드밴드,와이파이가스스로문제찾아해결한다…자율형네트워크...",
+  "20년차출판사편집자,식당에서서빙합니다",
+  "사람의눈붙잡던쇼핑몰,이제는AI에게도팔아야한다[트랜D]",
+  "앤트로픽CEO\"AI에인간결정권넘길생각없어\"",
+  "[KFT모닝브리프]2026.12.01—오늘꼭알아야할국내외경제뉴스",
+  "[핀테크핫이슈]은행중심디지털자산법윤곽...증안펀드가동할까",
+  "'리더십분리'삼성전자…내년숙제는완제품수익성↑",
+  "한일·일한의원연맹,경제협력특별결의문채택…양국경제연대강화(종...",
+  "[마켓브리핑]'연말랠리'기대감…월가,증시'바닥통과'전망",
+  "[마켓프리뷰]증안펀드·MSCI리밸런싱에급등…코스닥연일'훈풍'"
  ],
  "recent_sigs": [
   [
@@ -6355,9 +6355,13 @@
   [
    "2026-12-01T07:16:27.214238+09:00",
    "기대감 부활 산타랠리 D램팹 SK하이닉스"
+  ],
+  [
+   "2026-12-01T07:32:16.331479+09:00",
+   "코스닥 리밸런싱에 훈풍 증안펀드 급등 연일 MSCI"
   ]
  ],
- "last_run": "2026-12-01T07:30:54.615397+09:00",
+ "last_run": "2026-12-01T07:32:35.460060+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
