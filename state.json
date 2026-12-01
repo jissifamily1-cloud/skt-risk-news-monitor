@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871812&plink=ORI&cooper=NAVER",
-  "https://www.news1.kr/finance/general-stock/6371824",
-  "https://www.aitimes.com/news/articleView.html?idxno=217979",
-  "https://www.donga.com/news/It/article/all/20261201/135121354/1",
   "http://www.tvdaily.co.kr/read.php3?aid=17960931601811728002",
   "http://www.ddanzi.com/900744334",
   "https://www.delighti.co.kr/news/articleView.html?idxno=125983",
@@ -2999,13 +2995,13 @@
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020005&t=NN",
   "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005?wlog_tag3=naver",
   "https://www.kyeonggi.com/article/20261202580001",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020006&t=NN"
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020006&t=NN",
+  "https://dealsite.co.kr/articles/173784",
+  "https://econotimes.com/Amazon-Tests-Trainium-in-Third-Party-Data-Centers-Ahead-of-Systems-Rollout-Planned-for-Late-2027-1781656",
+  "https://www.newspim.com/news/view/20261201001093",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/6870186_37012.html"
  ],
  "seen_titles": [
-  "NH투자증권해킹에고객·임직원등5천102명정보유출",
-  "돈쓰는AI,한도는은행이통제…英에이전틱결제첫시험",
-  "[여의대로]AI시험부정,不信의시대로몰고가나",
-  "'모두의AI'이달15일출시…\"유료버전의90%성능도달\"",
   "[12뉴스]오늘의주요뉴스",
   "[속보]NH투자증권도해킹피해…5042명개인정보유출",
   "오픈AI,내부암호해독연구중단지시...미공개모델활용제한",
@@ -6001,7 +5997,11 @@
   "메모리주저가매수론부각…양자내성보안주는암호해독설진정-[美증...",
   "[서울데이터랩]미국증시,기술주·반도체강세에일제히상승마감…나...",
   "‘불륜’젠슨황,앨리스황스파이의혹부인…“기밀인정보도제공...",
-  "젠슨황,앨리스황관련해입열었다...\"中스파이라믿지않아\""
+  "젠슨황,앨리스황관련해입열었다...\"中스파이라믿지않아\"",
+  "[엔비디아發투자파장]GPU확보했지만…AI데이터센터,장기고객유치...",
+  "AmazonTestsTrainiuminThird-PartyDataCentersAheadofSystemsRol",
+  "[미중AI전쟁2.0]⑤AI경쟁의새전선'통제력확보'",
+  "젠슨황\"스파이인지몰랐다\"‥트럼프,또감싸기"
  ],
  "recent_sigs": [
   [
@@ -6195,9 +6195,13 @@
   [
    "2026-12-02T06:18:17.530669+09:00",
    "젠슨황 않아 믿지 스파이라 앨리스황 열었다 관련해"
+  ],
+  [
+   "2026-12-02T06:20:25.976972+09:00",
+   "스파이인지 트럼프 젠슨 몰랐다 감싸기"
   ]
  ],
- "last_run": "2026-12-02T06:18:41.746883+09:00",
+ "last_run": "2026-12-02T06:20:46.926659+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
