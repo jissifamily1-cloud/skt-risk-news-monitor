@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://news.tf.co.kr/read/world/2395237.htm",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509810",
-  "https://www.hankyung.com/article/2026120104126",
-  "http://www.yonhapnewstv.co.kr/news/AKR20261201072055ke1",
   "https://www.mt.co.kr/world/2026/12/01/2026120107182587143",
   "https://www.hani.co.kr/arti/international/america/1289872.html",
   "https://www.bntnews.co.kr/article/view/bnt202612010021",
@@ -2999,13 +2995,13 @@
   "https://biz.chosun.com/topics/topics_social/2026/12/01/PYRGVPPS75C65BHPDH7UUTE2CY/",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000536",
   "https://www.the-today.com/news/articleView.html?idxno=94393",
-  "https://www.newsis.com/view/NISX20261201_0003891379"
+  "https://www.newsis.com/view/NISX20261201_0003891379",
+  "https://www.incheonilbo.com/news/articleView.html?idxno=1338304",
+  "https://www.the-today.com/news/articleView.html?idxno=94392",
+  "https://www.aitimes.com/news/articleView.html?idxno=217864",
+  "https://www.dailysecu.com/news/articleView.html?idxno=209877"
  ],
  "seen_titles": [
-  "오픈AI,GPT-6.2적용…이미지이해력24%p향상",
-  "오픈AI,챗GPT에'GPT-6.2솔'탑재…지시수행·이미지이해강화",
-  "황복귀에엔비디아직원들환호…머스크·알트먼도환영",
-  "알트먼,메타의딥페이크영상에등장…메타\"정책위반아니다\"",
   "[11월19일]앤트로픽IPO앞두고오픈AI창업진이던진견제구",
   "[MUSTKNOW5]WSJ“테슬라·스페이스X,합병근접…3일주주총회”",
   "증시오늘'핫이슈'…\"외인순매수이번엔진짜?선물'환매도'의미\"",
@@ -6001,7 +5997,11 @@
   "경찰,‘조사방해의혹’KT전임원등송치",
   "한화생명서도해킹,고객·설계사등288명개인정보유출",
   "中,2030년바이오제조생산액두배로…한국바이오산업경쟁심화",
-  "[올댓차이나]홍콩증시,기술주차익매물로나흘만에반락마감…H주..."
+  "[올댓차이나]홍콩증시,기술주차익매물로나흘만에반락마감…H주...",
+  "[수원특집]수원,정부돔구장후보지에선정",
+  "中,리젠1호야오-17운반로켓발사성공",
+  "'GPT-6아스트라'로양자중력이론제안…'클로드'로반박도등장",
+  "[단독]ERP소프트웨어기업엔터인해킹…임직원·거래처등개인정보..."
  ],
  "recent_sigs": [
   [
@@ -6875,9 +6875,13 @@
   [
    "2026-12-01T18:56:18.483495+09:00",
    "만에 마감 나흘 기술주 반락 증시 H주 차익매물로 홍콩"
+  ],
+  [
+   "2026-12-01T18:58:18.555981+09:00",
+   "임직원 개인정보 소프트웨어 기업 거래처 엔터인 ERP"
   ]
  ],
- "last_run": "2026-12-01T18:56:39.953940+09:00",
+ "last_run": "2026-12-01T18:58:35.645655+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
