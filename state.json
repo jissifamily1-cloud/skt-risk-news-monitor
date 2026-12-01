@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=628402",
-  "https://www.sportsseoul.com/news/read/1653256",
-  "http://www.newskr.kr/news/articleView.html?idxno=108412",
-  "https://www.joongang.co.kr/article/25483222",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453273",
-  "https://www.mk.co.kr/article/12221771",
-  "https://www.yna.co.kr/view/AKR20261129034300011?input=1195m",
-  "http://www.doctorstimes.com/news/articleView.html?idxno=241329",
-  "http://www.metroseoul.co.kr/article/20261130500539",
-  "https://www.mk.co.kr/article/12221780",
-  "https://www.mydaily.co.kr/page/view/2026113010462700457",
   "https://www.lawleader.co.kr/news/articleView.html?idxno=20528",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=669040",
   "http://www.ftoday.co.kr/news/articleView.html?idxno=370908",
@@ -2999,20 +2988,20 @@
   "https://www.etoday.co.kr/news/view/2655096",
   "https://www.ajunews.com/view/20261201085634902",
   "https://www.seoultimes.news/news/article.html?no=2000102922",
-  "https://dealsite.co.kr/articles/173775"
+  "https://dealsite.co.kr/articles/173775",
+  "http://www.mdilbo.com/detail/0kIA7d/761000",
+  "https://www.impacton.net/news/articleView.html?idxno=30914",
+  "http://www.osen.co.kr/article/G1112917168",
+  "https://www.edaily.co.kr/News/Read?newsId=02332086645674256&mediaCodeNo=257",
+  "https://edu.chosun.com/site/data/html_dir/2026/12/01/2026120180029.html",
+  "https://kr.aving.net/news/articleView.html?idxno=1817579",
+  "https://www.eroun.net/news/articleView.html?idxno=97047",
+  "https://www.koit.co.kr/news/articleView.html?idxno=210180",
+  "https://economist.co.kr/article/view/ecn202612010015",
+  "https://www.dailian.co.kr/news/view/1721752/?sc=Naver",
+  "http://www.breaknews.com/1255497"
  ],
  "seen_titles": [
-  "[송민택교수의D-엣지]디지털자산법정부안,기대와남은과제",
-  "[이상직변호사의생성과소멸]〈33〉AI시대보안(중):'점검표보안'의...",
-  "[사설]한은이4.1%성장낙관하는이유",
-  "밸류엑스한승범원장,실무AX전략제시",
-  "계명대도해킹피해…2만여명개인정보유출",
-  "신한은행베트남법인서해킹시도‥인터넷뱅킹일시중단",
-  "[ET시론]AI도입,깊이고민하고과감하게실행하라",
-  "법원\"해킹은불가항력아냐\"…11번가,쿠폰정산금27억승소",
-  "[거래소외국인]SK하이닉스삼성전자삼성전기효성중공업셀트리온쓸...",
-  "AI전환으로경영혁신…미래를개척하는기업들",
-  "현대차,국민성장펀드서2.2조확보…9조새만금프로젝트가속",
   "“가세연광팬”공형진,공황장애고백에도싸늘…차지연‘선배갑질...",
   "LG유플러스데이터센터서근로자사망…384일만에'중대재해'공시",
   "美민주당“젠슨황·머스크등억만장자절세수단손본다…신탁폐지...",
@@ -6001,7 +5990,18 @@
   "데이터덜쓰면최대1만5000포인트…KT,5만5000원5G무약정브랜드‘...",
   "KT,5.5만원에5G무제한'냅냅'출시…데이터덜썼다면,포인트로보상",
   "KT,월5만5000원에5G무제한…데이터덜쓰면포인트더준다",
-  "[엔비디아發투자파장]젠슨황돌아왔지만…엔비디아변수커진韓전..."
+  "[엔비디아發투자파장]젠슨황돌아왔지만…엔비디아변수커진韓전...",
+  "이재명대통령은‘정치적운명’,전남광주는‘미래’걸었다",
+  "【기획④】배출량증가도숨기지않았다…KB금융·네이버,ESG보고서신...",
+  "AEN(에이엔),에이티즈여상→리센느제나와특급챌린지…'MMA2026'비하...",
+  "진료기록5종한데모아회신서초안작성…고대연구팀AI개발",
+  "비상교육,최태성강사와함께한국사교재12종선봬",
+  "기업AI,클라우드밖으로확장…HP코리아,데이터센터급'HPZGXFuryAI...",
+  "KT,디지털통신브랜드'냅냅'출시…5G무제한에포인트혜택",
+  "KT,통신부담덜어낸다…신규브랜드'냅냅'출범",
+  "KT,무제한단일요금제‘냅냅’출시…데이터덜쓴달엔최대1만5000...",
+  "외국인홀로사자…코스피1%대상승세[시황]",
+  "KT&G,인도네시아궐련형전자담배시장진출"
  ],
  "recent_sigs": [
   [
@@ -6811,9 +6811,13 @@
   [
    "2026-12-01T10:04:18.216600+09:00",
    "변수 젠슨 돌아왔지만 커진"
+  ],
+  [
+   "2026-12-01T10:06:18.320310+09:00",
+   "궐련형 인도네시아 진출 전자담배 시장 ~KT"
   ]
  ],
- "last_run": "2026-12-01T10:04:37.482380+09:00",
+ "last_run": "2026-12-01T10:06:34.302802+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
