@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=282594",
-  "https://www.mt.co.kr/tech/2026/11/30/2026113015432147846",
-  "http://www.stoo.com/article.php?aid=110160443980",
-  "https://www.gamevu.co.kr/news/articleView.html?idxno=62709",
-  "http://www.worktoday.co.kr/news/articleView.html?idxno=92950",
   "https://www.joongang.co.kr/article/25483527",
   "https://www.joongang.co.kr/article/25483284",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000219",
@@ -2999,14 +2994,14 @@
   "https://www.chosun.com/economy/tech_it/2026/12/02/6JL6I7OE7ZG7HDEK2WWSD2PZQI/",
   "https://www.womennews.co.kr/news/articleView.html?idxno=285181",
   "https://www.etoday.co.kr/news/view/2655524",
-  "https://www.sedaily.com/article/20121467"
+  "https://www.sedaily.com/article/20121467",
+  "https://byline.network/?p=9004111222630007",
+  "https://www.g-enews.com/view.php?ud=202612020630349579e250e8e188_1",
+  "https://www.fnnews.com/news/202612020629071221",
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=173680",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020008&t=NN"
  ],
  "seen_titles": [
-  "앤트로픽\"양자컴퓨터도못푼다던암호해독알고리즘발견\"",
-  "“사흘새두차례해킹공격받아”…NH투자증권,5102명정보유출",
-  "NH투자증권도해킹피해…5102명정보유출에도계좌·주민번호지켜",
-  "[G-브리핑]‘프리스타일풋볼2’첫캐릭터는손흥민",
-  "[Insights]삼성의휴머노이드승부수:미래공장을짓는다",
   "12월중순,전국민이쓸'모두의AI'온다…남은과제는",
   "구자욱·박재현·최원준,선수들이뽑은리얼글러브외야수상수상",
   "로컬AI,도대체어디에쓸까?오리로봇이준해답",
@@ -6001,7 +5996,12 @@
   "수학이어세계적물리학자들이낸고난도문제98점받은AI...정답오류...",
   "뉴욕증시,AI주매수유입에상승...나스닥1.3%↑",
   "젠슨황“기밀유출안해…앨리스황,스파이로여기지않았다”",
-  "美대중반도체‘빗장’에…네덜란드이어독일·프랑스도반대"
+  "美대중반도체‘빗장’에…네덜란드이어독일·프랑스도반대",
+  "AWS,프런티어AI모델‘에르고’공개…오픈웨이트승부수",
+  "[뉴욕증시]트럼프엔비디아지분인수언급에반도체주'훨훨'…나스닥...",
+  "엔비디아,이사회개편검토…젠슨황청문회앞두고수습나서",
+  "뉴욕증시'마감직전'...반도체ETF·AI칩주·칩장비주'껑충'",
+  "\"성장계획그대로간다\"AI투자정점론반박…살아난투심,나스닥1...."
  ],
  "recent_sigs": [
   [
@@ -6219,9 +6219,21 @@
   [
    "2026-12-02T06:34:16.124125+09:00",
    "빗장 독일 반대 이어 대중 프랑스도 반도체 네덜란드"
+  ],
+  [
+   "2026-12-02T06:36:19.853695+09:00",
+   "개편 검토 나서 젠슨 앞두고 수습 이사회 청문회"
+  ],
+  [
+   "2026-12-02T06:36:19.853695+09:00",
+   "직전 껑충 AI칩주 뉴욕증시 장비주 마감 반도체ETF"
+  ],
+  [
+   "2026-12-02T06:36:19.853695+09:00",
+   "반박 간다 계획 투자 성장 투심 그대로 정점론 나스닥 살아난"
   ]
  ],
- "last_run": "2026-12-02T06:34:36.797556+09:00",
+ "last_run": "2026-12-02T06:36:40.811825+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
