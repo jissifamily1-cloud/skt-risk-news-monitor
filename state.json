@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733512",
-  "https://www.etoday.co.kr/news/view/2654960",
-  "https://biz.heraldcorp.com/article/10954537",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002223",
-  "https://view.asiae.co.kr/article/2026120106001538174",
-  "https://www.etnews.com/20261201000003",
-  "https://biz.heraldcorp.com/article/10954546",
-  "http://www.econonews.co.kr/news/articleView.html?idxno=447956",
   "https://www.ajunews.com/view/20261201065156599",
   "https://www.sedaily.com/article/20120804",
   "https://sports.khan.co.kr/article/202612010700006?pt=nv",
@@ -2999,17 +2991,17 @@
   "https://www.dt.co.kr/article/12098356",
   "https://www.hankyung.com/article/2026120126201",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000257",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453423"
+  "https://www.businesspost.co.kr/BP?command=article_view&num=453423",
+  "https://www.hemophilia.co.kr/news/articleView.html?idxno=45960",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3769123",
+  "http://www.hellodd.com/news/articleView.html?idxno=114086",
+  "https://www.delighti.co.kr/news/articleView.html?idxno=126017",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=889226",
+  "https://www.1conomynews.co.kr/news/articleView.html?idxno=51745",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=889171",
+  "https://www.ddaily.co.kr/page/view/2026120115440378265"
  ],
  "seen_titles": [
-  "뉴욕증시,AI주강세에3대지수동반상승…나스닥1.45%↑",
-  "앤트로픽,차세대양자암호'ML-KEM'뚫었나…양자내성보안주일제히...",
-  "오픈AI“AI한계설정해야…인류통제벗어난초지능안만든다”",
-  "美공화,젠슨황청문회축소진행...정보위의원배제",
-  "TMT베스트로이어는강신욱·강태욱·방성현[베스트로이어-TMT]",
-  "젠슨황美하원비공개청문회서정보위빠진다…여야“진실규명”...",
-  "뉴욕증시,AI·반도체·보안주반등에나스닥1.5%↑…앤트로픽16%급등",
-  "[IS피플]자이언츠구단·KBO리그새역사노리는레이예스",
   "앤트로픽'속도제한'선언에도주가16%급등",
   "AI주,저가매수세에강세...앤트로픽16%급등[데일리국제금융]",
   "[월드프리즘]미의회심판대서는젠슨황…그를겨눈'3가지송곳질...",
@@ -6001,7 +5993,15 @@
   "\"피크아웃넘는다\"…LG전자AIDC공조자신감",
   "KT요금제혁신…5.5만원에무제한,덜쓰면돌려준다",
   "[김중겸에게길을묻다<1>]對美투자,민주당데이터센터축소파장재검...",
-  "NH투자증권외부해킹에고객·임직원5102명정보유출,\"재발방지에만..."
+  "NH투자증권외부해킹에고객·임직원5102명정보유출,\"재발방지에만...",
+  "수단,혈우병치료용혈장·혈액제제국내생산추진…보건부장관주...",
+  "현장의목소리를정책으로…제주도의회김기환·양경호의정대상",
+  "노타,334억원투자유치\"AI추론최적화글로벌시장공략\"",
+  "코스피,1.2%올라4거래일째상승...삼전·닉스1%내외상승",
+  "GS네오텍·LG전자,AIDC액체냉각신사업맞손",
+  "한화생명도뚫렸다…고객·설계사288명개인정보유출",
+  "브랜딥,AI내복추천1위BYC",
+  "\"AI기술선택은방송사가\"…방송AX,현장중심지원필요"
  ],
  "recent_sigs": [
   [
@@ -6835,9 +6835,17 @@
   [
    "2026-12-01T18:12:18.065688+09:00",
    "추적 GPU 위치 해외수출"
+  ],
+  [
+   "2026-12-01T18:16:18.411706+09:00",
+   "내복 1위 BYC 추천 브랜딥"
+  ],
+  [
+   "2026-12-01T18:16:18.411706+09:00",
+   "방송 지원 필요 중심 기술 방송사가 현장 선택은 AX"
   ]
  ],
- "last_run": "2026-12-01T18:14:32.582931+09:00",
+ "last_run": "2026-12-01T18:16:40.801960+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
