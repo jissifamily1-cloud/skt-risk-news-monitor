@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509662",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=888702",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002156",
-  "https://www.aitimes.com/news/articleView.html?idxno=217945",
-  "https://www.ytn.co.kr/_ln/0104_202611301606170025",
-  "https://www.kfenews.co.kr/news/articleView.html?idxno=669074",
-  "https://view.asiae.co.kr/article/2026113016081381649",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3767600",
-  "https://www.fetv.co.kr/news/articleView.html?idxno=314522",
-  "http://www.metroseoul.co.kr/article/20261129500204",
   "http://www.yonhapnewstv.co.kr/news/AKR20261130161048c2J",
   "https://www.m-i.kr/news/articleView.html?idxno=2025201",
   "http://www.the-biz.co.kr/news/articleView.html?idxno=732434",
@@ -2999,19 +2989,19 @@
   "https://www.meconomynews.com/news/articleView.html?idxno=204335",
   "https://zdnet.co.kr/view/?no=20261201093423",
   "https://www.ddaily.co.kr/page/view/2026120110104279565",
-  "https://www.widedaily.com/news/articleView.html?idxno=305147"
+  "https://www.widedaily.com/news/articleView.html?idxno=305147",
+  "http://www.newsprime.co.kr/news/article.html?no=757102",
+  "http://www.metroseoul.co.kr/article/20261130500640",
+  "https://www.etnews.com/20261201000112",
+  "https://www.kgnews.co.kr/news/article.html?no=921844",
+  "http://www.econotelling.com/news/articleView.html?idxno=21775",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719519",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719520",
+  "https://www.yna.co.kr/view/AKR20261201061500009?input=1195m",
+  "https://www.joongangenews.com/news/articleView.html?idxno=567771",
+  "https://news.dealsitetv.com/articles/179435"
  ],
  "seen_titles": [
-  "신한은행베트남법인서해킹시도…인터넷·모바일뱅킹한때먹통",
-  "신한은행베트남법인,AI해킹징후에뱅킹중단…금감원에도상황공...",
-  "상장사공시망도해킹표적...한국거래소공시담당자138명개인정보유...",
-  "최태원화해요청거부한노소영“사건마침표는법원판단이어야”",
-  "이통사,5GSA시대연다",
-  "박정수유성구의원\"폐업해도기술창업경력은남아\"…경력확인제도입...",
-  "한국중부발전,디지털트윈활용발전소안전진단",
-  "이모션웨이브,AI공간미디어기술고도화…전용앱‘나루’출시",
-  "\"쿠다해자가무너졌다\"…아마존새승부수에촉각",
-  "'AI미래엿본원주'…'궤도'강연에시민100명참여",
   "[거래소기관]삼성전자·SK하이닉스팔고삼성전기담았다…기관수급...",
   "[사이렌]LG유플러스,평촌2센터서근로자사망…\"업무상질병\"",
   "KT스카이라이프,고객개인정보7만여건유출",
@@ -6001,7 +5991,17 @@
   "LG유플러스'천원의사랑'임직원기부로장애아동가정지원",
   "KT,무제한5G·데이터아끼면포인트주는'냅냅'출시",
   "HP,엔비디아GB300급탑재'HPZGXFuryAI스테이션'국내출시",
-  "Sh수협은행,오늘5차행추위개최…'해킹사고'가차기행장인선변수..."
+  "Sh수협은행,오늘5차행추위개최…'해킹사고'가차기행장인선변수...",
+  "SKT도5GSA상용화…7년만에'5G2막'열려",
+  "경산시청년농업인위하브,청년농업인팀프로젝트전국대상수상",
+  "3분기중남미스마트폰출하량26%급감…내년에도10%감소전망",
+  "김포시,‘AI행정혁신’기대와과제...“실무효율&소통장벽”",
+  "LG유플러스,'임직원1000원의기부금'장애아동가정지원",
+  "앤트로픽·테슬라반등에도비트코인뒷걸음질…왜따로움직이나",
+  "\"中믿고사업하다보복당할라\"…美정부,기업에이례적경고",
+  "\"엔비디아칩시험대…미판매서버와임대료하락\"",
+  "인터넷우체국해킹피해73만여명...이름·주소·전화번호유출",
+  "거래소·금투협도털렸다…업계해킹피해확산"
  ],
  "recent_sigs": [
   [
@@ -6823,9 +6823,25 @@
   [
    "2026-12-01T10:12:17.895912+09:00",
    "Fury 출시 GB300급 스테이션 HP 국내 탑재 ZGX"
+  ],
+  [
+   "2026-12-01T10:14:17.440961+09:00",
+   "비트코인 테슬라 뒷걸음질 따로 반등에도 앤트로픽 움직이나"
+  ],
+  [
+   "2026-12-01T10:14:17.440961+09:00",
+   "믿고 기업에 정부 이례적 경고 보복당할라 사업하다"
+  ],
+  [
+   "2026-12-01T10:14:17.440961+09:00",
+   "서버와 미판매 임대료 시험대 하락"
+  ],
+  [
+   "2026-12-01T10:14:17.440961+09:00",
+   "털렸다 업계 거래소 금투협도 확산 피해"
   ]
  ],
- "last_run": "2026-12-01T10:12:36.473283+09:00",
+ "last_run": "2026-12-01T10:14:41.689011+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
