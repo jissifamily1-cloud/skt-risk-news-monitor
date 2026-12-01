@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733591",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733575",
-  "https://news.jtbc.co.kr/article/NB12330713?influxDiv=NAVER",
-  "https://www.asiaa.co.kr/news/articleView.html?idxno=273848",
-  "http://www.iminju.net/news/articleView.html?idxno=173408",
-  "https://www.mk.co.kr/article/12222686",
-  "https://www.newsinside.kr/news/articleView.html?idxno=5061057",
-  "https://platum.kr/archives/299913",
   "https://www.jasm.co.kr/news/view/327042/?sc=Naver",
   "http://www.beyondpost.co.kr/view.php?ud=202612011314078356be44c0aacd_30",
   "https://www.m-i.kr/news/articleView.html?idxno=2025637",
@@ -2999,17 +2991,17 @@
   "https://www.itdaily.kr/news/articleView.html?idxno=243378",
   "https://www.mdtoday.co.kr/news/articleView.html?idxno=628879",
   "http://www.yonhapnewstv.co.kr/news/MYH20261202083135ZLW",
-  "https://www.tokenpost.kr/news/economy/447552"
+  "https://www.tokenpost.kr/news/economy/447552",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=889026",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090214",
+  "https://www.sedaily.com/article/20121215",
+  "https://www.itdaily.kr/news/articleView.html?idxno=243379",
+  "https://www.kbmaeil.com/article/20261202500064",
+  "https://biz.sbs.co.kr/article_hub/20000350209?division=NAVER",
+  "https://www.ntoday.co.kr/news/articleView.html?idxno=131295",
+  "https://www.newspim.com/news/view/20261202000088"
  ],
  "seen_titles": [
-  "케이뱅크,외국인고객유치나선다...예·적금부터사업자통장까지",
-  "오픈텍스트,2026IDC마켓스케이프지능형콘텐츠서비스부문'리더'선...",
-  "GS네오텍,LG전자와AI데이터센터액체냉각사업협력",
-  "한경협,디지털자산기본법에우려…“과도한규제,산업경쟁력저해”",
-  "이달부터'최적요금제'고지…부정개통통신사엔'원스트라이크아웃'",
-  "[현장]\"고객이전문가될필요없다\"…KT,통신문법바꾼다",
-  "기조연설도연습없이하던젠슨황…미의회출석앞두고'모의청문회...",
-  "NH투자증권,해킹으로5102명개인정보유출",
   "[이원두칼럼]커닝은빙산의일각,AI대책큰그림아쉽다",
   "무제한요금제는돈아깝다?…데이터덜쓰면포인트준다는‘이회사’",
   "[기획]﻿백화점은화장품만들고이커머스는전문관열고…유통업계'...",
@@ -6001,7 +5993,15 @@
   "[AWS리인벤트]샘올트먼\"AI가보안희망\"…AWS-오픈AI,전방위협력발...",
   "트럼프,황CEO해명두둔…엔비디아대중반도체수출우려확산",
   "美언론\"김정은위상높아져\"…청문회출석한젠슨황",
-  "[국제금융브리핑]美제조업PMI예상웃돌아...호르무즈선박폭발에..."
+  "[국제금융브리핑]美제조업PMI예상웃돌아...호르무즈선박폭발에...",
+  "SK스토아·퀸잇품는라포랩스,인수마무리는내년으로?",
+  "파주시,평화경제특구지정앞두고예정지현장점검",
+  "이통3사,더저렴한요금제매년안내…대포폰개통땐‘원스트라이크...",
+  "[AWS리인벤트]\"모델도입서에이전트통제로\"…AWS가본AI스타트업생...",
+  "코스피닷새째오를까…美반도체주4.7%상승",
+  "[굿모닝마켓]뉴욕증시12월첫거래일상승시작…AI관련주강세",
+  "[마켓펄스]삼전닉스프리마켓서동반강세...젠슨황의회증언에AI투...",
+  "[모닝리포트]IBK투자증권\"KT,저점지나반등준비…4분기영업익77...."
  ],
  "recent_sigs": [
   [
@@ -6607,9 +6607,13 @@
   [
    "2026-12-02T08:34:16.263457+09:00",
    "호르무즈 PMI 선박 폭발에 예상 제조업 웃돌아"
+  ],
+  [
+   "2026-12-02T08:36:18.254421+09:00",
+   "반등 지나 준비 IBK투자증권 4분기 ~KT 저점 영업익"
   ]
  ],
- "last_run": "2026-12-02T08:34:40.438802+09:00",
+ "last_run": "2026-12-02T08:36:36.882981+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
