@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=905096",
-  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261790",
-  "https://www.mk.co.kr/article/12222646",
-  "https://www.newstree.kr/article/view/ntr202612010014",
-  "https://www.chosun.com/economy/tech_it/2026/12/01/CBL6UY4Z7JGCRN7SPYLEAAC62Q/",
-  "https://www.sidae.com/article/2026120113141265891",
   "http://www.inews24.com/view/2032369",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611251357537200103118",
   "https://www.edaily.co.kr/News/Read?newsId=03116006645674256&mediaCodeNo=257",
@@ -2999,15 +2993,15 @@
   "https://www.fnnews.com/news/202612020650591227",
   "https://www.public25.com/news/articleView.html?idxno=59494",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=888901",
-  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5234062"
+  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5234062",
+  "https://www.bntnews.co.kr/article/view/bnt202612020035",
+  "https://biz.sbs.co.kr/article_hub/20000350199?division=NAVER",
+  "https://www.fntimes.com/html/view.php?ud=202612020702511746141825007d_18",
+  "https://www.globale.co.kr/news/articleView.html?idxno=41977",
+  "https://biz.sbs.co.kr/article_hub/20000350198?division=NAVER",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1733649"
  ],
  "seen_titles": [
-  "'크래시2'이민기·곽선영,테러협박범추격",
-  "KIA김도영,선수들이뽑은'올해의선수'…최고선발투수곽빈",
-  "[외환]수출액1조달러돌파,연저점부담에상승…1,320원대중반",
-  "NH투자증권도뚫렸다...외부해킹으로5천명개인정보유출",
-  "NH투자증권,해킹으로직원·고객5102명정보유출",
-  "이번엔상장사공시창구해킹···한국거래소서담당자138명정보유출",
   "식약처,대웅제약‘에너씨슬집중샷’사이트차단요청",
   "‘클로이드’이족보행으로진화?…LG전자‘CES2027’서피지컬AI비전...",
   "통신3사,2030겨냥무약정요금제경쟁...KT“데이터적게쓰면포인트...",
@@ -6001,7 +5995,13 @@
   "\"월300만원이면엄청잘벌고있다\"...'연봉1억'자랑에기죽지말라는...",
   "뉴욕증시,AI기술주강세·나스닥1.31%↑...국제유가WTI4.87%급등",
   "HP코리아,데이터센터급AI성능기업내부로…로컬AI시장공략",
-  "12월2일(수)굿모닝MBN이시각주요뉴스"
+  "12월2일(수)굿모닝MBN이시각주요뉴스",
+  "'신병더무비'고참3인방공개",
+  "[마켓프리뷰]코스피4거래일연속상승마감…'산타랠리'기대감",
+  "[KFT모닝브리프]2026.12.02—오늘꼭알아야할국내외경제뉴스",
+  "미10년물금리5%·유가4%급등악재뚫은뉴욕증시···반도체폭등",
+  "[마켓브리핑]뉴욕증시12월첫거래일상승시작…AI관련주강세",
+  "젠슨황,美의회서반도체밀수의혹부인…\"기밀정보제공한적없어..."
  ],
  "recent_sigs": [
   [
@@ -6385,7 +6385,7 @@
    "기죽지 말라는 벌고 1억 자랑에 300만원이면 엄청 있다 연봉"
   ]
  ],
- "last_run": "2026-12-02T07:34:29.471212+09:00",
+ "last_run": "2026-12-02T07:36:35.603413+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
