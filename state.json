@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.polinews.co.kr/news/articleView.html?idxno=749622",
-  "https://www.the-pr.co.kr/news/articleView.html?idxno=63547",
-  "https://www.ajunews.com/view/20261130161353605",
-  "https://www.newsway.co.kr/news/view?ud=2026113016170102402",
-  "https://www.edaily.co.kr/News/Read?newsId=02984806645650968&mediaCodeNo=257",
-  "http://www.srtimes.kr/news/articleView.html?idxno=218929",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002139",
-  "https://www.kmib.co.kr/article/20261130501096",
-  "https://www.donga.com/news/It/article/all/20261130/135116187/1",
-  "https://www.etnews.com/20261130000446",
   "https://www.news2day.co.kr/article/20261130500242",
   "https://www.kgnews.co.kr/news/article.html?no=921711",
   "https://www.etoday.co.kr/news/view/2654861",
@@ -2999,19 +2989,19 @@
   "https://www.newsian.co.kr/news/articleView.html?idxno=102333",
   "https://biz.sbs.co.kr/article_hub/20000349914?division=NAVER",
   "https://n.news.naver.com/mnews/article/214/0001539164",
-  "https://www.taxtimes.co.kr/news/article.html?no=278039"
+  "https://www.taxtimes.co.kr/news/article.html?no=278039",
+  "https://www.news1.kr/world/international-economy/6371530",
+  "https://www.edaily.co.kr/News/Read?newsId=02391126645674256&mediaCodeNo=257",
+  "https://www.news2day.co.kr/article/20261201500095",
+  "http://www.newswatch.kr/news/articleView.html?idxno=82148",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261130170658beY",
+  "http://www.newslock.co.kr/news/articleView.html?idxno=141392",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=141136",
+  "https://www.obsnews.co.kr/news/articleView.html?idxno=1545547",
+  "https://www.yna.co.kr/view/AKR20261201060000546?input=1195m",
+  "https://biz.sbs.co.kr/article_hub/20000349910?division=NAVER"
  ],
  "seen_titles": [
-  "엔비디아최신칩,중국으로?...백악관이밝힌입장[자막뉴스]",
-  "거래소이어금투협도해킹표적…자본시장보안'비상'",
-  "노소영관장\"재산분할사건판결로마쳐야…부제소조항도우려\"",
-  "노소영“37년혼인무게,일방제안으로정리못해”…최태원화해거...",
-  "대전경찰청·자치경찰위,연말연시음주운전특별단속…내년1월31일까...",
-  "AI시대의나다움과기업가정신/서울벤처대학원대학교이주열,한양...",
-  "미국의첨단칩규제,중국AI모델발전속도늦출까",
-  "사이버공격피해가급증하는일본…기업보안체계다시짠다",
-  "씨이랩,내년3대성장전략제시…차세대GPU구축·아스트라고·피지컬...",
-  "엔키화이트햇,수요예측흥행…공모가상단1만6500원확정",
   "[이종훈칼럼]거대양당징계정치의늪,해법은옴부즈만위원회",
   "KT'믿:음K3.0Pro',덩치대신효율로승부…GPU1장이면된다",
   "카자흐스탄,한국기업프로젝트9건28억달러지원…투자성과기준은...",
@@ -6001,7 +5991,17 @@
   "대웅제약,수험생겨냥56억매출…경찰고발에도또부당광고",
   "[하우머니]커지는AI해킹위협…보안시장의판도바뀌나?",
   "[시선집중]TBS“서울시제기한공정성확보위해강력한내부점검체...",
-  "화우,'매출10%과징금시대'정조준"
+  "화우,'매출10%과징금시대'정조준",
+  "앤트로픽,차세대AI모델최소6주연기…개발자,보안강화로돌려",
+  "LG전자,두발로걷는휴머노이드첫공개…CES서실물시연",
+  "\"칩달러시대로전환중…원화추가강세압력\"<iM證>",
+  "[초점]'오너4세'GS건설허윤홍,연임앞두고…'성과·사고'엇갈린성...",
+  "외교부이메일첨부파일내개인정보추가유출…주민번호등",
+  "[함께가자우리ESG]LG유플러스,장애아동치료비500만원기부",
+  "KT,디지털통신브랜드'냅냅'출범…데이터이용량따라포인트적립",
+  "트럼프·엔비디아…10여건금융·사업관계얽혀있어",
+  "[머니톡스]아시아용들은왜증시기금카드를꺼내나",
+  "[증시타임]돌아온외국인,반도체집중매수얼마나지속될까?"
  ],
  "recent_sigs": [
   [
@@ -6875,9 +6875,17 @@
   [
    "2026-12-01T10:20:35.409729+09:00",
    "정조준 화우 매출 과징금 시대"
+  ],
+  [
+   "2026-12-01T10:22:22.926927+09:00",
+   "아시아 용들은 꺼내나 카드를 증시기금"
+  ],
+  [
+   "2026-12-01T10:22:22.926927+09:00",
+   "돌아온 얼마나 외국인 지속될까 반도체 집중 매수"
   ]
  ],
- "last_run": "2026-12-01T10:20:58.737865+09:00",
+ "last_run": "2026-12-01T10:22:41.468470+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
