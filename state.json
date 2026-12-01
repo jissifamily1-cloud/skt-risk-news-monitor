@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/01/2026120190147.html",
-  "https://www.hankookilbo.com/news/article/A2026120112520001603?did=NA",
-  "https://www.ddaily.co.kr/page/view/2026120112142868215",
-  "https://www.joongangenews.com/news/articleView.html?idxno=567827",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509961",
   "https://www.chosun.com/economy/tech_it/2026/12/01/ZS6UBCRK3JBZJBN467XPAKPG4M/",
   "https://www.smartbizn.com/news/articleView.html?idxno=161137",
@@ -2999,13 +2995,13 @@
   "https://www.busan.com/view/busan/view.php?code=2026120207222419482",
   "http://coinreaders.com/274562",
   "https://www.newsian.co.kr/news/articleView.html?idxno=102428",
-  "https://www.khan.co.kr/article/202612020723001"
+  "https://www.khan.co.kr/article/202612020723001",
+  "https://news.bbsi.co.kr/news/articleView.html?idxno=4121976",
+  "https://www.newsway.co.kr/news/view?ud=2026120115023202834",
+  "http://www.newskr.kr/news/articleView.html?idxno=108459",
+  "http://www.fins.co.kr/news/articleView.html?idxno=110777"
  ],
  "seen_titles": [
-  "NH투자증권도해킹피해…5042명개인정보유출",
-  "골프존,24시간무인골프연습장브랜드‘골프존레인지’론칭",
-  "[월간ETF]11月,‘ACEKPOP포커스’수익률톱30.62%...K팝·인도ETF강...",
-  "외교부이메일첨부파일내개인정보추가유출…“공군1호기유출건은...",
   "[취재후Talk]북중정상회담관련美엇갈린시선…백악관은기대,의회...",
   "NH투자증권도털렸다···외부해킹에고객·임직원5102명정보유출",
   "‘인프라·모델’다음은SW…27년만의첫대통령축사의미",
@@ -6001,7 +5997,11 @@
   "젠슨황\"불륜상대앨리스황,中첩자인줄몰랐다\"…트럼프\"진실해보...",
   "[빅테크예측]소프트뱅크강등확률63%…하루새15%p치솟았다",
   "증안펀드타고'산타랠리'올까…코스피,12월4600~6100전망",
-  "“트럼프,정부차원의엔비디아지분확보방안거론”"
+  "“트럼프,정부차원의엔비디아지분확보방안거론”",
+  "개보위,직원개발AI시제품6개선정…업무혁신추진",
+  "삼성·SK,美매치법에中공장부담…CXMT·YMTC추격은제동[NW리포트]",
+  "[오늘의이슈]미금리5%다시넘었는데반도체랠리이어질까",
+  "금감원,금융권해킹대응인력긴급확충"
  ],
  "recent_sigs": [
   [
@@ -6367,9 +6367,17 @@
   [
    "2026-12-02T07:22:17.727549+09:00",
    "12월 증권소식 1일 오늘의"
+  ],
+  [
+   "2026-12-02T07:28:19.546552+09:00",
+   "부담 CXMT 삼성 공장 추격은 제동 SK YMTC 매치법에"
+  ],
+  [
+   "2026-12-02T07:28:19.546552+09:00",
+   "이어질까 금리 반도체 랠리 다시 넘었는데"
   ]
  ],
- "last_run": "2026-12-02T07:26:31.123968+09:00",
+ "last_run": "2026-12-02T07:28:37.969219+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
