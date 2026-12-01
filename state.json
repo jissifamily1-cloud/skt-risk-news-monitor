@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://view.asiae.co.kr/article/2026113019425566327",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509361",
-  "https://www.sedaily.com/article/20120917",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300185&t=NN",
-  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261201.22004009549",
-  "https://www.kmib.co.kr/article/20261130501675",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611251357537200103118",
   "https://dealsite.co.kr/articles/173431",
   "https://zdnet.co.kr/view/?no=20261126084732",
   "https://www.sentv.co.kr/article/view/sentv202611250151",
@@ -2999,16 +2992,16 @@
   "https://www.itdaily.kr/news/articleView.html?idxno=243345",
   "https://www.hankookilbo.com/news/article/A2026120109120005217?did=NA",
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4121976",
-  "https://news.mtn.co.kr/article/2026120113100587082"
+  "https://news.mtn.co.kr/article/2026120113100587082",
+  "https://www.maniareport.com/view.php?ud=20261201131341444418ef25b590_19",
+  "http://www.thevaluenews.co.kr/news/view.php?idx=203876",
+  "https://www.joongang.co.kr/article/25483300",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/01/2026120190147.html",
+  "https://www.hankookilbo.com/news/article/A2026120112520001603?did=NA",
+  "https://www.ddaily.co.kr/page/view/2026120112142868215",
+  "https://www.joongangenews.com/news/articleView.html?idxno=567827"
  ],
  "seen_titles": [
-  "[속보]우체국개인정보'73만명'털렸다…이름·주소·전화번호등",
-  "[속보]우체국개인정보73만여건유출…이름·주소·전화번호포함",
-  "[이슈브리핑]울릉도경계경보,잘못된정보에주민‘혼란’외",
-  "인터넷우체국해킹…이름·주소·전화번호73만건유출",
-  "[열린포럼]AI시대,제조현장암묵지가대한민국의핵심자산이다-정대...",
-  "광주도심자율주행차200→1000대확대추진",
-  "[속보]우체국서국민이름·전화번호·주소등73만건유출…한전152만...",
   "우체국등기개인정보73만건유출…보이스피싱등2차피해우려",
   "[속보]우체국개인정보유출총73만건…이름·주소·전화번호등",
   "[속보]우체국도털렸다…이름·주소·전화번호등총73만건유출",
@@ -6001,7 +5994,14 @@
   "[AWS리인벤트]글로벌'피지컬AI'스타트업한자리에…'AWS로보틱스쇼...",
   "日정부,잇단'개인정보유출'에통신감시강화...\"기본권침해우려\"",
   "개보위,직원개발AI시제품6개선정…업무혁신추진",
-  "NH투자증권도해킹피해…5042명개인정보유출"
+  "NH투자증권도해킹피해…5042명개인정보유출",
+  "골프존,24시간무인골프연습장브랜드‘골프존레인지’론칭",
+  "[월간ETF]11月,‘ACEKPOP포커스’수익률톱30.62%...K팝·인도ETF강...",
+  "외교부이메일첨부파일내개인정보추가유출…“공군1호기유출건은...",
+  "[취재후Talk]북중정상회담관련美엇갈린시선…백악관은기대,의회...",
+  "NH투자증권도털렸다···외부해킹에고객·임직원5102명정보유출",
+  "‘인프라·모델’다음은SW…27년만의첫대통령축사의미",
+  "증권가연쇄해킹,NH투자증권까지번졌다"
  ],
  "recent_sigs": [
   [
@@ -6847,9 +6847,21 @@
   [
    "2026-12-01T13:14:17.613449+09:00",
    "아이크래프트 대덕전자 수요 성장 부각 5G 데이터센터가 키우는"
+  ],
+  [
+   "2026-12-01T13:16:16.137597+09:00",
+   "27년 SW 대통령 만의 인프라 모델 의미 축사 다음은"
+  ],
+  [
+   "2026-12-01T13:16:16.137597+09:00",
+   "시선 백악관은 의회 기대 북중 엇갈린 정상회담"
+  ],
+  [
+   "2026-12-01T13:16:16.137597+09:00",
+   "NH투자증권까지 번졌다 연쇄 증권가"
   ]
  ],
- "last_run": "2026-12-01T13:14:36.919423+09:00",
+ "last_run": "2026-12-01T13:16:42.784555+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
