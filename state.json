@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "http://www.yonhapnewstv.co.kr/news/AKR20261129075747iP1",
-  "https://www.yna.co.kr/view/AKR20261126043100017?input=1195m",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000001999",
-  "https://www.edaily.co.kr/News/Read?newsId=01092246645650640&mediaCodeNo=257",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733291",
-  "https://www.safetimes.co.kr/news/articleView.html?idxno=248009",
-  "https://www.news1.kr/it-science/cc-newmedia/6368585",
-  "https://www.m-i.kr/news/articleView.html?idxno=2024498",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724608",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718807",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002032",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000087366",
   "https://www.obsnews.co.kr/news/articleView.html?idxno=1545221",
   "https://www.newsis.com/view/NISX20261127_0003886536",
@@ -2999,20 +2988,20 @@
   "https://www.itdaily.kr/news/articleView.html?idxno=243361",
   "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261813",
   "https://www.smarttoday.co.kr/ko-kr/articles/114228",
-  "https://www.yna.co.kr/view/AKR20261201161300002?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261201161300002?input=1195m",
+  "https://www.gamevu.co.kr/news/articleView.html?idxno=62702",
+  "https://www.mydaily.co.kr/page/view/2026112815574629123",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=632245",
+  "https://zdnet.co.kr/view/?no=20261201094503",
+  "http://coinreaders.com/274842",
+  "http://www.ddanzi.com/900763042",
+  "https://www.banronbodo.com/news/articleView.html?idxno=33477",
+  "https://www.ilyosisa.co.kr/news/article.html?no=259310",
+  "http://www.kdfnews.com/news/articleView.html?idxno=191672",
+  "https://www.apnews.kr/news/articleView.html?idxno=3053728",
+  "https://www.news1.kr/it-science/cc-newmedia/6372259"
  ],
  "seen_titles": [
-  "NYT\"3차대전더가까워지나\"…약육강식국제질서속얽히는전선",
-  "테더USDT제로체인무료전송가능성…수수료체계는아직제시되지...",
-  "방어걸림돌된‘망분리딜레마’…화이트해커는정통망법에손발묶...",
-  "[논란체크]금융보안원버그바운티신뢰성논란…화이트해커\"설명없...",
-  "인터넷우체국개인정보유출73만명…당초집계6배넘어",
-  "[한마당]해커부대",
-  "[이철민의마켓나우]디지털자산의안전보장",
-  "11월30일모닝뉴스헤드라인",
-  "암호화폐시장구조법통과난항…규제진전과보안대응에주목",
-  "5년버텼는데본전…비트코인,물가에졌다",
-  "인터넷우체국뚫렸다…등기우편고객73만여명이름·주소·번호줄줄...",
   "[오늘의주요일정·30일]전국법관대표회의하반기정기회의",
   "[이번주재정경제부등경제부처일정]",
   "공소청,항소가아니라성찰이먼저다",
@@ -6001,7 +5990,18 @@
   "마이크론,경영진평가에데이터센터D램비중반영",
   "[분석]11월사이버침해615건···G7복구절차따른곳이없다",
   "한화생명도해킹피해…288명개인정보유출",
-  "한화생명도해킹당했다…고객·설계사288명개인정보유출"
+  "한화생명도해킹당했다…고객·설계사288명개인정보유출",
+  "[ICT종합]넷마블및텐센트소식외",
+  "초미니치어리더강지유'새침,깜찍,발랄한매력'[치얼UP영상]",
+  "KIA타이거즈,프로야구상2개월연속1위…롯데두계단상승·두산은...",
+  "[ZDSW투데이]데이터이쿠,IDC글로벌통합AI플랫폼리더선정",
+  "비트코인(BTC),규제·펀더멘털최상인데'주춤'...\"시장에돈이마르고...",
+  "[20261201]요약은더힘들다뉴스공장",
+  "기다렸던12월'산타랠리'오나...'금리·젠슨황·반도체실적'변수",
+  "<기자수첩>매번반복되는해킹,보안관리실패를묻다",
+  "[KDF시황]등락거듭하다5000선회복한11월코스피…AI투자불확실성...",
+  "'300억메모'수사시한임박…노소영·노재헌'침묵'에미궁빠지나",
+  "방미통위,방송·미디어AI전환속도…내년100억투입"
  ],
  "recent_sigs": [
   [
@@ -6823,9 +6823,25 @@
   [
    "2026-12-01T16:50:26.986404+09:00",
    "연구용에서 2770억 크래프톤 투자 취득 사업화로 GPU"
+  ],
+  [
+   "2026-12-01T16:54:17.306741+09:00",
+   "11월 코스피 회복한 5000선 불확실성 투자 등락 거듭하다"
+  ],
+  [
+   "2026-12-01T16:54:17.306741+09:00",
+   "미궁 시한 300억 메모 임박 침묵 빠지나 수사 노재헌"
+  ],
+  [
+   "2026-12-01T16:54:17.306741+09:00",
+   "기자수첩 관리 반복되는 묻다 실패를 보안 매번"
+  ],
+  [
+   "2026-12-01T16:54:17.306741+09:00",
+   "속도 미디어 방송 내년 100억 투입"
   ]
  ],
- "last_run": "2026-12-01T16:52:40.082529+09:00",
+ "last_run": "2026-12-01T16:54:44.411752+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
