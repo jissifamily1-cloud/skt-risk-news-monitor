@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=711266",
-  "https://zdnet.co.kr/view/?no=20261030094409",
-  "https://www.tokenpost.kr/news/ai/429727",
-  "https://www.tokenpost.kr/news/ai/429421",
-  "https://www.tokenpost.kr/news/ai/428754",
-  "https://www.etoday.co.kr/news/view/2654749",
-  "https://www.edaily.co.kr/News/Read?newsId=01213606645674256&mediaCodeNo=257",
-  "https://www.mt.co.kr/politics/2026/12/01/2026113016522764877",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509783",
-  "https://www.yna.co.kr/view/AKR20261201003000071?input=1195m",
   "https://www.khgames.co.kr/news/articleView.html?idxno=310888",
   "https://www.yna.co.kr/view/AKR20261201002300071?input=1195m",
   "https://www.khgames.co.kr/news/articleView.html?idxno=310885",
@@ -2999,19 +2989,19 @@
   "https://www.topdaily.kr/articles/113234",
   "https://www.sisajournal-e.com/news/articleView.html?idxno=425449",
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499311",
-  "https://www.edaily.co.kr/News/Read?newsId=03598166645674256&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=03598166645674256&mediaCodeNo=257",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=905147",
+  "https://www.incheonilbo.com/news/articleView.html?idxno=1338272",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=889102",
+  "https://www.etnews.com/20261201000390",
+  "https://www.boannews.com/news/articleView.html?idxno=147670",
+  "https://www.yna.co.kr/view/AKR20261201145900504?input=1195m",
+  "http://www.metroseoul.co.kr/article/20261201500453",
+  "https://www.khan.co.kr/article/202612011549001",
+  "https://www.yna.co.kr/view/AKR20261201131300504?input=1195m",
+  "https://www.newsis.com/view/NISX20261201_0003890745"
  ],
  "seen_titles": [
-  "오픈AI,전미육군장관영입...미군AI도입확대에국방사업강화",
-  "[데일리픽]비트코인美중간선거영향은…테슬라사이버캡국내첫전...",
-  "샘알트먼\"PC메모리5%만활용\"발언,소비자도동의할까",
-  "오픈AI,전미육군장관영입…美국가안보·사이버보안강화나선다",
-  "오픈AI,UAE석유·정부·투자업무에AI에이전트도입…4건협약",
-  "일론머스크\"모두에게램필요하다\"…샘알트먼발언공개저격",
-  "오픈AI,UAE에너지·정부·투자분야뚫었다…중동사업확장본격화",
-  "머스크“사람도RAM가질권리”…알트먼발언에반박",
-  "\"일반인도RAM가질권리있다\"일론머스크,'샘알트먼'저격",
-  "AI가흔든수학계…샘알트먼\"아직공개안한성과남아있다\"",
   "알트먼CEO,삼성·SK회동…스타게이트협력강화'기대'",
   "[유미's픽]\"이재용이콕찍은구미\"…삼성60조투자시동,다음은오...",
   "육아·연애까지AI에?…빅테크CEO들의'황당무계'미래구상",
@@ -6001,7 +5991,17 @@
   "SV인베스트,엔키화이트햇투자성과가시화…지분가치원금5배",
   "KT,5G단일요금제'냅냅'승부수··제살깎기우려도",
   "NH투자증권,해킹에5000여명정보유출",
-  "[속보]외국인‘사자’에도5300선안착실패…코스피1%대상승"
+  "[속보]외국인‘사자’에도5300선안착실패…코스피1%대상승",
+  "수원시,2만석돔구장추진…문체부최종후보지경쟁",
+  "이현재하남시장'2027년도예산안시정연설'통해\"도시구조바꿔야살...",
+  "보그워너,OCP합류…AI데이터센터전력사업확대",
+  "한화생명,고객·설계사288명개인정보유출…홈페이지접속중단",
+  "'정보보호인재혁신협의체'출범...\"AI시대보안인재의질적성장이...",
+  "국정원경제안보업무이유로자료제출강요못한다",
+  "앤트로픽·오픈AI,같은날'AI개발속도조절'한목소리",
+  "‘개발늦추자’또속도조절론꺼내든앤트로픽·오픈AI···속내는?",
+  "[게시판]국방부,해킹방어대회'화이트햇콘테스트'시상식",
+  "\"앤트로픽IPO최대패자는오픈AI\"…몸값낮추고도투자유치난항"
  ],
  "recent_sigs": [
   [
@@ -6823,9 +6823,17 @@
   [
    "2026-12-01T15:50:29.464435+09:00",
    "코스피 사자 에도 실패 5300선 외국인 안착 상승"
+  ],
+  [
+   "2026-12-01T15:52:17.600276+09:00",
+   "몸값 낮추고도 IPO 앤트로픽 투자 난항 유치 패자는"
+  ],
+  [
+   "2026-12-01T15:52:17.600276+09:00",
+   "앤트로픽 속도조절론 꺼내든 속내는 늦추자 개발"
   ]
  ],
- "last_run": "2026-12-01T15:50:50.623132+09:00",
+ "last_run": "2026-12-01T15:52:39.522294+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
