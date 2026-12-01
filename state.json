@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000087366",
-  "https://www.obsnews.co.kr/news/articleView.html?idxno=1545221",
-  "https://www.newsis.com/view/NISX20261127_0003886536",
-  "https://www.yna.co.kr/view/AKR20261127114500017?input=1195m",
-  "https://www.mediaus.co.kr/news/articleView.html?idxno=319223",
-  "http://www.journalist.or.kr/news/article.html?no=62187",
   "https://zdnet.co.kr/view/?no=20261128050855",
   "https://www.newsis.com/view/NISX20261126_0003885213",
   "https://zdnet.co.kr/view/?no=20261126234610",
@@ -2999,15 +2993,15 @@
   "https://www.ilyosisa.co.kr/news/article.html?no=259310",
   "http://www.kdfnews.com/news/articleView.html?idxno=191672",
   "https://www.apnews.kr/news/articleView.html?idxno=3053728",
-  "https://www.news1.kr/it-science/cc-newmedia/6372259"
+  "https://www.news1.kr/it-science/cc-newmedia/6372259",
+  "http://www.thevaluenews.co.kr/news/view.php?idx=203898",
+  "https://www.khan.co.kr/article/202612011654001",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=300753",
+  "https://www.thelec.kr/news/articleView.html?idxno=66144",
+  "https://www.seoultimes.news/news/article.html?no=2000102952",
+  "https://www.boannews.com/news/articleView.html?idxno=147671"
  ],
  "seen_titles": [
-  "[오늘의주요일정·30일]전국법관대표회의하반기정기회의",
-  "[이번주재정경제부등경제부처일정]",
-  "공소청,항소가아니라성찰이먼저다",
-  "(토마토칼럼)유료방송의낡은거래질서",
-  "가구수늘어나는데유료방송은역성장…OTT에밀린안방TV",
-  "EBS차기사장선출불발…여러차례투표에도8표못넘었다",
   "EBS,차기사장후보자선출못해…\"5분의3득표자없어\"",
   "EBS이사회,신임사장임명제청불발…재투표수순",
   "EBS,차기사장후보자선출실패…\"5분의3이상득표자없어\"",
@@ -6001,7 +5995,13 @@
   "<기자수첩>매번반복되는해킹,보안관리실패를묻다",
   "[KDF시황]등락거듭하다5000선회복한11월코스피…AI투자불확실성...",
   "'300억메모'수사시한임박…노소영·노재헌'침묵'에미궁빠지나",
-  "방미통위,방송·미디어AI전환속도…내년100억투입"
+  "방미통위,방송·미디어AI전환속도…내년100억투입",
+  "[더밸류브리핑]오늘의은행소식...Sh수협은행·케이뱅크",
+  "AI비서가계좌이체대신한다…금융위,내년1월부터단계적허용",
+  "노타,334억규모전략적투자유치···글로벌AI추론최적화사업...",
+  "국내보안주담은첫ETF나온다...이르면내년1월",
+  "LG유플러스,임직원‘천원의사랑’모아장애아동가정에500만원전달",
+  "초고속AI해킹위협현실화,실시간'자율방어'체계구축속도"
  ],
  "recent_sigs": [
   [
@@ -6841,7 +6841,7 @@
    "속도 미디어 방송 내년 100억 투입"
   ]
  ],
- "last_run": "2026-12-01T16:54:44.411752+09:00",
+ "last_run": "2026-12-01T16:56:31.636487+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
