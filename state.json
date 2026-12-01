@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.chosun.com/it-science/ict/2026/12/01/RRI7BFDU7JDRJI5NZXPXCJREW4/",
-  "https://isplus.com/article/view/isp202612010094",
-  "https://www.munhwa.com/article/11635378",
-  "https://www.newsis.com/view/NISX20261201_0003890448",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150157.html",
-  "https://www.munhwa.com/article/11635376",
-  "https://www.newsis.com/view/NISX20261201_0003890266",
   "https://biz.sbs.co.kr/article_hub/20000350013?division=NAVER",
   "https://www.ngonews.kr/news/articleView.html?idxno=244690",
   "https://news.bizwatch.co.kr/article/market/2026/12/01/0015",
@@ -2999,16 +2992,16 @@
   "https://www.segye.com/newsView/20261201519703?OutUrl=naver",
   "https://biz.sbs.co.kr/article_hub/20000349991?division=NAVER",
   "https://www.segye.com/newsView/20261130517354?OutUrl=naver",
-  "https://imnews.imbc.com/replay/2026/nwtoday/article/6870180_37012.html"
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/6870180_37012.html",
+  "https://www.econovill.com/news/articleView.html?idxno=759162",
+  "https://www.mediapen.com/news/view/1141630",
+  "https://news.jtbc.co.kr/article/NB12330575?influxDiv=NAVER",
+  "https://www.segye.com/newsView/20261201520938?OutUrl=naver",
+  "https://www.kbmaeil.com/article/20261202500019",
+  "https://www.munhwa.com/article/11635531",
+  "https://www.g-enews.com/view.php?ud=2026120123401178270c8c1c064d_1"
  ],
  "seen_titles": [
-  "캐시우드\"비트코인(BTC),AI해킹에은행보다안전\"",
-  "우체국,해킹으로73만명개인정보유출…'주소·전화번호'포함",
-  "창원시,규제개선만족도조사'시민·기업'참여기대",
-  "[NC전시관]수천개의구리고리,로마에뿌리내린한국의소나무",
-  "구글,검색기록AI학습거부기능도입…수개월내순차적용",
-  "으샤으샤,퍼포먼스마케팅대행서비스‘퍼포신’12월1일출시",
-  "젠슨황안보혐의인데…美하원,정보위빼고청문회",
   "양자컴막을차세대보안체계도'흔들'…암호해독의새변수된AI",
   "\"데이터덜쓰면포인트로적립\"…KT,신규‘냅냅’출범으로요금·...",
   "오픈AI·앤트로픽잇따라속도조절…“통제안되는AI개발안해”",
@@ -6001,7 +5994,14 @@
   "NH투자증권·한화생명…금융권,잇단고객정보유출",
   "내국민연금정보로추심?개보위제동",
   "쿠팡과징금·세금추징1조2000억원대…지방물류투자위축우려",
-  "1부오늘의주요뉴스"
+  "1부오늘의주요뉴스",
+  "[AWS리인벤트2026]답변속도5.5배끌어낸추론전용칩'트레이니움...",
+  "[美증시특징주]AMD오랜만에급등…구글웨이모와로보택시반도체공...",
+  "공군1호기탑승명단이어…외교부이메일첨부파일도뚫려",
+  "[법조브리핑]‘삼성반도체기술유출가담’의혹로펌대표,2일구속...",
+  "젠슨황美하원출석…트럼프와대화공개쟁점",
+  "젠슨황“앨리스,中간첩이라생각안해”의회비공개증언",
+  "밀수엔비디아칩적발후美‘3중봉쇄’가동…中AI업계‘연산력..."
  ],
  "recent_sigs": [
   [
@@ -6147,9 +6147,25 @@
   [
    "2026-12-02T06:06:17.672725+09:00",
    "1부 오늘의 주요뉴스"
+  ],
+  [
+   "2026-12-02T06:08:18.125860+09:00",
+   "대표 가담 로펌 의혹 반도체 기술유출 2일 삼성 구속"
+  ],
+  [
+   "2026-12-02T06:08:18.125860+09:00",
+   "젠슨 비공개 증언 간첩이라 앨리스 생각 의회"
+  ],
+  [
+   "2026-12-02T06:08:18.125860+09:00",
+   "연산력 적발 3중 업계 봉쇄 밀수 가동"
+  ],
+  [
+   "2026-12-02T06:08:18.125860+09:00",
+   "젠슨 공개 하원 쟁점 출석 트럼프와 대화"
   ]
  ],
- "last_run": "2026-12-02T06:06:33.227940+09:00",
+ "last_run": "2026-12-02T06:08:42.006255+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
