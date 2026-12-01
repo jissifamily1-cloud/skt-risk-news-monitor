@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453287",
-  "https://www.khan.co.kr/article/202611301645001",
-  "https://www.kado.net/news/articleView.html?idxno=2088208",
-  "https://www.hidomin.com/news/articleView.html?idxno=731719",
-  "https://www.ntoday.co.kr/news/articleView.html?idxno=131249",
-  "http://www.the-biz.co.kr/news/articleView.html?idxno=732444",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002178",
-  "https://zdnet.co.kr/view/?no=20261130155843",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3767683",
-  "https://www.yna.co.kr/view/AKR20261130144400017?input=1195m",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195505",
   "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?partner=naver",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=904982",
   "https://www.sidae.com/article/2026113009552518767",
@@ -2999,20 +2988,20 @@
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719526",
   "https://www.insightkorea.co.kr/news/articleView.html?idxno=260131",
   "https://www.itdaily.kr/news/articleView.html?idxno=243331",
-  "https://www.globalepic.co.kr/view.php?ud=20261201104452365248439a4874_29"
+  "https://www.globalepic.co.kr/view.php?ud=20261201104452365248439a4874_29",
+  "http://www.iminju.net/news/articleView.html?idxno=173373",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3768470",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3768458",
+  "https://www.m-i.kr/news/articleView.html?idxno=2025522",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719545",
+  "https://www.widedaily.com/news/articleView.html?idxno=305180",
+  "https://biz.chosun.com/it-science/ict/2026/11/30/T7RSJZM7VFBJJH3A3E6Y5AXUYA/",
+  "https://www.newsis.com/view/NISX20261201_0003889911",
+  "https://www.startuptoday.co.kr/news/articleView.html?idxno=820567",
+  "https://www.news1.kr/photos/8241137",
+  "https://www.news1.kr/photos/8241138"
  ],
  "seen_titles": [
-  "[프로농구주간전망]변준형·문유현,정관장선두로이끌까...KT는전체...",
-  "프로농구,30주년디지털기념관12월1일공개",
-  "추경호대구광역시장,대구반도체기술개발얼라이언스출범...내년부...",
-  "'모두의AI'출시임박…공공서비스차별화관건",
-  "비드래프트,노트북PC에로컬AI통합한'나비180'공개",
-  "증안펀드기대·AI반도체반등에6.21%'급등'…코스피,'5천피'탈환",
-  "'AI거품론'의허와실을짚다…\"진짜문제는돈의속도\"",
-  "노태우비자금수사에도…'300억메모'장본인노소영,침묵으로의혹...",
-  "[PPSS심층분석]9440억원에도끝나지않는재산분할분쟁…최태원·노소...",
-  "'KT해킹'해지위약금환급신청오늘오후10시마감",
-  "젠슨황이증여세8.5조아낀'신탁'…美민주당대수술나선다",
   "주말새신한은행베트남법인서해킹사고…인터넷뱅킹일시중단",
   "신한은행베트남법인해킹의심…뱅킹한때중단",
   "거래소이어금융투자협회도해킹공격…회원사담당자16명피해",
@@ -6001,7 +5990,18 @@
   "엔비디아,젠슨황복귀시키더니…이번엔이사회전면개편검토",
   "[이홍칼럼]젠슨황사태로본CEO리스크의위험",
   "인터넷우체국해킹에73만여명이름·주소·전화번호유출",
-  "[심층분석]‘AI쇼핑에이전트’에갈린유통플랫폼"
+  "[심층분석]‘AI쇼핑에이전트’에갈린유통플랫폼",
+  "우편수취인73만명개인정보유출…표적형2차범죄경계령",
+  "정연희세종시의원,청춘공원사업장기화에재정부담우려",
+  "박병남세종시의원,임산물생산·유통지원체계개선주문",
+  "GS샵,모바일중심으로PC온라인몰전면개편…AI개인화서비스확대",
+  "챗GPT,12월채팅·업무통합추진…유료이용자들\"이럴거면왜돈내...",
+  "[특징주]인텔리빅스,하반기신규상장주투자열기확산속12%대급등",
+  "접속차단하고통행료받고…빅테크,AI에이전트에장벽높인다",
+  "오픈AI\"인류통제권잃느니초지능개발않는게나아\"",
+  "[오늘증시]코스피,12월첫발은'상승'…외인'사자'모드",
+  "인터넷우체국해킹개인정보유출",
+  "인터넷우체국해킹개인정보유출73만여명"
  ],
  "recent_sigs": [
   [
@@ -6949,7 +6949,7 @@
    "플랫폼 유통 에이전트 갈린 AI쇼핑"
   ]
  ],
- "last_run": "2026-12-01T10:52:40.417226+09:00",
+ "last_run": "2026-12-01T10:54:31.656827+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
