@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ajunews.com/view/20261201141228152",
-  "https://www.newscammp.co.kr/news/articleView.html?idxno=7363",
-  "https://kr.aving.net/news/articleView.html?idxno=1817599",
-  "http://www.kdfnews.com/news/articleView.html?idxno=191663",
-  "https://www.edaily.co.kr/News/Read?newsId=03257046645674256&mediaCodeNo=257",
-  "https://www.tvreport.co.kr/entertainment/article/1095214/",
-  "http://www.newsroad.co.kr/news/articleView.html?idxno=68755",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=306262",
-  "https://www.newsis.com/view/NISX20261201_0003890662",
-  "https://www.joongang.co.kr/article/25483554",
-  "https://www.sidae.com/article/2026120112295498795",
   "https://www.etnews.com/20261201000289",
   "http://www.smedaily.co.kr/news/articleView.html?idxno=366867",
   "https://www.news1.kr/world/usa-canada/6371941",
@@ -2999,20 +2988,20 @@
   "https://www.itdaily.kr/news/articleView.html?idxno=243377",
   "https://www.yna.co.kr/view/AKR20261202031100009?input=1195m",
   "https://www.joongang.co.kr/article/25483805",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020022&t=NN"
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020022&t=NN",
+  "https://www.koit.co.kr/news/articleView.html?idxno=210194",
+  "https://www.newspim.com/news/view/20261202000115",
+  "https://www.edaily.co.kr/News/Read?newsId=01987686645674584&mediaCodeNo=257",
+  "https://www.thelec.kr/news/articleView.html?idxno=66182",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090201",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000002372",
+  "https://www.newstopkorea.com/ko-kr/articles/49443",
+  "https://www.livebiz.today/news/articleView.html?idxno=207142",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447534",
+  "https://www.etnews.com/20261202000013",
+  "http://datanews.co.kr/news/article.html?no=147922"
  ],
  "seen_titles": [
-  "AI도놓치는100만분의1확률버그,수학증명으로찾는다…AWS'프로...",
-  "정부,국산AI기반'모두의AI'15일출시…해외유료서비스급성능무...",
-  "“AI자가개선통제불능”경고속도조절필요한AI[팩플]",
-  "NH투자증권,해킹에임직원·고객5102명정보유출",
-  "거래소·금투협이어NH투자증권도해킹표적…고객60명·임직원등504...",
-  "프로야구부터K팝공연까지…수원시,경기남부최초돔구장건립도전",
-  "필상,컴업2026서AI피싱탐지앱'싹다잡아'·기업용SDK선보인다",
-  "[주목!e금융]우리·신한·하나은행·케이·토스뱅크...\"우대금리는골...",
-  "[기자수첩]돈주고산가짜후기에무너지는신뢰",
-  "\"가세연이나나가라\"…'반말논란'공형진,공황장애고백에도민심'싸...",
-  "NH투자증권도해킹사고…고객·임직원등5102명정보유출",
   "NH투자증권도해킹당했다…고객·임직원5102명정보유출",
   "역사학자수년간못찾은1808년화가,AI는22분만에지목했다",
   "차이나랩,중국AI미래산업정보플랫폼‘차이(CHAI)'1일오픈",
@@ -6001,7 +5990,18 @@
   "[AWS리인벤트]AI에이전트'비용폭탄'·'오작동'잡는다…AWS,관리·보...",
   "\"스페이스X,최대규모GPU금융\"…AI부채,회사채밖으로확대",
   "루비오“유럽미군전력태세검토결과곧공개”…동맹‘추가기여’...",
-  "산타옷챙겨입는미증시…백악관,엔비디아지분살돈은있을까[마..."
+  "산타옷챙겨입는미증시…백악관,엔비디아지분살돈은있을까[마...",
+  "휴대전화명의도용예방강화,통신비부담완화",
+  "[AI로읽는노동신문]12월2일(수)",
+  "[마켓무버]뉴욕증시,12월첫거래일동반상승…반도체·AI인프라주강...",
+  "악성코드유포까지...보안오픈소스,'해커무기'로전락속출",
+  "[뉴욕증시]국채금리5%돌파에도반도체주강세…나스닥1.31%↑",
+  "엔비디아,경쟁사세레브라스와손잡고AI추론시장공략",
+  "美증시,사흘째랠리…'트럼프엔비디아지분인수설'반도체주폭발",
+  "트럼프행정부,인텔이어엔비디아지분도인수하나...\"정부영향력확...",
+  "11월물가2.7%상승과엔비디아젠슨황의회출석등이시각주요뉴스",
+  "금감원,해킹긴급점검반가동…IT검사국에전권역인력10명파견",
+  "AI해킹공포에은행마다내년‘보안예산1000억원’"
  ],
  "recent_sigs": [
   [
@@ -6655,9 +6655,21 @@
   [
    "2026-12-02T08:46:17.296266+09:00",
    "돈은 챙겨 산타 증시 입는 지분 백악관 있을까"
+  ],
+  [
+   "2026-12-02T08:48:17.166200+09:00",
+   "젠슨황 상승과 의회출석 이시각 물가 주요뉴스 11월"
+  ],
+  [
+   "2026-12-02T08:48:17.166200+09:00",
+   "인수하나 이어 인텔 영향력 지분도 행정부 정부 트럼프"
+  ],
+  [
+   "2026-12-02T08:48:17.166200+09:00",
+   "1000억원 공포에 내년 보안예산 은행마다"
   ]
  ],
- "last_run": "2026-12-02T08:46:36.367652+09:00",
+ "last_run": "2026-12-02T08:48:39.009219+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
