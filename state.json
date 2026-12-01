@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hankyung.com/article/2026113098711",
-  "https://econotimes.com/Amazon-Tests-Trainium-in-Third-Party-Data-Centers-Ahead-of-Systems-Rollout-Planned-for-Late-2027-1781656",
-  "https://econotimes.com/U-S-Chip-Export-Controls-and-AI-Output-Rules-Pressure-Chinese-AI-Developers-1781526",
-  "https://www.mt.co.kr/industry/2026/11/30/2026113017102584200",
-  "https://www.koreatimes.com/article/11633295",
-  "https://www.segye.com/newsView/20261130517547?OutUrl=naver",
-  "https://www.dailian.co.kr/news/view/1721524/?sc=Naver",
-  "http://www.popcornnews.net/news/articleView.html?idxno=142162",
   "https://www.etnews.com/20261130000484",
   "https://www.seoul.co.kr/news/economy/2026/11/30/20261130500334?wlog_tag3=naver",
   "https://www.busan.com/view/busan/view.php?code=2026113017563637699",
@@ -2999,17 +2991,17 @@
   "https://econotimes.com/Mercor-Explores-Chinese-AI-Data-Market-Plans-Southeast-Asian-Office-1781655",
   "https://biz.chosun.com/it-science/ict/2026/12/01/5VFLPZ5DVJCZ7B52E5BKXHF6RE/",
   "https://www.donga.com/news/Inter/article/all/20261201/135121088/2",
-  "https://www.newsis.com/view/NISX20261201_0003890500"
+  "https://www.newsis.com/view/NISX20261201_0003890500",
+  "https://www.hankookilbo.com/news/article/A2026113016410005379?did=NA",
+  "https://www.polinews.co.kr/news/articleView.html?idxno=749684",
+  "https://platum.kr/archives/299910",
+  "https://biz.sbs.co.kr/article_hub/20000349993?division=NAVER",
+  "https://www.cwn.kr/news/articleView.html?idxno=63063",
+  "https://news.jtbc.co.kr/article/NB12330575?influxDiv=NAVER",
+  "http://coinreaders.com/274765",
+  "https://www.nbntv.co.kr/news/articleView.html?idxno=4028221"
  ],
  "seen_titles": [
-  "KT스카이라이프,휴대전화번호등고객개인정보7만여건유출",
-  "KT스카이라이프도해킹피해···고객휴대전화번호7만여건유출",
-  "빅테크수장들의합법적세금회피처'설정사연금유보신탁'공격나선...",
-  "신한베트남은행,AI해킹의심에한때뱅킹서비스중단…'고객정보유...",
-  "연천군,정부혁신박람회참관…행정현장‘AI대전환’모색",
-  "[공식]화이트·벤자민·로건·카라스코보류권풀렸다…KBO,2027년보류...",
-  "2주만에1,500만캐릭터생성한'와우포에버',스트리밍도인기였을까...",
-  "전자정부표준프레임워크5.1공개…NIA,AI코딩에이전트지원·보안...",
   "G마켓,‘유튜브쇼핑’연동外신세계프라퍼티·롯데물산·SK인텔릭스...",
   "[구민정의크립토포커스]비트코인,6만달러선'턱걸이'…현물ETF역대...",
   "매일경제TV뉴스M주요뉴스(11월30일월요일)",
@@ -6001,7 +5993,15 @@
   "MercorExploresChineseAIDataMarket,PlansSoutheastAsianOffice",
   "“데이터덜쓰면포인트많이돌려줘”…KT,신규통신브랜드‘냅냅...",
   "불륜스캔들끝에복귀한젠슨황,이번엔美의회로…5가지쟁점",
-  "코스피,반도체투톱훈풍에5370선…SK하이닉스130만원돌파(종합)"
+  "코스피,반도체투톱훈풍에5370선…SK하이닉스130만원돌파(종합)",
+  "필요한통신품질골라쓴다는'진짜5G'내일부터...요금또오르나",
+  "[이슈]'김정은국빈방중'으로북중관계격상…김정은-시진핑,북미회...",
+  "문서읽기AI다국어벤치마크종합1위,사이오닉에이아이‘Wasabi-30B’",
+  "한전전기요금앱중단…얼마나썼는지깜깜",
+  "우체국개인정보유출73만건…배송문자·QR코드주의보",
+  "공군1호기탑승명단이어…외교부이메일첨부파일도뚫려",
+  "캐시우드\"비트코인(BTC),AI해킹에은행보다안전\"",
+  "우체국,해킹으로73만명개인정보유출…'주소·전화번호'포함"
  ],
  "recent_sigs": [
   [
@@ -7089,7 +7089,7 @@
    "반도체 130만원 투톱 돌파 5370선 훈풍에 코스피 SK하이닉스"
   ]
  ],
- "last_run": "2026-12-01T11:52:33.893784+09:00",
+ "last_run": "2026-12-01T11:54:30.331603+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
