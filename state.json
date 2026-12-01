@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pressian.com/pages/articles/2026120106543717588",
-  "https://www.newsis.com/view/NISX20261130_0003888962",
-  "https://www.newsis.com/view/NISX20261130_0003889446",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=904881",
-  "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150015.html",
   "https://www.sentv.co.kr/article/view/sentv202611300178",
   "https://bravo.etoday.co.kr/view/atc_view/20638",
   "https://www.newspim.com/news/view/20261123001207",
@@ -2999,14 +2994,14 @@
   "https://www.financialpost.co.kr/news/articleView.html?idxno=304383",
   "https://biz.sbs.co.kr/article_hub/20000350132?division=NAVER",
   "https://www.goodnews1.com/news/articleView.html?idxno=466881",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727196"
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727196",
+  "https://view.asiae.co.kr/article/2026120118282459100",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3769135",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3769133",
+  "http://www.econonews.co.kr/news/articleView.html?idxno=447956",
+  "https://kormedi.com/?p=2916645"
  ],
  "seen_titles": [
-  "200안타밑밥깐롯데…홈런토핑이필요하다",
-  "[WhoIs?]김종출한국항공우주산업대표이사사장",
-  "두나무,미리준비한'업비트커스터디'…디지털자산법에보관업길열...",
-  "트럼프·엔비디아,1천억원대투자얽혀…10여건이해충돌고리",
-  "[뉴욕증시]엔스로픽15%폭등에AI반도체주'훨훨'…나스닥1.45%↑",
   "[뉴욕증시]AI주강세지속,'속슬'8%↑·앤트로픽15%↑···황의입'...",
   "[11월30일]\"인류는초지능탄생의디딤돌\"...실리콘밸리의'AI계승론'이...",
   "FBI·CIA이어美공군까지해킹…AI공격·클라우드보안에비상",
@@ -6001,13 +5996,14 @@
   "'904억메모'꺼내놓고수사엔모르쇠…노소영과태료불복에노태우일...",
   "데이터덜쓰면포인트주는KT…따져보니득실은?",
   "한화생명해킹피해발생…고객·설계사288명개인정보유출",
-  "방송계‘AI전환’이렇게…방미통위,AI데이터활용책논의"
+  "방송계‘AI전환’이렇게…방미통위,AI데이터활용책논의",
+  "이현재하남시장“재정해법은기업”…2030년까지10조원투자유치목...",
+  "대구광역시,청년창업가현장간담회...인재·투자지원논의",
+  "제주비양도서'플라스틱화석'을캐다…여행이환경보호로",
+  "뉴욕증시,기술주강세에힘입어상승⋯엔트로픽15%대폭등-마이크론...",
+  "코메디닷컴,그라운드AI와‘의료·헬스케어AI대응’공동사업MOU"
  ],
  "recent_sigs": [
-  [
-   "2026-12-01T12:28:23.497479+09:00",
-   "환경 경고 강화에 사업 공급망 중국의 중국 기업의 미국 통제"
-  ],
   [
    "2026-12-01T12:34:22.594604+09:00",
    "NVDA 젠슨 연평균 우드 집중 캐시 5년간 청문회에"
@@ -6851,9 +6847,13 @@
   [
    "2026-12-01T18:28:16.754592+09:00",
    "데이터 논의 이렇게 방송계 활용책"
+  ],
+  [
+   "2026-12-01T18:30:36.155827+09:00",
+   "사업 헬스케어 공동 대응 의료 코메디닷컴 그라운드AI와 MOU"
   ]
  ],
- "last_run": "2026-12-01T18:28:32.811564+09:00",
+ "last_run": "2026-12-01T18:30:54.223832+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
@@ -7461,6 +7461,7 @@
   "chiefexe.com": "KMAC",
   "farmnmarket.com": "농림축산식품정책, 농림축산유통, GAP, G마크, 청년",
   "technoa.co.kr": "technoa.co.kr",
-  "artinsight.co.kr": "아트인사이트"
+  "artinsight.co.kr": "아트인사이트",
+  "kormedi.com": "코메디닷컴"
  }
 }
