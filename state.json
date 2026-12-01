@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/it-science/security-hacking/6371618",
-  "https://www.newsis.com/view/NISX20261201_0003890008",
-  "https://www.etnews.com/20261130000017",
-  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005974178",
-  "https://daily.hankooki.com/news/articleView.html?idxno=1430696",
-  "https://www.ggilbo.com/news/articleView.html?idxno=1196696",
-  "https://www.imaeil.com/page/view/2026120113311819312",
-  "https://news.unn.net/news/articleView.html?idxno=601744",
-  "https://www.dailian.co.kr/news/view/1721737/?sc=Naver",
-  "http://www.inews24.com/view/2032362",
   "http://www.sisacast.kr/news/articleView.html?idxno=102590",
   "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89463",
   "https://www.mt.co.kr/stock/2026/12/01/2026120112012055574",
@@ -2999,19 +2989,19 @@
   "https://www.edaily.co.kr/News/Read?newsId=01735126645674584&mediaCodeNo=257",
   "https://slownews.kr/170538",
   "https://www.ajunews.com/view/20261202073824683",
-  "https://www.edaily.co.kr/News/Read?newsId=01741686645674584&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=01741686645674584&mediaCodeNo=257",
+  "http://www.financialreview.co.kr/news/articleView.html?idxno=46722",
+  "https://www.jemin.com/news/articleView.html?idxno=849257",
+  "http://www.press9.kr/news/articleView.html?idxno=87396",
+  "https://www.ziksir.com/news/articleView.html?idxno=155414",
+  "https://www.m-economynews.com/news/article.html?no=73854",
+  "https://www.kado.net/news/articleView.html?idxno=2088636",
+  "https://biz.sbs.co.kr/article_hub/20000350203?division=NAVER",
+  "http://www.press9.kr/news/articleView.html?idxno=87395",
+  "http://www.opinionnews.co.kr/news/articleView.html?idxno=147772",
+  "https://www.fnnews.com/news/202612020738352602"
  ],
  "seen_titles": [
-  "\"'모두의AI',외산유료버전90%성능무료로\"...15일출시",
-  "[ESG]LG유플러스,임직원정성모아장애아동가정지원…누적기부금...",
-  "KT,덜쓰면포인트지급하는‘냅냅’요금제출시",
-  "NH투자증권,해킹으로임직원·고객5102명정보유출",
-  "정보보호인재혁신협의체출범…AI해킹시대최정예키운다",
-  "AI해킹시대실전형보안인재키운다…'정보보호인재혁신협의체'출...",
-  "AI추론비용40%절감'에이아이브','올해의K-스타트업2026'왕중왕전...",
-  "GS네오텍·LG전자,AI데이터센터액체냉각협력…해외시장공략",
-  "[유통레이더]쿠팡,11번가,세라젬,롯데하이마트,배달의민족,매일유...",
-  "하정우국가인공지능전략위원회부위원장,충북AI대전환현장찾아",
   "한국섬유개발연구원'2026기술오픈아카데미'개최…미래섬유인제에...",
   "\"청년이'오몽'하는제주\"…'2026글로벌고등교육혁신포럼'개막[현...",
   "과기정통부‘정보보호인재혁신협의체’발족",
@@ -6001,7 +5991,17 @@
   "젠슨황과'불륜설'엔비디아임원,휴직중…GTC서도빠져",
   "제로데이임박했나,모든암호가풀릴수도있다:슬로우레터12월2일.",
   "[아주증시포커스]상장사합병·분할시,시가대신공정가액으로…9일...",
-  "\"트럼프,엔비디아지분노린다\"…인텔189%'대박'에맛들였나"
+  "\"트럼프,엔비디아지분노린다\"…인텔189%'대박'에맛들였나",
+  "[오늘의통신]SKT·KT·LGU+",
+  "브로드컴,AI반도체매출고성장기대…실적발표앞두고주가강세",
+  "SKT,내년통신요금인상가능성…ARPU↑-하나證",
+  "뉴욕증시,AI주저가매수세에나스닥1.45%상승…앤트로픽상장후최...",
+  "뉴욕증시,AI투자심리회복에3대지수상승...나스닥1.31%↑",
+  "젠슨황\"엘리스황,스파이라고생각안해\"…기밀정보제공의혹부인",
+  "'HBM없는칩'엔비디아,경쟁사세레브라스손잡는다",
+  "KT,AI인프라·기업AX수익화-KB證",
+  "엔비디아,세레브라스와AI협력발표",
+  "세계중앙은행들,사이버공격마비크게우려"
  ],
  "recent_sigs": [
   [
@@ -6407,9 +6407,29 @@
   [
    "2026-12-02T07:44:15.841971+09:00",
    "수도 임박했나 있다 12월2일 풀릴 암호가 제로데이 모든 슬로우레터"
+  ],
+  [
+   "2026-12-02T07:46:17.193770+09:00",
+   "가능성 통신요금 하나 내년 인상 ~SKT ARPU"
+  ],
+  [
+   "2026-12-02T07:46:17.193770+09:00",
+   "KB AX ~KT 인프라 수익화 기업"
+  ],
+  [
+   "2026-12-02T07:46:17.193770+09:00",
+   "손잡는다 세레브라스 HBM 없는 경쟁사"
+  ],
+  [
+   "2026-12-02T07:46:17.193770+09:00",
+   "협력 세레브라스와 발표"
+  ],
+  [
+   "2026-12-02T07:46:17.193770+09:00",
+   "세계 중앙은행들 마비 공격 우려 크게 사이버"
   ]
  ],
- "last_run": "2026-12-02T07:44:38.281051+09:00",
+ "last_run": "2026-12-02T07:46:47.637406+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
