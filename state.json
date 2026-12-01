@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=304254",
-  "https://www.econovill.com/news/articleView.html?idxno=759057",
-  "https://www.edaily.co.kr/News/Read?newsId=03050406645674256&mediaCodeNo=257",
-  "http://www.kjdaily.com/article.php?aid=1796096191693999276",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=304253",
-  "https://www.news1.kr/finance/general-stock/6371844",
-  "https://www.thebk.co.kr/news/articleView.html?idxno=313167",
   "https://www.newstree.kr/article/view/ntr202612010013",
   "https://www.edaily.co.kr/News/Read?newsId=03060246645674256&mediaCodeNo=257",
   "https://www.newspim.com/news/view/20261201000732",
@@ -2999,16 +2992,16 @@
   "https://biz.chosun.com/international/international_general/2026/12/02/PUBAQ4WWHZGPXG43IILQ5RUDCQ/",
   "https://www.hani.co.kr/arti/international/america/1290084.html",
   "https://www.fnnews.com/news/202612020639047968",
-  "https://www.mediapen.com/news/view/1141634"
+  "https://www.mediapen.com/news/view/1141634",
+  "https://www.m-i.kr/news/articleView.html?idxno=2025594",
+  "https://www.aitimes.kr/news/articleView.html?idxno=42968",
+  "https://www.chosun.com/economy/int_economy/2026/12/02/F4OMOBDK75AVFKQ3GKTGP3YJ6U/",
+  "https://www.jemin.com/news/articleView.html?idxno=849248",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16291060",
+  "https://www.smartbizn.com/news/articleView.html?idxno=161219",
+  "https://www.etoday.co.kr/news/view/2655528"
  ],
  "seen_titles": [
-  "한일경제계,사상첫공동제언…\"경협빗장풀어달라\"",
-  "'슈퍼스타'김도영,프로야구선수들이뽑은올해의선수",
-  "'역시슈퍼스타'김도영,'올해의선수'포함3관왕…곽빈은선발투수...",
-  "키움증권11월투자자관심도큰폭상승...'키움증권하나카드'출시·영...",
-  "[포토]'냅냅'선보이는KT…AX기반요금제단순화",
-  "[AWS리인벤트2026]성장률39%에도…증명할까?",
-  "“아시아고객최대관심사는보안…한국인프라투자지속”",
   "삼성전자·SK하이닉스5.2조거래…전체의65.3%",
   "[현장]박현진KT부사장\"브랜드'냅냅'출시…AX시대맞춰요금제단...",
   "NH투자증권,해킹으로5102명정보유출…고객은60명피해",
@@ -6001,7 +5994,14 @@
   "트럼프“앨리스황이中스파이인줄몰랐다는젠슨황발언진실해보...",
   "트럼프“젠슨황해명매우진실해보여”…미정부,엔비디아지분취...",
   "도이체방크전략가,올해반도체교역규모원유추월",
-  "[美증시]12월산뜻한출발,3대지수랠리…엔비디아·앤트로픽주도,..."
+  "[美증시]12월산뜻한출발,3대지수랠리…엔비디아·앤트로픽주도,...",
+  "SKB'Btv핫딜'1년판매액150억원…87%가중소기업상품",
+  "英앤디버넘총리,\"인간은반드시AI통제권유지해야\"…글로벌AI안...",
+  "11월흔들린AI주에매수세돌아왔다…나스닥1.3%상승",
+  "뉴욕증시,반도체주매수세에12월상승출발…나스닥1.31%올라",
+  "미국증시,금리5%돌파에도반도체주급등…나스닥1.31%↑",
+  "뉴욕증시,엔비디아반등에'훈풍'···국제유가는중동리스크에요동",
+  "트럼프,엔비디아지분취득검토…주가장중약5%뛰어[마켓핫]"
  ],
  "recent_sigs": [
   [
@@ -6283,9 +6283,17 @@
   [
    "2026-12-02T06:52:18.357678+09:00",
    "전략가 교역 규모 원유 도이체방크 반도체 추월 올해"
+  ],
+  [
+   "2026-12-02T06:54:17.149127+09:00",
+   "취득 검토 뛰어 트럼프 장중 주가 지분"
+  ],
+  [
+   "2026-12-02T06:54:17.149127+09:00",
+   "중동 요동 국제유가는 반등에 훈풍 뉴욕증시 리스크에"
   ]
  ],
- "last_run": "2026-12-02T06:52:45.501234+09:00",
+ "last_run": "2026-12-02T06:54:41.184076+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
