@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.joongangenews.com/news/articleView.html?idxno=567717",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727029",
-  "https://www.etnews.com/20261201000228",
   "https://www.news1.kr/it-science/security-hacking/6371618",
   "https://www.newsis.com/view/NISX20261201_0003890008",
   "https://www.etnews.com/20261130000017",
@@ -2999,12 +2996,12 @@
   "https://view.asiae.co.kr/article/2026120207401684967",
   "https://www.chosun.com/economy/tech_it/2026/12/02/KZOJZJFA2ZAMNG3XTZBALNGOTY/",
   "https://www.getnews.co.kr/news/articleView.html?idxno=889150",
-  "https://www.edaily.co.kr/News/Read?newsId=01735126645674584&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=01735126645674584&mediaCodeNo=257",
+  "https://slownews.kr/170538",
+  "https://www.ajunews.com/view/20261202073824683",
+  "https://www.edaily.co.kr/News/Read?newsId=01741686645674584&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "우정사업본부“인터넷우체국해킹피해손해배상”",
-  "[오늘의통신]SKT·KT·LGU+",
-  "최태원‘한일경제연대’첫발뗐다…경협강화특별결의문채택",
   "\"'모두의AI',외산유료버전90%성능무료로\"...15일출시",
   "[ESG]LG유플러스,임직원정성모아장애아동가정지원…누적기부금...",
   "KT,덜쓰면포인트지급하는‘냅냅’요금제출시",
@@ -6001,7 +5998,10 @@
   "오픈AI,올해현금소진액450억달러전망…연초예상보다80%↑",
   "오픈AI·앤스로픽‘AI속도조절’나섰다…RSI·암호해독우려에제동",
   "젠슨황\"앨리스황,中스파이라믿지않아…기밀정보안줬다\"",
-  "젠슨황과'불륜설'엔비디아임원,휴직중…GTC서도빠져"
+  "젠슨황과'불륜설'엔비디아임원,휴직중…GTC서도빠져",
+  "제로데이임박했나,모든암호가풀릴수도있다:슬로우레터12월2일.",
+  "[아주증시포커스]상장사합병·분할시,시가대신공정가액으로…9일...",
+  "\"트럼프,엔비디아지분노린다\"…인텔189%'대박'에맛들였나"
  ],
  "recent_sigs": [
   [
@@ -6403,9 +6403,13 @@
   [
    "2026-12-02T07:42:17.086721+09:00",
    "휴직 젠슨 황과 임원 빠져 불륜설 GTC서도"
+  ],
+  [
+   "2026-12-02T07:44:15.841971+09:00",
+   "수도 임박했나 있다 12월2일 풀릴 암호가 제로데이 모든 슬로우레터"
   ]
  ],
- "last_run": "2026-12-02T07:42:37.186512+09:00",
+ "last_run": "2026-12-02T07:44:38.281051+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
