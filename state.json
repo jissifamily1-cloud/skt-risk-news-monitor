@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.industrynews.co.kr/news/articleView.html?idxno=90557",
-  "https://www.khan.co.kr/article/202612011443001",
-  "http://www.breaknews.com/1255619",
-  "https://www.kukinews.com/article/view/kuk202612010132",
-  "http://www.newstomato.com/ReadNews.aspx?no=1322522&inflow=N",
-  "https://kormedi.com/?p=2916377",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719622",
-  "https://dhnews.co.kr/news/view/1065591682907654",
-  "https://www.it-b.co.kr/news/articleView.html?idxno=90936",
-  "https://www.tokenpost.kr/news/blockchain/447011",
-  "https://www.koit.co.kr/news/articleView.html?idxno=210203",
   "https://www.businesspost.co.kr/BP?command=article_view&num=453374",
   "https://www.inthenews.co.kr/news/article.html?no=95264",
   "https://www.newsis.com/view/NISX20261201_0003890644",
@@ -2999,20 +2988,20 @@
   "https://www.fnnews.com/news/202612020837285052",
   "http://www.newsroad.co.kr/news/articleView.html?idxno=68804",
   "https://www.wikitree.co.kr/articles/1179593",
-  "https://www.kizmom.com/news/articleView.html?idxno=114354"
+  "https://www.kizmom.com/news/articleView.html?idxno=114354",
+  "https://www.m-i.kr/news/articleView.html?idxno=2025651",
+  "https://www.yna.co.kr/view/AKR20261202036500017?input=1195m",
+  "https://www.etnews.com/20261201000319",
+  "https://biz.chosun.com/it-science/ict/2026/12/02/RWN6T25DEZBHNDK2MWVHQW34ZU/",
+  "https://www.sedaily.com/article/20121587",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=300772",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=300771",
+  "https://www.pointe.co.kr/news/articleView.html?idxno=88733",
+  "https://www.kfenews.co.kr/news/articleView.html?idxno=669172",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=300773",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=68807"
  ],
  "seen_titles": [
-  "대구광역시,'27년중앙로일원서'대구핫페스티벌'개최",
-  "[단독]LG전자,HVAC신기술R&D조직신설…AIDC냉각시장선점한다",
-  "KB서시작된'70년대생행장'…신한·하나도세대교체바람부나",
-  "(단독)금융보안원,GA보안전담팀내달가동",
-  "KT,월5만5000원무제한5G'냅냅'출시…데이터덜쓰면포인트환급",
-  "“그냥쓰시면돼,나머진냅냅이알아서”KT,남은데이터자동적립...",
-  "금융권왜이러나..NH투자증권해킹개인정보유출",
-  "NH투자증권도해킹공격…임직원등5102명정보유출",
-  "저렴한요금먼저고지…3일부터'최적요금제'의무화",
-  "입원부터퇴원까지진료기록한번에‘자동’정리⋯고려대,의료AI개...",
-  "정부,'모두의AI'15일공개…李대통령\"데이터제공배당검토\"",
   "건양사이버대,아시아퍼시픽오픈배지어워드은상수상",
   "AWS,'프로젝트C2'공개…100만분의1확률희귀버그까지탐지",
   "미국비트코인현물ETF서11월62억달러유출…월간최대",
@@ -6001,7 +5990,18 @@
   "\"KT,반등준비할때…무선사업회복에4분기영업익증가전망\"",
   "금융권연쇄해킹확산에금감원긴급점검반가동…보안검사인력도확...",
   "파주시,평화경제특구밑그림구체화…LG유플러스AI데이터센터와연계...",
-  "스페이스X,엔비디아AI칩담보로402억달러조달추진…우주데이터센..."
+  "스페이스X,엔비디아AI칩담보로402억달러조달추진…우주데이터센...",
+  "[기획]K-산업,기술은이어쓰고시장은넓힌다…'본업의재발견'",
+  "LGU+,노인·다문화가정보이스피싱예방현장교육200회돌파",
+  "이통3사,최적요금제고지의무화…'대포폰'방지복합인증체계도입",
+  "델테크놀로지스,AI데이터플랫폼고도화…GPU로SQL처리가속",
+  "DDP222m외벽이거대한선물상자로…17일부터빛의축제열려",
+  "\"에이전트구축과신뢰확보는별개···추론·통제기술혁신박차\"",
+  "\"AI에이전트,클라우드핵심사용자된다···인프라혁신가속화\"",
+  "[오늘일본은]도쿄전철역19세여대생사망…경찰,계획범행가능성...",
+  "[크레딧뷰어]SK,재무개선·실적반등에AA+유지",
+  "AWS·오픈AI협력확대···모델공급넘어기업AI보안혁신박차",
+  "뉴욕증시,기술주반등에일제히상승…나스닥1.3%올라"
  ],
  "recent_sigs": [
   [
@@ -6743,9 +6743,13 @@
   [
    "2026-12-02T09:04:17.408036+09:00",
    "담보로 우주 데이터센 조달 스페이스X 402억달러"
+  ],
+  [
+   "2026-12-02T09:06:18.323337+09:00",
+   "실적 반등에 재무개선 유지 SK AA"
   ]
  ],
- "last_run": "2026-12-02T09:04:43.424337+09:00",
+ "last_run": "2026-12-02T09:06:34.839788+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
