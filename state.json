@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "http://www.techholic.co.kr/news/articleView.html?idxno=223889",
-  "https://zdnet.co.kr/view/?no=20261201112728",
-  "https://www.lcnews.co.kr/news/articleView.html?idxno=212353",
-  "https://www.ajunews.com/view/20261201141730169",
-  "https://view.asiae.co.kr/article/2026120114162059109",
-  "https://www.mk.co.kr/article/12222734",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509952",
-  "http://www.yonhapnewstv.co.kr/news/AKR20261201143326Bbu",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261201143352SMh",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000088607",
   "https://zdnet.co.kr/view/?no=20261201112346",
   "https://www.etnews.com/20261201000311",
@@ -2999,18 +2990,18 @@
   "https://kidd.co.kr/news/248345",
   "https://biz.heraldcorp.com/article/10956112",
   "https://www.thefairnews.co.kr/news/articleView.html?idxno=96202",
-  "https://www.fnnews.com/news/202612020825186186"
+  "https://www.fnnews.com/news/202612020825186186",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=304438",
+  "https://www.koit.co.kr/news/articleView.html?idxno=210211",
+  "https://www.etnews.com/20261202000017",
+  "https://www.ajunews.com/view/20261202085056988",
+  "https://news.jtbc.co.kr/article/NB12330849?influxDiv=NAVER",
+  "https://kpenews.com/View.aspx?No=4339147",
+  "https://www.joongangenews.com/news/articleView.html?idxno=568039",
+  "http://coinreaders.com/275018",
+  "https://www.theguru.co.kr/news/article.html?no=110473"
  ],
  "seen_titles": [
-  "금리인상·증시흔들…뉴스심리지수1년7개월여만에최저",
-  "NH투자증권,외부해킹으로5102명정보유출",
-  "거래소·금투협이어NH투자증권까지…금투업계해킹피해확산(종합)",
-  "NH투자증권해킹..고객60명등5102명정보유출",
-  "SKB'Btv핫딜',1년간판매액150억달성",
-  "부정개통30건에사업정지...대포폰근절‘원스트라이크아웃’도입",
-  "중남기스마트폰출하량26%↓…삼성전자,점유율41%로1위수성",
-  "미중정상회담앞둔美경고\"중국사업리스크커졌다\"",
-  "HP코리아,데이터센터급AI성능갖춘ZGX퓨리출시",
   "한국지역정보개발원,지방정부AI전환·디지털역량강화지원",
   "막오른'5G단독모드'시대...SKT·KT·LGU의수익성제고방안은?",
   "캐나다도정부기관해킹비상…\"AI활용공격탐지\"",
@@ -6001,7 +5992,16 @@
   "[구리가격]트럼프행정부엔비디아지분인수검토보도…AI관련주·...",
   "“트럼프만관리하면돼”손쉽게대미외교해결해온中,젠슨황이가...",
   "독자AI로엮은독립운동사의발자취…SK텔레콤광복캠페인,대한민국...",
-  "앤스로픽입주기대에최대9.8조매출전망…GS건설목표가상향"
+  "앤스로픽입주기대에최대9.8조매출전망…GS건설목표가상향",
+  "삼성TV플러스,보는재미에세대별취향을더했다",
+  "스틸리언연구원들,'화이트햇2026'대학생부1위…국방부장관상수상",
+  "스틸리언,'화이트햇2026'대학생부우승…국방부장관상수상",
+  "하나證\"SK텔레콤,8년만의요금인상가능성…목표가14만원유지\"",
+  "또젠슨황두둔한트럼프…\"엔비디아지분정부취득검토\"",
+  "SK텔레콤,AI로재해석한독립운동기록..광고대상서2개부문수상",
+  "오픈AI,현금소모1년새5.6배급증…AI패권경쟁에재무부담가중",
+  "[AI출근길]칼리지보드해킹,AI악용가능성…학자금신청멈췄다",
+  "KB국민은행·OK금융인니,해킹방지위해IT투자강화"
  ],
  "recent_sigs": [
   [
@@ -6703,9 +6703,25 @@
   [
    "2026-12-02T08:58:16.513546+09:00",
    "기대에 매출 목표가 상향 전망 입주 8조 GS건설"
+  ],
+  [
+   "2026-12-02T09:00:47.447316+09:00",
+   "AI로 독립운동 수상 재해석한 광고대상서 ~SKT 부문 2개 기록"
+  ],
+  [
+   "2026-12-02T09:00:47.447316+09:00",
+   "소모 가중 급증 부담 패권 현금 재무 1년 경쟁에 6배"
+  ],
+  [
+   "2026-12-02T09:00:47.447316+09:00",
+   "칼리지보드 신청 학자금 가능성 멈췄다 악용"
+  ],
+  [
+   "2026-12-02T09:00:47.447316+09:00",
+   "OK금융 KB국민은행 투자 강화 인니 방지 IT"
   ]
  ],
- "last_run": "2026-12-02T08:58:45.751596+09:00",
+ "last_run": "2026-12-02T09:01:11.599179+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
