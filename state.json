@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "http://www.stoo.com/article.php?aid=110183124882",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3769937",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3769925",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3769920",
-  "http://www.inews24.com/view/2032944",
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7196834",
-  "https://www.news1.kr/it-science/security-hacking/6373340",
   "https://www.mt.co.kr/world/2026/12/02/2026120213371121743",
   "https://www.datanet.co.kr/news/articleView.html?idxno=300805",
   "https://www.heraldmuse.com/article/10956719",
@@ -2999,16 +2992,16 @@
   "https://www.public25.com/news/articleView.html?idxno=59590",
   "https://www.joongang.co.kr/article/25484187",
   "https://www.chosun.com/economy/tech_it/2026/12/03/D72KY2POZVGPHGE3JNFYZ4JJ64/",
-  "http://coinreaders.com/275283"
+  "http://coinreaders.com/275283",
+  "https://www.dailian.co.kr/news/view/1722446/?sc=Naver",
+  "https://www.sportsseoul.com/news/read/1653940",
+  "http://www.econonews.co.kr/news/articleView.html?idxno=448080",
+  "https://www.edaily.co.kr/News/Read?newsId=01620326645674912&mediaCodeNo=257",
+  "https://www.kyeonggi.com/article/20261203580005",
+  "https://www.nocutnews.co.kr/news/6616267",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030014&t=NN"
  ],
  "seen_titles": [
-  "[프로야구]KIA김도영,2026마르디메크르디프로야구대상",
-  "풀MVNO육성본격화…알뜰폰시장구조재편",
-  "'기술자의숙련을데이터로',현장기술서비스의새로운운영체계-마...",
-  "'압긍'전작세계관잇는신작…사이버펑크퍼즐어드벤처'다이얼로그...",
-  "이건일CJ푸드빌대표\"맛·영양타협없는라이트밀선보일것\"",
-  "대학생51%\"올해대입,신뢰못해\"…19%만\"신뢰\"",
-  "현대차그룹·최윤범고려아연회장,암참한미산업협력상수상",
   "일론머스크로켓에韓기술심는다…코스닥소부장성장주는",
   "스틸리언소속연구원팀,국방사이버안보경진대회'화이트햇2026'대학...",
   "'오케이마담2',넷플릭스공개…손익분기점→관객수?",
@@ -6001,7 +5994,14 @@
   "뉴욕증시,혼조세다우0.63%↑·나스닥0.45%↓...국제유가WTI0.7%↑",
   "“수사대상아닌좋은시민”…美법무,젠슨황증인으로만소환",
   "기업내부서기밀유출걱정없이‘클로드’쓴다…AWS·앤스로픽협력...",
-  "트럼프일가암호화폐프로젝트,바이낸스해킹자금회수…63억달러피..."
+  "트럼프일가암호화폐프로젝트,바이낸스해킹자금회수…63억달러피...",
+  "전직변협회장단\"판결맘에안든다고탄핵?국회가상급심인가\"",
+  "韓야구‘대미’장식하는2026스포츠서울올해의상,‘올해의선수’...",
+  "뉴욕증시.AI관련주약세속혼조마감⋯엔비디아3%,마이크론1%대하락...",
+  "[마켓무버]뉴욕증시,AI·반도체주매도압력에혼조…금융·헬스케어강...",
+  "‘불륜’젠슨황,성관계횟수까지추궁…“모른다”반복속中칩유...",
+  "'트럼프급예우'받은김정은…톈진시찰후귀국길[오늘아침]",
+  "증시저점론힘받는네번째요인,“Warsh’srule”|금리인상국면..."
  ],
  "recent_sigs": [
   [
@@ -6343,9 +6343,17 @@
   [
    "2026-12-03T07:12:17.635000+09:00",
    "프로젝트 달러 자금 회수 일가 암호화폐 바이낸스 트럼프 63억"
+  ],
+  [
+   "2026-12-03T07:14:17.470523+09:00",
+   "톈진 트럼프급 김정은 받은 시찰 예우 귀국길"
+  ],
+  [
+   "2026-12-03T07:14:17.470523+09:00",
+   "금리 증시 받는 번째 인상 요인 Warsh rule 국면 저점론"
   ]
  ],
- "last_run": "2026-12-03T07:12:43.141936+09:00",
+ "last_run": "2026-12-03T07:14:35.524169+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
