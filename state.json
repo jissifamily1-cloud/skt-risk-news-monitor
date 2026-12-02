@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "http://www.breaknews.com/1255807",
-  "http://www.kjdaily.com/article.php?aid=1796125461694110276",
-  "https://www.hankookilbo.com/news/article/A2026120120460002120?did=NA",
-  "https://www.newspim.com/news/view/20261201001363",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453436",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612010185&t=NN",
   "https://news.cpbc.co.kr/article/1177396?division=NAVER",
   "https://www.aitimes.kr/news/articleView.html?idxno=42963",
@@ -2999,14 +2994,14 @@
   "https://www.gukjenews.com/news/articleView.html?idxno=3769913",
   "https://www.aitimes.com/news/articleView.html?idxno=218011",
   "https://www.kmib.co.kr/article/20261202500759",
-  "https://zdnet.co.kr/view/?no=20261202131430"
+  "https://zdnet.co.kr/view/?no=20261202131430",
+  "http://www.biztribune.co.kr/news/articleView.html?idxno=363580",
+  "https://weekly.hankooki.com/news/articleView.html?idxno=7196736",
+  "https://www.yna.co.kr/view/AKR20261202103900007?input=1195m",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510376",
+  "https://www.dailysecu.com/news/articleView.html?idxno=209899"
  ],
  "seen_titles": [
-  "앤트로픽상장직격탄맞은오픈AI…200억달러자금조달도난항",
-  "젠슨황,오늘밤하원청문회…정보위배제'공방'",
-  "말레이,美에엔비디아반도체고객사명단제공요청",
-  "젠틀몬스터,AI안경'인텔리전트아이웨어'체험예약오픈",
-  "코스피상승에도삼성전자·SK하이닉스거래대금25%↓",
   "해킹의심정황불구허위보고·서버고의폐기한전KT간부2명송치",
   "트럼프,엔비디아지분인수도검토…주가개장전4%대급등",
   "[12월2일자]비즈니스포스트아침의주요기사",
@@ -6001,7 +5996,12 @@
   "경남고성군당항포관광지12월1일재개장",
   "아마존,1.1조매개변수'에르고'공개...\"오픈모델코딩1~2위\"",
   "“몰랐다”“기억안난다”젠슨황마라톤청문회에서‘모르쇠’일...",
-  "트럼프\"젠슨황,청문회별문제없으면일복귀해야\""
+  "트럼프\"젠슨황,청문회별문제없으면일복귀해야\"",
+  "SK브로드밴드,TV커머스틀바꾼다…'Btv핫딜'누적판매액150억원",
+  "파주시,평화경제특구유치전본격화…후보지경쟁력현장확인",
+  "프로야구KIA김도영,2026마르디메크르디프로야구대상",
+  "정부K-온디바이스AI육성기대…칩스앤미디어·가온칩스'훨훨'",
+  "누적회원700만소개팅앱'아만다'해킹…익명게시글·위치정보까지..."
  ],
  "recent_sigs": [
   [
@@ -7011,9 +7011,13 @@
   [
    "2026-12-02T13:18:16.951012+09:00",
    "없으면 복귀해야 젠슨 문제 청문회 트럼프"
+  ],
+  [
+   "2026-12-02T13:20:27.526735+09:00",
+   "회원 위치정보까지 700만 아만다 익명 게시글 누적 소개팅"
   ]
  ],
- "last_run": "2026-12-02T13:18:36.436015+09:00",
+ "last_run": "2026-12-02T13:20:43.233496+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
