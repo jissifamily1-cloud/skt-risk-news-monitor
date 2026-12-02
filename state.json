@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453374",
-  "https://www.inthenews.co.kr/news/article.html?no=95264",
-  "https://www.newsis.com/view/NISX20261201_0003890644",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3768745",
-  "https://magazine.hankyung.com/business/article/202611258853b",
-  "https://www.seoul.co.kr/news/economy/2026/12/01/20261201500189?wlog_tag3=naver",
-  "https://www.joongang.co.kr/article/25483563",
-  "https://www.aitimes.com/news/articleView.html?idxno=217986",
-  "https://www.bizwork.co.kr/news/articleView.html?idxno=421358",
   "https://www.newspim.com/news/view/20261201000923",
   "http://www.newsdream.kr/news/articleView.html?idxno=123409",
   "http://www.metroseoul.co.kr/article/20261201500357",
@@ -2999,18 +2990,18 @@
   "https://www.pointe.co.kr/news/articleView.html?idxno=88733",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=669172",
   "https://www.datanet.co.kr/news/articleView.html?idxno=300773",
-  "http://www.newsroad.co.kr/news/articleView.html?idxno=68807"
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=68807",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3769560",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3769559",
+  "https://www.econovill.com/news/articleView.html?idxno=759176",
+  "https://www.chosun.com/economy/money/2026/12/02/ICVYAO523ZB2XDCWR2NCCCT6MY/",
+  "https://www.wikitree.co.kr/articles/1179605",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719622",
+  "https://www.edaily.co.kr/News/Read?newsId=02089366645674584&mediaCodeNo=257",
+  "https://magazine.hankyung.com/job-joy/article/202612023590d",
+  "https://www.ddaily.co.kr/page/view/2026120207491365237"
  ],
  "seen_titles": [
-  "건양사이버대,아시아퍼시픽오픈배지어워드은상수상",
-  "AWS,'프로젝트C2'공개…100만분의1확률희귀버그까지탐지",
-  "미국비트코인현물ETF서11월62억달러유출…월간최대",
-  "한·아세안가상자산범죄공조강화…탈취대응협력논의",
-  "3일부터이용자에이동통신최적요금제고지의무화,불법개통이통사...",
-  "LG유플러스,‘천원의사랑’기부금500만원장애아동가정에지원",
-  "\"인간통제벗어날초지능막자\"…개발브레이크밟는오픈AI·앤트로픽",
-  "가야읍새마을협의회·부녀회,취약계층에'김장김치260상자'전달",
-  "813억달러로도못산‘텍사스땅’[허란의텍사스인사이드]",
   "비트코인4년여만에최악의달…465조증발,서학개미코인株도1조뚝",
   "월5만5000원에5G무제한,적게쓰면포인트로...KT‘냅냅’출시",
   "'모두의AI'15일출시...\"해외유료AI성능90%,추론은아직\"",
@@ -6001,7 +5992,16 @@
   "[오늘일본은]도쿄전철역19세여대생사망…경찰,계획범행가능성...",
   "[크레딧뷰어]SK,재무개선·실적반등에AA+유지",
   "AWS·오픈AI협력확대···모델공급넘어기업AI보안혁신박차",
-  "뉴욕증시,기술주반등에일제히상승…나스닥1.3%올라"
+  "뉴욕증시,기술주반등에일제히상승…나스닥1.3%올라",
+  "페이스튼·레드랜즈,담양국제학교설립추진…12월2일업무협약",
+  "\"사느냐,죽느냐\"…셰익스피어명작'햄릿'제주소극장무대에",
+  "[AWS리인벤트2026]리인벤트무대곳곳에스며든은근한중국견제",
+  "[속보]코스피,1.87%상승출발...장중5400선회복",
+  "코스피5383.17출발…개장주도권승자는?",
+  "정부,'모두의AI'15일공개…李대통령\"데이터제공배당검토\"",
+  "AI로독립운동가1만8776명기억하다…SKT,대한민국광고대상대상",
+  "'모두의AI'이달15일출시…\"유료버전의90%성능도달\"",
+  "[르포]AWS부스옆에오픈AI·앤트로픽…전시장간판점령한'AI에이전..."
  ],
  "recent_sigs": [
   [
@@ -6747,9 +6747,13 @@
   [
    "2026-12-02T09:06:18.323337+09:00",
    "실적 반등에 재무개선 유지 SK AA"
+  ],
+  [
+   "2026-12-02T09:08:17.102415+09:00",
+   "옆에 점령한 전시장 부스 간판 에이전 AWS 앤트로픽"
   ]
  ],
- "last_run": "2026-12-02T09:06:34.839788+09:00",
+ "last_run": "2026-12-02T09:08:36.420915+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
