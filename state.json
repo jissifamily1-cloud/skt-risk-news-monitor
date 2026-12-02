@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sedaily.com/article/20121544",
-  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5234063",
-  "https://www.safetimes.co.kr/news/articleView.html?idxno=248086",
-  "https://www.slist.kr/news/articleView.html?idxno=786318",
-  "https://www.hankyung.com/article/2026120232117",
-  "https://econotimes.com/U-S-Net-Stock-Issuance-Turns-Positive-Amid-AI-Spending-and-New-Financings-1781669",
-  "https://view.asiae.co.kr/article/2026120114295221474",
   "https://www.mediapen.com/news/view/1141635",
   "https://www.globale.co.kr/news/articleView.html?idxno=41975",
   "https://www.news1.kr/diplomacy/defense-diplomacy/6371080",
@@ -2999,16 +2992,16 @@
   "https://www.itdaily.kr/news/articleView.html?idxno=243406",
   "https://zdnet.co.kr/view/?no=20261202122138",
   "https://theviewers.co.kr/View.aspx?No=4339940",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447711"
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447711",
+  "http://www.beyondpost.co.kr/view.php?ud=202612021742027368be44c0aacd_30",
+  "https://www.economytalk.kr/news/articleView.html?idxno=425671",
+  "http://www.ikld.kr/news/articleView.html?idxno=345321",
+  "https://www.newsis.com/view/NISX20261202_0003892145",
+  "https://www.joongang.co.kr/article/25484014",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728336",
+  "https://www.mediaus.co.kr/news/articleView.html?idxno=319303"
  ],
  "seen_titles": [
-  "[YTN실시간뉴스]김정은·시진핑,정상회담이어환영만찬",
-  "금융권연쇄해킹에'비상'…금감원,긴급점검반가동·보안인력확충",
-  "[더벨]김정관장관\"AX못하면회사망한다생각해야\"",
-  "애플\"오픈AI가영업비밀481건탈취\"…핵심임원지목[모닝폰]",
-  "美증시AI거품론딛고기술주반등…나스닥1.31%↑",
-  "HP,20페타플롭'ZGXFury'국내출시…데이터센터급AI사내로",
-  "뉴욕증시,AI기술주강세에3일째상승…나스닥1.3%↑(종합)",
   "[MUSTKNOW5]엔비디아·메타·아마존같은날AI신모델및제품공개…월...",
   "엔비디아,美정부지분취득설에2.7%상승",
   "트럼프\"젠슨황'불륜녀중국스파이인줄몰랐다'발언진실해보여\"",
@@ -6001,13 +5994,16 @@
   "두루에너아이오성환본부장,'AI·SW기술인대상'수상…SW품질향상...",
   "[ZDSW투데이]모레,일본AMD행사서토큰팩토리용SW전시",
   "SKT,독자AI활용한독립운동가캠페인으로광고대상2관왕",
-  "[도쿄증시-마감]엔비디아발불확실성에오후들어상승폭축소"
+  "[도쿄증시-마감]엔비디아발불확실성에오후들어상승폭축소",
+  "코레일,'모두의AI'서대화로기차표예매…15일서비스출시",
+  "[진단]'모두의AI'15일출시…유료AI대비90%수준의성능은어떨까...",
+  "코레일,AI대화형예매로철도이용편의높인다",
+  "엔비디아·세레브라스동맹…삼성전자·SK하이닉스'HBM독주'에제동걸...",
+  "테슬라기술그대로?‘디아블로4’하는AI영상올린머스크,왜[팩플]",
+  "메타엠해킹으로삼성화재도피해…금융권확산우려",
+  "EBS이사회,4일신임사장특별다수제재시도"
  ],
  "recent_sigs": [
-  [
-   "2026-12-02T11:58:16.028087+09:00",
-   "경고 5종 아니다 CISA 만이 아르텍스 도구"
-  ],
   [
    "2026-12-02T12:00:49.352444+09:00",
    "장전 1차 코스피도 일단 1조760억 완료 뛰었다 증안펀드"
@@ -6999,9 +6995,21 @@
   [
    "2026-12-02T17:54:19.524834+09:00",
    "종목 주목할 ~SKT GS건설 매드업 한화에어로스"
+  ],
+  [
+   "2026-12-02T17:58:17.749402+09:00",
+   "코레일 철도 대화형 예매로 편의 이용 높인다"
+  ],
+  [
+   "2026-12-02T17:58:17.749402+09:00",
+   "하는 그대로 디아블로4 올린 AI영상 기술 테슬라 머스크"
+  ],
+  [
+   "2026-12-02T17:58:17.749402+09:00",
+   "신임 특별다수제 4일 이사회 사장 재시도 EBS"
   ]
  ],
- "last_run": "2026-12-02T17:56:38.108248+09:00",
+ "last_run": "2026-12-02T17:58:45.325539+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
