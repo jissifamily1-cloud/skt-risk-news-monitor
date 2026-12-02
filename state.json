@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=889181",
-  "https://www.koreareport.co.kr/news/articleView.html?idxno=55410",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3769128",
-  "https://zdnet.co.kr/view/?no=20261201173416",
-  "https://www.g-enews.com/view.php?ud=202612010638125584e250e8e188_1",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447495",
-  "https://www.mk.co.kr/article/12223143",
-  "https://www.thepublic.kr/news/articleView.html?idxno=329388",
-  "https://www.jemin.com/news/articleView.html?idxno=849153",
-  "https://www.thepublic.kr/news/articleView.html?idxno=329360",
   "https://www.ktv.go.kr/content/view?content_id=764893",
   "https://www.gukjenews.com/news/articleView.html?idxno=3769132",
   "https://www.fnnews.com/news/202612011822545483",
@@ -2999,19 +2989,19 @@
   "https://news.tf.co.kr/read/economy/2395936.htm",
   "https://www.jeonmae.co.kr/news/articleView.html?idxno=1318230",
   "http://www.breaknews.com/1255968",
-  "http://www.breaknews.com/1255966"
+  "http://www.breaknews.com/1255966",
+  "https://www.tournews21.com/news/articleView.html?idxno=149699",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3769850",
+  "https://www.dkilbo.com/news/articleView.html?idxno=562969",
+  "https://www.econovill.com/news/articleView.html?idxno=759215",
+  "https://biz.chosun.com/stock/stock_general/2026/12/02/3ZWDZU7H35A2JCAWNLOQLX35YM/",
+  "https://www.munhwa.com/article/11635690",
+  "https://biz.sbs.co.kr/article_hub/20000350306?division=NAVER",
+  "https://www.khan.co.kr/article/202612021154001",
+  "https://www.ytn.co.kr/_ln/0102_202612021152236498",
+  "https://www.itdaily.kr/news/articleView.html?idxno=243395"
  ],
  "seen_titles": [
-  "브랜딥,AI내복추천1위BYC",
-  "\"AI기술선택은방송사가\"…방송AX,현장중심지원필요",
-  "돈들여또만든'통신요금제추천',비용만큼편익클까[IT클로즈업]",
-  "젠틀몬스터,인텔리전트아이웨어체험예약오픈",
-  "코스피5285마감…4거래일연속상승",
-  "4100만원에1도씩…제주사랑의온도탑,100도를향한여정시작",
-  "AI가모바일망트래픽구조바꾼다...업링크비중70%",
-  "[뉴욕증시]엔스로픽15%폭등에반도체주'훨훨'…나스닥1.45%↑",
-  "[외환-마감]롱스톱일단락·1,320원대저점결제…소폭상승",
-  "에스파윈터,역대급파격메이크업…금발에푸른렌즈까지‘AI비주얼...",
   "6만달러무너진비트코인,11월24%폭락…ETF서도7조7000억원이탈",
   "뉴욕증시,12월첫거래일상승기대감…AI반도체·연준금리향방주목",
   "금융권해킹공포자본시장으로확산…거래소·금투협도뚫렸다",
@@ -6001,7 +5991,17 @@
   "노소영,증인불출석과태료도불복…'비자금진상규명회피'비판지속",
   "[특징주]'반도체소부장주'삼성전기,AI투심개선조짐영향'상승'",
   "상상인증권\"돌아온외국인,코스피강세..변수는젠슨황청문회\"",
-  "대신증권\"AI밸류체인저가매수세증가..반등초입?\""
+  "대신증권\"AI밸류체인저가매수세증가..반등초입?\"",
+  "거침없는손배찬...평화경제넘어새로운성장페러다임연다",
+  "창원문화재단,밴드특집공연'캔트비블루·원위·체리필터'출연",
+  "AI부정행위논란속대학생78%\"입시·시험방식부터바꿔야\"",
+  "[AWS리인벤트2026]'데이터부터해외진출까지'AWS한국피지컬AI기...",
+  "버핏이사랑했던韓주식…포스코·삼성전자부터대한제분까지",
+  "中‘고밀도’·日‘저전력’승부수…韓HBM패권위협",
+  "'죽느냐사느냐'\"오픈AI,올해450억달러소진전망\"",
+  "의회출석한젠슨황“기억나지않는다”되풀이···그러나계속추...",
+  "코스피장중3%급등...20만전자·130만닉스회복",
+  "'아르텍스'만이아니다…美CISA,AI해킹도구5종경고"
  ],
  "recent_sigs": [
   [
@@ -7239,9 +7239,13 @@
   [
    "2026-12-02T11:56:16.264888+09:00",
    "증가 초입 저가매수세 대신증권 반등 밸류체인"
+  ],
+  [
+   "2026-12-02T11:58:16.028087+09:00",
+   "경고 5종 아니다 CISA 만이 아르텍스 도구"
   ]
  ],
- "last_run": "2026-12-02T11:56:37.590213+09:00",
+ "last_run": "2026-12-02T11:58:40.357780+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
