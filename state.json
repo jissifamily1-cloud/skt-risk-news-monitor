@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/photos/8242755",
-  "https://www.fnnews.com/news/202612020805001047",
   "https://biz.heraldcorp.com/article/10956070",
   "https://www.edaily.co.kr/News/Read?newsId=01863046645674584&mediaCodeNo=257",
   "https://dealsite.co.kr/articles/173857",
@@ -2999,11 +2997,11 @@
   "https://www.kpinews.kr/newsView/1065600276069521",
   "https://www.pressian.com/pages/articles/2026120218063854009",
   "https://www.yna.co.kr/view/AKR20261202147751009?input=1195m",
-  "http://coinreaders.com/275183"
+  "http://coinreaders.com/275183",
+  "https://www.jemin.com/news/articleView.html?idxno=849457",
+  "http://coinreaders.com/275188"
  ],
  "seen_titles": [
-  "美의회출석하는젠슨황엔비디아CEO",
-  "'화이트햇2026'해킹방어대회역대최다846명참가",
   "보이스피싱예방부터생성형AI활용까지…LG유플러스,디지털현장교...",
   "IBM·엔비디아양자컴퓨팅생태계확장…오류정정기술고도화",
   "SK브로드밴드'Btv핫딜',출시1년만에판매액150억원",
@@ -6001,7 +5999,9 @@
   "AI산업,이제는돈이문제다…6000조원장부밖약정의경고",
   "젠슨황,미하원청문회서'기억안나'일관했는데…트럼프\"진실된발...",
   "젠슨황'12시간청문회'…\"엔비디아칩中우회반출인정\"(종합)",
-  "[서학개미레이더]엔비디아주가2%넘게밀렸다…마벨은8%급락"
+  "[서학개미레이더]엔비디아주가2%넘게밀렸다…마벨은8%급락",
+  "마이크론,개장전3.6%하락…AI반도체투자심리다시위축",
+  "블룸버그\"기술주랠리,내년초까지\"...아시아증시로자본재배분예..."
  ],
  "recent_sigs": [
   [
@@ -6735,9 +6735,13 @@
   [
    "2026-12-02T21:02:18.567990+09:00",
    "마벨은 급락 주가 밀렸다 넘게"
+  ],
+  [
+   "2026-12-02T21:04:17.030731+09:00",
+   "증시로 재배분 자본 블룸버그 랠리 아시아 내년 초까지 기술주"
   ]
  ],
- "last_run": "2026-12-02T21:02:36.867206+09:00",
+ "last_run": "2026-12-02T21:04:36.109386+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
