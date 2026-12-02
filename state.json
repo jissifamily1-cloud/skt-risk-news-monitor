@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "http://www.yonhapnewstv.co.kr/news/MYH202612021312006Hq",
-  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023023",
-  "https://isplus.com/article/view/isp202612020170",
-  "https://www.aitimes.kr/news/articleView.html?idxno=42990",
-  "https://www.sportsseoul.com/news/read/1653770",
   "https://www.gukjenews.com/news/articleView.html?idxno=3769913",
   "https://www.aitimes.com/news/articleView.html?idxno=218011",
   "https://www.kmib.co.kr/article/20261202500759",
@@ -2999,14 +2994,14 @@
   "https://www.naeil.com/news/read/610880",
   "https://www.aitimes.com/news/articleView.html?idxno=217724",
   "https://www.koreatimes.com/article/11633712",
-  "https://www.g-enews.com/view.php?ud=202612030634168319e250e8e188_1"
+  "https://www.g-enews.com/view.php?ud=202612030634168319e250e8e188_1",
+  "https://www.chosun.com/economy/int_economy/2026/12/03/6C4OKCGHWFG3FC7AYBWPIUHGFY/",
+  "https://dgmbc.com/NewsArticle/876731",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16291974",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1733765",
+  "https://www.mediapen.com/news/view/1141956"
  ],
  "seen_titles": [
-  "노소영,불출석과태료100만원에즉시항고",
-  "'슈퍼스타'김도영,마르디메크르디프로야구대상서최고영예대상수...",
-  "외국인7개월연속주식순매도…채권보유잔액도감소",
-  "[포토]KT응원단,치어리더상수상",
-  "지그재그,‘밸런쉼’확산에계절가전·인테리어상품수요증가",
   "석유에서반도체로…달러패권이동",
   "'또대상'김도영시상식싹쓸이이제시작이다…2026프로야구대상도...",
   "[포토]KT치어리더,동작만봐도떠오르는순간",
@@ -6001,7 +5996,12 @@
   "통신사최적요금제안내의무화",
   "[11월24일]AI업계,초지능경고넘어개발제한방안까지…미국규제에...",
   "첫청문회‘모르쇠’젠슨황…美의회초당적비난에갈수록험로",
-  "[뉴욕증시]엔비디아·반도체주약세에나스닥0.45%하락"
+  "[뉴욕증시]엔비디아·반도체주약세에나스닥0.45%하락",
+  "AI주팔고금융·헬스케어주샀다…다우7거래일째상승",
+  "[속보]AI관련주약세보이며뉴욕증시3대지수혼조세마감",
+  "미국증시,엔비디아중국반출논란에기술주약세…다우상승",
+  "美기술주반등제동…코스피,5400선앞두고숨고르기",
+  "[美증시]엔비디아급락에나스닥조정…제약주랠리다우는상승"
  ],
  "recent_sigs": [
   [
@@ -6219,9 +6219,17 @@
   [
    "2026-12-03T06:40:30.339402+09:00",
    "반도체주 약세에 하락 나스닥"
+  ],
+  [
+   "2026-12-03T06:44:19.454207+09:00",
+   "급락에 제약주 다우는 랠리 나스닥 조정 상승"
+  ],
+  [
+   "2026-12-03T06:44:19.454207+09:00",
+   "앞두고 숨고르기 코스피 제동 반등 기술주 5400선"
   ]
  ],
- "last_run": "2026-12-03T06:42:36.282488+09:00",
+ "last_run": "2026-12-03T06:44:40.700087+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
