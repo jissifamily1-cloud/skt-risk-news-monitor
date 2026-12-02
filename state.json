@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.g-enews.com/view.php?ud=202612011804387819e7e8286d56_1",
-  "http://www.paxetv.com/news/articleView.html?idxno=288396",
-  "https://www.insnews.co.kr/news/articleView.html?idxno=94165",
-  "https://www.econovill.com/news/articleView.html?idxno=759100",
-  "https://www.hankyung.com/article/2026120126181",
-  "https://www.sedaily.com/article/20121447",
-  "https://biz.sbs.co.kr/article_hub/20000350124?division=NAVER",
-  "https://www.hankyung.com/article/2026120126141",
-  "https://www.delighti.co.kr/news/articleView.html?idxno=126016",
-  "https://www.boannews.com/news/articleView.html?idxno=147673",
   "https://www.aitimes.com/news/articleView.html?idxno=217959",
   "https://www.dt.co.kr/article/12098356",
   "https://www.hankyung.com/article/2026120126201",
@@ -2999,19 +2989,19 @@
   "https://www.businesspost.co.kr/BP?command=article_view&num=453479",
   "http://www.yonhapnewstv.co.kr/news/MYH20261202114741sIv",
   "https://www.newsis.com/view/NISX20261202_0003892118",
-  "https://www.mk.co.kr/article/12223829"
+  "https://www.mk.co.kr/article/12223829",
+  "http://www.yonhapnewstv.co.kr/news/MYH202612020601054U8",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3769837",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3769841",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3767641",
+  "https://www.energydaily.co.kr/news/articleView.html?idxno=205714",
+  "https://www.mt.co.kr/world/2026/12/02/2026120211265398278",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/02/2026120290124.html",
+  "https://www.kado.net/news/articleView.html?idxno=2088518",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719937",
+  "http://www.kjdaily.com/article.php?aid=1796179670694121276"
  ],
  "seen_titles": [
-  "한국지역정보개발원,지방정부AI전환·보안대응논의",
-  "SK브로드밴드'Btv핫딜',1년간판매액150억",
-  "오픈AI,기업가치낮춰도투자유치난항...앤트로픽상장여파",
-  "6만엔안착한닛케이4일째상승…미·일금리경계에주춤",
-  "NH투자증권,해킹으로5102명정보유출…고객60여명포함",
-  "한화생명,외부공격으로해킹사고…\"재발방지최선\"",
-  "[AWS리인벤트2026]\"에이전트믿지말고울타리믿어라\"",
-  "통신사들,이달부터더싼요금제안내해야",
-  "양자내성암호빈틈찾은앤트로픽…아모데이“차기모델훈련6주연기...",
-  "11월9%빠진코스피…12월'산타랠리'변수는?",
   "엔비디아\"해외수출GPU위치추적\"",
   "한화생명다이렉트홈페이지해킹…고객·설계사288명개인정보유출",
   "\"알아서군집화된국가배후AI,곧우리軍공격...다음표적은AIDC\"",
@@ -6001,7 +5991,17 @@
   "미국정부의엔비디아지분인수검토에비판나와,\"공화당도반발가...",
   "젠슨황\"앨리스황,스파이라믿지않아\"…트럼프또엄호",
   "엔비디아CFO\"수출통제에도매출성장차질없어\"",
-  "엔비디아,메가스피드거래금지해놓고도최신칩공급"
+  "엔비디아,메가스피드거래금지해놓고도최신칩공급",
+  "노소영,'노태우비자금'증인불출석과태료불복",
+  "창원시,국·도비매칭사업첫조정보고회'시비부담'도검토",
+  "iM뱅크,17개기관과AI에이전트결제실증...공동프로토콜마련",
+  "국제뉴스,아이테크시스템과디지털미디어협력위한MOU체결",
+  "AI로방폐물운반안전성높인다…원자력환경공단,딥어스와기술협력",
+  "日닛케이6만1000선회복,키옥시아7%·이비덴10%↑[Asia오전]",
+  "[티조챗]\"삶은눈덩이와같다\"…신문배달소년에서'오마하의현인'으...",
+  "윤석열정부서송출중단된통일TV4년만에방송재개",
+  "나스닥뛰는데비트코인은뒷걸음질…윈터뮤트가꼽은BTC반등조건",
+  "美주식속슬(SOXL)1억달러순매도…엔비디아·스페이스X는순매수"
  ],
  "recent_sigs": [
   [
@@ -7219,9 +7219,17 @@
   [
    "2026-12-02T11:50:26.594823+09:00",
    "최신 거래 메가스피드 금지해놓고도 공급"
+  ],
+  [
+   "2026-12-02T11:52:16.434196+09:00",
+   "순매수 SOXL 1억달러 주식 스페이스X는 속슬 순매도"
+  ],
+  [
+   "2026-12-02T11:52:16.434196+09:00",
+   "윈터뮤트가 비트코인은 BTC 나스닥 꼽은 조건 뛰는데 뒷걸음질 반등"
   ]
  ],
- "last_run": "2026-12-02T11:50:44.229814+09:00",
+ "last_run": "2026-12-02T11:52:38.024860+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
