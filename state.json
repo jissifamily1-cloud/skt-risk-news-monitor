@@ -1,17 +1,5 @@
 {
  "seen_urls": [
-  "https://www.itdaily.kr/news/articleView.html?idxno=243371",
-  "https://www.edaily.co.kr/News/Read?newsId=01239846645674584&mediaCodeNo=257",
-  "https://www.hankyung.com/article/202612023107i",
-  "https://biz.sbs.co.kr/article_hub/20000350165?division=NAVER",
-  "https://www.yna.co.kr/view/AKR20261202006500091?input=1195m",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510200",
-  "https://www.sedaily.com/article/20121535",
-  "https://www.newspim.com/news/view/20261202000017",
-  "https://www.g-enews.com/view.php?ud=2026120122261761629a1f309431_1",
-  "https://www.thefairnews.co.kr/news/articleView.html?idxno=96185",
-  "https://www.econovill.com/news/articleView.html?idxno=759153",
-  "https://www.yna.co.kr/view/AKR20261202004300017?input=1195m",
   "https://www.thefairnews.co.kr/news/articleView.html?idxno=96180",
   "https://www.etoday.co.kr/news/view/2654996",
   "https://www.newsquest.co.kr/news/articleView.html?idxno=306180",
@@ -2999,21 +2987,21 @@
   "https://www.dt.co.kr/article/12098534",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510466",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4447697",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=410619"
+  "https://www.epnc.co.kr/news/articleView.html?idxno=410619",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=889573",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3770028",
+  "https://www.sidae.com/article/2026120208343066455",
+  "https://www.ajunews.com/view/20261202150224545",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510431",
+  "https://www.mk.co.kr/article/12224018",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728253",
+  "https://www.imaeil.com/page/view/2026120214424239566",
+  "https://www.globalepic.co.kr/view.php?ud=2026120215274126227cc35ccc5c_29",
+  "https://www.newsway.co.kr/news/view?ud=2026120215261100353",
+  "https://view.asiae.co.kr/article/2026120215322215566",
+  "https://www.newsworker.co.kr/news/articleView.html?idxno=516945"
  ],
  "seen_titles": [
-  "샘알트먼\"개인용PC에서램쓰는건끔찍…데이터센터에몰아줘야\"",
-  "미소스5.5·GPT-6.2아스트라잇달아포착…최첨단모델출시설",
-  "샘알트먼\"AI가보안문제만드는것아냐…오히려결함찾는것\"",
-  "삼성사장단50명만난알트먼\"AI활용속도가기업경쟁력결정\"",
-  "알트먼\"AI수학연구에수억달러투입…공개안한성과도많아\"",
-  "삼성사장단50여명,올트먼과AI미래·사업기회논의",
-  "삼성사장단,알트먼과'AI미래전략'논의",
-  "[AI는지금]나스닥급락에오픈AI도'흔들'…AI투자열기식나",
-  "삼성과LG,CES서‘두발’로붙는다…휴머노이드‘비밀병기’대전",
-  "테슬라11월유럽등록,프랑스479%급증했는데노르웨이는30%줄었다",
-  "중국반도체수출통제다시변수…SK하이닉스·삼성전자주목",
-  "젠슨황,美의회청문회서'행정특권'활용해묵비권행사하나(종합)",
   "[AWS리인벤트]AI에이전트가'슈퍼유저'로…클라우드다시짜는AWS",
   "AI가키운반도체생산전쟁,파운드리[핫쿨기술]",
   "아마존\"차세대AI칩성능10배로\"…긴개발주기는숙제",
@@ -6001,29 +5989,21 @@
   "삼성화재위탁업체고객정보18건유출…“재발방지에최선”",
   "투자자절반이우량채선택…KT·SK텔레콤방어주부각되나",
   "삼성화재,상담위탁사해킹에고객정보18건유출",
-  "AWS,'앰플리파이'개편·오픈AI협력확대…AI개발·운영지원강화"
+  "AWS,'앰플리파이'개편·오픈AI협력확대…AI개발·운영지원강화",
+  "베네타코리아,AINA회원사합류",
+  "[포토]세종중학교피습행정실직원'추모분향소'...시민발길이어...",
+  "몰려오는중국신약,갈림길선K바이오",
+  "\"텐센트·알리바바·바이트댄스,美규제에자국산AI칩매입·자체칩...",
+  "KT,'고객의날'개최…\"의견반영해통신서비스개선\"",
+  "쫓겨난젠슨황은돌아왔는데…‘사내불륜’女부사장은사라졌다",
+  "백악관“러트닉상무,의회청문회출석할것…일정재조정”",
+  "인제대·부산대·충남대등대학18곳약7만계정해킹피해…부산대...",
+  "삼성화재,위탁업체메타엠해킹여파로고객18명휴대전화번호유출",
+  "보험업계로번진'해킹사태'…삼성화재도고객정보유출",
+  "삼성화재위탁업체해킹당해고객휴대폰번호18건유출",
+  "\"총·포넘어AI와소프트웨어로\"…K-방산진화이끄는테크기업들"
  ],
  "recent_sigs": [
-  [
-   "2026-12-02T09:34:17.539902+09:00",
-   "이동통신 LG유플러스 소식 ~LGU ~KT ~SKT"
-  ],
-  [
-   "2026-12-02T09:34:17.539902+09:00",
-   "모두의 인공지능 나온다 15일에 이달 이름 국민 확정"
-  ],
-  [
-   "2026-12-02T09:34:17.539902+09:00",
-   "24시간 빈틈 바꾼 365일 AI가 찾는다"
-  ],
-  [
-   "2026-12-02T09:34:17.539902+09:00",
-   "커뮤니티 수급 청산 레버리지 비트코인"
-  ],
-  [
-   "2026-12-02T09:34:17.539902+09:00",
-   "131만닉스 오늘도 질주 반도체주 다시 19만전자 날았다 동반"
-  ],
   [
    "2026-12-02T09:38:24.954217+09:00",
    "사회공헌 LG유플러스 사례 실무자 ~SKT 큐네스티 공유 ~LGU 살롱"
@@ -6911,9 +6891,13 @@
   [
    "2026-12-02T15:32:17.778973+09:00",
    "개편 운영 확대 AWS 지원 강화 협력 개발 앰플리파이"
+  ],
+  [
+   "2026-12-02T15:34:26.304840+09:00",
+   "진화 이끄는 기업들 AI와 소프트웨어로 방산 테크 넘어"
   ]
  ],
- "last_run": "2026-12-02T15:32:36.433732+09:00",
+ "last_run": "2026-12-02T15:34:42.587529+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
