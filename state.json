@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://zdnet.co.kr/view/?no=20261202035653",
-  "https://www.econovill.com/news/articleView.html?idxno=759161",
-  "https://www.econovill.com/news/articleView.html?idxno=759158",
-  "https://www.mt.co.kr/world/2026/12/02/2026120119411256403",
-  "https://www.edaily.co.kr/News/Read?newsId=01216886645674584&mediaCodeNo=257",
-  "https://www.econovill.com/news/articleView.html?idxno=759149",
-  "https://www.econovill.com/news/articleView.html?idxno=759157",
-  "https://www.econovill.com/news/articleView.html?idxno=759163",
   "https://www.econovill.com/news/articleView.html?idxno=759156",
   "https://www.g-enews.com/view.php?ud=2026120122184981602bd56fbc3c_1",
   "https://www.mt.co.kr/stock/2026/12/02/2026120120014463365",
@@ -2999,17 +2991,17 @@
   "https://www.dizzotv.com/site/data/html_dir/2026/12/02/2026120280095.html",
   "https://www.fnnews.com/news/202612020852406277",
   "https://www.hellot.net/news/article.html?no=116836",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874223&plink=ORI&cooper=NAVER"
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874223&plink=ORI&cooper=NAVER",
+  "https://sports.donga.com/region/article/all/20261202/135129979/1",
+  "https://www.sisaon.co.kr/news/articleView.html?idxno=206617",
+  "https://www.sedaily.com/article/20121784",
+  "http://www.newsfc.co.kr/news/articleView.html?idxno=82908",
+  "https://www.dizzotv.com/site/data/html_dir/2026/12/02/2026120280112.html",
+  "https://biz.heraldcorp.com/article/10956868",
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000089100",
+  "https://www.sisaon.co.kr/news/articleView.html?idxno=206613"
  ],
  "seen_titles": [
-  "AI정답률54%→97%…AWS,에이전트에'데이터맥락'심었다",
-  "[AWS리인벤트]AWS,첫오픈모델'아마존어고'공개…에이전트시장...",
-  "깃허브코파일럿,AI리뷰어여럿이코드검토…모델섞자치명적버그...",
-  "[글로벌비즈브리핑]스마트폰없이AI비서쓴다...메타,'뮤즈참'출...",
-  "아마존,자체AI모델'에르고'공개...中'오픈웨이트'홍수에맞불",
-  "[AWS리인벤트2026]숏드라마1분제작비3달러미만,스타리AI영상플...",
-  "AWS‘에르고’공개…中주도오픈웨이트시장가세[AWS리인벤트202...",
-  "AI에이전트가일하는클라우드…AWS,데이터분석·운영체계강화",
   "[AWS리인벤트2026]아마존,오픈웨이트'에르고'로중국산모델에맞불",
   "[AWS리인벤트2026]에이전트에'맥락'입히는'AWS컨텍스트'정식출시",
   "\"안전먼저\"또AI속도조절띄운앤트로픽",
@@ -6001,7 +5993,15 @@
   "AWS·오픈AI,기업용AI동맹확대...사이버보안·에이전트공략",
   "엔비디아젠슨황,12시간간첩청문회\"기억안나\"모르쇠",
   "中샤오펑,엔비디아대신자체AI칩…로봇·전기차경쟁사에도공급...",
-  "블랙록,미국주식투자의견'비중확대'로상향…\"AI기업에주목\""
+  "블랙록,미국주식투자의견'비중확대'로상향…\"AI기업에주목\"",
+  "경주신라문화제방문객24%늘어…관광소비액55억원",
+  "\"간편하면서도건강한한끼\"…CJ푸드빌,강남역서'커먼이츠'첫선[현장...",
+  "인수정보미리알고성호전자주식매수…회사·PEF임원등200억대부...",
+  "'프로젝트한강'2단계지연…일반인예금토큰테스트내년으로",
+  "LG유플러스,시니어·외국인디지털격차해소...교육200회돌파",
+  "“고객목소리로실질적변화”…KT,‘고객의날’성료",
+  "젠슨황과불륜의혹엔비디아부사장휴직",
+  "증권사,잇단해킹에몸살…재발방지총력"
  ],
  "recent_sigs": [
   [
@@ -6947,9 +6947,13 @@
   [
    "2026-12-02T14:56:17.326528+09:00",
    "쓸라 미국산 뒤엔 공개형 내놨다 아마존"
+  ],
+  [
+   "2026-12-02T14:58:16.082944+09:00",
+   "방지 몸살 총력 증권사 해킹에 잇단 재발"
   ]
  ],
- "last_run": "2026-12-02T14:56:39.052498+09:00",
+ "last_run": "2026-12-02T14:58:34.674630+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
