@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.aitimes.com/news/articleView.html?idxno=217959",
-  "https://www.dt.co.kr/article/12098356",
-  "https://www.hankyung.com/article/2026120126201",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000257",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453423",
-  "https://www.hemophilia.co.kr/news/articleView.html?idxno=45960",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3769123",
   "http://www.hellodd.com/news/articleView.html?idxno=114086",
   "https://www.delighti.co.kr/news/articleView.html?idxno=126017",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=889226",
@@ -2999,16 +2992,16 @@
   "https://news.tvchosun.com/site/data/html_dir/2026/12/02/2026120290124.html",
   "https://www.kado.net/news/articleView.html?idxno=2088518",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719937",
-  "http://www.kjdaily.com/article.php?aid=1796179670694121276"
+  "http://www.kjdaily.com/article.php?aid=1796179670694121276",
+  "https://www.betanews.net/article/view/beta202612010076",
+  "https://www.kbsm.net/news/view.php?idx=544191",
+  "https://www.newstnt.com/news/articleView.html?idxno=731812",
+  "https://www.aitimes.com/news/articleView.html?idxno=218007",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=632557",
+  "https://www.news1.kr/world/usa-canada/6373283",
+  "https://www.yna.co.kr/view/AKR20261202090700017?input=1195m"
  ],
  "seen_titles": [
-  "엔비디아\"해외수출GPU위치추적\"",
-  "한화생명다이렉트홈페이지해킹…고객·설계사288명개인정보유출",
-  "\"알아서군집화된국가배후AI,곧우리軍공격...다음표적은AIDC\"",
-  "오픈AI\"AI가인간보다얼마나똑똑해질지제한해야\"...공동기준제안",
-  "\"피크아웃넘는다\"…LG전자AIDC공조자신감",
-  "KT요금제혁신…5.5만원에무제한,덜쓰면돌려준다",
-  "[김중겸에게길을묻다<1>]對美투자,민주당데이터센터축소파장재검...",
   "NH투자증권외부해킹에고객·임직원5102명정보유출,\"재발방지에만...",
   "수단,혈우병치료용혈장·혈액제제국내생산추진…보건부장관주...",
   "현장의목소리를정책으로…제주도의회김기환·양경호의정대상",
@@ -6001,7 +5994,14 @@
   "[티조챗]\"삶은눈덩이와같다\"…신문배달소년에서'오마하의현인'으...",
   "윤석열정부서송출중단된통일TV4년만에방송재개",
   "나스닥뛰는데비트코인은뒷걸음질…윈터뮤트가꼽은BTC반등조건",
-  "美주식속슬(SOXL)1억달러순매도…엔비디아·스페이스X는순매수"
+  "美주식속슬(SOXL)1억달러순매도…엔비디아·스페이스X는순매수",
+  "SK브로드밴드'Btv핫딜',1년간판매액150억",
+  "신라문화제방문객24%·관광소비36.7%증가",
+  "[특징주]외국인·기관,한온시스템동반순매수…삼성중공업'엇갈린...",
+  "젠슨황,미의회서기밀유출의혹부인...트럼프도옹호",
+  "[세계家]도널드트럼프미국대통령㉛ㅣ관세·AI패권강조…중동외...",
+  "버핏의시대는끝났지만…AI시대더절실해진'기다림의투자철학'",
+  "방미통위,싱가포르서AI방송콘텐츠투자유치나서"
  ],
  "recent_sigs": [
   [
@@ -7227,9 +7227,17 @@
   [
    "2026-12-02T11:52:16.434196+09:00",
    "윈터뮤트가 비트코인은 BTC 나스닥 꼽은 조건 뛰는데 뒷걸음질 반등"
+  ],
+  [
+   "2026-12-02T11:54:17.351517+09:00",
+   "미국 도널드 관세 패권 중동 대통령 강조 트럼프"
+  ],
+  [
+   "2026-12-02T11:54:17.351517+09:00",
+   "기다림의 끝났지만 버핏의 시대 시대는 투자철학 절실해진"
   ]
  ],
- "last_run": "2026-12-02T11:52:38.024860+09:00",
+ "last_run": "2026-12-02T11:54:39.450167+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
