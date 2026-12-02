@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hani.co.kr/arti/sports/baseball/1289998.html",
-  "https://www.pressian.com/pages/articles/2026120116001581308",
-  "http://www.paxetv.com/news/articleView.html?idxno=288389",
-  "https://www.aitimes.com/news/articleView.html?idxno=217994",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=905046",
-  "https://www.ceoscoredaily.com/page/view/2026120116441124274",
-  "http://www.financialreview.co.kr/news/articleView.html?idxno=46768",
-  "https://www.bloter.net/news/articleView.html?idxno=680159",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=888985",
   "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603078",
   "https://www.ddaily.co.kr/page/view/2026120117311623918",
@@ -2999,17 +2991,17 @@
   "https://www.joongang.co.kr/article/25483852",
   "https://www.cnbizm.com/news/articleView.html?idxno=323489",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4447635",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002396"
+  "https://it.chosun.com/news/articleView.html?idxno=3000000002396",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=632268",
+  "https://www.kbmaeil.com/article/20261202500154",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510347",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290510&CMPT_CD=P0010",
+  "https://www.newsjeju.net/news/articleView.html?idxno=429213",
+  "http://www.nongaek.com/news/articleView.html?idxno=97699",
+  "https://econotimes.com/Former-Anthropic-Researcher-Says-AI-Safety-May-Require-Trust-Among-Rival-Labs-1782409",
+  "http://www.newsprime.co.kr/news/article.html?no=757430"
  ],
  "seen_titles": [
-  "양자내성암호흔든앤스로픽…'이론수준취약점'공개에안도한보안...",
-  "한화생명도해킹피해…고객·설계사288명정보유출",
-  "네이버AI팩토리,첫계약2조원…고객확보·가격방어에수익성달렸...",
-  "KBO리그MVP김도영,선수들이뽑은‘올해의선수’선정",
-  "<통일TV>가돌아왔다…3년11개월만'강제침묵'깨고돌아와",
-  "[이슈]롯데건설'투티엠시리즈'시동…베트남진출스타트업에PoC부터...",
-  "사카나AICEO\"파운데이션모델,역사상가장빠르게가치하락하는자...",
-  "'슈퍼사이클'SK하닉승진잔치열리나…SK그룹,3일임원인사유력",
   "KT,요금제선택고민없앤‘냅냅’출격…“데이터아낀만큼,할인...",
   "[오늘의통신]고객혜택높이는KT,사회공헌나선LGU+",
   "'화천대유·SK연관설'주장변호사,최태원회장상대손배소패소",
@@ -6001,7 +5993,15 @@
   "前변협·여변회장들성명“與조희대탄핵,국회가상급심되겠다는것...",
   "LG유플러스,디지털취약계층교육226회…보이스피싱예방강화",
   "엔비디아조사혼선속美국무\"칩유출들여다봐\"",
-  "KT해킹증거인멸혐의…전직간부2명송치"
+  "KT해킹증거인멸혐의…전직간부2명송치",
+  "이재용회장,기업인대상연속1위…정의선회장31.1%로추격[하반기...",
+  "신라문화제방문객24%·소비액36.7%늘어",
+  "해외웹툰성장기대커졌다…키다리스튜디오·핑거스토리러브콜쏟아...",
+  "다리오아모데이의AI속도조절론,속내는경쟁자죽이기?",
+  "JDC'2026대한민국창업지원우수기관'3년연속선정",
+  "삼성바이오에피스,중국TPD바이오텍발굴…신약기술협력확대",
+  "FormerAnthropicResearcherSaysAISafetyMayRequireTrustAmongRiv",
+  "엔비디아,AI전력난해결에'핵융합30배가속혁명'청사진공개…韓..."
  ],
  "recent_sigs": [
   [
@@ -7119,9 +7119,13 @@
   [
    "2026-12-02T11:10:26.870187+09:00",
    "전직 송치 2명 ~KT 간부 혐의 증거인멸"
+  ],
+  [
+   "2026-12-02T11:12:17.918442+09:00",
+   "가속 해결에 30배 청사진 전력난 핵융합 혁명 공개"
   ]
  ],
- "last_run": "2026-12-02T11:10:42.795995+09:00",
+ "last_run": "2026-12-02T11:12:34.342930+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
