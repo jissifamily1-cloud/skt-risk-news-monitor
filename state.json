@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=01646566645674584&mediaCodeNo=257",
-  "https://biz.heraldcorp.com/article/10955992",
-  "https://www.ajunews.com/view/20261202070727645",
-  "https://www.sidae.com/article/2026120207085486256",
-  "https://www.nytimes.com/2026/11/30/learning/what-role-if-any-should-ai-have-in-schools.html?partner=naver",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=889148",
-  "https://biz.chosun.com/international/international_general/2026/12/02/2TC3R532V5A7ZHFHSRHSYVE664/",
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5234073",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510221",
   "http://www.rightknow.co.kr/news/articleView.html?idxno=35513",
@@ -2999,16 +2992,16 @@
   "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011751",
   "https://www.g-enews.com/view.php?ud=202612021558107682cd0bfacc1c_1",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250320.html",
-  "https://www.polinews.co.kr/news/articleView.html?idxno=749825"
+  "https://www.polinews.co.kr/news/articleView.html?idxno=749825",
+  "https://www.busan.com/view/busan/view.php?code=2026120218002478890",
+  "https://isplus.com/article/view/isp202612020271",
+  "https://www.nytimes.com/2026/12/02/learning/15-minute-lesson-plan-ai-data-centers-and-the-cost-of-computing.html?partner=naver",
+  "https://www.newspim.com/news/view/20261130001226",
+  "https://www.news1.kr/diplomacy/defense-diplomacy/6371080",
+  "https://www.thepublic.kr/news/articleView.html?idxno=329591",
+  "https://www.newsis.com/view/NISX20261202_0003893171"
  ],
  "seen_titles": [
-  "[르포]AI반도체부터휴머노이드까지…AWS리인벤트현장가보니",
-  "[AWS리인벤트2026]AI에이전트가고른도구…AWS,덕DB로분석엔진·...",
-  "아마존,오픈웨이트AI'에르고'공개…17조추가자금조달",
-  "Btv핫딜,출시1년만에판매액150억달성",
-  "젠슨황,미국의회첫증언\"중국스파이의심안해…기밀정보안줬...",
-  "트럼프행정부,엔비디아지분인수검토⋯'제2의인텔'되나",
-  "젠슨황,美의회첫출석…비공개청문회서스파이·밀수의혹부인",
   "AI기술주투심회복에3일째상승…나스닥1.3%↑[뉴욕증시브리핑]",
   "[인터뷰]AI점역‘누리닷’돕는이용재SKT스타트업랩팀장,기술·...",
   "중국2026년10대유행어,절반이AI관련,'토큰'1위",
@@ -6001,7 +5994,14 @@
   "[데스크칼럼]쿠팡사태1년…외양간은고쳤는가",
   "은행보안점검연2회로는부족…“외주망까지상시관리해야”",
   "\"AI와대화로기차표예매\"…코레일,승차권예매API민간에개방",
-  "[이슈]'조희대탄핵'법조계-범여권강대강치킨게임…\"대법원장탄핵..."
+  "[이슈]'조희대탄핵'법조계-범여권강대강치킨게임…\"대법원장탄핵...",
+  "'신차급변화'벤츠S클래스,판매날개달았다",
+  "\"우승이좋긴하네요\"최고포수등극한삼성강민호,\"우승못하는포수...",
+  "15-MinuteLessonPlan:A.I.DataCentersandtheCostofComputing",
+  "[자본시장대전환위왜]수출두배늘었는데코스피는6%급락…정부가...",
+  "외교부,개인정보추가유출…주민번호·여권번호·국외계좌번호까지",
+  "해킹사고잇따르자금감원,긴급점검반가동…보안인력도확충",
+  "AI채팅창에\"본사폭파\"적은40대…경찰출동소동"
  ],
  "recent_sigs": [
   [
@@ -6991,9 +6991,13 @@
   [
    "2026-12-02T18:02:19.672761+09:00",
    "탄핵 강대강 조희대 대법원장 치킨게임 범여권 법조계"
+  ],
+  [
+   "2026-12-02T18:04:17.949464+09:00",
+   "40대 폭파 채팅창에 소동 본사 출동 적은 경찰"
   ]
  ],
- "last_run": "2026-12-02T18:02:35.633268+09:00",
+ "last_run": "2026-12-02T18:04:35.630038+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
