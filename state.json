@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.donga.com/news/Economy/article/all/20261120/135057814/2",
-  "https://www.dailybrief.co.kr/news/articleView.html?idxno=7478",
-  "http://www.smedaily.co.kr/news/articleView.html?idxno=366935",
-  "https://www.wikitree.co.kr/articles/1179698",
-  "https://www.hankyung.com/article/2026111985757",
-  "https://www.etoday.co.kr/news/view/2648021",
   "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180031.html",
   "https://www.mydaily.co.kr/page/view/2026120211541535691",
   "http://www.sisacast.kr/news/articleView.html?idxno=102649",
@@ -2999,15 +2993,15 @@
   "http://www.yonhapnewstv.co.kr/news/AKR202612030603367YM",
   "https://imnews.imbc.com/replay/2026/nwtoday/article/6870507_37012.html",
   "https://www.g-enews.com/view.php?ud=2026120218542518230c8c1c064d_1",
-  "https://www.jemin.com/news/articleView.html?idxno=849503"
+  "https://www.jemin.com/news/articleView.html?idxno=849503",
+  "https://www.aitimes.com/news/articleView.html?idxno=217864",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510609",
+  "https://www.mediapen.com/news/view/1141954",
+  "https://www.news1.kr/it-science/security-hacking/6373966",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=889435",
+  "https://www.edaily.co.kr/News/Read?newsId=01305446645674912&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "오픈AI,GPT-6.2적용…이미지이해력24%p향상",
-  "오픈AI,챗GPT에'GPT-6.2솔'탑재…지시수행·이미지이해강화",
-  "AI해킹방어대회260팀겨뤄…안랩소속팀종합우승",
-  "1040명몰린AI해킹방어대회…종합우승팀은'안랩드로퍼'",
-  "안랩,정부'AI해킹방어대회'종합우승",
-  "KT,어려운통신용어바꾸고시니어스마트폰교육…고객이만드는변화",
   "‘2026AI해킹방어대회’안랩단일팀종합우승",
   "태평양,자체지식AI'BKL프리즘'정식오픈",
   "TheNextWaytoTalktoA.I.MightBeNotTalkingatAll",
@@ -6001,7 +5995,13 @@
   "CNN\"버핏은젠슨황과정반대…신뢰·명성중시\"",
   "1부오늘의주요뉴스",
   "AI기상예보가바꾼中데이터센터전력판도…‘톈지’,풍력높여요...",
-  "뉴욕증시,AI반도체주약세에혼조…다우상승·나스닥뒷걸음"
+  "뉴욕증시,AI반도체주약세에혼조…다우상승·나스닥뒷걸음",
+  "'GPT-6아스트라'로양자중력이론제안…'클로드'로반박도등장",
+  "미국반도체ETF급락…SOXL7.8%하락에삼성전자·SK하이닉스시험대",
+  "[美증시특징주]앤트로픽,나스닥100편입기대감에5일째랠리…반도체...",
+  "美CISA\"AI공격프레임워크관련사고다수\"…'AOF'보안경고",
+  "AI에발목잡히나…네이버,수익성악화·주가반토막",
+  "[속보]엔비디아빠지고헬스케어올랐다…다우0.7%↑"
  ],
  "recent_sigs": [
   [
@@ -6127,9 +6127,17 @@
   [
    "2026-12-03T06:06:18.231019+09:00",
    "오늘의 주요뉴스 1부"
+  ],
+  [
+   "2026-12-03T06:12:17.364990+09:00",
+   "빠지고 다우 헬스케어 올랐다"
+  ],
+  [
+   "2026-12-03T06:12:17.364990+09:00",
+   "AI에 반토막 주가 수익성 발목 악화 네이버 잡히나"
   ]
  ],
- "last_run": "2026-12-03T06:10:46.285540+09:00",
+ "last_run": "2026-12-03T06:12:40.157504+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
