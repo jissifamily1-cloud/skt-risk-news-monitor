@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hankookilbo.com/news/article/A2026120114350005659?did=NA",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872452&plink=ORI&cooper=NAVER",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3768991",
-  "https://www.cnet.co.kr/view/?no=20261201161005",
-  "https://www.econovill.com/news/articleView.html?idxno=759070",
-  "http://www.thevaluenews.co.kr/news/view.php?idx=203861",
-  "https://www.sedaily.com/article/20121335",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150301.html",
-  "http://www.thevaluenews.co.kr/news/view.php?idx=203869",
-  "https://www.newspim.com/news/view/20261201001090",
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090110",
   "http://www.weeklytoday.com/news/articleView.html?idxno=804189",
   "https://www.gukjenews.com/news/articleView.html?idxno=3768995",
@@ -2999,19 +2989,19 @@
   "https://www.sedaily.com/article/20121663",
   "https://www.koreaittimes.com/news/articleView.html?idxno=159662",
   "https://www.nocutnews.co.kr/news/6615743",
-  "https://www.edaily.co.kr/News/Read?newsId=02414086645674584&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=02414086645674584&mediaCodeNo=257",
+  "https://www.dailian.co.kr/news/view/1722036/?sc=Naver",
+  "https://www.goodmorningcc.com/news/articleView.html?idxno=456969",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=102458",
+  "https://www.fntimes.com/html/view.php?ud=2026120210053296097492587736_18",
+  "https://www.yna.co.kr/view/AKR20261202063000003?input=1195m",
+  "https://www.idaegu.com/news/articleView.html?idxno=667451",
+  "https://www.1conomynews.co.kr/news/articleView.html?idxno=51755",
+  "https://www.mt.co.kr/tech/2026/12/01/2026120115470227823",
+  "https://www.kfenews.co.kr/news/articleView.html?idxno=669190",
+  "https://www.seoultimes.news/news/article.html?no=2000102977"
  ],
  "seen_titles": [
-  "데이터센터까지짓는크래프톤…AI에또5270억원베팅",
-  "\"데이터낭비그만\"…이통3사,12월부터'최적요금제'안내",
-  "“유료버전의90%성능”…오는15일‘모두의AI’온다",
-  "전국민무료'모두의AI'15일출시...\"해외유료모델의90%성능도달...",
-  "외국인'사자'지속…코스피,1.2%올라4거래일째상승",
-  "김용판달서구청장,아동참여기구정책제안7건전달...구정반영검토",
-  "게임과영상,3D프린팅작업에최적화…텐센트,생성AI모델‘Hy3D3.6’...",
-  "[AWS리인벤트2026]최신AI도못잡은'100만분의1버그'800개,수학으...",
-  "[유통레이더]BGF리테일·GS샵·롯데물산,고객접점확대…와인할인...",
-  "‘돌아온외국인’9251억순매수에코스피4거래일상승…5284.58마감[...",
   "\"미래에셋생명이어한화생명도\"…고객·설계사288명개인정보유출",
   "[통신레이더]KT·LG유플러스,고객·이웃부담덜기…냅냅출범·장애...",
   "[일본증시]닛케이,4일연속상승...해외자금유입에6만선안착",
@@ -6001,7 +5991,17 @@
   "美‘전력인프라개혁법’기대에전선·변압기·기판주일제강세[줍...",
   "\"AI는쓰고싶은데사기는무섭다\"…LG유플러스,디지털취약계층교육...",
   "경찰,'해킹조사서버폐기의혹'KT전정보보안실장등송치",
-  "'어벤져스'크리스에반스·헴스워스,유재석만난다…'유퀴즈'출연"
+  "'어벤져스'크리스에반스·헴스워스,유재석만난다…'유퀴즈'출연",
+  "SK브로드밴드‘Btv핫딜’,출시1년만에누적판매액150억원",
+  "충남개발공사,'AI청렴챗봇'도입",
+  "코스피,美반도체주강세에3%대↑…'20만전자·130만닉스'",
+  "크래프톤,AI인프라에5270억투입…‘신사업확장기반’",
+  "현대차그룹,'한미비즈니스얼라이언스어워드'…경제협력공로",
+  "[이충권의AI이야기]21세기에다시쓰는『난중일기』,메모리반도체",
+  "업비트,카이코평가등급'A'…종합점수4점상승",
+  "방미통위·방송협회,방송영상AI활용·정책방향논의",
+  "LG유플러스,보이스피싱예방교육226회",
+  "KT·노키아,5G기지국으로도심드론탐지·이동경로추적성공"
  ],
  "recent_sigs": [
   [
@@ -6969,7 +6969,7 @@
    "유퀴즈 유재석 크리스 헴스워스 어벤져스 에반스 출연 만난다"
   ]
  ],
- "last_run": "2026-12-02T10:10:45.199970+09:00",
+ "last_run": "2026-12-02T10:12:33.633645+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
