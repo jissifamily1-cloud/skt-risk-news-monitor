@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sedaily.com/article/20121784",
-  "http://www.newsfc.co.kr/news/articleView.html?idxno=82908",
-  "https://www.dizzotv.com/site/data/html_dir/2026/12/02/2026120280112.html",
-  "https://biz.heraldcorp.com/article/10956868",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000089100",
   "https://www.sisaon.co.kr/news/articleView.html?idxno=206613",
   "https://www.mediapen.com/news/view/1141820",
@@ -2999,13 +2995,13 @@
   "https://www.insightkorea.co.kr/news/articleView.html?idxno=260372",
   "https://www.tokenpost.kr/news/economy/448216",
   "https://www.newspim.com/news/view/20261203000063",
-  "https://www.etoday.co.kr/news/view/2656135"
+  "https://www.etoday.co.kr/news/view/2656135",
+  "https://www.theguru.co.kr/news/article.html?no=110532",
+  "https://www.newsis.com/view/NISX20261203_0003893509",
+  "https://www.yna.co.kr/view/AKR20261203030100008?input=1195m",
+  "https://www.etoday.co.kr/news/view/2656147"
  ],
  "seen_titles": [
-  "AWS·오픈AI,기업용AI동맹확대...사이버보안·에이전트공략",
-  "엔비디아젠슨황,12시간간첩청문회\"기억안나\"모르쇠",
-  "中샤오펑,엔비디아대신자체AI칩…로봇·전기차경쟁사에도공급...",
-  "블랙록,미국주식투자의견'비중확대'로상향…\"AI기업에주목\"",
   "경주신라문화제방문객24%늘어…관광소비액55억원",
   "\"간편하면서도건강한한끼\"…CJ푸드빌,강남역서'커먼이츠'첫선[현장...",
   "인수정보미리알고성호전자주식매수…회사·PEF임원등200억대부...",
@@ -6001,7 +5997,11 @@
   "놀유니버스,오픈AI와협력…AI에이전트로여행예약지원",
   "[국제금융브리핑]미11월민간고용7.6만명증가...12월금리인상확...",
   "[AIMY뉴스]3일중국증시'AI반도체주상승모멘텀이어질까…정책지...",
-  "中기업들,엔비디아PC용칩대량결합해AI훈련모델개발"
+  "中기업들,엔비디아PC용칩대량결합해AI훈련모델개발",
+  "삼성전자,태국법인첫현지인사령탑발탁…'국적불문인재중용'승...",
+  "비트코인,8000만원선깨져…이달에도ETF자금유출지속",
+  "신한증권\"코스피반등지속또는끝날지는6,000선회복여부에달려\"",
+  "몽고DB,3분기호실적에도19%급락[뉴욕증시무버]"
  ],
  "recent_sigs": [
   [
@@ -6675,9 +6675,13 @@
   [
    "2026-12-03T08:34:23.972775+09:00",
    "반도체주 정책 3일 상승 중국증시 모멘텀 이어질까"
+  ],
+  [
+   "2026-12-03T08:36:19.073150+09:00",
+   "3분기 급락 호실적에도 몽고DB"
   ]
  ],
- "last_run": "2026-12-03T08:34:46.058545+09:00",
+ "last_run": "2026-12-03T08:36:39.773365+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
