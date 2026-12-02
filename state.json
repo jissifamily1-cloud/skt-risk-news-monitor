@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=888985",
-  "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603078",
-  "https://www.ddaily.co.kr/page/view/2026120117311623918",
-  "https://www.datanet.co.kr/news/articleView.html?idxno=300746",
-  "https://kookbang.dema.mil.kr/newsWeb/20261202/6/ATCE_CTGR_0010010000/view.do",
-  "https://www.boannews.com/news/articleView.html?idxno=147676",
-  "https://www.m-economynews.com/news/article.html?no=73842",
-  "https://www.hellot.net/news/article.html?no=116815",
   "https://www.tjb.co.kr/news05/bodo/view/id/106773",
   "https://www.koreatimes.com/article/11633457",
   "https://futurechosun.com/?p=168428",
@@ -2999,17 +2991,17 @@
   "https://www.newsjeju.net/news/articleView.html?idxno=429213",
   "http://www.nongaek.com/news/articleView.html?idxno=97699",
   "https://econotimes.com/Former-Anthropic-Researcher-Says-AI-Safety-May-Require-Trust-Among-Rival-Labs-1782409",
-  "http://www.newsprime.co.kr/news/article.html?no=757430"
+  "http://www.newsprime.co.kr/news/article.html?no=757430",
+  "https://www.newscj.com/news/articleView.html?idxno=3453994",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=905046",
+  "https://www.asiaa.co.kr/news/articleView.html?idxno=274013",
+  "https://www.sentv.co.kr/article/view/sentv202612020089",
+  "https://www.sedaily.com/article/20121715",
+  "https://kpenews.com/View.aspx?No=4339384",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020057&t=NN",
+  "http://www.newsmaker.or.kr/news/articleView.html?idxno=186868"
  ],
  "seen_titles": [
-  "KT,요금제선택고민없앤‘냅냅’출격…“데이터아낀만큼,할인...",
-  "[오늘의통신]고객혜택높이는KT,사회공헌나선LGU+",
-  "'화천대유·SK연관설'주장변호사,최태원회장상대손배소패소",
-  "3분기중남미스마트폰26%감소",
-  "JDC,대한민국창업지원우수기관3년연속선정",
-  "젠틀몬스터,'인텔리전트아이웨어'국내5개매장체험예약오픈",
-  "AWS,'프론티어엔지니어링'제시···SW개발방식혁신가속화",
-  "사이버안보이끌핵심인재한자리에",
   "NH투자증권도개인정보5102명유출...\"확인된금전·2차피해없어\"",
   "정부,개인정보73만명유출인터넷우체국전면재구축추진",
   "정보보호최정예인재,민·관이함께키우고성장뒷받침한다",
@@ -6001,7 +5993,15 @@
   "JDC'2026대한민국창업지원우수기관'3년연속선정",
   "삼성바이오에피스,중국TPD바이오텍발굴…신약기술협력확대",
   "FormerAnthropicResearcherSaysAISafetyMayRequireTrustAmongRiv",
-  "엔비디아,AI전력난해결에'핵융합30배가속혁명'청사진공개…韓..."
+  "엔비디아,AI전력난해결에'핵융합30배가속혁명'청사진공개…韓...",
+  "[통신View]역사복원·도심드론탐지·피싱예방…AI·통신활용법...",
+  "'슈퍼사이클'SK하닉승진잔치열리나…SK그룹,3일임원인사유력",
+  "KB가쏘아올린세대교체신호탄...5대은행인사영향미칠까",
+  "KT,도심서5G기지국으로드론추적…6G후보기술실증",
+  "美미승인블랙웰,中기업에유입…서버28대추가확인",
+  "엔비디아,거래차단뒤에도1조원대출하..젠슨황\"수출통제준수\"항변",
+  "악재털고본격반등?…코스피닷새째우상향행진",
+  "생성형AI가바꾼해킹판도"
  ],
  "recent_sigs": [
   [
@@ -7123,9 +7123,13 @@
   [
    "2026-12-02T11:12:17.918442+09:00",
    "가속 해결에 30배 청사진 전력난 핵융합 혁명 공개"
+  ],
+  [
+   "2026-12-02T11:14:15.581813+09:00",
+   "우상향 악재 본격 털고 행진 반등 코스피 닷새째"
   ]
  ],
- "last_run": "2026-12-02T11:12:34.342930+09:00",
+ "last_run": "2026-12-02T11:14:36.287219+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
