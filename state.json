@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etnews.com/20261201000445",
-  "https://economist.co.kr/article/view/ecn202612010069",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727186",
-  "https://sports.hankooki.com/news/articleView.html?idxno=6944513",
-  "https://imnews.imbc.com/news/2026/society/article/6870087_36918.html",
-  "https://magazine.hankyung.com/business/article/202611185782b",
-  "https://www.sedaily.com/article/20121444",
-  "https://www.sedaily.com/article/20121445",
-  "https://www.fntimes.com/html/view.php?ud=202612011804349402b372994c95_18",
-  "https://www.betanews.net/article/view/beta202612010076",
-  "https://www.aitimes.com/news/articleView.html?idxno=218001",
   "https://www.g-enews.com/view.php?ud=202612011804387819e7e8286d56_1",
   "http://www.paxetv.com/news/articleView.html?idxno=288396",
   "https://www.insnews.co.kr/news/articleView.html?idxno=94165",
@@ -2999,20 +2988,20 @@
   "https://www.gukjenews.com/news/articleView.html?idxno=3769832",
   "https://www.aitimes.com/news/articleView.html?idxno=218009",
   "https://www.sisajournal.com/news/articleView.html?idxno=396002",
-  "https://www.ytn.co.kr/_ln/0104_202612021144525634"
+  "https://www.ytn.co.kr/_ln/0104_202612021144525634",
+  "https://news.tf.co.kr/read/economy/2395925.htm",
+  "https://biz.chosun.com/topics/law_firm/2026/12/01/S2GDH45YAJEMHP5VT62BSAN5TM/",
+  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261201.99099000395",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3769820",
+  "https://www.ddaily.co.kr/page/view/2026120106225095185",
+  "http://www.kdfnews.com/news/articleView.html?idxno=191708",
+  "https://www.newsis.com/view/NISX20261202_0003892302",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=453479",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261202114741sIv",
+  "https://www.newsis.com/view/NISX20261202_0003892118",
+  "https://www.mk.co.kr/article/12223829"
  ],
  "seen_titles": [
-  "수천억과징금에도잇단개인정보유출…기업책임만으론한계",
-  "떨어질땐‘한몸’,증시오를땐‘남남’…6만달러또깨진비트코인",
-  "윤석열정부서송출중단된통일TV4년만에방송재개",
-  "[도산아카데미]윤종록전차관,4일'데이터시대소프트파워'강연",
-  "한경협도거래소지분20%제한에우려…“재산권·경영권제약”",
-  "‘73만명’개인정보유출…인터넷우체국보안취약점조치완료",
-  "한화생명다이렉트해킹…고객169명·설계사119명정보유출",
-  "노소영,'노태우비자금'증인불출석과태료불복",
-  "민사·송무베스트로이어는율촌이재근·세종이숙미·김앤장하상혁...",
-  "글로벌시장규모만1.4조달러…韓도AI커머스생태계키운다",
-  "LG전자,AIDC냉각시장선점승부수…HVAC신기술연구조직확대",
   "한국지역정보개발원,지방정부AI전환·보안대응논의",
   "SK브로드밴드'Btv핫딜',1년간판매액150억",
   "오픈AI,기업가치낮춰도투자유치난항...앤트로픽상장여파",
@@ -6001,7 +5990,18 @@
   "계명문화대온라인창업교육마무리...참가자23명전원스마트스토어...",
   "S2W,싱가포르정부기관과3년재계약…수사AI에이전트추가",
   "변협·여변前회장들\"판결불만으로대법원장탄핵…국회가상급심되...",
-  "영국\"오픈AI최신모델에최고난도장벽또뚫려\"...해킹위험경고"
+  "영국\"오픈AI최신모델에최고난도장벽또뚫려\"...해킹위험경고",
+  "통신3사,5GSA전국망시대…통신시장전환본격화",
+  "노소영,‘노태우비자금’증인불출석과태료에즉시항고",
+  "'노태우비자금의혹'증인신문불출석한노소영,과태료100만원불복",
+  "박완수경남지사,경남적십자사에2027년도특별회비500만원전달",
+  "앤트로픽·오픈AI,나란히속도조절주장…법제화와업계기준으로해...",
+  "SKT,광복81주년AI캠페인으로대한민국광고대상대상수상",
+  "오픈AI최신모델,인간도움없이기업망모의침투성공…英\"상당한도...",
+  "미국정부의엔비디아지분인수검토에비판나와,\"공화당도반발가...",
+  "젠슨황\"앨리스황,스파이라믿지않아\"…트럼프또엄호",
+  "엔비디아CFO\"수출통제에도매출성장차질없어\"",
+  "엔비디아,메가스피드거래금지해놓고도최신칩공급"
  ],
  "recent_sigs": [
   [
@@ -7215,9 +7215,13 @@
   [
    "2026-12-02T11:46:15.796616+09:00",
    "조선 해상 게임체인저 삼성 신성장동력 데이터센터 되나"
+  ],
+  [
+   "2026-12-02T11:50:26.594823+09:00",
+   "최신 거래 메가스피드 금지해놓고도 공급"
   ]
  ],
- "last_run": "2026-12-02T11:48:39.231108+09:00",
+ "last_run": "2026-12-02T11:50:44.229814+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
