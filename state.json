@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newslock.co.kr/news/articleView.html?idxno=141534",
-  "http://www.newslock.co.kr/news/articleView.html?idxno=141532",
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=628980",
-  "https://www.boannews.com/news/articleView.html?idxno=147708",
-  "http://www.kjdaily.com/article.php?aid=1796119964694089002",
-  "https://www.sportschosun.com/baseball/2026-12-02/202612020100012940000574",
-  "https://www.cstimes.com/news/articleView.html?idxno=730338",
-  "https://dealsite.co.kr/articles/173925",
   "https://zdnet.co.kr/view/?no=20261126175841",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4447665",
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4122449",
@@ -2999,17 +2991,17 @@
   "https://www.donga.com/news/Economy/article/all/20261120/135057814/2",
   "https://www.sedaily.com/article/20122032",
   "https://www.thefairnews.co.kr/news/articleView.html?idxno=96326",
-  "https://www.ajunews.com/view/20261203061103987"
+  "https://www.ajunews.com/view/20261203061103987",
+  "https://www.yna.co.kr/view/AKR20261202018400007?input=1195m",
+  "http://www.smedaily.co.kr/news/articleView.html?idxno=366935",
+  "https://www.yna.co.kr/view/AKR20261203010200072?input=1195m",
+  "https://www.hankyung.com/article/2026111985757",
+  "https://www.etoday.co.kr/news/view/2648021",
+  "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180031.html",
+  "https://www.ytn.co.kr/_ln/0104_202612030615319298",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/6870512_37012.html"
  ],
  "seen_titles": [
-  "\"매순간최선다하겠다\"김도영또최고됐다!2026마르디메크르디프...",
-  "SKT,광복81주년디지털캠페인으로대한민국광고대상2관왕",
-  "녹화표시도없이화면생중계...크롬위장한안드로이드악성코드'TZ...",
-  "젠슨황,'중국스파이의혹인물에민감정보제공하지않았다'",
-  "[속보]美의원\"트럼프,젠슨황에백악관연회장건설기부금요청\"",
-  "버핏의생전마지막인터뷰…\"주식시장이'카지노'로변했다\"",
-  "수사불응에증인신문노쇼·과태료항고까지…노소영,책임회피논란",
-  "파주시,평화경제특구현장점검...AI데이터센터연계가능성모색",
   "[로빈후드온체인]앤트로픽A주토큰이92만달러어치새로발행돼...보...",
   "오텍캐리어,구미AI데이터센터에1천억원규모냉동기공급한다",
   "SKT,AI러닝캠페인으로대한민국광고대상수상",
@@ -6001,7 +5993,15 @@
   "앤스로픽,813억달러역대최대상장…스페이스X넘어섰다",
   "가격너머가치를알아본‘현인’…워런버핏별세[글로벌모닝브리...",
   "엔비디아,美상원청문회앞두고규제리스크고조",
-  "美국무\"엔비디아AI칩中유출확인땐책임물어야…재발방지가더중..."
+  "美국무\"엔비디아AI칩中유출확인땐책임물어야…재발방지가더중...",
+  "◇내일의경기(4일)",
+  "'AI해킹막는AI'나왔다",
+  "뉴욕증시,AI주약세속혼조…다우7거래일째상승",
+  "막내가임원보다더번다…직원수천명'돈벼락'맞은회사",
+  "코스피한달간12%급락,AI·美FOMC·엔비디아실적⋯‘운명의한주...",
+  "\"로컬로거대AI구동\"…HP코리아,'ZGXFuryAI스테이션'출시",
+  "러트닉젠슨황사태의회비공개출석전환...공화당도반발",
+  "\"젠슨황,우회반출인정\"‥트럼프연일'옹호'"
  ],
  "recent_sigs": [
   [
@@ -6151,9 +6151,13 @@
   [
    "2026-12-03T06:16:18.111506+09:00",
    "고조 규제 청문회 앞두고 상원 리스크"
+  ],
+  [
+   "2026-12-03T06:18:15.844311+09:00",
+   "인정 우회 연일 젠슨 반출 트럼프 옹호"
   ]
  ],
- "last_run": "2026-12-03T06:16:42.198699+09:00",
+ "last_run": "2026-12-03T06:18:37.345933+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
