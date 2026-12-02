@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.khan.co.kr/article/202612011713001",
-  "https://www.dailybrief.co.kr/news/articleView.html?idxno=7469",
-  "http://www.newstomato.com/ReadNews.aspx?no=1322554&inflow=N",
-  "https://www.news2day.co.kr/article/20261201500266",
-  "https://www.yna.co.kr/view/AKR20261201079851017?input=1195m",
-  "https://www.sidae.com/article/2026120113573576050",
-  "https://biz.chosun.com/stock/finance/2026/12/01/KHHFLLV6MRERJM53PRGNP3IPMY/",
-  "http://www.consumernews.co.kr/news/articleView.html?idxno=769527",
-  "https://zdnet.co.kr/view/?no=20261201171313",
-  "https://www.newsis.com/view/NISX20261201_0003891227",
-  "https://www.hankyung.com/article/202612011209g",
   "https://www.fnnews.com/news/202612011705176846",
   "https://www.edaily.co.kr/News/Read?newsId=04214806645674256&mediaCodeNo=257",
   "https://www.dkilbo.com/news/articleView.html?idxno=562893",
@@ -2999,20 +2988,20 @@
   "https://www.widedaily.com/news/articleView.html?idxno=305316",
   "https://www.gukjenews.com/news/articleView.html?idxno=3769749",
   "https://www.yna.co.kr/view/AKR20261202065700009?input=1195m",
-  "https://www.nocutnews.co.kr/news/6615813"
+  "https://www.nocutnews.co.kr/news/6615813",
+  "https://news.dealsitetv.com/articles/179489",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3769736",
+  "https://www.cnbizm.com/news/articleView.html?idxno=323482",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719912",
+  "https://www.econovill.com/news/articleView.html?idxno=759175",
+  "https://www.epnc.co.kr/news/articleView.html?idxno=410584",
+  "https://www.cnbizm.com/news/articleView.html?idxno=323485",
+  "http://www.joseilbo.com/news/news_read.php?uid=580906&class=32",
+  "https://www.newspim.com/news/view/20261202000512",
+  "https://www.ytn.co.kr/_ln/0104_202612021056511091",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=102461"
  ],
  "seen_titles": [
-  "\"CES서두발로붙자\"…삼성·LG,로봇대전예고",
-  "오픈AI,초지능개발에안전장치제안…글로벌AI규범논의본격화",
-  "“많이써도무제한,덜쓰면포인트”…KT‘냅냅’으로편의성승부...",
-  "정부“모두의AI15일출시”…이대통령은‘데이터배당’제안",
-  "[스틸컷]'모두의AI'이달출시..\"유료버전90%성능\"[전문]",
-  "\"역사적저평가구간…내년증시도8000이상\"",
-  "한화생명다이렉트홈페이지해킹…고객·설계사288명정보유출",
-  "정부,해킹당한인터넷우체국전면재구축…\"보안취약점조치\"(종합)",
-  "엘리스주가띄운동해데이터센터,정작협력은없었다",
-  "한화생명,고객·설계사288명개인정보유출…생년월일등포함",
-  "한화생명,고객·설계사288명개인정보유출...\"재발방지에최선\"",
   "李대통령\"모두의AI무료제공반대\"…데이터배당제안",
   "노소영,'노태우비자금의혹'증인불출석…과태료100만원에즉시항고",
   "\"젠슨황다시물러날것\"전망'파장'…코스피에도'악재'[분석+]",
@@ -6001,7 +5990,18 @@
   "[특징주]케이씨텍,엔비디아AI투자지속전망속소부장매수세유입",
   "젠슨황,의회비공개청문회출석",
   "AI해킹위험경종…\"오픈AI모델에최고난도장벽또뚫려\"",
-  "\"강원도별장가서개밥주고와\"DL그룹뺨치는갑질행태"
+  "\"강원도별장가서개밥주고와\"DL그룹뺨치는갑질행태",
+  "[재계투데이]삼성,연말이웃사랑성금500억원기탁外",
+  "창원대남해캠퍼스-남해시장상인회,'평생교육활성화'맞손",
+  "CJ푸드빌,'커먼이츠'론칭…\"라이트밀시장선도한다\"",
+  "허깅페이스서로보틱스데이터인기급상승…텍스트생성이어2위",
+  "[AWS리인벤트2026]아마존은왜'오픈웨이트'에르고택했을까?",
+  "AI가끌어올린D램가격,AI투자둔화에하락전환경고",
+  "SK텔레콤광복81주년캠페인,대한민국광고대상AI부문대상",
+  "노소영,'노태우비자금'증인신문불출석...과태료100만원에즉시항고",
+  "[글로벌이슈K]아마존·오픈AI,기업AX직접공략…삼성SDS·LGCNS'경쟁...",
+  "\"앨리스황관련중국기업3곳서엔비디아칩서버400대확인\"",
+  "한화생명다이렉트시스템해킹…288명개인정보유출"
  ],
  "recent_sigs": [
   [
@@ -7097,7 +7097,7 @@
    "주고 개밥 행태 강원도 DL그룹 별장가서 갑질 뺨치는"
   ]
  ],
- "last_run": "2026-12-02T10:58:39.788728+09:00",
+ "last_run": "2026-12-02T11:00:58.941641+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
