@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.koit.co.kr/news/articleView.html?idxno=210151",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733192",
-  "https://www.sedaily.com/article/20121409",
-  "https://www.boannews.com/news/articleView.html?idxno=147677",
-  "https://www.datanet.co.kr/news/articleView.html?idxno=300760",
-  "https://www.gokorea.kr/news/articleView.html?idxno=887776",
-  "https://news.tf.co.kr/read/life/2395720.htm",
-  "http://www.inews24.com/view/2032628",
-  "https://www.kfenews.co.kr/news/articleView.html?idxno=669117",
-  "https://www.g-enews.com/view.php?ud=202612010934347000c3b051da3b_1",
   "https://www.businesspost.co.kr/BP?command=article_view&num=453409",
   "https://biz.heraldcorp.com/article/10955769",
   "https://www.hankyung.com/article/2026120127301",
@@ -2999,19 +2989,19 @@
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718406",
   "https://www.aitimes.com/news/articleView.html?idxno=217828",
   "https://www.aitimes.com/news/articleView.html?idxno=217824",
-  "https://economist.co.kr/article/view/ecn202612020026"
+  "https://economist.co.kr/article/view/ecn202612020026",
+  "https://www.gokorea.kr/news/articleView.html?idxno=887816",
+  "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553747991",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873527&plink=ORI&cooper=NAVER",
+  "https://www.yna.co.kr/view/AKR20261202087500003?input=1195m",
+  "https://www.lawissue.co.kr/view.php?ud=202612011745028369204ead0791_12",
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=602660",
+  "https://edu.donga.com/news/articleView.html?idxno=114217",
+  "https://www.smartbizn.com/news/articleView.html?idxno=161273",
+  "https://www.newsis.com/view/NISI20261202_0002308329",
+  "https://www.newsis.com/view/NISI20261202_0002308328"
  ],
  "seen_titles": [
-  "구글AI수장“최근성능개선은AI스스로이룬것”",
-  "구글AI수장\"최근성능개선은AI스스로이룬것\"",
-  "구글AI수장\"최근성능개선AI스스로이뤄…AGI목표\"",
-  "눈앞에나타난AI의위험,지금호미로막아야",
-  "[EBN칼럼]AI몸값2조달러시대,시험지는누가푸는가",
-  "정부,‘73만명개인정보유출’인터넷우체국민간클라우드로전면...",
-  "바이브코딩에검토폭증...AI보안민관협력돌파구는?",
-  "SK쉴더스,IDC마켓스케이프아태지역보안관제서비스'리더'",
-  "국가대표AI'모두의AI'15일정식출시…전국민무료",
-  "노소영,'노태우비자금'증인불출석과태료에즉시항고",
   "이재명대통령\"모두의AI,많이쓰면혜택주는'데이터배당'어떤가\"",
   "KT,통신브랜드'냅냅'8일출범",
   "[사설]동해데이터센터착공이후의과제",
@@ -6001,7 +5991,17 @@
   "[데일리픽]비트코인강세전망속속…스페이스X,드디어우주향하나",
   "오픈AI,기업데이터보호강화한'프라이빗추론'테스트",
   "아모데이\"인간통제권AI에넘긴다는주장터무니없어\"…경쟁사도비판",
-  "[오늘의삼전닉스]'믿을건역시삼전닉스'외인3일간4조이상담았다"
+  "[오늘의삼전닉스]'믿을건역시삼전닉스'외인3일간4조이상담았다",
+  "핏테라,'밸런스스핀'출시",
+  "초대박!'KBO178홈런'레전드外人,린도어·디아스등과맞붙는다…'도...",
+  "[자막뉴스]내년수능'위급재난문자'없앤다?…대신꺼내든'AI커닝'...",
+  "미·중에뒤진자율주행…한국,택시·버스영상AI학습에쓴다",
+  "HP코리아,기업내부AI연산지원하는ZGXFury국내시장에선보여",
+  "'못믿을NH투자증권'5102명개인정보유출⋯내계좌는안전할까?",
+  "대전AI디지털배움터,SKT와협업해보이스피싱예방교육…AI전화모의...",
+  "법원증인신문불출석에즉시항고한노소영···비자금의혹규명은'과...",
+  "비공개면담후떠나는젠슨황CEO",
+  "젠슨황\"앨리스황,스파이라고생각하지않았다\""
  ],
  "recent_sigs": [
   [
@@ -7179,9 +7179,17 @@
   [
    "2026-12-02T11:30:33.907041+09:00",
    "문제 등기이사 경영의 대표이사도 회장 아닌"
+  ],
+  [
+   "2026-12-02T11:34:16.801565+09:00",
+   "전화 보이스피싱 ~SKT 대전 예방교육 SKT와 모의 협업해 AI디지털배움터"
+  ],
+  [
+   "2026-12-02T11:34:16.801565+09:00",
+   "규명은 법원 증인신문 즉시항고한 비자금 의혹 불출석에"
   ]
  ],
- "last_run": "2026-12-02T11:32:31.277713+09:00",
+ "last_run": "2026-12-02T11:34:38.715288+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
