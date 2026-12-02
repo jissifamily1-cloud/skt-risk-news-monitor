@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.gukjenews.com/news/articleView.html?idxno=3769903",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447663",
-  "https://www.mediapen.com/news/view/1141775",
-  "https://www.newspim.com/news/view/20261202000752",
-  "https://www.tokenpost.kr/news/blockchain/447669",
-  "http://www.e2news.com/news/articleView.html?idxno=336714",
   "http://www.newslock.co.kr/news/articleView.html?idxno=141534",
   "http://www.newslock.co.kr/news/articleView.html?idxno=141532",
   "https://www.mdtoday.co.kr/news/articleView.html?idxno=628980",
@@ -2999,15 +2993,15 @@
   "https://www.hitnews.co.kr/news/articleView.html?idxno=81302",
   "https://www.mstoday.co.kr/news/articleView.html?idxno=200580",
   "https://www.aitimes.com/news/articleView.html?idxno=217725",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447751"
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447751",
+  "https://www.seoul.co.kr/news/economy/2026/12/03/20261203500003?wlog_tag3=naver",
+  "https://www.seoul.co.kr/news/society/science-news/2026/11/22/20261122500057?wlog_tag3=naver",
+  "https://www.donga.com/news/Economy/article/all/20261120/135057814/2",
+  "https://www.sedaily.com/article/20122032",
+  "https://www.thefairnews.co.kr/news/articleView.html?idxno=96326",
+  "https://www.ajunews.com/view/20261203061103987"
  ],
  "seen_titles": [
-  "에이닷올-톡톡박사-이음큐브등3개'모두의AI'15일첫선[전문]",
-  "'AI해킹막는AI'나왔다",
-  "마블팬들난리날소식…크리스에반스·헴스워스,유재석만난다",
-  "막내가임원보다더번다…직원수천명'돈벼락'맞은회사",
-  "코스피한달간12%급락,AI·美FOMC·엔비디아실적⋯‘운명의한주...",
-  "\"로컬로거대AI구동\"…HP코리아,'ZGXFuryAI스테이션'출시",
   "\"매순간최선다하겠다\"김도영또최고됐다!2026마르디메크르디프...",
   "SKT,광복81주년디지털캠페인으로대한민국광고대상2관왕",
   "녹화표시도없이화면생중계...크롬위장한안드로이드악성코드'TZ...",
@@ -6001,7 +5995,13 @@
   "신약개발의꽃밭이된중국,우리는좀더대담해져야한다",
   "오픈AI,GPT-6.2적용…이미지이해력24%p향상",
   "오픈AI,챗GPT에'GPT-6.2솔'탑재…지시수행·이미지이해강화",
-  "[뉴욕증시-1보]엔비디아에발목잡힌AI株…3대지수혼조마감"
+  "[뉴욕증시-1보]엔비디아에발목잡힌AI株…3대지수혼조마감",
+  "[서울데이터랩]다우오르고나스닥내린뉴욕증시혼조마감…반도체...",
+  "수학계최고(最古)난제‘리만가설’AI로풀었다고?",
+  "앤스로픽,813억달러역대최대상장…스페이스X넘어섰다",
+  "가격너머가치를알아본‘현인’…워런버핏별세[글로벌모닝브리...",
+  "엔비디아,美상원청문회앞두고규제리스크고조",
+  "美국무\"엔비디아AI칩中유출확인땐책임물어야…재발방지가더중..."
  ],
  "recent_sigs": [
   [
@@ -6139,9 +6139,21 @@
   [
    "2026-12-03T06:14:16.864198+09:00",
    "엔비디아에 잡힌 발목 마감 지수 혼조 3대"
+  ],
+  [
+   "2026-12-03T06:16:18.111506+09:00",
+   "현인 워런 브리 가치를 모닝 알아본 버핏 가격 글로벌 별세 너머"
+  ],
+  [
+   "2026-12-03T06:16:18.111506+09:00",
+   "책임 확인 물어야 재발 국무 AI칩 유출 방지가"
+  ],
+  [
+   "2026-12-03T06:16:18.111506+09:00",
+   "고조 규제 청문회 앞두고 상원 리스크"
   ]
  ],
- "last_run": "2026-12-03T06:14:35.041740+09:00",
+ "last_run": "2026-12-03T06:16:42.198699+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
