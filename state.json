@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.khan.co.kr/article/202612021419001",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874141&plink=ORI&cooper=NAVER",
-  "https://news.dealsitetv.com/articles/179526",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510401",
-  "https://www.kyosu.net/news/articleView.html?idxno=213088",
-  "https://www.econovill.com/news/articleView.html?idxno=759253",
-  "https://www.todayeconomic.com/news/article.html?no=33083",
   "https://www.thescoop.co.kr/news/articleView.html?idxno=312501",
   "https://www.joongangenews.com/news/articleView.html?idxno=568210",
   "https://www.joongang.co.kr/article/25483907",
@@ -2999,16 +2992,16 @@
   "https://www.dt.co.kr/article/12098639",
   "http://www.yonhapnewstv.co.kr/news/MYH20261203075431a9d",
   "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5234290",
-  "https://www.sidae.com/article/2026120307513320207"
+  "https://www.sidae.com/article/2026120307513320207",
+  "https://www.datasom.co.kr/news/articleView.html?idxno=211102",
+  "https://imnews.imbc.com/news/2026/world/article/6870557_36925.html",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=889795",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875207&plink=ORI&cooper=NAVER",
+  "https://www.cstimes.com/news/articleView.html?idxno=730337",
+  "https://www.slist.kr/news/articleView.html?idxno=786696",
+  "https://www.banronbodo.com/news/articleView.html?idxno=33466"
  ],
  "seen_titles": [
-  "김도영,트로피받다가겨울다가겠네!…KBOMVP→일구회→한은회→선...",
-  "‘휴식기끝’삼성-정관장0.5G차…프로토승부식143회차발매",
-  "크래프톤,AI펠로우십5기모집에장학금1,000만원지원",
-  "KT,고객의견반영…통신용어쉽게바꾸고교육확대",
-  "KT,도심에서5G기지국활용드론탐지·이동경로추적기술실증",
-  "투자심리에외국인돌아오자반도체주들썩…코스피5400선회복",
-  "CEO청문회간날…엔비디아,미국내컴퓨팅생산·우주데이터센터구...",
   "방미통위,싱가포르서'AI활용방송콘텐츠'투자유치나서",
   "[재계투데이]삼성TV플러스,숏폼·키즈콘텐츠확대外",
   "공장자동화투자확대기대…피아이이·알에스오토메이션상승대열",
@@ -6001,7 +5994,14 @@
   "PC용칩수백만개로AI훈련?…중국의기막힌우회로실험",
   "[3분증시]뉴욕증시,반도체약세속혼조마감",
   "젠슨황,엔비디아행사장'깜짝등장'…\"항상국가안보염두에\"",
-  "젠슨황,GTC행사에깜짝등장…AI칩중국유출의혹언급안해"
+  "젠슨황,GTC행사에깜짝등장…AI칩중국유출의혹언급안해",
+  "[분석]AI데이터센터향한효성·LG의色다른성장전략",
+  "뉴욕증시,AI주약세속혼조‥다우7거래일째상승",
+  "뉴욕증시,AI주약세속혼조…국제유가,이틀째상승",
+  "미법무,젠슨황에\"수사대상아닌좋은시민\"…증인으로만소환",
+  "[김지훈의금융산책]엔비디아,'포스트젠슨황'준비됐나",
+  "中AI기업,새로운모델훈련법찾아...PC용엔비디아GPU활용",
+  "[주간미디어동향]JTBC인수전본격화…네이버뉴스제휴문턱낮춘다外"
  ],
  "recent_sigs": [
   [
@@ -6515,9 +6515,25 @@
   [
    "2026-12-03T07:56:17.107877+09:00",
    "연결 훈련 대량 데스크톱PC용"
+  ],
+  [
+   "2026-12-03T08:00:50.356635+09:00",
+   "전략 LG의 다른 데이터센터 성장 효성 향한"
+  ],
+  [
+   "2026-12-03T08:00:50.356635+09:00",
+   "PC용 찾아 GPU 기업 새로운 활용 훈련법 모델"
+  ],
+  [
+   "2026-12-03T08:00:50.356635+09:00",
+   "포스트 준비됐나 젠슨"
+  ],
+  [
+   "2026-12-03T08:00:50.356635+09:00",
+   "인수전 뉴스제휴 본격화 문턱 JTBC 낮춘다 네이버"
   ]
  ],
- "last_run": "2026-12-03T07:58:32.079396+09:00",
+ "last_run": "2026-12-03T08:01:14.587856+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
