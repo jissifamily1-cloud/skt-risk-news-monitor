@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ajunews.com/view/20261202111009891",
-  "https://www.newsis.com/view/NISI20261202_0021552887",
-  "https://www.newsway.co.kr/news/view?ud=2026120213504592264",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=306374",
-  "https://www.newsis.com/view/NISI20261202_0021552885",
-  "https://mhnse.com/news/articleView.html?idxno=1720013",
-  "https://www.chosun.com/economy/tech_it/2026/12/02/5I62GSYFHVEA7JD7TLMIPYENI4/",
-  "https://www.newsis.com/view/NISI20261202_0021552899",
-  "https://www.newsis.com/view/NISI20261202_0021552889",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=242470",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510389",
   "https://www.g-enews.com/view.php?ud=20261202135100815427fa31d75c_1",
   "https://zdnet.co.kr/view/?no=20261202135426",
@@ -2999,19 +2989,19 @@
   "https://www.slist.kr/news/articleView.html?idxno=786675",
   "https://www.the-today.com/news/articleView.html?idxno=94480",
   "https://www.newsis.com/view/NISX20261203_0003893397",
-  "https://www.sidae.com/article/2026120307163799810"
+  "https://www.sidae.com/article/2026120307163799810",
+  "https://www.khan.co.kr/article/202612030722001",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=300805",
+  "https://www.dailysecu.com/news/articleView.html?idxno=209915",
+  "https://news.tf.co.kr/read/world/2396262.htm",
+  "https://imnews.imbc.com/news/2026/world/article/6870542_36925.html",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=889320",
+  "https://www.globale.co.kr/news/articleView.html?idxno=41999",
+  "https://www.ziksir.com/news/articleView.html?idxno=155576",
+  "https://www.mt.co.kr/world/2026/12/03/2026120307200921201",
+  "https://biz.sbs.co.kr/article_hub/20000350491?division=NAVER"
  ],
  "seen_titles": [
-  "NCT박지성‘크래시2’막내의서늘한얼굴",
-  "AI페르소나로브랜드·메뉴검증…CJ푸드빌,신규브랜드'커먼이츠'출...",
-  "정부대국민AI서비스'모두의AI'로명칭확정,15일SKT·카카오·KT서...",
-  "엔비디아,경쟁사세레브라스와손잡고AI추론가속",
-  "“기술만있으면사업화도와드립니다”…카카오,스타트업과공동실증",
-  "'트럼프·머스크와사진화제'김주형,히어로챌린지첫날세계1위셰플...",
-  "미국과13.6개월격차…K자율주행실증확대",
-  "'모두의AI'15일출격…SKT전화·KTTV·카카오카톡으로공략",
-  "내년수능‘AI차단시험지’나오나…스마트안경도정답못찾게한...",
-  "CJ푸드빌,웰니스라이트밀브랜드'커먼이츠'론칭...강남역에1호점",
   "[반도체전쟁이자본전쟁으로④]나스닥본뜬커촹반의중국식진화…국...",
   "격려사하는배경훈부총리겸과학기술정보통신부장관",
   "노소영불출석에과태료항고까지…공소청수사시험대",
@@ -6001,7 +5991,17 @@
   "필라델피아반도체지수급락…엔비디아3%하락에반도체주약세",
   "뉴욕증시,AI주급락에혼조…다우7일째상승",
   "\"美법무,엔비디아에소환장…메가스피드·슈퍼마이크로참고인\"",
-  "뉴욕증시,AI관련주약세…젠슨황청문회후엔비디아3%↓"
+  "뉴욕증시,AI관련주약세…젠슨황청문회후엔비디아3%↓",
+  "피클,국내AI앱신규설치3위…제미나이제쳤다",
+  "엔비디아,주요기술기업과AI에이전트속도·안전성강화맞손",
+  "프로야구NC다이노스홈페이지해킹…접속키유출로회원개인정보대...",
+  "뉴욕증시,AI주약세속혼조마감…엔비디아3%↓",
+  "美국무\"반도체中유입책임소재규명해야‥재발방지중요\"",
+  "뉴욕증시,AI주약세에혼조마…다우7거래일째상승",
+  "젠슨황의회증언·호르무즈변수에흔들린뉴욕증시",
+  "엔비디아'중국우회반입'쇼크에나스닥하락…다우7거래일연속상...",
+  "美법무\"젠슨황수사대상아냐…좋은기업이자시민\"",
+  "앨리스황칩우회수출에일본법인'넥스파워재팬'역할?"
  ],
  "recent_sigs": [
   [
@@ -6363,9 +6363,17 @@
   [
    "2026-12-03T07:22:16.639019+09:00",
    "젠슨 뉴욕증시 청문회 관련주 약세"
+  ],
+  [
+   "2026-12-03T07:24:16.736997+09:00",
+   "국내 설치 제쳤다 피클 제미나이 신규 3위"
+  ],
+  [
+   "2026-12-03T07:24:16.736997+09:00",
+   "우회 일본 법인 앨리스 수출에 재팬 넥스파워 역할"
   ]
  ],
- "last_run": "2026-12-03T07:22:38.087867+09:00",
+ "last_run": "2026-12-03T07:24:40.882880+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
