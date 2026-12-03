@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7197043",
-  "https://www.newsworker.co.kr/news/articleView.html?idxno=517705",
-  "http://www.econonews.co.kr/news/articleView.html?idxno=448129",
-  "http://www.4th.kr/news/articleView.html?idxno=2123325",
   "https://biz.chosun.com/science-chosun/bio/2026/12/03/55E2TZ5UQRFO7GUACD4CKUPXCA/",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4447891",
   "https://www.ziksir.com/news/articleView.html?idxno=155632",
@@ -2999,13 +2995,13 @@
   "https://www.mt.co.kr/world/2026/12/04/2026120405460444485",
   "https://www.news1.kr/finance/blockchain-fintech/6375634",
   "https://monthly.chosun.com/news/articleView.html?idxno=72199",
-  "https://www.news2day.co.kr/article/20261203500130"
+  "https://www.news2day.co.kr/article/20261203500130",
+  "https://www.tvreport.co.kr/entertainment/article/1095956/",
+  "https://www.sedaily.com/article/20122567",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877064&plink=ORI&cooper=NAVER",
+  "https://www.hankyung.com/article/2026120381046"
  ],
  "seen_titles": [
-  "HDRN,검색·AI최적화전후실증아카이브를공식홈페이지를통해공개",
-  "SK,반도체·AI·에너지에조직역량집중…신규임원112명",
-  "[2027정시/대구가톨릭대학교]의·약·보건특성화넘어AI·로봇등첨...",
-  "SK하이닉스,‘선행R&D’·빅테크전담조직신설…용인Fab조직도꾸린...",
   "SK하이닉스,AI메모리주도권강화…R&D·글로벌고객조직확대",
   "SK바이오팜,전략·AX조직통합…최윤정부문장승진",
   "[뉴스워커_SK그룹]신규임원112명중32명이80년대생…AI·반도체중심...",
@@ -6001,7 +5997,11 @@
   "비트코인도6만달러붕괴...\"금융시장폭락시작\"부자아빠의경고",
   "원화스테이블코인엔'족쇄',달러엔'레드카펫'…\"'크립토강화도조약...",
   "젠슨황,美상원청문회에서'中간첩의혹'엘리스황과성관계공식...",
-  "[N2모닝경제브리핑-12월4일]美증시,빅테크약세속혼조…반도체..."
+  "[N2모닝경제브리핑-12월4일]美증시,빅테크약세속혼조…반도체...",
+  "'아이,로봇'男배우,자택서갑작스러운'비보'→향년65세별세…사인...",
+  "신세계,베이조스피지컬AI‘프로메테우스’투자…신기술선점",
+  "AI보안공포에…비트코인2년만에최저치",
+  "20만전자·130만닉스회복…\"6천피탈환시우상향지속\"[분석+]"
  ],
  "recent_sigs": [
   [
@@ -6215,9 +6215,13 @@
   [
    "2026-12-04T06:30:42.083886+09:00",
    "증시 반도체 빅테크 혼조 약세"
+  ],
+  [
+   "2026-12-04T06:32:27.383932+09:00",
+   "20만전자 탈환 130만닉스 지속 회복 6천피 우상향"
   ]
  ],
- "last_run": "2026-12-04T06:30:58.315195+09:00",
+ "last_run": "2026-12-04T06:32:43.956235+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
