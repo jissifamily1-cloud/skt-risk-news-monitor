@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mk.co.kr/article/12225065",
-  "http://www.yonhapnewstv.co.kr/news/AKR202612031409367AK",
-  "https://www.mhj21.com/news/articleView.html?idxno=255120",
-  "https://www.mydaily.co.kr/page/view/2026120314114463269",
-  "https://www.newsinside.kr/news/articleView.html?idxno=5063001",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3771328",
-  "https://www.sisajournal-e.com/news/articleView.html?idxno=425501",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1026498",
-  "http://www.newsprime.co.kr/news/article.html?no=757662",
   "https://dealsite.co.kr/articles/174032",
   "https://dealsite.co.kr/articles/174030",
   "http://www.whitepaper.co.kr/news/articleView.html?idxno=269428",
@@ -2999,18 +2990,18 @@
   "https://biz.chosun.com/international/international_general/2026/12/04/PUGW2DOXPJGGHBPXIN7Q5ZJSOY/",
   "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005976730",
   "http://www.newskr.kr/news/articleView.html?idxno=108539",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16292870"
+  "https://www.topstarnews.net/news/articleView.html?idxno=16292870",
+  "https://www.bntnews.co.kr/article/view/bnt202612040040",
+  "https://www.smartbizn.com/news/articleView.html?idxno=161490",
+  "http://coinreaders.com/275715",
+  "https://zdnet.co.kr/view/?no=20261204072820",
+  "https://biz.sbs.co.kr/article_hub/20000350771?division=NAVER",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16292871",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=304926",
+  "https://biz.sbs.co.kr/article_hub/20000350772?division=NAVER",
+  "https://www.newspim.com/news/view/20261204000034"
  ],
  "seen_titles": [
-  "라온시큐어\"우리가오펜시브보안원조\"...'화이트햇'연매출100억'...",
-  "SKT,통신·AI조직통합...사업총괄에한명진사장선임",
-  "매니코어소프트,과기정통부‘K-디지털그랜드챔피언십’우수상수상",
-  "SK그룹,미래성장중심조직재편…최태원장녀최윤정수펙스합류",
-  "'최태원장녀'최윤정,SK바팜'AX추진'총괄한다",
-  "“앨리스황이젠슨황에게진짜원한것은”…엔비디아직원깜짝폭로",
-  "구글\"방미통위시정명령이행\"…31일부터외부결제허용",
-  "SK그룹,2027년임원112명신규선임…'80년대생30%'전진배치",
-  "최태원장녀최윤정,SK바이오팜전략·AX부문장승진…AI신사업총괄",
   "황인엽·남지현,'찐한고백:183Hz'로로맨스호흡",
   "대전자치구중동구만배분액늘었다…지방소멸대응기금25억원확보",
   "[기자수첩]메신저주도권못지키면'AI카카오'는없다···5000만카톡...",
@@ -6001,7 +5992,16 @@
   "뉴욕증시,엔비디아약세·보안주급등속혼조마감",
   "상원청문회출석한젠슨황…기밀취급인가보유인정\"앨리스황관계...",
   "[오늘의이슈]코스피6거래일새17%↑…美고용보고서주목",
-  "젠슨황,거짓증언했다면처벌받나?"
+  "젠슨황,거짓증언했다면처벌받나?",
+  "'신병더무비'폐병원촬영",
+  "비트코인,2년여만에최저치···AI보안충격에엇갈린뉴욕증시",
+  "비트코인'양자컴퓨터대재앙'공포…1조5,000억달러증발에도바닥장...",
+  "[인터뷰]AWS\"AI가데이터슈퍼유저됐다…기존분석방식바꿀때\"",
+  "[마켓브리핑]AI발전에기존암호체계위협…비트코인급락",
+  "최윤정SK수펙스합류…후계구도는?",
+  "'탈엔비디아'가속과수출통제봉쇄충돌…AI칩공급망3대분기점",
+  "[마켓프리뷰]美기술주하락에도韓증시상승…본격강세장서막?",
+  "[브라질증시]재정불확실성에3거래일째약세...이보베스파1.11%하락"
  ],
  "recent_sigs": [
   [
@@ -6419,9 +6419,21 @@
   [
    "2026-12-04T07:34:18.364272+09:00",
    "주목 고용보고서 코스피 6거래일"
+  ],
+  [
+   "2026-12-04T07:36:18.151802+09:00",
+   "SK수펙스 최윤정 구도는 합류 후계"
+  ],
+  [
+   "2026-12-04T07:36:18.151802+09:00",
+   "봉쇄 분기점 수출통제 충돌 3대 공급망 가속과"
+  ],
+  [
+   "2026-12-04T07:36:18.151802+09:00",
+   "하락 약세 불확실성에 재정 3거래일째 이보베스파"
   ]
  ],
- "last_run": "2026-12-04T07:34:40.819756+09:00",
+ "last_run": "2026-12-04T07:36:38.937529+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
