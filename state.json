@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ikbc.co.kr/article/view/kbc202612030041",
-  "https://www.kgnews.co.kr/news/article.html?no=922315",
-  "https://zdnet.co.kr/view/?no=20261203115734",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=410687",
-  "https://zdnet.co.kr/view/?no=20261203125236",
-  "https://view.asiae.co.kr/article/2026120309162000366",
   "http://www.4th.kr/news/articleView.html?idxno=2123323",
   "https://www.thefairnews.co.kr/news/articleView.html?idxno=96440",
   "https://www.dizzotv.com/site/data/html_dir/2026/12/03/2026120380086.html",
@@ -2999,15 +2993,15 @@
   "https://www.news1.kr/world/international-economy/6375731",
   "https://www.insight.co.kr/news/584718",
   "https://www.donga.com/news/Inter/article/all/20261204/135141346/1",
-  "https://imnews.imbc.com/replay/2026/nwtoday/article/6870847_37012.html"
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/6870847_37012.html",
+  "https://biz.sbs.co.kr/article_hub/20000350767?division=NAVER",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720501",
+  "https://www.medipana.com/news/articleView.html?idxno=423319",
+  "https://www.yna.co.kr/view/AKR20261204006100071?input=1195m",
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5234479",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/6870848_37012.html"
  ],
  "seen_titles": [
-  "최태원장녀최윤정,그룹핵심수펙스로…신규임원30%1980년대생발탁",
-  "SK그룹,조직개편…하이닉스에AIR&D센터신설",
-  "SK그룹,신규임원112명선임…최윤정수펙스합류",
-  "SK그룹,임원112명신규선임…최태원장녀수펙스行",
-  "최태원장녀최윤정,SK그룹핵심수펙스로…신규임원30%1980년대생발...",
-  "화물차서500㎏강선뭉치굴러떨어져…70대작업자사망",
   "프로야구KT위즈,아시아쿼터로'MLB출신'좌완투수루이스소프영입",
   "[AI는지금]중국AI에내준안방…한국이용제한현실로",
   "SK하이닉스,AI시대맞춰조직재편…R&D·글로벌역량강화",
@@ -6001,7 +5995,13 @@
   "[속보]젠슨황공개청문회·AI암호해독공포에도나스닥0.34%상승",
   "고객뺏기경쟁하던인뱅3사,'보이스피싱'앞에선뭉쳤다",
   "불륜추궁엔작아진목소리,中정보기관연루의혹엔단호…美의회증...",
-  "1부오늘의주요뉴스"
+  "1부오늘의주요뉴스",
+  "AWS최고정보보호책임자\"AI시스템취약점공격800%급증\"",
+  "NSA·빅테크,당장위협아니라면서왜양자내성암호로전환촉구하나",
+  "SK바이오팜,AI역량강화행보…오너최윤정역할확대주목",
+  "\"조국팔아넘겨\"젠슨황십자포화…여당마저\"당신말못믿겠다\"",
+  "젠슨황\"기밀취급인가있었지만,앨리스황관계보고안해\"",
+  "젠슨황\"칩중국밀반입\"인정‥의혹은대부분부인"
  ],
  "recent_sigs": [
   [
@@ -6151,9 +6151,21 @@
   [
    "2026-12-04T06:06:17.990537+09:00",
    "1부 주요뉴스 오늘의"
+  ],
+  [
+   "2026-12-04T06:08:25.034136+09:00",
+   "역할 주목 SK바이오팜 행보 강화 오너 최윤정 역량 확대"
+  ],
+  [
+   "2026-12-04T06:08:25.034136+09:00",
+   "있었지만 앨리스 인가 보고 취급 젠슨 관계 기밀"
+  ],
+  [
+   "2026-12-04T06:08:25.034136+09:00",
+   "밀반입 중국 대부분 부인 젠슨 인정 의혹은"
   ]
  ],
- "last_run": "2026-12-04T06:06:36.889647+09:00",
+ "last_run": "2026-12-04T06:08:48.022458+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
