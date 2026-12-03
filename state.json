@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "http://www.techholic.co.kr/news/articleView.html?idxno=223912",
-  "https://www.the-today.com/news/articleView.html?idxno=94454",
-  "https://www.thelec.kr/news/articleView.html?idxno=66226",
-  "https://www.news1.kr/photos/8244132",
-  "https://www.hidomin.com/news/articleView.html?idxno=732037",
-  "https://www.ekn.kr/web/view.php?key=20261202027167747",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3770045",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447693",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=363608",
-  "https://biz.heraldcorp.com/article/10956909",
-  "https://www.news1.kr/photos/8244137",
   "https://sports.donga.com/sports/article/all/20261202/135130461/1",
   "https://www.ddaily.co.kr/page/view/2026120214461022498",
   "http://www.newstomato.com/ReadNews.aspx?no=1322700&inflow=N",
@@ -2999,20 +2988,20 @@
   "https://www.yna.co.kr/view/AKR20261202108300371?input=1195m",
   "https://kpenews.com/View.aspx?No=4341078",
   "https://www.itbiznews.com/news/articleView.html?idxno=233480",
-  "https://www.hankyung.com/article/202612023674i"
+  "https://www.hankyung.com/article/202612023674i",
+  "https://www.inthenews.co.kr/news/article.html?no=95355",
+  "http://www.newsbrite.net/news/articleView.html?idxno=201886",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510663",
+  "https://daily.hankooki.com/news/articleView.html?idxno=1431653",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872345&plink=ORI&cooper=NAVER",
+  "https://www.cfnews.kr/news/article.html?no=113896",
+  "https://www.dailian.co.kr/news/view/1722826/?sc=Naver",
+  "https://www.hankyung.com/article/2026120362766",
+  "https://news.mtn.co.kr/article/2026120309011686046",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3770361",
+  "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250093.html"
  ],
  "seen_titles": [
-  "과태료마저불복한노소영…수사시한임박한공소청,비자금실체규...",
-  "KT·노키아,5G기지국으로드론추적기술검증",
-  "[반도체새질서,한국의세가지숙제(3부)]수율30%안팎인중국에밀...",
-  "젠슨황\"中반도체우회수출·기밀유출없었다\"",
-  "'AI해킹방어대회시상식'격려사",
-  "삼성KS우승이끈구자욱최고타자상...김도영프로야구대상수상",
-  "모레,AMD행사서‘이기종컴퓨팅’SW전면에…토큰팩토리경쟁력선...",
-  "김대권수성구청장,국제교육도시의날기념식...시민실천성과공유",
-  "번스타인,반도체매도세바겐세일기회",
-  "SK텔레콤,8년만의통신요금인상가능성…5GSA주목-하나증권",
-  "젠슨황내연녀연관기업서엔비디아칩탑재서버400대발견",
   "'AI해킹방어대회시상식'격려사하는배경훈부총리",
   "‘아시아쿼터첫역수출’KT스기모토“한국못잊어.후쿠오카에도...",
   "\"집필부터출간까지지원\"…밀리의서재,ESG성과인정",
@@ -6001,7 +5990,18 @@
   "\"주요AI에우리유물반출경위물었더니…정답률고작8%\"",
   "LG유플러스,매장에서일터로넓어진연말모금..사옥3곳에구세군자...",
   "\"위성에통합된AI인프라,저궤도에배치\"…엔비디아,스페이스X와'맞손...",
-  "\"광고도안보고,초특가만골라간다\"…AI가뒤흔든쇼핑시장[권용훈의..."
+  "\"광고도안보고,초특가만골라간다\"…AI가뒤흔든쇼핑시장[권용훈의...",
+  "법원판단’강조하던노소영,진상규명회피하고법원과태료에는불...",
+  "노소영,수사기관소환불응이어법원과태료에도불복...비자금의혹...",
+  "[AI는기업을어떻게바꿨나①]하루걸리던업무가10분만에…AI가바...",
+  "놀유니버스,AI에이전트'닷츠'통해여행·여가상품탐색·예약지원",
+  "전세계가놀란테슬라자율주행…\"10년뒤졌다\"현대차가노리는'진짜...",
+  "[인터뷰]2099년까지팔지않는다…'AI커닝'막을스타트업'피스'출범",
+  "KT,오픈라우터서한달만에5000억토큰처리…글로벌AI추론시장공...",
+  "NH아문디\"증시조정속AI수요지표는견조\"",
+  "최태원회장건의..한일상의양국의회에제안[여의도Pick!]",
+  "[조간신문뉴스라인]광주·전남3일(목)",
+  "수사부터하라면서취소부터의결하라니…법치주의거스르는정치권..."
  ],
  "recent_sigs": [
   [
@@ -6783,9 +6783,21 @@
   [
    "2026-12-03T09:02:28.427755+09:00",
    "광고도 골라간다 시장 권용훈의 뒤흔든 초특가만 보고 쇼핑 AI가"
+  ],
+  [
+   "2026-12-03T09:04:19.006234+09:00",
+   "한일 제안 양국 건의 상의 회장 의회에"
+  ],
+  [
+   "2026-12-03T09:04:19.006234+09:00",
+   "3일 광주 전남"
+  ],
+  [
+   "2026-12-03T09:04:19.006234+09:00",
+   "거스르는 하라면서 의결하라니 취소부터 법치주의 정치권 수사부터"
   ]
  ],
- "last_run": "2026-12-03T09:02:53.121393+09:00",
+ "last_run": "2026-12-03T09:04:43.401227+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
