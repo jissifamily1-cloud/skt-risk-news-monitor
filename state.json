@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://zdnet.co.kr/view/?no=20261202173647",
-  "https://www.dongascience.com/news/view/81210",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195551",
-  "https://www.donga.com/news/Inter/article/all/20261202/135132419/1",
-  "https://www.todaykorea.co.kr/news/articleView.html?idxno=409613",
-  "https://www.yna.co.kr/view/AKR20261202170900504?input=1195m",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021717367130721",
   "https://www.bloter.net/news/articleView.html?idxno=680264",
   "https://www.inews365.com/news/article.html?no=945243",
   "https://www.hankyung.com/article/2026120254231",
@@ -2999,16 +2992,16 @@
   "https://www.khan.co.kr/article/202612031113001",
   "https://www.inthenews.co.kr/news/article.html?no=95409",
   "https://www.the-pr.co.kr/news/articleView.html?idxno=63605",
-  "https://biz.heraldcorp.com/article/10957891"
+  "https://biz.heraldcorp.com/article/10957891",
+  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195691",
+  "https://www.joongang.co.kr/article/25484251",
+  "http://www.metroseoul.co.kr/article/20261203500241",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729215",
+  "https://www.yna.co.kr/view/AKR20261203085300009?input=1195m",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3771070",
+  "https://www.newspim.com/news/view/20261203000480"
  ],
  "seen_titles": [
-  "'YTN민영화'청문에노조와우리사주조합참여한다",
-  "개보위,개인정보분쟁조정위원장에최경진교수위촉",
-  "엔비디아·스페이스X,우주데이터센터용슈퍼컴공개…2027년우주간다",
-  "[인공지능줌인]경쟁과수익압박속에서도'AI안전'을택한앤트로픽...",
-  "가죽재킷벗고정장입은젠슨황,11시간해명쏟아냈지만…미의원들...",
-  "[투코현장]\"4K만내세운정책은한계봉착\"···차세대지상파방향성...",
-  "[북한단신]김정은,라오스건국51주년축전",
   "[테크NOW]네이버ㆍ카카오",
   "출격앞둔모두의AI…SKT·KT·카카오,외산공세속전략시험대",
   "젠슨황의60명직보가던지는질문,우리회사의G는작동하는가",
@@ -6001,7 +5994,14 @@
   "오픈AI‘닷츠’문턱낮추고,쇼핑연계···달아오르는AI비서경쟁",
   "SKB,AI검색창부터스마트상품찾기까지‘B월드’전면개편",
   "\"이사할때인터넷은어떻게옮겨요?\"…SK브로드밴드,Bworld첫화면에...",
-  "돌아온젠슨황,앨리스황은‘그를사랑한스파이’인가[조원경의현..."
+  "돌아온젠슨황,앨리스황은‘그를사랑한스파이’인가[조원경의현...",
+  "코스피,6거래일째상승하며5400선회복...외국인매수세에16%반등",
+  "美NSA“안보망양자내성암호전환서둘러라”…AI발위험에이례적공...",
+  "전국민AI비서시대열린다…'모두의AI'15일첫선",
+  "‘공화당잠룡’미국무장관,대선출마여부에“더는이야기하지않...",
+  "\"앨리스황,엔비디아에정부관계일자리요청했다\"",
+  "대한상의신기업가정신협의회,취약계층에김치1t기부…200여가구에...",
+  "[글로벌이슈K]아마존·엔비디아가띄운SRAM…삼성파운드리'4나노의..."
  ],
  "recent_sigs": [
   [
@@ -7263,9 +7263,21 @@
   [
    "2026-12-03T11:14:17.268966+09:00",
    "AI는 왜곡 우리 지어냅니다 역사도 기록이 비면 문화유산"
+  ],
+  [
+   "2026-12-03T11:18:15.542871+09:00",
+   "신기업가정신협의회 취약계층에 200여 1t 기부 가구에 김치 대한상의"
+  ],
+  [
+   "2026-12-03T11:18:15.542871+09:00",
+   "정부관계 앨리스 요청했다 엔비디아에 일자리"
+  ],
+  [
+   "2026-12-03T11:18:15.542871+09:00",
+   "엔비디아가 SRAM 띄운 파운드리 4나노의 삼성 아마존"
   ]
  ],
- "last_run": "2026-12-03T11:16:32.439752+09:00",
+ "last_run": "2026-12-03T11:18:41.214645+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
