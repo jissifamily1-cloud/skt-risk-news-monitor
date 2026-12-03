@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "http://www.4th.kr/news/articleView.html?idxno=2123323",
-  "https://www.thefairnews.co.kr/news/articleView.html?idxno=96440",
-  "https://www.dizzotv.com/site/data/html_dir/2026/12/03/2026120380086.html",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=304787",
-  "https://www.etnews.com/20261203000243",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720323",
   "https://www.betanews.net/article/view/beta202612030107",
   "https://www.newsis.com/view/NISX20261203_0003894151",
@@ -2999,14 +2994,14 @@
   "https://www.medipana.com/news/articleView.html?idxno=423319",
   "https://www.yna.co.kr/view/AKR20261204006100071?input=1195m",
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5234479",
-  "https://imnews.imbc.com/replay/2026/nwtoday/article/6870848_37012.html"
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/6870848_37012.html",
+  "https://www.edaily.co.kr/News/Read?newsId=01328406645675240&mediaCodeNo=257",
+  "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html?partner=naver",
+  "https://www.newsis.com/view/NISX20261204_0003895251",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/6870849_37012.html",
+  "https://www.news1.kr/world/international-economy/6375732"
  ],
  "seen_titles": [
-  "프로야구KT위즈,아시아쿼터로'MLB출신'좌완투수루이스소프영입",
-  "[AI는지금]중국AI에내준안방…한국이용제한현실로",
-  "SK하이닉스,AI시대맞춰조직재편…R&D·글로벌역량강화",
-  "매출4배키운제논,상장후AI인프라에승부수",
-  "\"상급종합병원은중증진료에집중\"…의료질평가13년만에전면개편",
   "최태원장녀최윤정,수펙스합류..SK그룹,세대교체가속",
   "AI인프라·반도체·에너지역량결집…SK그룹,2027년조직개편·임원...",
   "SK그룹,2027년조직개편·임원인사단행…신규임원112명선임",
@@ -6001,7 +5996,12 @@
   "SK바이오팜,AI역량강화행보…오너최윤정역할확대주목",
   "\"조국팔아넘겨\"젠슨황십자포화…여당마저\"당신말못믿겠다\"",
   "젠슨황\"기밀취급인가있었지만,앨리스황관계보고안해\"",
-  "젠슨황\"칩중국밀반입\"인정‥의혹은대부분부인"
+  "젠슨황\"칩중국밀반입\"인정‥의혹은대부분부인",
+  "[속보]美증시혼조마감…AI발암호해독공포에비트코인급락",
+  "HowtheNvidiaSpyScandalRevealedtheA.I.ArmsRaceofOurTime",
+  "[속보]뉴욕증시,'젠슨황청문회·AI發보안우려'혼조마감…나스닥...",
+  "미상원\"국가안보위협\"‥트럼프\"일하게놔둬야\"",
+  "[속보]미국반도체지수3.9%상승…엔비디아하락에도AMD·마이크론급..."
  ],
  "recent_sigs": [
   [
@@ -6163,9 +6163,17 @@
   [
    "2026-12-04T06:08:25.034136+09:00",
    "밀반입 중국 대부분 부인 젠슨 인정 의혹은"
+  ],
+  [
+   "2026-12-04T06:10:28.388404+09:00",
+   "하락에도 반도체지수 상승 마이크론 AMD 미국"
+  ],
+  [
+   "2026-12-04T06:10:28.388404+09:00",
+   "상원 위협 트럼프 놔둬야 일하게 국가안보"
   ]
  ],
- "last_run": "2026-12-04T06:08:48.022458+09:00",
+ "last_run": "2026-12-04T06:10:47.697575+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
