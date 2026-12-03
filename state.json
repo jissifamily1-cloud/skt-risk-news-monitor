@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.busan.com/view/busan/view.php?code=2026120218160902876",
-  "http://www.newstomato.com/ReadNews.aspx?no=1322794&inflow=N",
-  "https://zdnet.co.kr/view/?no=20261202181443",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3770330",
-  "https://www.wikitree.co.kr/articles/1179691",
-  "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216142",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3770340",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3770333",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447718",
   "http://www.newslock.co.kr/news/articleView.html?idxno=141587",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020180&t=NN",
   "https://www.gukjenews.com/news/articleView.html?idxno=3770353",
@@ -2999,18 +2990,18 @@
   "https://www.financialpost.co.kr/news/articleView.html?idxno=304746",
   "https://www.ktv.go.kr/content/view?content_id=765003",
   "https://www.gukjenews.com/news/articleView.html?idxno=3771122",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090906"
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090906",
+  "https://www.fnnews.com/news/202612021814518687",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3771113",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720300",
+  "https://www.m-i.kr/news/articleView.html?idxno=2026680",
+  "http://www.newsfc.co.kr/news/articleView.html?idxno=82933",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3771127",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3771125",
+  "https://www.pennmike.com/news/articleView.html?idxno=133414",
+  "https://www.nocutnews.co.kr/news/6616466"
  ],
  "seen_titles": [
-  "외교부이메일첨부파일내개인정보추가유출…“공군1호기유출건은...",
-  "청문회나온젠슨황“모른다”답변회피",
-  "외국인'사자'에코스피1%대상승…5300선회복",
-  "국가AI전략위,글로벌AI협력TF출범…해외시장·기술주권확보추진",
-  "대구광역시,겨울철노로바이러스주의당부...47주차환자전주보다...",
-  "오늘안가면최대40%손해…롯데마트서할인하는'특가상품'",
-  "LGU+,세계장애인의날기부금500만원",
-  "대구광역시,12월4일동인·산격청사서단체헌혈...시민도참여",
-  "충남개발공사,AI청렴챗봇도입…청렴문화확산나서",
   "[중국증시-마감]기술주강세에상승",
   "IP공격에인터넷우체국뚫렸다…73만명이름·연락처등유출",
   "‘배드민턴여제’안세영,국방홍보원KFNTV떴다",
@@ -6001,7 +5992,16 @@
   "[리더십]구광모LG그룹회장,실리택한8년…이제는AI승부수",
   "충청권메가프로젝트본궤도···정부종합지원방안마련",
   "매디슨황·스펜서황,엔비디아GTC서로봇부스찾아",
-  "[단독]금감원해킹긴급점검반10명중보험전문인력'0명'"
+  "[단독]금감원해킹긴급점검반10명중보험전문인력'0명'",
+  "AI로되살린독립운동가1만8776명발자취",
+  "대구교통공사,전기설비견학에학생252명참여...만족도4.77점",
+  "정보통신산업진흥원-현대자동차그룹,로봇·AI로오픈소스생태계협력...",
+  "젠슨황,美의회조사다음날GTC깜짝등장…AI보안·국가안보강조",
+  "젠슨황,GTC'깜짝등장'국가안보강조...美의회청문회의식한듯",
+  "젠슨황,워싱턴GTC참석…이안벅과인사나눠",
+  "젠슨황,美국방부에밀마이클과포옹…GTC서AI에이전트안전·보안...",
+  "안랩'드로퍼'팀,AI해킹방어대회종합우승",
+  "코스피,6거래일째오르며5500선향해…코스닥도2%대↑"
  ],
  "recent_sigs": [
   [
@@ -7367,9 +7367,13 @@
   [
    "2026-12-03T11:44:16.149312+09:00",
    "보험 긴급점검반 전문인력 10명 0명 금감원"
+  ],
+  [
+   "2026-12-03T11:46:27.979331+09:00",
+   "향해 오르며 코스닥도 6거래일째 코스피 5500선"
   ]
  ],
- "last_run": "2026-12-03T11:44:47.117817+09:00",
+ "last_run": "2026-12-03T11:46:44.338895+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
