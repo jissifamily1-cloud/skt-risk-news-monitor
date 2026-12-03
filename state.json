@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.enetnews.co.kr/news/articleView.html?idxno=57056",
-  "https://www.ajunews.com/view/20261202145122480",
-  "https://www.khan.co.kr/article/202612021524011",
-  "https://www.insight.co.kr/news/584527",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=304577",
-  "https://biz.chosun.com/it-science/ict/2026/12/02/QKBOK2BHQFEJXKTF3LXS7N2Q2A/",
-  "https://www.mk.co.kr/article/12224011",
-  "http://www.yonhapnewstv.co.kr/news/AKR20261202152321pcR",
-  "https://www.joongangenews.com/news/articleView.html?idxno=568254",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594046107208",
-  "https://byline.network/?p=9004111222630088",
   "https://imnews.imbc.com/news/2026/econo/article/6870362_36932.html",
   "https://www.wikitree.co.kr/articles/1179763",
   "https://www.gukjenews.com/news/articleView.html?idxno=3770071",
@@ -2999,20 +2988,20 @@
   "http://coinreaders.com/275315",
   "https://www.epnc.co.kr/news/articleView.html?idxno=410659",
   "https://www.segye.com/newsView/20261203503835?OutUrl=naver",
-  "http://coinreaders.com/275316"
+  "http://coinreaders.com/275316",
+  "https://sports.donga.com/ent/article/all/20261203/135134860/1",
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000089303",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030020&t=NN",
+  "https://www.newsis.com/view/NISX20261203_0003893639",
+  "https://www.eroun.net/news/articleView.html?idxno=97356",
+  "https://www.aitimes.kr/news/articleView.html?idxno=43005",
+  "https://daily.hankooki.com/news/articleView.html?idxno=1431677",
+  "https://www.newsmap.co.kr/news/articleView.html?idxno=6182",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030027&t=NN",
+  "https://www.viva100.com/article/20261203500180",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085279"
  ],
  "seen_titles": [
-  "크래프톤,AI펠로우십5기모집…장학생참여논문21편국제학회채택",
-  "'N잡AI전송기',PC버전주요기능무료오픈",
-  "AI시대사이버보안재정비…정부·학계\"기초보안부터강화해야\"",
-  "모두의AI에서KTX예매가능해진다…에이닷올·톡톡박사·이음큐브로출...",
-  "반복적'노쇼'하는노소영,수사시한은코앞...\"공소청,비자금실체규...",
-  "[상생경영]고객목소리로서비스바꾼KT…'고객의날'성과공유",
-  "엔비디아,스페이스X와우주AI서버개발…내년첫발사",
-  "코스피나흘째상승중인데…외국인,장바구니에뭘담았나",
-  "백악관\"美상무,의회청문회출석할것…일정재조정\"",
-  "삼성화재위탁업체'메타엠'해킹...고객휴대전화번호18건유출",
-  "삼성화재,위탁업체해킹고객정보유출…휴대전화번호18건",
   "스틸리언연구원3명,국방해킹대회대학생부1위",
   "\"12시서울→부산표끊어줘\"‥'모두의AI'에KTX예매추가",
   "내년수능때는재난문자안간다...대신정부가선택한'이것'",
@@ -6001,7 +5990,18 @@
   "[AI출근길]묻지않아도일정챙기는AI…월20달러플러스로",
   "엔비디아,공장부터농장까지피지컬AI로봇확산…산업현장바꾼다",
   "5거래일연속오른코스피…추세전환관건은‘6000선’돌파",
-  "[서학개미레이더]엔비디아주가2.5~3%↓…서학개미SOXL에4.2조"
+  "[서학개미레이더]엔비디아주가2.5~3%↓…서학개미SOXL에4.2조",
+  "황인엽·남지현,ENA‘찐한고백:183Hz’주연확정…2027년하반기방...",
+  "AI비서'피클'돌풍…제미나이제치고신규설치3위",
+  "\"트럼프·러트닉주식회사\"…美경제지가작심비판한이유",
+  "코스피,美기술주약세에도장초반강보합…외국인'사자'",
+  "LG유플러스,사옥에디지털자선냄비설치…임직원나눔참여확대",
+  "KT,글로벌AI토큰시장진출한달만에5000억토큰처리…국내소버...",
+  "G마켓,오픈AI와손잡고AI쇼핑시장공략…상품검색부터결제까지",
+  "놀유니버스,오픈AI닷츠에여행·여가상품연계…탐색부터예약지원...",
+  "213조팔아치우더니코스피6.7조담았다…돌변한외국인,뭐담았나봤더...",
+  "[특징주]삼성전자·SK하이닉스강보합…美반도체주약세에도소폭상...",
+  "트럼프와엔비디아,국가안보흔드는권력과자본의위험한거래"
  ],
  "recent_sigs": [
   [
@@ -6827,9 +6827,17 @@
   [
    "2026-12-03T09:12:16.906779+09:00",
    "2조 주가 서학개미 SOXL에"
+  ],
+  [
+   "2026-12-03T09:14:17.170838+09:00",
+   "흔드는 거래 자본의 트럼프와 권력과 국가안보 위험한"
+  ],
+  [
+   "2026-12-03T09:14:17.170838+09:00",
+   "강보합 삼성전자 SK하이닉스 약세에도 소폭 반도체주"
   ]
  ],
- "last_run": "2026-12-03T09:12:42.212387+09:00",
+ "last_run": "2026-12-03T09:14:35.592643+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
