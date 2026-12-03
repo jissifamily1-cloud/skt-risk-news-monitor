@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350215.html",
-  "https://www.kdpress.co.kr/news/articleView.html?idxno=210181",
   "https://www.newspim.com/news/view/20261203000910",
   "http://www.srtimes.kr/news/articleView.html?idxno=219368",
   "https://biz.chosun.com/distribution/food/2026/12/03/GLF4P7JGN5BYZMZMTLNP35ODNU/",
@@ -2999,11 +2997,11 @@
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040011&t=NN",
   "http://www.inews24.com/view/2033731",
   "https://www.edaily.co.kr/News/Read?newsId=01561286645675240&mediaCodeNo=257",
-  "http://www.beyondpost.co.kr/view.php?ud=2026120406354970852aaae0046f_30"
+  "http://www.beyondpost.co.kr/view.php?ud=2026120406354970852aaae0046f_30",
+  "https://www.hankookilbo.com/news/article/A2026120406270003339?did=NA",
+  "https://zdnet.co.kr/view/?no=20261204064222"
  ],
  "seen_titles": [
-  "[인사]SKT,MNO·AI유기적연결·역량결집위한'사업총괄'체제로조...",
-  "SKT,통신·AI묶는다…'사업총괄'에한명진사장선임",
   "SK그룹,차세대인재전진배치...최태원장녀최윤정수펙스로",
   "SK,신규임원112명선임…최태원장녀최윤정수펙스로",
   "SK브로드밴드,AX추진실·사업개발실신설…신임임원8명발탁",
@@ -6001,7 +5999,9 @@
   "美증시혼조마감…\"암호위험하다\"경고에보안주14%급등",
   "속속빗장⋯네이버,AI비서'피클'로그인연동제한",
   "트럼프\"젠슨황만한사람없어…의회,큰문제없으면조사끝내야\"",
-  "앤트로픽,8%넘게급등하며6거래일연속상승...시총,1조6천억달러돌..."
+  "앤트로픽,8%넘게급등하며6거래일연속상승...시총,1조6천억달러돌...",
+  "젠슨황\"中정보기관연계의심못했다\"…여야\"당신말못믿겠다\"",
+  "3시간청문회에도엔비디아반도체우회수출의혹여전"
  ],
  "recent_sigs": [
   [
@@ -6267,9 +6267,17 @@
   [
    "2026-12-04T06:44:17.518607+09:00",
    "없으면 트럼프 없어 만한 젠슨 문제 사람 조사 의회 끝내야"
+  ],
+  [
+   "2026-12-04T06:46:16.329457+09:00",
+   "여전 3시간 의혹 반도체 청문회에도 우회수출"
+  ],
+  [
+   "2026-12-04T06:46:16.329457+09:00",
+   "당신 정보기관 의심 했다 여야 믿겠다 젠슨 연계"
   ]
  ],
- "last_run": "2026-12-04T06:44:35.740322+09:00",
+ "last_run": "2026-12-04T06:46:36.713009+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
