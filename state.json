@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447772",
-  "https://view.asiae.co.kr/article/2026120308195109843",
-  "https://zdnet.co.kr/view/?no=20261203023709",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720178",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720177",
-  "http://www.ftoday.co.kr/news/articleView.html?idxno=371143",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720172",
-  "https://news.bizwatch.co.kr/article/finance/2026/12/02/0034",
-  "http://www.yonhapnewstv.co.kr/news/MYH202612030830083kI",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001193",
   "http://www.newsroad.co.kr/news/articleView.html?idxno=68859",
   "https://www.mediapen.com/news/view/1141967",
   "https://www.news1.kr/finance/market-exr/6374237",
@@ -2999,19 +2989,19 @@
   "https://www.cstimes.com/news/articleView.html?idxno=730590",
   "https://www.edaily.co.kr/News/Read?newsId=01823686645674912&mediaCodeNo=257",
   "https://www.g-enews.com/view.php?ud=202612031419266655b065b72042_1",
-  "https://www.joongangenews.com/news/articleView.html?idxno=568673"
+  "https://www.joongangenews.com/news/articleView.html?idxno=568673",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3771655",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876362&plink=ORI&cooper=NAVER",
+  "http://www.newstomato.com/ReadNews.aspx?no=1322971&inflow=N",
+  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611300950439520106345",
+  "https://www.ajunews.com/view/20261203142517786",
+  "https://www.hankyung.com/article/202612038130i",
+  "https://www.yna.co.kr/view/AKR20261203174000030?input=1195m",
+  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269446",
+  "https://www.etoday.co.kr/news/view/2656642",
+  "https://www.edaily.co.kr/News/Read?newsId=04086886645674912&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "놀유니버스,오픈AI'닷츠'에상품연계…\"글로벌고객확대\"",
-  "젠슨황,엔비디아행사깜짝등장...패널세션서20분발언",
-  "딥시크,화웨이AI칩용추론코드공개…엔비디아의존도낮추기속도",
-  "엔비디아악재에비트코인도6만달러무너져…美고용지표가변수",
-  "KT알파쇼핑,해외골프여행특집방송…괌·코타키나발루·사이판총출...",
-  "앤트로픽,중국인안뽑는다?…전오픈AI연구원주장'시끌'",
-  "[현장에서]해킹전수점검반복적자료요구…금융사\"정작보안은…\"",
-  "\"젠슨황'中우회반출'인정\"…美국무,우크라전확전경고",
-  "[굿모닝美증시]뉴욕증시혼조마감…엔비디아3%급락에나스닥하락",
-  "[증시전망대]코스피5거래일연속상승…美기술주흔들림에반도체경...",
   "[美증시]중국3대빅테크'脫엔비디아'본격화…엔플레임·캠브리콘수...",
   "삼전닉스,프리마켓서1%대약세…美AI주'숨고르기'",
   "[삼성증권해킹리포트]\"보안S등급이라더니\"…박종문연임가도'악재...",
@@ -6001,7 +5991,17 @@
   "정의선회장\"전기차생산세액공제혜택,가격인하로소비자에돌려줄...",
   "AI가AI노렸다…퍼플렉시티,'AI해킹에이전트'에2주간공격받아",
   "SK바이오팜,최태원장녀'최윤정'전략·AX부문장으로승진",
-  "젠슨황,美상원청문회앞두고GTC깜짝등장…\"국가안보명심해야\""
+  "젠슨황,美상원청문회앞두고GTC깜짝등장…\"국가안보명심해야\"",
+  "iM금융그룹iM캐피탈,가족친화인증재인증획득...일·가정양립지원",
+  "[취재파일]아이언맨의자비스처럼선거방송에등장한AI비서…AI시대,...",
+  "AI에이전트시대본격화…'데이터접근권'쟁점부상",
+  "[더벨][thebellnote]초다수결,아군도적군도없다",
+  "[AJU+MONEY]2026재테크승자는?'미우나고우나'수익률1위는삼전닉스",
+  "\"공개청문회원하나?숨길게없다!\"큰소리치고'비공개'로바꾼러트닉...",
+  "중기부,'모두의창업'정보유출업체퇴출…1년간참여제한",
+  "KT,글로벌AI토큰시장진출한달만에5000억개사용",
+  "아시아증시,A주반등에도중화권증시만약세⋯日닛케이1.6%↑",
+  "오늘의인사종합"
  ],
  "recent_sigs": [
   [
@@ -7079,9 +7079,21 @@
   [
    "2026-12-03T17:16:17.563968+09:00",
    "젠슨 10년 던져졌다 떡밥은 전에 웬수야"
+  ],
+  [
+   "2026-12-03T17:20:29.388194+09:00",
+   "데이터 쟁점 에이전트 접근권 본격화 시대 부상"
+  ],
+  [
+   "2026-12-03T17:20:29.388194+09:00",
+   "인사 오늘의"
+  ],
+  [
+   "2026-12-03T17:20:29.388194+09:00",
+   "반등에도 아시아증시 약세 중화권 A주 닛케이 증시만"
   ]
  ],
- "last_run": "2026-12-03T17:18:34.091600+09:00",
+ "last_run": "2026-12-03T17:20:49.809150+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
