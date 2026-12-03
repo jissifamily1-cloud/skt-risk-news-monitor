@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.joseilbo.com/news/news_read.php?uid=580966&class=17",
-  "https://www.ceoscoredaily.com/page/view/2026120215464588191",
-  "https://www.edaily.co.kr/News/Read?newsId=01587526645674912&mediaCodeNo=257",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16292000",
-  "https://www.safetimes.co.kr/news/articleView.html?idxno=248138",
-  "https://www.globale.co.kr/news/articleView.html?idxno=41997",
-  "https://www.fnnews.com/news/202612030656105467",
-  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5234286",
   "https://www.hankyung.com/article/2026120360057",
   "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350003.html",
   "https://www.dailian.co.kr/news/view/1722757/?sc=Naver",
@@ -2999,17 +2991,17 @@
   "https://www.getnews.co.kr/news/articleView.html?idxno=889446",
   "https://www.news2day.co.kr/article/20261203500296",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390217.html",
-  "https://www.donga.com/news/It/article/all/20261203/135136483/1"
+  "https://www.donga.com/news/It/article/all/20261203/135136483/1",
+  "https://www.fntimes.com/html/view.php?ud=20261203161551615fa6b69a559_18",
+  "https://www.edaily.co.kr/News/Read?newsId=02971686645674584&mediaCodeNo=257",
+  "https://news.bbsi.co.kr/news/articleView.html?idxno=4122748",
+  "http://www.issuenbiz.com/news/articleView.html?idxno=82308",
+  "https://www.thepowernews.co.kr/view.php?ud=20261203162434898de3f0aa1be_7",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=304864",
+  "https://www.it-b.co.kr/news/articleView.html?idxno=90983",
+  "http://www.koreastocknews.com/news/articleView.html?idxno=122653"
  ],
  "seen_titles": [
-  "GS건설,폐배터리사업접고AI데이터센터로…신사업축이동",
-  "'부자아빠,가난한아빠'저자\"금융시장붕괴진행중…비트코인도추가...",
-  "코스피야간선물상승세…삼성전자·SK하이닉스또오를까",
-  "[오늘의주요일정·3일]김건희'매관매직'상고심선고",
-  "美법무장관\"엔비디아·젠슨황수사대상아니다\"",
-  "美법무,엔비디아·젠슨황수사부인\"좋은기업이자시민\"",
-  "12월3일(목)굿모닝MBN주요뉴스",
-  "\"돈잃어도명성잃지마라\"…버핏,후계자도붙잡지않았다",
   "美상무,엔비디아대중칩수출논란에17일상원증언",
   "美증시,AI주반등'삼일천하'에혼조…엔비디아또3%급락",
   "[MUSTKNOW5]젠슨황,GTC서여유로운모습…“엔비디아,2주간그리웠다...",
@@ -6001,7 +5993,15 @@
   "삼전닉스,2~3%대상승…'20만전자·130만닉스'회복",
   "(마감시황)코스피,6거래일연속상승…한달만에5,500선회복",
   "'반도체투톱반등'삼성전자20만·SK하이닉스130만되찾아",
-  "퍼플렉시티노린‘AI해커’,AI가잡아냈다"
+  "퍼플렉시티노린‘AI해커’,AI가잡아냈다",
+  "가온전선美법인,구글과공급계약2년연장…1.3조추가공급",
+  "'네이버참여'엔비디아차세대AI'네모트론4'…내년초공개",
+  "SK그룹,2027년조직개편·임원인사…AI·반도체집중",
+  "SK그룹,AI시대이끌차세대리더전진배치...최태원장녀최윤정수...",
+  "LG유플러스,사옥3곳에디지털자선냄비설치…26일까지모금",
+  "[AI트렌드]KT,'오픈라우터'입점...AI토큰5000억개돌파",
+  "젠슨황엔비디아CEO,'GTC2026'서AI에이전트안전성·보안논의",
+  "티오더,해킹으로점주·고객정보유출···피해규모미공개"
  ],
  "recent_sigs": [
   [
@@ -7075,9 +7075,13 @@
   [
    "2026-12-03T16:26:16.286084+09:00",
    "노린 잡아냈다 AI가 해커"
+  ],
+  [
+   "2026-12-03T16:28:16.484829+09:00",
+   "돌파 오픈라우터 토큰 입점 ~KT 5000억"
   ]
  ],
- "last_run": "2026-12-03T16:26:35.905602+09:00",
+ "last_run": "2026-12-03T16:28:32.913872+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
