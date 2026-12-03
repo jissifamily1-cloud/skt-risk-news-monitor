@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=02007366645674912&mediaCodeNo=257",
-  "https://econotimes.com/Grok-Build-Adds-OpenAI-s-GPT-6-2-Models-to-Terminal-Coding-Agent-1782759",
-  "https://zdnet.co.kr/view/?no=20261203085811",
-  "http://www.newsprime.co.kr/news/article.html?no=757557",
-  "https://theviewers.co.kr/View.aspx?No=4341100",
-  "https://www.news1.kr/it-science/internet-platform/6374339",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=889829",
   "https://www.aitimes.kr/news/articleView.html?idxno=42992",
   "http://www.dailysmart.co.kr/news/articleView.html?idxno=133534",
@@ -2999,15 +2993,15 @@
   "https://www.womentimes.co.kr/news/articleView.html?idxno=108509",
   "https://news.ifm.kr/news/articleView.html?idxno=486348",
   "https://www.getnews.co.kr/news/articleView.html?idxno=889486",
-  "https://news.skbroadband.com/news/articleView.html?idxno=245003"
+  "https://news.skbroadband.com/news/articleView.html?idxno=245003",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001515",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001606",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=889483",
+  "https://www.hani.co.kr/arti/economy/marketing/1290427.html",
+  "https://www.newspim.com/news/view/20261203001291",
+  "https://www.joongang.co.kr/article/25484415"
  ],
  "seen_titles": [
-  "GrokBuildAddsOpenAI’sGPT-6.2ModelstoTerminalCodingAgent",
-  "최대1000명인적성검사한번에요청…나인하이어,행동과학연구소무...",
-  "쏠리드,북미실내통신망수요확대…日시장성장기대↑",
-  "[유통갤러리]롯데홈쇼핑,올해뷰티판매1위‘세포랩’연말특집방...",
-  "챗GPTAI에이전트'닷츠'…올영·무신사와연동된다",
-  "[증권가H]예탁원,국채통합계좌통합정보플랫폼개설등",
   "엔비디아,에이전틱AI부터피지컬AI까지오픈모델생태계확장…산업...",
   "LG유플러스,사옥에구세군디지털자선냄비설치…임직원참여형나눔...",
   "오픈AI'닷츠'로올리브영·무신사쇼핑한다",
@@ -6001,7 +5995,13 @@
   "삼성·LG·현대차,내년1월'CES2027'서피지컬AI휴머노이드맞대결",
   "KT계열사잇단개인정보유출…새노조,박윤영에경영쇄신촉구",
   "KT,글로벌AI토큰시장진출한달…5000억토큰처리",
-  "천안곳곳에서이어진나눔…'희망2027'모금캠페인"
+  "천안곳곳에서이어진나눔…'희망2027'모금캠페인",
+  "출시앞둔'모두의AI'…서비스경쟁력은넘어야할과제",
+  "문경시,민선9기첫기업유치성과…머큐리광통신과MOU체결",
+  "유통·여행업계,챗GPT'닷츠'도입...AI에이전트쇼핑확대",
+  "정의선“생산세액공제혜택소비자에돌려주기로정부와약속…차값낮...",
+  "진옥동號신한금융도'쇄신'택했다…호실적에도은행장줄줄이교체",
+  "“이건한국에나있다”IFRS委도포기한정체불명PRS…주가내리면손..."
  ],
  "recent_sigs": [
   [
@@ -7079,9 +7079,13 @@
   [
    "2026-12-03T17:54:17.746622+09:00",
    "나눔 곳곳에서 캠페인 이어진 천안 희망2027 모금"
+  ],
+  [
+   "2026-12-03T17:56:18.200126+09:00",
+   "포기한 한국에나 정체불명 있다 IFRS 주가 내리면 PRS 이건"
   ]
  ],
- "last_run": "2026-12-03T17:54:33.715391+09:00",
+ "last_run": "2026-12-03T17:56:39.848052+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
