@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447902",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510794",
-  "https://www.etoday.co.kr/news/view/2656470",
-  "https://www.newspim.com/news/view/20261203000996",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090826",
-  "https://www.news2day.co.kr/article/20261203500197",
-  "https://biz.chosun.com/industry/company/2026/12/03/EC3OHQ6VDNBLZI53KBM4PCLWX4/",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447903",
   "https://www.viva100.com/article/20261203500877",
   "https://www.etnews.com/20261203000304",
   "https://www.hankookilbo.com/news/article/A2026120310540004513?did=NA",
@@ -2999,17 +2991,17 @@
   "https://www.ziksir.com/news/articleView.html?idxno=155745",
   "https://biz.sbs.co.kr/article_hub/20000350773?division=NAVER",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000089807",
-  "http://www.yonhapnewstv.co.kr/news/AKR20261204074731SbQ"
+  "http://www.yonhapnewstv.co.kr/news/AKR20261204074731SbQ",
+  "https://www.kbmaeil.com/article/20261204500016",
+  "https://www.upkoreanews.kr/news/articleView.html?idxno=101554",
+  "https://www.thebigdata.co.kr/view.php?ud=202612040745425838d0a8833aad_23",
+  "https://biz.sbs.co.kr/article_hub/20000350792?division=NAVER",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=889523",
+  "https://www.edaily.co.kr/News/Read?newsId=01813846645675240&mediaCodeNo=257",
+  "https://biz.sbs.co.kr/article_hub/20000350774?division=NAVER",
+  "https://news.bizwatch.co.kr/article/healthcare/2026/12/03/0012"
  ],
  "seen_titles": [
-  "[SK사단]SK그룹,반도체·AIDC전진배치…최태원장녀최윤정,수펙스...",
-  "SK그룹,2027년조직개편·임원인사…반도체·AIDC·에너지솔루션...",
-  "'반도체·AI인프라·에너지'힘싣는SK그룹,조직개편·임원인사",
-  "\"서비스부터일하는방식까지AI로\"…SK브로드밴드,2027년조직개편·임...",
-  "SK브로드밴드AX추진실·사업개발실신설,신임임원8명선임",
-  "SK브로드밴드,AX추진실·사업개발실신설…신임임원8명",
-  "SK브로드밴드,'Bworld'전면개편…AI검색창으로고객편의높인다",
-  "SKB,‘AX추진실’신설…미래성장동력위한리더십세대교체",
   "李대통령\"사이버보안차르논의속도내라\"…범정부대응체계주문",
   "[2027예산]중기부,18조2869억확정…창업활성화·양극화해소",
   "리트리버,NH농협오픈이노베이션'우수협업상'수상...PoC성과인정",
@@ -6001,7 +5993,15 @@
   "\"기존암호뚫린다\"美경고에비트코인폭락…보안주14%불꽃",
   "[부자들의투자노트]누빈\"AI외종목에도투자해야\"",
   "테슬라·스페이스X합병임박설확산…덴홈의장은\"합의미정\"",
-  "안보위협현실화?…\"엔비디아칩훈련中위성,美기지공격활용\""
+  "안보위협현실화?…\"엔비디아칩훈련中위성,美기지공격활용\"",
+  "美암호보안경고에양자주급등·가상자산주급락",
+  "[오늘증시전망]코스피5,500선회복…6거래일연속상승에외국인수...",
+  "삼성,12월대기업집단브랜드평판빅데이터1위…KT·현대자동차순",
+  "'감싸고지켜주기'트럼프·젠슨황'청문회브로맨스'",
+  "메모리주,골드만삭스'마이크론매수'상향에급반등",
+  "코스피급반등에도PER3배대…추가상승가를변수는?",
+  "[비즈나우]엔비디아쪼개기?…분할론제기",
+  "제약·바이오,오너후계자전진배치…경영보폭넓혀"
  ],
  "recent_sigs": [
   [
@@ -6463,9 +6463,21 @@
   [
    "2026-12-04T07:50:28.313133+09:00",
    "만의 매수 8년 통신장비주 집중 호황 온다 무선"
+  ],
+  [
+   "2026-12-04T07:52:18.235053+09:00",
+   "후계자 배치 전진 바이오 보폭 제약 오너 넓혀 경영"
+  ],
+  [
+   "2026-12-04T07:52:18.235053+09:00",
+   "PER 코스피 추가 3배대 상승 급반등에도 가를 변수는"
+  ],
+  [
+   "2026-12-04T07:52:18.235053+09:00",
+   "제기 쪼개기 분할론"
   ]
  ],
- "last_run": "2026-12-04T07:50:50.213012+09:00",
+ "last_run": "2026-12-04T07:52:44.924740+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
