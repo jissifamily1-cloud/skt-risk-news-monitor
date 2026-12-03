@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pressman.kr/news/articleView.html?idxno=104793",
-  "https://www.tokenpost.kr/news/economy/446846",
-  "https://www.thelec.kr/news/articleView.html?idxno=66252",
-  "http://www.4th.kr/news/articleView.html?idxno=2123247",
-  "https://www.news2day.co.kr/article/20261127500137",
-  "https://www.g-enews.com/view.php?ud=202611271418461303923c501012_1",
-  "https://www.edaily.co.kr/News/Read?newsId=04998726645674256&mediaCodeNo=257",
-  "https://www.asiaa.co.kr/news/articleView.html?idxno=274147",
-  "https://www.dailian.co.kr/news/view/1722643/?sc=Naver",
   "http://www.thefirstmedia.net/news/articleView.html?idxno=215418",
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499738",
   "http://www.thefirstmedia.net/news/articleView.html?idxno=215406",
@@ -2999,18 +2990,18 @@
   "https://www.ezyeconomy.com/news/articleView.html?idxno=242455",
   "https://www.viva100.com/article/20261203500402",
   "https://biz.sbs.co.kr/article_hub/20000350555?division=NAVER",
-  "http://www.journalist.or.kr/news/article.html?no=62228"
+  "http://www.journalist.or.kr/news/article.html?no=62228",
+  "https://www.mdtoday.co.kr/news/articleView.html?idxno=629237",
+  "https://www.mt.co.kr/living/2026/12/03/2026120309564612657",
+  "https://www.viva100.com/article/20261203500514",
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=402812",
+  "https://www.newsis.com/view/NISX20261203_0003893983",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000002491",
+  "https://www.edaily.co.kr/News/Read?newsId=02581366645674912&mediaCodeNo=257",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875663&plink=ORI&cooper=NAVER",
+  "https://byline.network/?p=9004111222630246"
  ],
  "seen_titles": [
-  "[데일리픽]AI반도체기판도공급난…'투자의신'워런버핏별세",
-  "발전공기업,창업지원·지역상생성과로나란히정부표창",
-  "[국제금융브리핑]美사이버먼데이매출전망157억달러로상향...독일...",
-  "'역대최대규모'세미콘코리아,내년2월17일개최",
-  "제조업AX대전환…숙련인력넘어AI융합인재확보경쟁",
-  "[재계인사이드]삼성전자로봇사업본격화로엔비디아역할대체?",
-  "[주간증시전망]젠슨황복귀에도'롤러코스피'…美청문회·고용지표...",
-  "HP,사내서대형AI돌리는'ZGX퓨리'출시",
-  "[A보험가소식]현대해상,'온동네가초대합니다'연말육아축제4일...",
   "AI와대화하며기차표예매…코레일,‘모두의AI’에API개방",
   "코레일,'모두의AI'에열차예매연동…대화로승차권구매",
   "[포토]SKT가준비하는모두의AI",
@@ -6001,7 +5992,16 @@
   "'가짜뉴스'라던젠슨황,AI칩中우회반출인정…커지는안보리스크",
   "NH아문디운용“AI수요여전히탄탄⋯증시조정은자금조달부담탓”",
   "\"젠슨황,의회진술과평소해명'모순'\"NYT",
-  "AI해킹진화,언론사도예외아냐…\"대처법시시각각파악\""
+  "AI해킹진화,언론사도예외아냐…\"대처법시시각각파악\"",
+  "황인엽·남지현,8년만에재회한사수와부사수…'찐한고백'주연확정",
+  "G마켓,챗GPT'닷츠'와협력...상품비교부터할인혜택적용까지",
+  "[장중시황]코스피,6거래일째상승…기관매수세에5400선돌파",
+  "KOTRA아카데미,'생성형AI활용글로벌마케팅초급'과정12월21일개...",
+  "수호아이오,신한카드에블록체인보안노하우전수…스테이블코인시...",
+  "첨단AI는일시중단,초지능은영구금지…샌더스,美의회에촉구",
+  "오픈AI,머스크회사에AI끊겠다더니…3개월만에'없던일로'",
+  "공화당'잠룡'루비오미국국무장관\"대선얘기는노코멘트\"",
+  "쿤텍,가짜서버·계정으로AI해킹유인하는기술고도화"
  ],
  "recent_sigs": [
   [
@@ -7175,9 +7175,17 @@
   [
    "2026-12-03T10:52:16.072887+09:00",
    "지능을 AI는 뛰어넘을 있을까 인간의"
+  ],
+  [
+   "2026-12-03T10:54:18.911888+09:00",
+   "끊겠다더니 없던 머스크 일로 3개월 회사에 만에"
+  ],
+  [
+   "2026-12-03T10:54:18.911888+09:00",
+   "쿤텍 기술 서버 가짜 유인하는 고도화 계정으로"
   ]
  ],
- "last_run": "2026-12-03T10:52:37.375999+09:00",
+ "last_run": "2026-12-03T10:54:43.202233+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
