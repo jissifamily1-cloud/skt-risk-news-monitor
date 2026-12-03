@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/it-science/cc-newmedia/6375080",
-  "https://www.yna.co.kr/view/AKR20261203132300001?input=1195m",
-  "https://www.ajunews.com/view/20261203144604898",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3771359",
-  "https://www.sedaily.com/article/20122339",
   "http://www.smedaily.co.kr/news/articleView.html?idxno=367024",
   "https://www.ddaily.co.kr/page/view/2026120314425033779",
   "https://www.meconomynews.com/news/articleView.html?idxno=204472",
@@ -2999,14 +2994,14 @@
   "https://daily.hankooki.com/news/articleView.html?idxno=1432159",
   "https://www.ajunews.com/view/20261204083702664",
   "https://www.sidae.com/article/2026120408360033471",
-  "https://www.news1.kr/finance/market-exr/6375800"
+  "https://www.news1.kr/finance/market-exr/6375800",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261204084341sLX",
+  "http://www.newsprime.co.kr/news/article.html?no=757784",
+  "https://www.livebiz.today/news/articleView.html?idxno=207240",
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=173768",
+  "https://www.edaily.co.kr/News/Read?newsId=01977846645675240&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "SK오너3세최윤정수펙스추구협의회합류...신규임원112명선임",
-  "SK브로드밴드,AX추진실·사업개발실신설…임원8명발탁",
-  "SKB조직개편…AX추진실·사업개발실신설",
-  "최태원장녀최윤정,SK수펙스합류…그룹미래R&D지원맡는다",
-  "방미통위내년도지역·중소방송예산114억,올해보다두배증가",
   "구글본사임원,방미통위찾아\"시정명령성실히이행\"",
   "李대통령\"해킹공격에철통같은사이버보안장성구축할때\"",
   "프로야구SSG,'FA최대어'구자욱과8년308억원계약…KBO리그역대최...",
@@ -6001,7 +5996,12 @@
   "SK네트웍스,조직개편·임원인사…AI실행력강화",
   "'AI컴퍼니'속도내는SK네트웍스…AI사업추진부문·인텔리전스랩신설",
   "젠슨황,청문회서앨리스황불륜인정…\"올해초관계끝나\"",
-  "코인시장불안이반도체엔호재…삼전닉스7거래일강세"
+  "코인시장불안이반도체엔호재…삼전닉스7거래일강세",
+  "메타,휴대용AI기기'뮤즈참'출시…\"AI생태계확장\"",
+  "[해외시황]뉴욕증시,AI發보안위협우려에'혼조'…나스닥0.34%↑",
+  "젠슨황,엔비디아칩中밀반입공개인정...의원들\"안보위협\"질타에트...",
+  "뉴욕증시다우지수'하락'...IBM·CSCO'껑충'vsCRM'급락'",
+  "딥시크,이젠무료공개안한다…커지는'AI안전공포'탓"
  ],
  "recent_sigs": [
   [
@@ -6623,9 +6623,17 @@
   [
    "2026-12-04T08:44:16.930816+09:00",
    "반도체엔 시장 7거래일 삼전닉스 강세 호재 코인 불안이"
+  ],
+  [
+   "2026-12-04T08:46:16.840951+09:00",
+   "CRM 다우지수 IBM 껑충 뉴욕증시 vs CSCO 급락 하락"
+  ],
+  [
+   "2026-12-04T08:46:16.840951+09:00",
+   "공개 이젠 무료 안전 한다 공포 커지는 딥시크"
   ]
  ],
- "last_run": "2026-12-04T08:44:36.290159+09:00",
+ "last_run": "2026-12-04T08:46:35.218675+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
