@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://gamefocus.co.kr/detail.php?number=180941",
-  "http://www.weeklytoday.com/news/articleView.html?idxno=804275",
-  "https://www.fnnews.com/news/202612021617551485",
-  "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1784629",
-  "https://www.hankyung.com/article/202612025042i",
-  "https://www.mk.co.kr/article/12224095",
-  "http://www.4th.kr/news/articleView.html?idxno=2123237",
-  "https://www.viva100.com/article/20261202501284",
-  "https://www.edaily.co.kr/News/Read?newsId=03791686645674584&mediaCodeNo=257",
-  "http://www.yonhapnewstv.co.kr/news/AKR20261202162714fcy",
-  "https://www.mediapen.com/news/view/1141895",
   "https://www.news1.kr/world/usa-canada/6373671",
   "https://hbnpress.com/news/view/1065597851698067",
   "https://www.bloter.net/news/articleView.html?idxno=680207",
@@ -2999,20 +2988,20 @@
   "https://www.aitimes.kr/news/articleView.html?idxno=43009",
   "http://www.yonhapnewstv.co.kr/news/AKR20261203101417quK",
   "https://www.e-science.co.kr/news/articleView.html?idxno=141381",
-  "https://www.edaily.co.kr/News/Read?newsId=02397686645674912&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=02397686645674912&mediaCodeNo=257",
+  "https://m.sports.naver.com/basketball/article/065/0000305480",
+  "https://www.mydaily.co.kr/page/view/2026120310131213947",
+  "https://www.dailian.co.kr/news/view/1722855/?sc=Naver",
+  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023231",
+  "https://news.tf.co.kr/read/ptoday/2396358.htm",
+  "https://www.starnewskorea.com/sports/2026/12/03/2026120310133838713",
+  "https://biz.heraldcorp.com/article/10957727",
+  "https://www.smartbizn.com/news/articleView.html?idxno=161383",
+  "https://www.thebigdata.co.kr/view.php?ud=2026120309571929100a47484cf8_23",
+  "https://www.news1.kr/industry/distribution/6374573",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875555&plink=ORI&cooper=NAVER"
  ],
  "seen_titles": [
-  "신라문화제,경주관광의판키웠다",
-  "엔비디아,AI에이전트가속·보안인프라공개…'베라RTXPRO서버'·'그...",
-  "[위클리오늘]온라인게임_크래프톤,넷마블(12.2)",
-  "'내년대만위기설'에日긴장\"충돌전부터경제충격\"",
-  "마라톤,상설PvE모드와함께무료플레이주간연다",
-  "[마감시황]돌아오는외국인,5거래일연속매수...로봇·보안주는차익...",
-  "KTX예매도AI에말로요청…‘모두의AI’에기능탑재",
-  "AI다음은양자…전국지자체'퀀텀산업'주도권경쟁",
-  "“내일부산행KTX두자리잡아줘”…말한마디로끝나는AI기차표예...",
-  "엔비디아\"AI컴퓨터8대연결해초거대AI도로컬구동한다\"",
-  "젠슨황'반나절청문회'종료…가장많이한말은\"기억안나\"",
   "코스피,외국인매수에5340선상승마감…4거래일연속강세",
   "젠슨황,엔비디아AI칩中밀반입첫인정…美의회\"고의적외면\"",
   "삼성화재,위탁업체해킹고객휴대전화번호18건유출",
@@ -6001,7 +5990,18 @@
   "\"묻기전에판단하고스스로일한다\"…오픈AI,능동형AI에이전트'닷츠...",
   "美하원외교위원장\"엔비디아법무총괄진술,젠슨황과달라\"",
   "SK브로드밴드,'Bworld'AI개편…상품추천부터고객상담까지자동화",
-  "\"이사하는데인터넷어떻게옮겨?\"…SK브로드밴드,B월드에AI검색도입"
+  "\"이사하는데인터넷어떻게옮겨?\"…SK브로드밴드,B월드에AI검색도입",
+  "삼성,‘김현준농구장학금’추천접수…31일마감",
+  "[공식발표]KT,홀드왕대체선수구했다!호주국대출신'좌완'루이...",
+  "꼬마비신작부터연상호추천작까지…밀리의서재,글로벌콘텐츠IP시장...",
+  "[오피셜]메이저리그경력자가아시아쿼터로!KT'호주국대좌완'20만...",
+  "통일TV,3년11개월만방송재개…21일지니TV송출",
+  "[오피셜]전격발표!韓무대'ML출신좌완'상륙,'아시아쿼터투수'...",
+  "허이바이낸스공동대표“아마존처럼진화할것…거래소넘어글로벌...",
+  "SK브로드밴드,Bworld에AI검색·공유기원격관리도입",
+  "KT,'오픈라우터'AI플랫폼서모델7종호출요청6000만건돌파",
+  "무신사,오픈AI'닷츠'국내협력사로참여…AI협업확대",
+  "미하원외교위원장\"엔비디아법무총괄진술,젠슨황과배치돼\""
  ],
  "recent_sigs": [
   [
@@ -7077,7 +7077,7 @@
    "묻기 전에 일한다 능동형 에이전트 스스로 닷츠 판단하고"
   ]
  ],
- "last_run": "2026-12-03T10:16:38.757942+09:00",
+ "last_run": "2026-12-03T10:18:35.868246+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
