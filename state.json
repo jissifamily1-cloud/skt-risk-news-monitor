@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.inthenews.co.kr/news/article.html?no=95427",
-  "https://www.insight.co.kr/news/584678",
-  "http://www.newstomato.com/ReadNews.aspx?no=1322870&inflow=N",
   "https://www.nextdaily.co.kr/news/articleView.html?idxno=255653",
   "https://www.viva100.com/article/20261203500868",
   "https://news.dealsitetv.com/articles/179593",
@@ -2999,12 +2996,12 @@
   "https://www.newsis.com/view/NISX20261204_0003895314",
   "https://imnews.imbc.com/replay/2026/nwtoday/article/6870900_37012.html",
   "https://www.edaily.co.kr/News/Read?newsId=01817126645675240&mediaCodeNo=257",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612011722198000107593"
+  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612011722198000107593",
+  "https://www.thefairnews.co.kr/news/articleView.html?idxno=96485",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877008&plink=ORI&cooper=NAVER",
+  "https://www.dailysecu.com/news/articleView.html?idxno=209945"
  ],
  "seen_titles": [
-  "KT,'오픈라우터'입점한달만에토큰5000억개처리",
-  "엔비디아,위성데이터분석에AI접목…산불·재난대응속도↑",
-  "젠슨황과달랐던워런버핏…“경영진인품·정직성이투자판단기준...",
   "구글,연말부터앱외부결제허용...방미통위시정명령이행키로",
   "SK하이닉스,'고객·AI'대응강화...조직개편·임원인사단행",
   "SK하이닉스,조직개편·임원인사단행…‘용인시대’준비본격화",
@@ -6001,7 +5998,10 @@
   "트럼프,젠슨황지지입장에서한발빼는모습",
   "뉴욕증시,젠슨황청문회여파속혼조마감",
   "엔비디아영입설에깜짝…ARM,'연봉800억'CEO에추가보상키로",
-  "[더벨][thebelldesk]해킹막는CEO,다그치는당국"
+  "[더벨][thebelldesk]해킹막는CEO,다그치는당국",
+  "'첨단칩대중우회반출'첫시인한젠슨황…미상원여야,보안·수출...",
+  "[글로벌마켓시황]3대지수엇갈린채마감…고용시장여전히견조",
+  "[단독]골프존카운티해킹…고객이름·연락처·골프장예약정보유출..."
  ],
  "recent_sigs": [
   [
@@ -6483,9 +6483,17 @@
   [
    "2026-12-04T07:54:17.150841+09:00",
    "다그치는 당국 막는 CEO"
+  ],
+  [
+   "2026-12-04T07:56:16.576123+09:00",
+   "지수 고용시장 3대 마감 엇갈린 여전히 견조"
+  ],
+  [
+   "2026-12-04T07:56:16.576123+09:00",
+   "이름 골프존카운티 고객 연락처 예약정보 골프장 유출"
   ]
  ],
- "last_run": "2026-12-04T07:54:36.221187+09:00",
+ "last_run": "2026-12-04T07:56:40.390246+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
