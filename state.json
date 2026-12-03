@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://daily.hankooki.com/news/articleView.html?idxno=1431861",
-  "https://www.dizzotv.com/site/data/html_dir/2026/12/03/2026120380087.html",
-  "https://www.newsinside.kr/news/articleView.html?idxno=5062873",
-  "https://www.etnews.com/20261203000262",
-  "http://www.paxetv.com/news/articleView.html?idxno=288584",
-  "https://www.dailian.co.kr/news/view/1723075/?sc=Naver",
-  "https://zdnet.co.kr/view/?no=20261203135342",
   "https://www.newspim.com/news/view/20261203000900",
   "https://byline.network/?p=9004111222630289",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390141.html",
@@ -2999,16 +2992,16 @@
   "https://www.hani.co.kr/arti/international/america/1290494.html",
   "https://biz.chosun.com/international/international_general/2026/12/04/G4KXJBKUBVBBNLGRFDCJD3TTVA/",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729894",
-  "https://view.asiae.co.kr/article/2026120406525273152"
+  "https://view.asiae.co.kr/article/2026120406525273152",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=304921",
+  "https://www.fnnews.com/news/202612040652390629",
+  "https://www.edaily.co.kr/News/Read?newsId=01636726645675240&mediaCodeNo=257",
+  "https://news.jtbc.co.kr/article/NB12331309?influxDiv=NAVER",
+  "http://www.inews24.com/view/2033768",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=9198",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040016&t=NN"
  ],
  "seen_titles": [
-  "SK하이닉스,R&D·글로벌조직강화…AI경쟁력높인다",
-  "SK하이닉스,글로벌AI거점신설…신규임원32명선임",
-  "SK바이오팜,‘오너3세’최윤정승진…성장전략총괄",
-  "전남광주,AI실증밸리에1151억투입..국산칩검증·철강자동화",
-  "[인사]'한명진사업총괄'원톱결집…SKT,40대현장·기술임원전면배...",
-  "SKT,조직개편및임원인사…사업총괄체제개편·젊은피수혈",
-  "SKT,조직개편및임원인사단행...사업총괄아래하나된통신·AI",
   "최태원,미래성장판다시짰다…SK,AI·반도체조직대수술",
   "[2026SK그룹임원인사·조직개편]SK그룹,2027년임원인사…최태원장녀...",
   "SK그룹,2027임원인사단행···최태원회장장녀최윤정수펙스합류",
@@ -6001,7 +5994,14 @@
   "공화당도“한마디도믿을수없다”…젠슨황,AI반도체중국밀반입...",
   "美여야,젠슨황에한목소리질타…“당신이그렇게순진한가”",
   "여당마저젠슨황에“당신말못믿겠다”거센비판",
-  "[뉴욕증시]혼조마감…사이버보안우려에보안·반도체주↑"
+  "[뉴욕증시]혼조마감…사이버보안우려에보안·반도체주↑",
+  "[밤사이세계는]\"트럼프정부관세정책은완전한실패\"外",
+  "TV만들던샤프공장,AI반도체생산기지로?르네사스인수추진",
+  "AI가흔든'암호신뢰'…비트코인한때14%폭락,보안주는급등[월스트...",
+  "젠슨황\"앨리스황과올해초까지불륜…사랑하는사이아니었다\"",
+  "젠슨황\"앨리스황과올해초까지성관계\"…엔비디아칩中밀반입인정",
+  "[뉴욕증시마감시황]나스닥반도체주급등,코스피랠리에'주마가편'...",
+  "아아!트럼프,코인이무너진다!flashcrash|비트코인폭락發제2금융..."
  ],
  "recent_sigs": [
   [
@@ -6291,9 +6291,17 @@
   [
    "2026-12-04T06:56:27.119986+09:00",
    "우려에 보안 사이버 반도체주 마감 혼조"
+  ],
+  [
+   "2026-12-04T06:58:15.397440+09:00",
+   "반도체주 급등 나스닥 주마가편 랠리에 코스피"
+  ],
+  [
+   "2026-12-04T06:58:15.397440+09:00",
+   "트럼프 아아 crash 코인이 폭락 금융 flash 제2 비트코인 무너진다"
   ]
  ],
- "last_run": "2026-12-04T06:56:46.331196+09:00",
+ "last_run": "2026-12-04T06:58:38.797351+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
