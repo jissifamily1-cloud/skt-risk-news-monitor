@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newstomato.com/ReadNews.aspx?no=1322862&inflow=N",
-  "https://www.mydaily.co.kr/page/view/2026120312364751194",
-  "https://www.mt.co.kr/politics/2026/12/03/2026120309084789883",
-  "https://www.mk.co.kr/article/12225030",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4447888",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720313",
   "https://www.ibabynews.com/news/articleView.html?idxno=157565",
@@ -2999,13 +2995,13 @@
   "https://www.dailysecu.com/news/articleView.html?idxno=209928",
   "https://www.hankyung.com/article/2026120486197",
   "http://www.beyondpost.co.kr/view.php?ud=202612040607236492aaae0046f_30",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195714"
+  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195714",
+  "https://www.yna.co.kr/view/AKR20261203087900007?input=1195m",
+  "https://www.yna.co.kr/view/AKR20261203087800007?input=1195m",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040007&t=NN",
+  "https://www.newsis.com/view/NISX20261204_0003895245"
  ],
  "seen_titles": [
-  "SKT,통신·AI조직통합'사업총괄'신설…AI데이터센터사업확대",
-  "SKT,한명진사업총괄체제출범...통신·AI한지붕으로",
-  "SKT,통신·AI양대조직통합…사업총괄에한명진사장",
-  "SK텔레콤,CIC체제폐지하고통신·AI묶는다…사업총괄에한명진",
   "[직설]저PBR상장사,'인위적인주가누르기'일까?",
   "박윤영KT대표,AX조직집중쇄신나선다",
   "단장이직접밝혔다,이래서홀드왕과결별했구나…전략적1년휴식까지...",
@@ -6001,7 +5997,11 @@
   "퍼플렉시티겨냥한AI공격,13분간4만8천건…목표는클라우드접근권...",
   "젠슨황\"앨리스황과올초까지성관계…사랑한사이아냐\"",
   "젠슨황CEO,엔비디아칩탑재된컴퓨터중국밀반입인정...불륜상대...",
-  "[인공지능줌인]제3국우회에서해외데이터센터임대까지…중국이미..."
+  "[인공지능줌인]제3국우회에서해외데이터센터임대까지…중국이미...",
+  "◇내일의경기(5·6일)",
+  "◇오늘의경기(4일)",
+  "보안경고에무너진비트코인...14%추락해'5만달러대'",
+  "젠슨황답변에\"엘비스살아있냐\"조롱…양당서질타"
  ],
  "recent_sigs": [
   [
@@ -6187,9 +6187,13 @@
   [
    "2026-12-04T06:16:26.035805+09:00",
    "중국이 센터 제3국 우회에서 해외 임대까지 데이터"
+  ],
+  [
+   "2026-12-04T06:18:17.001473+09:00",
+   "질타 젠슨 살아있냐 양당서 엘비스 답변에 조롱"
   ]
  ],
- "last_run": "2026-12-04T06:16:45.271700+09:00",
+ "last_run": "2026-12-04T06:18:31.927490+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
