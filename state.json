@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720369",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720352",
   "https://zdnet.co.kr/view/?no=20261203133220",
   "https://news.mtn.co.kr/article/2026120314022780873",
@@ -2999,10 +2998,10 @@
   "http://www.joseilbo.com/news/news_read.php?uid=581081&class=18",
   "https://www.edaily.co.kr/News/Read?newsId=01941766645675240&mediaCodeNo=257",
   "https://www.newspim.com/news/view/20261204000069",
-  "https://www.ddaily.co.kr/page/view/2026120408334227838"
+  "https://www.ddaily.co.kr/page/view/2026120408334227838",
+  "https://www.g-enews.com/view.php?ud=202612040827589248fbbec65dfb_1"
  ],
  "seen_titles": [
-  "코스피,상승폭확대하며장중5천5백돌파",
   "SKT·SKB,2027년조직개편…통신·AI연계하고AX조직강화",
   "SKT,통신·AI사업통합…'사업총괄'신설·40대임원전진배치",
   "SK그룹,4년만에세자릿수임원인사…리밸런싱넘어'성장모드'[종합...",
@@ -6001,7 +6000,8 @@
   "美달러21개월만에최고…원·달러환율1320원대공방전망",
   "\"AI에뚫릴라\"…美정부·빅테크,2030년대비'암호교체'서두른다",
   "[AIMY증시전망]반도체주강세에국내증시기대…美고용지표는변수",
-  "“고객의고객까지뚫렸다”…엔비디아,칩위치추적기술로우회반입..."
+  "“고객의고객까지뚫렸다”…엔비디아,칩위치추적기술로우회반입...",
+  "칩밀반출증언한젠슨황…엔비디아해외GPU추적의무화"
  ],
  "recent_sigs": [
   [
@@ -6611,9 +6611,13 @@
   [
    "2026-12-04T08:36:15.964259+09:00",
    "고용지표는 강세에 증시 반도체주 기대 변수 국내"
+  ],
+  [
+   "2026-12-04T08:38:24.175580+09:00",
+   "증언한 GPU 추적 의무화 젠슨 해외 밀반출"
   ]
  ],
- "last_run": "2026-12-04T08:36:39.230791+09:00",
+ "last_run": "2026-12-04T08:38:44.002272+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
