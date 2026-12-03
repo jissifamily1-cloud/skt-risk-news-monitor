@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.topdaily.kr/articles/113282",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733855",
-  "https://www.newsis.com/view/NISX20261203_0003894374",
-  "https://news.tf.co.kr/read/economy/2396590.htm",
-  "https://www.sedaily.com/article/20122321",
   "http://www.iminju.net/news/articleView.html?idxno=173558",
   "https://www.chosun.com/international/international_general/2026/12/03/TCQSKP6Z6FCPJMFJT5MVQVM5IA/",
   "https://www.edaily.co.kr/News/Read?newsId=03276726645674912&mediaCodeNo=257",
@@ -2999,14 +2994,14 @@
   "http://www.choicenews.co.kr/news/articleView.html?idxno=173761",
   "https://www.newsis.com/view/NISI20261204_0002310355",
   "https://www.edaily.co.kr/News/Read?newsId=01859766645675240&mediaCodeNo=257",
-  "https://www.dailysecu.com/news/articleView.html?idxno=209949"
+  "https://www.dailysecu.com/news/articleView.html?idxno=209949",
+  "https://www.wikitree.co.kr/articles/1180290",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16292888",
+  "https://www.wsobi.com/news/articleView.html?idxno=400134",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450018.html",
+  "https://www.newsis.com/view/NISI20261204_0002310356"
  ],
  "seen_titles": [
-  "구자욱,올해의상시상식서'올해의선수'…김도영타자·고영표투수...",
-  "김세원서구의원,청장차량한달임차료409만원…\"견적은65만원,자...",
-  "이대통령\"사이버보안차르구성속도…범정부적수준안보체계갖춰야...",
-  "무신사,공간·글로벌·AI·이종협업까지전방위확장…'라이프스타일...",
-  "SK하이닉스,美빅테크전담조직신설…'맞춤형AI메모리'속도전",
   "[인사]SK하이닉스,차세대R&D·빅테크전담조직신설…신규임원32명",
   "SK브로드밴드,AX추진실·사업개발실신설…AI전환·미래성장가속",
   "SK브로드밴드,'AX추진실·사업개발실'신설",
@@ -6001,7 +5996,12 @@
   "美NSA,AI보안'경고'...미국증시'혼조',빅테크'뚝',보안주'점프'",
   "젠슨황,미상원은행위원회청문회출석",
   "합치면4755조원…테슬라·스페이스X'메가합병'초읽기?[뉴스새벽배송...",
-  "가락시장중앙청과업무시스템해킹…고객개인정보4000여건유출"
+  "가락시장중앙청과업무시스템해킹…고객개인정보4000여건유출",
+  "스냅스펙스첫리뷰,호평에도AR연속사용45분·291만원이발목잡...",
+  "러브와이파이궁,개봉3일1만돌파",
+  "SK그룹-SK하이닉스,2027년조직개편및임원인사시행",
+  "[속보]삼성전자·SK하이닉스프리마켓서동반급등…美반도체주강...",
+  "젠슨황\"앨리스황스파이의혹몰랐다\""
  ],
  "recent_sigs": [
   [
@@ -6527,9 +6527,13 @@
   [
    "2026-12-04T08:04:20.107176+09:00",
    "따져본 해독설 교체 수요 암호 월가가 확대"
+  ],
+  [
+   "2026-12-04T08:10:28.534971+09:00",
+   "SK하이닉스 2027년 시행 개편 SK그룹 임원 인사"
   ]
  ],
- "last_run": "2026-12-04T08:08:35.664120+09:00",
+ "last_run": "2026-12-04T08:10:45.772839+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
@@ -6620,7 +6624,7 @@
   "gukjenews.com": "국제뉴스",
   "consumuch.com": "컨슈머치",
   "dizzotv.com": "디지틀조선TV",
-  "wsobi.com": "wsobi.com",
+  "wsobi.com": "여성소비자신문",
   "news.bizwatch.co.kr": "비즈니스워치",
   "womaneconomy.co.kr": "여성경제신문",
   "busan.com": "부산일보",
