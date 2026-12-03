@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=905472",
-  "https://www.edaily.co.kr/News/Read?newsId=03129126645674912&mediaCodeNo=257",
-  "https://www.newsis.com/view/NISX20261203_0003894160",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=410650",
-  "https://www.edaily.co.kr/News/Read?newsId=03148806645674912&mediaCodeNo=257",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3771301",
   "https://www.edaily.co.kr/News/Read?newsId=03145526645674912&mediaCodeNo=257",
   "https://www.ddaily.co.kr/page/view/2026120313581005460",
   "https://www.ekn.kr/web/view.php?key=20261203027268179",
@@ -2999,15 +2993,15 @@
   "https://www.safetimes.co.kr/news/articleView.html?idxno=248179",
   "https://www.newdaily.co.kr/site/data/html/2026/12/04/2026120450010.html",
   "https://www.kmib.co.kr/article/20261204500010",
-  "http://www.econonews.co.kr/news/articleView.html?idxno=448168"
+  "http://www.econonews.co.kr/news/articleView.html?idxno=448168",
+  "https://www.slist.kr/news/articleView.html?idxno=787010",
+  "https://www.fnnews.com/news/202612040703508608",
+  "https://www.ytn.co.kr/_ln/0104_202612040702231803",
+  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5234509",
+  "https://zdnet.co.kr/view/?no=20261204070514",
+  "https://basketkorea.com/news/newsview.php?ncode=1065554818571007"
  ],
  "seen_titles": [
-  "샌더스“AI현상황은‘국가비상사태’···개발잠시멈춰야”",
-  "원·달러환율장중1320원밑으로",
-  "구글본사임원,방미통위찾아인앱결제시정명령성실이행약속",
-  "국내방송시장3년연속역성장…광고2조원턱걸이에유료방송도마이...",
-  "[산업브리핑]SK·LG전자·카카오·삼성전자",
-  "SK에코플랜트머티리얼즈'경영협의체'신설…미래전략·AX·SHE3개분과",
   "'AI발금융위기'경고…딥페이크에1367억·은행보안도'흔들'",
   "1만원팔면최대3000원떼던구글,수수료확낮춘다…콘텐츠가격내릴...",
   "[모두의AI②]전화·카톡·TV로만나는AI…철도승차권예매까지",
@@ -6001,7 +5995,13 @@
   "[오늘의주요일정·4일]윤석열김용현여인형'일반이적죄'2심선고",
   "비트코인5만달러선위협…美정부·빅테크'암호체계경고'에투매",
   "“엔비디아칩탑재컴퓨터중국밀반입”…젠슨황공개인정",
-  "뉴욕증시,AI발보안위협우려속혼조⋯AMD7%대,마이크론5%대급등-..."
+  "뉴욕증시,AI발보안위협우려속혼조⋯AMD7%대,마이크론5%대급등-...",
+  "비트코인14%가까이폭락…양자암호보안우려에5만달러선위협",
+  "보안주14%급등·비트코인13%폭락…美증시혼조",
+  "젠슨황\"엔비디아반도체,중국밀반입\"인정...미여야\"국가안보위...",
+  "12월4일(금)굿모닝MBN주요뉴스",
+  "美은행위,엔비디아이사회·행정부로조사확대추진",
+  "[BK프리뷰]‘태극전사12명중7명배출’KT-현대모비스격돌,1순위..."
  ],
  "recent_sigs": [
   [
@@ -6339,9 +6339,21 @@
   [
    "2026-12-04T07:04:17.004648+09:00",
    "여야 팔아넘겨 젠슨황 조국 질타"
+  ],
+  [
+   "2026-12-04T07:08:18.650409+09:00",
+   "12명 1순위 현대모비스 ~KT 태극전사 7명 격돌 배출"
+  ],
+  [
+   "2026-12-04T07:08:18.650409+09:00",
+   "굿모닝 MBN 주요뉴스 12월 4일"
+  ],
+  [
+   "2026-12-04T07:08:18.650409+09:00",
+   "확대 은행위 이사회 행정부로 조사"
   ]
  ],
- "last_run": "2026-12-04T07:06:38.166616+09:00",
+ "last_run": "2026-12-04T07:08:39.842394+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
