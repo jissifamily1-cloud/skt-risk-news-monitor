@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.slist.kr/news/articleView.html?idxno=786879",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733842",
-  "https://www.dailian.co.kr/news/view/1723074/?sc=Naver",
-  "http://www.newstomato.com/ReadNews.aspx?no=1322863&inflow=N",
   "https://www.apnews.kr/news/articleView.html?idxno=3053791",
   "https://www.businesskorea.co.kr/news/articleView.html?idxno=282821",
   "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045122",
@@ -2999,13 +2995,13 @@
   "https://www.mk.co.kr/article/12225806",
   "https://www.bntnews.co.kr/article/view/bnt202612040004",
   "https://biz.heraldcorp.com/article/10958686",
-  "https://www.chosun.com/economy/int_economy/2026/12/04/LYAYD765ZRDIPABJC2LGGW7CWY/"
+  "https://www.chosun.com/economy/int_economy/2026/12/04/LYAYD765ZRDIPABJC2LGGW7CWY/",
+  "https://www.g-enews.com/view.php?ud=2026120318425028850c8c1c064d_1",
+  "https://www.newspim.com/news/view/20261204000027",
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=173762",
+  "https://news.mtn.co.kr/article/2026120406350363738"
  ],
  "seen_titles": [
-  "최태원장녀최윤정,SK수펙스서그룹글로벌R&D지원맡는다",
-  "최태원장녀최윤정,SK그룹컨트롤타워로…신규임원30%가80년대생",
-  "SK최윤정,수펙스추구협의회합류…조직개편·임원인사단행",
-  "SK그룹,2027조직개편·임원인사…재계,차세대'AI기술인재'중용",
   "SK그룹,2027년조직개편·임원인사단행…사업·조직운영효율화",
   "오픈AI·구글·앤트로픽등빅테크8개사공동성명…\"양자내성암호전...",
   "[인사]SK텔레콤(신임임원)",
@@ -6001,7 +5997,11 @@
   "“엘비스가아직살아있다고믿나”…여당의원도젠슨황에직격탄",
   "세계억만장자3300명돌파…AI투자효과",
   "‘젠슨황불륜’앨리스황은미스테리,어디에잠적했나",
-  "美“암호체계바꿔라”경고에보안주14%급등…다우는8거래일만에..."
+  "美“암호체계바꿔라”경고에보안주14%급등…다우는8거래일만에...",
+  "中CXMT,맞춤형AI칩설계사에9억위안투자…美규제속반도체생...",
+  "뉴욕증시,젠슨황청문회소화하며혼조…나스닥0.34%↑",
+  "미국증시...반도체ETF·AMD·NXPI·샌디스크'점프',무슨일?",
+  "엔비디아하락에도나스닥0.34%↑다우는소폭하락[뉴욕마감]"
  ],
  "recent_sigs": [
   [
@@ -6239,9 +6239,17 @@
   [
    "2026-12-04T06:36:17.312983+09:00",
    "체계 보안주 급등 암호 8거래일 바꿔라 다우는 만에 경고에"
+  ],
+  [
+   "2026-12-04T06:38:26.874188+09:00",
+   "반도체ETF 샌디스크 NXPI 점프 AMD 무슨 미국증시"
+  ],
+  [
+   "2026-12-04T06:38:26.874188+09:00",
+   "다우는 하락에도 나스닥 소폭 하락"
   ]
  ],
- "last_run": "2026-12-04T06:36:48.839249+09:00",
+ "last_run": "2026-12-04T06:38:45.999314+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
