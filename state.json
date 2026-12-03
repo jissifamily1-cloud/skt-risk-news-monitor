@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pointe.co.kr/news/articleView.html?idxno=88799",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002436",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=147839",
-  "https://www.news1.kr/local/moi/6374295",
-  "https://www.cstimes.com/news/articleView.html?idxno=730466",
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085273",
   "https://kpenews.com/View.aspx?No=4341091",
   "https://www.dailian.co.kr/news/view/1722770/?sc=Naver",
   "https://www.joongangenews.com/news/articleView.html?idxno=568392",
@@ -2999,15 +2993,15 @@
   "https://www.aitimes.com/news/articleView.html?idxno=218079",
   "https://www.mk.co.kr/article/12225472",
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5234438",
-  "https://www.m-economynews.com/news/article.html?no=73929"
+  "https://www.m-economynews.com/news/article.html?no=73929",
+  "https://www.etoday.co.kr/news/view/2656660",
+  "https://www.1conomynews.co.kr/news/articleView.html?idxno=51827",
+  "https://www.aitimes.kr/news/articleView.html?idxno=43025",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447952",
+  "https://www.hankyung.com/article/2026120382711",
+  "https://www.itdaily.kr/news/articleView.html?idxno=243450"
  ],
  "seen_titles": [
-  "빅테크자체AI칩확산…삼성·SK,HBM공동설계경쟁",
-  "코어위브담보대출조기마감...목표액2배주문몰려",
-  "AI로민원신청부터결과확인까지…행안부,통합창구에203억투입",
-  "LG유플러스,사옥내QR코드자선냄비운영및임직원거리모금봉사전...",
-  "LG유플러스용산·상암·마곡사옥구세군자선냄비설치",
-  "KT,국내AI인프라로해외수요잡는다..오픈라우터서한달간5천억토...",
   "中빅테크3사,엔비디아에등돌려…자국산AI칩구매추진",
   "美루비오,엔비디아칩中우회반출의혹에\"책임규명·재발방지\"",
   "뉴욕증시,AI주약세속혼조세…다우7거래일연속상승",
@@ -6001,7 +5995,13 @@
   "알리바바,대화중에도업무수행하는전이중음성AI공개",
   "80년대생신규임원32명…SK,더젊어졌다",
   "'최태원장녀'최윤정,그룹경영전면나선다…SK수펙스합류",
-  "“11월증시급락,AI성장붕괴아닌가격조정...금리·유동성이변수..."
+  "“11월증시급락,AI성장붕괴아닌가격조정...금리·유동성이변수...",
+  "프로농구오늘재개⋯삼성ㆍ정관장양강체제속중위권대혼전",
+  "한명진사장,SKT통신·AI사업총괄…AIDC는정석근겸임",
+  "SK텔레콤,통신·AI사업역량결집…2027년조직개편및임원인사단행",
+  "[도쿄증시-마감]AI·반도체주강세에상승",
+  "다산경영상최고의CEO,'변화의설계자'최태원",
+  "오픈AI·앤트로픽등8개사\"양자내성암호전환서둘러야\""
  ],
  "recent_sigs": [
   [
@@ -7067,9 +7067,21 @@
   [
    "2026-12-03T17:44:18.744512+09:00",
    "증시 성장 아닌 11월 금리 급락 유동성이 변수 붕괴 조정 가격"
+  ],
+  [
+   "2026-12-03T17:46:17.366637+09:00",
+   "변화의 CEO 설계자 최고의 다산경영상"
+  ],
+  [
+   "2026-12-03T17:46:17.366637+09:00",
+   "8개사 앤트로픽 양자내성암호 서둘러야"
+  ],
+  [
+   "2026-12-03T17:46:17.366637+09:00",
+   "상승 반도체주 강세에"
   ]
  ],
- "last_run": "2026-12-03T17:44:35.632186+09:00",
+ "last_run": "2026-12-03T17:46:38.338690+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
