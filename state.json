@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fnnews.com/news/202612040802149244",
-  "https://www.sentv.co.kr/article/view/sentv202612040009",
   "https://www.the-today.com/news/articleView.html?idxno=94535",
   "https://news.jtbc.co.kr/article/NB12331311?influxDiv=NAVER",
   "https://www.edaily.co.kr/News/Read?newsId=03348886645674912&mediaCodeNo=257",
@@ -2999,11 +2997,11 @@
   "https://www.mediaus.co.kr/news/articleView.html?idxno=319389",
   "https://www.ytn.co.kr/_ln/0104_202612042039313295",
   "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html?partner=naver",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16293603"
+  "https://www.topstarnews.net/news/articleView.html?idxno=16293603",
+  "http://www.kjdaily.com/article.php?aid=1796385029694517276",
+  "https://www.news1.kr/world/usa-canada/6376965"
  ],
  "seen_titles": [
-  "박정연,ENA로맨스'그린라이트'주연확정",
-  "최신AI모델,감시용AI따돌린다…AI통제능력시험대[글로벌AI브리핑...",
   "뉴욕증시,AI보안위협우려에혼조…다우8거래일만에하락",
   "뉴욕증시,혼조AI보안공포에비트코인폭락",
   "AI가흔드는암호체계…비트코인한때14%폭락[소셜픽]",
@@ -6001,21 +5999,11 @@
   "코스피5%급락…오픈AI성장둔화에반도체주직격탄",
   "'솔직하다'던젠슨황,이틀만에말바꿨다[앵커리포트]",
   "OntheGrill",
-  "산업은행해킹정황,개인정보유출조사"
+  "산업은행해킹정황,개인정보유출조사",
+  "삼성전자·SK하이닉스거래대금70.5%급증…합산12.8조원",
+  "이란연계해커,美구치소해킹…수감자데이터탈취·폭파협박"
  ],
  "recent_sigs": [
-  [
-   "2026-12-04T14:54:16.645898+09:00",
-   "~KT 인사"
-  ],
-  [
-   "2026-12-04T14:54:16.645898+09:00",
-   "악재에 미끌 와르르 반도체주 나가다"
-  ],
-  [
-   "2026-12-04T14:54:16.645898+09:00",
-   "AWS 무단 고객사 솔트웨어 접근 계정까지"
-  ],
   [
    "2026-12-04T14:56:14.833314+09:00",
    "제안한 일본의 이제 최태원이 각오가 경제공동체 필요 닛케이"
@@ -6787,9 +6775,13 @@
   [
    "2026-12-04T20:44:15.785230+09:00",
    "솔직하다 만에 젠슨 이틀 바꿨다"
+  ],
+  [
+   "2026-12-04T20:54:16.763825+09:00",
+   "SK하이닉스 급증 삼성전자 합산 거래대금 8조원"
   ]
  ],
- "last_run": "2026-12-04T20:52:31.349886+09:00",
+ "last_run": "2026-12-04T20:54:32.920563+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
