@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hankookilbo.com/news/article/A2026120410270003045?did=NA",
-  "https://www.bbc.com/korean/articles/c6eq4z0d7g03o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
   "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562961",
   "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562960",
   "https://www.yna.co.kr/view/AKR20261204087300091?input=1195m",
@@ -2999,11 +2997,11 @@
   "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562871",
   "https://www.mk.co.kr/article/12226730",
   "https://www.etoday.co.kr/news/view/2657202",
-  "https://econotimes.com/Apollo-Says-OpenAI-Limited-Access-During-AI-Safety-Pilot-1783521"
+  "https://econotimes.com/Apollo-Says-OpenAI-Limited-Access-During-AI-Safety-Pilot-1783521",
+  "https://www.kbmaeil.com/article/20261205500006",
+  "https://www.tfmedia.co.kr/news/article.html?no=209489"
  ],
  "seen_titles": [
-  "하나증권\"악재보다호재에반응하는전기전자\"…삼성전기·대덕전자상...",
-  "\"CXMT,HBM생산확대·中AI칩지출,내수로전환가능성\"노무라",
   "젠슨황엄호하던트럼프,청문회이후\"지지입장바꿀수도\"",
   "젠슨황,'맹공격'상원청문회서'AI반도체중국밀반입'사실상인정",
   "젠슨황“올해초까지내연관계…사랑한사이아냐”",
@@ -6001,7 +5999,9 @@
   "AI에화내자경찰출동…대화실시간감시?",
   "“AI에암호체계뚫릴라”…비트코인,2년여만5만달러붕괴",
   "뉴욕증시,엔비디아급락ㆍ오픈AI악재에하락⋯나스닥2.37%↓[상보]",
-  "ApolloSaysOpenAILimitedAccessDuringAISafetyPilot"
+  "ApolloSaysOpenAILimitedAccessDuringAISafetyPilot",
+  "젠슨황청문회서트럼프에등돌린공화당",
+  "NYT\"中연계해커들,AI활용해美CIA·FBI등잇따라해킹\""
  ],
  "recent_sigs": [
   [
@@ -6151,9 +6151,13 @@
   [
    "2026-12-05T06:22:15.883238+09:00",
    "Pilot Says During Limited Safety Apollo Access"
+  ],
+  [
+   "2026-12-05T06:24:15.336279+09:00",
+   "청문회서 젠슨 공화당 트럼프에 돌린"
   ]
  ],
- "last_run": "2026-12-05T06:22:36.515050+09:00",
+ "last_run": "2026-12-05T06:24:31.026725+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
