@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dailian.co.kr/news/view/1723174/?sc=Naver",
-  "http://www.thevaluenews.co.kr/news/view.php?idx=203968",
-  "https://www.sportsseoul.com/news/read/1654192",
-  "https://www.ccdailynews.com/news/articleView.html?idxno=2454774",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3771431",
-  "http://www.the-biz.co.kr/news/articleView.html?idxno=732736",
-  "https://www.edaily.co.kr/News/Read?newsId=03519446645674912&mediaCodeNo=257",
-  "https://www.industrynews.co.kr/news/articleView.html?idxno=90765",
   "https://www.mk.co.kr/article/12225191",
   "https://dealsite.co.kr/articles/174041",
   "https://dealsite.co.kr/articles/174048",
@@ -2999,17 +2991,17 @@
   "https://www.dailian.co.kr/news/view/1723170/?sc=Naver",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065609009003050",
   "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511090"
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511090",
+  "https://www.wsobi.com/news/articleView.html?idxno=400144",
+  "https://www.hankyung.com/article/2026120490306",
+  "https://www.yna.co.kr/view/AKR20261204038200008?input=1195m",
+  "https://www.mediapen.com/news/view/1142356",
+  "https://www.livebiz.today/news/articleView.html?idxno=207243",
+  "https://www.wolyo.co.kr/news/articleView.html?idxno=321512",
+  "https://dealsite.co.kr/articles/174114",
+  "https://www.g-enews.com/view.php?ud=202612040913109651923c501012_1"
  ],
  "seen_titles": [
-  "아이투맥스,오픈AI'셀렉트파트너'선정…AI중심기업전환에속도",
-  "코스피5,530…개인팔때외인·기관1.6조샀다",
-  "젠슨황,오늘밤첫공개청문회‥\"중국칩밀반출진상밝히겠다\"",
-  "\"돌아온젠슨황,또물러날것\"…퇴진론재점화",
-  "中빅테크3사,美수출통제에'탈엔비디아대책'본격화",
-  "KISA,AI로모의해킹…취약점2.1배더찾았다",
-  "[전자·IT레이더]안랩·카카오·한컴,수상·서비스개편…해킹대회우...",
-  "‘삼성구자욱’의마지막은스포츠서울‘올해의선수’…그리고SSG로...",
   "서구의회,행감결과보고서채택…2027예산1조1448억원심의착수",
   "빛의혁명2주년맞아세종시민참여정신기념동판에기록",
   "SKT,통신·AI묶는'사업총괄'신설…한명진이지휘",
@@ -6001,7 +5993,15 @@
   "개보위내년예산1099억원…올해보다370억늘어",
   "[메가C레벨분석]SK최윤정·롯데신유열닮은꼴경영행보…오너3세,...",
   "[속보]코스피,美반도체주급등에1.83%오른5619.51출발...7일연속...",
-  "양자보안·해킹이슈에소프트웨어주매수봇물…엑스게이트·파수AI'점..."
+  "양자보안·해킹이슈에소프트웨어주매수봇물…엑스게이트·파수AI'점...",
+  "순직소방공무원유가족지원·디지털교육·장학금수여·농촌사랑상품...",
+  "엑스게이트·라닉스줄줄이상한가…양자보안주'들썩'",
+  "[특징주]양자컴퓨터주,'AI發암호체계위협'우려에강세",
+  "[미르의알기쉬운비즈니스]GPU만빨라선안된다…AI데이터센터가‘빛...",
+  "'4624조'테슬라-스페이스X합병,크리스마스전완료되나...주식교환비...",
+  "SKT,삼성갤럭시체험이벤트진행...온·오프라인미션운영",
+  "SK네트웍스,정기임원인사…AI사업추진부문신설",
+  "코스피,7거래일연속상승세…1.8%오른5600선출발"
  ],
  "recent_sigs": [
   [
@@ -6719,9 +6719,17 @@
   [
    "2026-12-04T09:18:25.053506+09:00",
    "양자보안 소프트웨어주 파수AI 매수 이슈에 봇물 엑스게이트"
+  ],
+  [
+   "2026-12-04T09:20:26.621306+09:00",
+   "줄줄이 라닉스 상한가 양자보안주 엑스게이트 들썩"
+  ],
+  [
+   "2026-12-04T09:20:26.621306+09:00",
+   "오른 상승세 7거래일 연속 5600선 코스피 출발"
   ]
  ],
- "last_run": "2026-12-04T09:18:44.322773+09:00",
+ "last_run": "2026-12-04T09:20:49.284941+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
