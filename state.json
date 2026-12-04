@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.g-enews.com/view.php?ud=202612040839128590c8c1c064d_1",
-  "https://www.sentv.co.kr/article/view/sentv202612040011",
   "https://www.gokorea.kr/news/articleView.html?idxno=888060",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511074",
   "https://www.etoday.co.kr/news/view/2656788",
@@ -2999,11 +2997,11 @@
   "https://www.m-i.kr/news/articleView.html?idxno=2027426",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720352",
   "https://www.gameple.co.kr/news/articleView.html?idxno=217153",
-  "https://www.natv.go.kr/natv/news/newsView.do?newsId=514744"
+  "https://www.natv.go.kr/natv/news/newsView.do?newsId=514744",
+  "http://www.press9.kr/news/articleView.html?idxno=87708",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=305136"
  ],
  "seen_titles": [
-  "[아이온의AI:온]젠슨황집중포화에도반도체'급등'",
-  "日르네사스,가동중단된샤프LCD공장인수…‘AI반도체허브’로...",
   "비트코인5만달러선추락…美양자·AI보안경고에투심위축",
   "비트코인5만달러선추락…美양자·AI보안경고에시총2조달러붕괴",
   "SK하이닉스ADR6.88%상승…HBM후공정한미반도체다시주목",
@@ -6001,13 +5999,11 @@
   "정부,'피클논란'에AI에이전트안전기준논의",
   "일론머스크·샘알트먼화해했나…오픈AI,스페이스X에모델공급중단...",
   "[AGF2026]실버팰리스시연,비발디'사계'가이리맛있다니",
-  "국민주권의날,대통령기념사…안태훈\"재발방지,제도정비하겠다는..."
+  "국민주권의날,대통령기념사…안태훈\"재발방지,제도정비하겠다는...",
+  "KB금융,'KB스타터스'혁신기업11곳추가선발",
+  "[인사]KT(임원직무별)"
  ],
  "recent_sigs": [
-  [
-   "2026-12-04T15:14:20.993841+09:00",
-   "반도체 쏟는 두산 3조 해소가 차입 관건 부담"
-  ],
   [
    "2026-12-04T15:18:16.668845+09:00",
    "부부 내란 뻔뻔한 기도문"
@@ -6695,9 +6691,13 @@
   [
    "2026-12-04T21:04:17.186036+09:00",
    "탈엔비디아 국산화 한국도 시도 데이터센터"
+  ],
+  [
+   "2026-12-04T21:16:17.683198+09:00",
+   "~KT 직무별 임원"
   ]
  ],
- "last_run": "2026-12-04T21:14:32.024067+09:00",
+ "last_run": "2026-12-04T21:16:31.933758+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
