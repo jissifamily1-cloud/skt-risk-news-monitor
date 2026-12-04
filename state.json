@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.bloter.net/news/articleView.html?idxno=680416",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=328639",
-  "http://www.efnews.co.kr/news/articleView.html?idxno=134522",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1026563",
-  "https://zdnet.co.kr/view/?no=20261202163134",
-  "http://www.popcornnews.net/news/articleView.html?idxno=142570",
-  "http://www.4th.kr/news/articleView.html?idxno=2123356",
-  "https://www.donga.com/news/Economy/article/all/20261203/135138143/1",
-  "https://www.mk.co.kr/article/12225357",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3771665",
-  "https://www.edaily.co.kr/News/Read?newsId=04057366645674912&mediaCodeNo=257",
   "https://www.wikitree.co.kr/articles/1180146",
   "https://daily.hankooki.com/news/articleView.html?idxno=1432035",
   "https://www.boannews.com/news/articleView.html?idxno=147766",
@@ -2999,20 +2988,20 @@
   "https://www.newsis.com/view/NISX20261204_0003895723",
   "http://www.yonhapnewstv.co.kr/news/MYH202612031704331pd",
   "https://www.widedaily.com/news/articleView.html?idxno=305583",
-  "https://zdnet.co.kr/view/?no=20261204103722"
+  "https://zdnet.co.kr/view/?no=20261204103722",
+  "https://www.donga.com/news/Economy/article/all/20261203/135139083/1",
+  "https://www.seoul.co.kr/news/sport/baseball/2026/12/04/20261204500084?wlog_tag3=naver",
+  "https://www.newsis.com/view/NISX20261204_0003895672",
+  "http://www.newswatch.kr/news/articleView.html?idxno=82227",
+  "https://www.edaily.co.kr/News/Read?newsId=02571526645675240&mediaCodeNo=257",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261204110135gYu",
+  "https://www.segye.com/newsView/20261204506002?OutUrl=naver",
+  "https://www.etnews.com/20261204000129",
+  "https://www.mt.co.kr/world/2026/12/04/2026120410033413771",
+  "http://www.yonhapnewstv.co.kr/news/MYH202612041102461Km",
+  "https://www.industrynews.co.kr/news/articleView.html?idxno=90830"
  ],
  "seen_titles": [
-  "해외AI의'역사왜곡'…우리문화유산반출경위제대로설명한답변8...",
-  "[기고]AI시대의해킹,규제만강화하면막을수있을까",
-  "노소영,증인신문불출석에과태료도불복…비자금수사향방은",
-  "'수출1조달러'에도소비뒷걸음…李대통령“과감한내수진작대책”...",
-  "울산시,2027년국가예산3조607억원…'사상첫3조돌파'",
-  "11번가새수장에'CFO출신'권태섭…첫과제는외형회복",
-  "SK바이오팜,조직개편및임원인사단행",
-  "李대통령\"수출중심역사적성과...과감한내수진작대책강구해야\"",
-  "SK텔레콤,조직개편·인사시행…신임임원9명",
-  "2026대한민국을뒤흔든반도체...얼마나오래갈까?",
-  "\"규모키우고공기줄인다\"...GS건설,동해데이터센터로'AI인프라거인...",
   "따릉이462만명정보유출…서울시배상대책도마",
   "SK家장녀,수펙스서R&D투자임원겸임…3세경영강화나서",
   "GTC깜짝등장한젠슨황…\"국가안보항상염두에둬야\"",
@@ -6001,7 +5990,18 @@
   "앤트로픽,21일나스닥100편입…상장한달만",
   "구글\"방미통위시정명령이행할것\"…31일개편",
   "구글본사임원단방미통위면담…오는31일부터앱외부결제허용·수...",
-  "젠슨황發거세지는中수출통제…삼성·SK도영향권"
+  "젠슨황發거세지는中수출통제…삼성·SK도영향권",
+  "SKT,통신·AI양대체제1년만에‘사업총괄’로통합…한명진사장이...",
+  "프로야구kt,힐리어드·대니엘두외국인선수와재계약",
+  "카카오,AI'카나나'오디오인코더2종오픈소스공개",
+  "KB국민은행,AI시대이끌청년IT인재150명모집",
+  "“생각은LLM이,일은CPU가”…AWS그래비톤개발주역“CPU수요폭발...",
+  "무조건감싸던트럼프\"젠슨황지지바꿀수도\"",
+  "코스피,7거래일연속상승…반도체훈풍에5600선회복",
+  "젠슨황,엔비디아제재중에도앨리스황과성관계…“사랑은믿어주겠...",
+  "\"샌드위치파냐…한마디도못믿어\"젠슨황몰아붙인말말말",
+  "진땀흘린'AI대부'…트럼프와는서로옹호",
+  "젠슨황\"엔비디아칩,中에밀반입된다고봐\"…美상원,자료보존요구"
  ],
  "recent_sigs": [
   [
@@ -7107,9 +7107,17 @@
   [
    "2026-12-04T11:00:40.367054+09:00",
    "합의 말장난 비공개 젠슨 아닌 추궁에 비밀"
+  ],
+  [
+   "2026-12-04T11:04:17.813290+09:00",
+   "대부 진땀 서로 트럼프와는 옹호 흘린"
+  ],
+  [
+   "2026-12-04T11:04:17.813290+09:00",
+   "상원 젠슨 요구 자료 보존 밀반입된다고"
   ]
  ],
- "last_run": "2026-12-04T11:02:33.689412+09:00",
+ "last_run": "2026-12-04T11:04:36.798495+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
