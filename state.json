@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.econovill.com/news/articleView.html?idxno=759447",
-  "https://www.smartbizn.com/news/articleView.html?idxno=161462",
-  "https://www.newspost.kr/news/articleView.html?idxno=228072",
-  "https://www.newsworker.co.kr/news/articleView.html?idxno=517759",
-  "https://econotimes.com/OpenAI-and-Salesforce-Expand-Partnership-With-ChatGPT-Workflows-1782740",
-  "https://www.globalepic.co.kr/view.php?ud=2026120316351696847cc35ccc5c_29",
-  "https://www.moneystorm.kr/news/articleView.html?idxno=9187",
-  "https://www.greened.kr/news/articleView.html?idxno=356278",
-  "https://www.newspost.kr/news/articleView.html?idxno=228071",
-  "https://biz.sbs.co.kr/article_hub/20000350673?division=NAVER",
-  "https://www.newsis.com/view/NISX20261203_0003894677",
   "http://www.thevaluenews.co.kr/news/view.php?idx=204009",
   "https://www.newsway.co.kr/news/view?ud=2026120316014471509",
   "https://www.dailian.co.kr/news/view/1723231/?sc=Naver",
@@ -2999,20 +2988,20 @@
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877576&plink=ORI&cooper=NAVER",
   "https://www.mk.co.kr/article/12226018",
   "https://www.yna.co.kr/view/AKR20261204058500009?input=1195m",
-  "https://www.dailysecu.com/news/articleView.html?idxno=209952"
+  "https://www.dailysecu.com/news/articleView.html?idxno=209952",
+  "https://www.ziksir.com/news/articleView.html?idxno=155698",
+  "https://www.wikitree.co.kr/articles/1180311",
+  "https://www.dailyt.co.kr/newsView/dlt202612040008",
+  "https://www.it-b.co.kr/news/articleView.html?idxno=90994",
+  "https://platum.kr/archives/300261",
+  "https://www.itbiznews.com/news/articleView.html?idxno=233611",
+  "https://www.businesskorea.co.kr/news/articleView.html?idxno=282902",
+  "https://zdnet.co.kr/view/?no=20261203163715",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=890462",
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562939",
+  "https://www.news1.kr/world/usa-canada/6376124"
  ],
  "seen_titles": [
-  "노소영불출석에과태료항고까지…공소청수사시험대",
-  "국정원,N2SF등급분류참조가이드공개…1월배포목표",
-  "[대전서구의회소식]이원배의원,\"쓰레기불법투기CCTV실효성낮아…...",
-  "\"속보유혹클수록논란소지높아…언론사내부충분한자료검증과정...",
-  "李대통령\"철통같은사이버보안구축해야\"…'차르'논의속도전주문",
-  "[AWS리인벤트2026]프레시디오,스스로먼저바꾸고AI서비스사업30...",
-  "바디프랜드,전연령위시가전1위···헬스케어수요확인",
-  "SK하이닉스,조직개편단행…글로벌AI핵심시장에전담조직신설",
-  "충남테크노파크,인구감소6개시군중소기업연고산업성과교류회개최",
-  "OpenAIandSalesforceExpandPartnershipWithChatGPTWorkflows",
-  "코스피6일연속반등5,518마감…'20만전자·130만닉스'귀환",
   "[증시프리즘]코스피6일간17%급반등…개인은11조팔았다,상승장믿...",
   "차기신한은행장에김정남신한펀드파트너스대표…부행장안거친'계...",
   "SKT,조직개편단행…사업총괄에한명진MNOCIC장",
@@ -6001,7 +5990,18 @@
   "KT,힐리어드·대니엘과재계약",
   "젠슨황,中공산당과비공개합의인정…“핵심기술美로안가져오겠...",
   "공화당이어젠슨황도외면한'SI'…체면구긴트럼프",
-  "웰컴페이먼츠해킹,카드번호일부도유출됐다…고객35명추가통지"
+  "웰컴페이먼츠해킹,카드번호일부도유출됐다…고객35명추가통지",
+  "SKT,통신·AI사업총괄체제로재편…신임임원9명발탁",
+  "돈이문제가아니었다...삼성팬들이구자욱SSG행에배신감폭발한‘진...",
+  "이달부터'내게맞는요금제'알려준다…대포폰엔'원스트라이크아웃'",
+  "AWS,분석서비스핵심엔진으로'덕DB'도입…쿼리속도↑",
+  "아마존초거대AI'에르고'구동GPU절반으로,노타자체최적화결과...",
+  "AWS,오픈웨이트모델'아마존에르고'정식공개",
+  "QuantumThreatsPutBitcoin'sLong-TermInvestmentCasetotheTest",
+  "개보위,내년예산1099억국회통과...사전예방구축43억",
+  "SK그룹,에너지계열임원전진배치…SK이노핵심보직46%교체",
+  "젠슨황탈탈털린미국청문회현장[현장영상]",
+  "가죽재킷벗은젠슨황의굴욕청문회…발언제지에\"한마디만\"통사정"
  ],
  "recent_sigs": [
   [
@@ -7047,9 +7047,17 @@
   [
    "2026-12-04T10:40:34.649178+09:00",
    "웰컴페이먼츠 추가 고객 유출됐다 일부도 통지 35명 카드번호"
+  ],
+  [
+   "2026-12-04T10:42:16.533807+09:00",
+   "내게 요금제 아웃 원스트라이크 맞는 대포폰엔 알려준다 이달부터"
+  ],
+  [
+   "2026-12-04T10:42:16.533807+09:00",
+   "마디만 굴욕 제지에 청문회 통사정 벗은 가죽재킷 젠슨황의 발언"
   ]
  ],
- "last_run": "2026-12-04T10:40:56.126250+09:00",
+ "last_run": "2026-12-04T10:42:39.974066+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
