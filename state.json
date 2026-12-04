@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hankookilbo.com/news/article/A2026120317330005746?did=NA",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195702",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001659",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290985&CMPT_CD=P0010",
-  "https://www.edaily.co.kr/News/Read?newsId=04286966645674912&mediaCodeNo=257",
-  "https://www.etnews.com/20261203000274",
   "https://zdnet.co.kr/view/?no=20261130111324",
   "https://www.sedaily.com/article/20122542",
   "https://www.hankyung.com/article/2026120382851",
@@ -2999,15 +2993,15 @@
   "http://www.dailypop.kr/news/articleView.html?idxno=105298",
   "https://www.hani.co.kr/arti/international/international_general/1290539.html",
   "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500116?wlog_tag3=naver",
-  "https://www.munhwa.com/article/11636319"
+  "https://www.munhwa.com/article/11636319",
+  "http://coinreaders.com/275805",
+  "https://www.economytalk.kr/news/articleView.html?idxno=425710",
+  "https://zdnet.co.kr/view/?no=20261204114935",
+  "https://www.newsquest.co.kr/news/articleView.html?idxno=306541",
+  "https://news.tf.co.kr/read/economy/2396987.htm",
+  "https://www.newstnt.com/news/articleView.html?idxno=732361"
  ],
  "seen_titles": [
-  "'MATCH법'속도내는美,반도체장비도통제강화",
-  "삼성소속마지막행사…SSG구자욱,스포츠서울올해의선수상",
-  "하이잡,인덕대채용박람회서'AI휴먼컨설팅'지원",
-  "포트폴리오80%가AI…정용진‘기술네트워크’로유통한계돌파",
-  "엔비디아,에이전틱AI부터피지컬AI까지오픈모델생태계확장…산업...",
-  "최태원장녀최윤정SK수펙스합류…하이닉스엔빅테크전담조직",
   "[운용NOW]미래에셋자산운용·한국투자신탁운용·신한자산운용·한화자...",
   "워런버핏이남긴가치투자와책임자본주의…AI시대재조명되는60년...",
   "구자욱,8년최대308억원...SSG,'청라돔승부수'",
@@ -6001,7 +5995,13 @@
   "상품검색부터주문까지AI가척척…온라인쇼핑,새로운경쟁시작",
   "젠슨황두고민주·공화이례적한목소리…“양당협력,여기서답찾을...",
   "“드디어탈출인가”단숨에‘140만닉스’…‘인버스’베팅한개미들...",
-  "‘국민40%영양부족北,전쟁·해킹으로돈벌었나’…전역에고급불..."
+  "‘국민40%영양부족北,전쟁·해킹으로돈벌었나’…전역에고급불...",
+  "로빈후드(HOOD),NSA경고에상승흐름올스톱...3분기암호화폐매출55...",
+  "[주목e-ETF]\"'앤트로픽상장에\"자산운용사…\"앤트로픽ETF'옥석가리...",
+  "IBM,AI로스토리지관리부담90%줄인다…랜섬웨어60초내탐지",
+  "\"선점하려다추격비용만수조원\"…현대차자율주행,'잃어버린7년'의...",
+  "역할커진차세대리더들,주요사업이끌며그룹경영전면으로",
+  "[특징주]외국인아톤·기관미래에셋증권매수…삼성전자수급엇갈려"
  ],
  "recent_sigs": [
   [
@@ -7235,9 +7235,17 @@
   [
    "2026-12-04T11:52:16.377403+09:00",
    "전쟁 국민 영양부족 전역에 벌었나 고급 해킹으로"
+  ],
+  [
+   "2026-12-04T11:54:17.126204+09:00",
+   "외국인 매수 엇갈려 아톤 미래에셋증권 기관 삼성전자 수급"
+  ],
+  [
+   "2026-12-04T11:54:17.126204+09:00",
+   "주요 이끌며 차세대 커진 리더들 사업 전면으로 역할 경영"
   ]
  ],
- "last_run": "2026-12-04T11:52:34.843026+09:00",
+ "last_run": "2026-12-04T11:54:35.757043+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
