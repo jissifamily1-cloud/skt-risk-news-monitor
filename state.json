@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.gukjenews.com/news/articleView.html?idxno=3772549",
-  "https://www.ddaily.co.kr/page/view/2026120414260394293",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=147952",
-  "https://www.mt.co.kr/society/2026/12/04/2026120413523375416",
   "https://www.yna.co.kr/view/AKR20261204106000009?input=1195m",
   "https://www.etnews.com/20261204000240",
   "https://www.etnews.com/20261204000242",
@@ -2999,13 +2995,13 @@
   "https://www.bigtanews.co.kr/article/view/big202612050001",
   "https://weekly.khan.co.kr/article/202612041429001",
   "https://basketkorea.com/news/newsview.php?ncode=1065551690856078",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=147972"
+  "http://www.opinionnews.co.kr/news/articleView.html?idxno=147972",
+  "http://www.newskr.kr/news/articleView.html?idxno=108587",
+  "https://www.g-enews.com/view.php?ud=20261205080434505fbbec65dfb_1",
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=602765",
+  "https://www.ajunews.com/view/20261205075516583"
  ],
  "seen_titles": [
-  "방미통위,방송재허가규제손질…이행점검격년제·사업자단위허가",
-  "[현장]AI데이터센터투자'골든타임'인데…15%세액공제는'그림의떡...",
-  "국가철도공단,철도시설성능·안전검증기준전면손본다",
-  "5700선넘보던코스피,5300선까지급락…코스닥매도사이드카발동",
   "AI위협에주저앉은비트코인...월가는\"왈가왈부\"",
   "'보석석방'김세의,곧바로방송…\"감옥서12㎏넘게빠져\"",
   "WSJ\"오픈AI성장정체…4분기매출,내부목표20%미달\"",
@@ -6001,7 +5997,11 @@
   "[데일리머니마켓]나스닥2.4%하락",
   "“나대신예약에민원까지척척”…피클돌풍,플랫폼판흔든다",
   "[코트위힙합]‘대한민국’태극마크의기세그대로,야투100%로응답...",
-  "엔비디아,분기보고서제출마감시한넘겨...지연공시"
+  "엔비디아,분기보고서제출마감시한넘겨...지연공시",
+  "美증시·코인폭락…'블랙먼데이'공포확산",
+  "솔리다임,59조원규모뉴욕낸드공장철회…SK하이닉스미국낸드투...",
+  "美CIA·FBI전산망까지뚫렸다…\"中해커,AI로침투\"",
+  "엔비디아7.8%급락…AI성장의구심에반도체주털썩"
  ],
  "recent_sigs": [
   [
@@ -6307,9 +6307,13 @@
   [
    "2026-12-05T08:04:16.819433+09:00",
    "도약 구조적 애질런트 수혜에 앤스로픽과 매출 3가지"
+  ],
+  [
+   "2026-12-05T08:10:30.445661+09:00",
+   "급락 반도체주 성장 털썩 의구심에"
   ]
  ],
- "last_run": "2026-12-05T08:08:40.393856+09:00",
+ "last_run": "2026-12-05T08:10:46.219889+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
