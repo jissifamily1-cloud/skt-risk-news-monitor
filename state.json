@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041302182480007",
-  "https://www.hani.co.kr/arti/international/america/1290555.html",
-  "https://www.gameshot.net/common/con_view.php?code=GA6b123c6a603a1",
-  "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/XFMJQN35F5EQLIHLXNU4AJKCEM/",
   "http://www.breaknews.com/1256783",
   "https://www.jemin.com/news/articleView.html?idxno=849832",
   "https://www.thebigdata.co.kr/view.php?ud=202612041207291960d0a8833aad_23",
@@ -2999,13 +2995,13 @@
   "http://www.inews24.com/view/2033968",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=195630",
   "http://www.4th.kr/news/articleView.html?idxno=2123486",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878647&plink=ORI&cooper=NAVER"
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878647&plink=ORI&cooper=NAVER",
+  "https://www.wikitree.co.kr/articles/1180565",
+  "https://www.news1.kr/finance/blockchain-fintech/6376687",
+  "https://www.hitnews.co.kr/news/articleView.html?idxno=81391",
+  "https://www.newsis.com/view/NISX20261205_0003896866"
  ],
  "seen_titles": [
-  "구글,음성응답0.39초시대…AI활용영역의료·암연구까지확대",
-  "빅테크,'쇼핑에이전트'로유통공략...커머스들도변화모색",
-  "KT&G,니코틴파우치‘LOOP’인천공항면세점서첫출시",
-  "오픈AI·앤트로픽‘발견’에비상…“미정부,암호학연구중단요청...",
   "‘젠지’는하락‘KT’는상승!!",
   "[HIF2026]“알츠하이머병치료패러다임전환…환자접근성높일제도...",
   "SKT,'사업총괄'체제로조직개편..신임임원대부분40대",
@@ -6001,7 +5997,11 @@
   "SKT\"15%공제받는기업하나도없다⋯임대형AIDC도세제지원필요\"",
   "[AI프리즘]창의적자금조달에눈돌린AI기업들…투자자수요도몰려",
   "오픈AI·앤트로픽,국가배후해킹에무방비?…AI안보비상",
-  "[모닝와이드]오늘의주요뉴스"
+  "[모닝와이드]오늘의주요뉴스",
+  "메타CTO“폰고려해보겠다”…뮤즈로2013년페이스북폰실패넘을까",
+  "'AI·양자컴공포'에17년간잠든비트코인도이동…\"안전한지갑주소로...",
+  "90년대생오너가자녀들속속등판...중국바이오굴기활용법은?",
+  "\"엔비디아보고서제출연기\"소식에뉴욕증시하락"
  ],
  "recent_sigs": [
   [
@@ -6127,9 +6127,13 @@
   [
    "2026-12-05T06:10:28.013380+09:00",
    "주요뉴스 오늘의"
+  ],
+  [
+   "2026-12-05T06:12:17.907548+09:00",
+   "증시 하락 보고서 제출 소식에 연기 뉴욕"
   ]
  ],
- "last_run": "2026-12-05T06:10:49.519132+09:00",
+ "last_run": "2026-12-05T06:12:33.707150+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
