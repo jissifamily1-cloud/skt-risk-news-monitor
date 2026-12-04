@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.jasm.co.kr/news/view/327365/?sc=Naver",
-  "http://www.newsdream.kr/news/articleView.html?idxno=123472",
-  "https://www.ziksir.com/news/articleView.html?idxno=155746",
-  "https://www.etoday.co.kr/news/view/2656753",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=889524",
-  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722802",
   "https://www.dailysecu.com/news/articleView.html?idxno=209947",
   "http://www.segyebiz.com/newsView/20261203512877?OutUrl=naver",
   "https://www.newsis.com/view/NISX20261204_0003895270",
@@ -2999,15 +2993,15 @@
   "https://www.kmib.co.kr/article/20261204500612",
   "https://news.tf.co.kr/read/economy/2397242.htm",
   "http://www.4th.kr/news/articleView.html?idxno=2123475",
-  "https://www.ytn.co.kr/_ln/0102_202612041836548242"
+  "https://www.ytn.co.kr/_ln/0102_202612041836548242",
+  "https://www.edaily.co.kr/News/Read?newsId=04201686645675240&mediaCodeNo=257",
+  "https://www.todayeconomic.com/news/article.html?no=33145",
+  "https://news.jtbc.co.kr/article/NB12331442?influxDiv=NAVER",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=890682",
+  "http://www.rookie.co.kr/news/articleView.html?idxno=131671",
+  "https://www.etnews.com/20261204000337"
  ],
  "seen_titles": [
-  "트럼프\"'젠슨황지지'바꿀수도…공화,원하는대로조사해야\"",
-  "골드만삭스'마이크론중립→매수'상향...메모리주급반등",
-  "최태원의'뚝심'이바꿔놓은SK'글로벌위상'…AI·에너지로시장더...",
-  "[이슈직썰]젠슨황,칩대중밀반입첫시인…미의회초당적압박",
-  "[오늘의투자전략]젠슨황리스크에도美반도체강세…\"국내증시수...",
-  "젠슨황\"앨리스황과올해초까지성관계…사랑한사이아니었다\"",
   "트럼프,젠슨황엄호…왜?",
   "나노기술연구협의회,해킹으로관리자계정탈취·회원정보유출",
   "링티,‘링티제로X밀리의서재’콜라보제품선봬",
@@ -6001,7 +5995,13 @@
   "삼성증권,개인정보유출고객에1인당3만원지급",
   "산업은행퇴직연금·뱅킹시스템서해킹정황…\"고객정보유출가능성...",
   "산업은행도해킹정황...금융사보안비상",
-  "'오픈AI발충격'으로코스피5%대급락...5,300선반납"
+  "'오픈AI발충격'으로코스피5%대급락...5,300선반납",
+  "암치료후보물질찾고의사진료돕는다…구글,의료AI확대",
+  "KT,상무보·경영임원25%줄였다…AI플랫폼·솔루션사업확대",
+  "[뉴스룸오프닝]'이적행위'징역23년/'학력의혹'재차해명/'중국...",
+  "산업은행,퇴직연금·뱅킹시스템해킹정황확인…개인정보유출조사",
+  "브레이크후첫경기,이동근의데뷔는?KT문경은감독\"훈련많이못했...",
+  "한국해킹보안협회,11일'시큐어코리아2026'개최"
  ],
  "recent_sigs": [
   [
@@ -6963,9 +6963,17 @@
   [
    "2026-12-04T18:38:17.196061+09:00",
    "금융사 비상 보안 산업은행도 정황"
+  ],
+  [
+   "2026-12-04T18:42:17.168362+09:00",
+   "이동근의 문경은 데뷔는 못했 훈련 경기 브레이크 많이 감독 ~KT"
+  ],
+  [
+   "2026-12-04T18:42:17.168362+09:00",
+   "한국해킹보안협회 개최 11일 시큐어코리아"
   ]
  ],
- "last_run": "2026-12-04T18:40:41.330093+09:00",
+ "last_run": "2026-12-04T18:42:39.318011+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
