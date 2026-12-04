@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/PYH20261204082300017?input=1196m",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3772430",
-  "https://www.jemin.com/news/articleView.html?idxno=849842",
-  "https://www.hani.co.kr/arti/international/international_general/1290557.html",
   "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562871",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511198",
   "https://www.segye.com/newsView/20261204508375?OutUrl=naver",
@@ -2999,13 +2995,13 @@
   "https://www.ajunews.com/view/20261203143749849",
   "https://www.ikbc.co.kr/article/view/kbc202612050002",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878648&plink=ORI&cooper=NAVER",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448158"
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448158",
+  "http://www.breaknews.com/1256783",
+  "https://www.mediapen.com/news/view/1142609",
+  "https://www.yna.co.kr/view/AKR20261205008900072?input=1195m",
+  "https://www.sedaily.com/article/20123097"
  ],
  "seen_titles": [
-  "방미통위,YTN청문주재자기피신청기각",
-  "“AI發암호해킹공포에비트코인폭락”…5만달러선위협,국내선700...",
-  "방미통위제55차전체회의참석한고민수부위원장·최수영위원",
-  "대전출입국·외국인사무소,중촌동저소득층20세대에김장김치200㎏전...",
   "메타,스마트폰형태AI단말기개발검토…차세대모바일시장겨냥",
   "비트코인13%폭락…AI의암호체계돌파가능성에시장공포",
   "AI에화내자경찰출동…대화실시간감시?",
@@ -6001,7 +5997,11 @@
   "빅테크,'쇼핑에이전트'로유통공략...커머스들도변화모색",
   "트럼프\"엔비디아젠슨황에게달려...잃고싶지않다\"",
   "트럼프\"푸틴,G20불참할듯\"…젠슨황은'적극옹호'",
-  "[뉴욕증시-1보]오픈AI·비트코인에발목잡힌연말랠리…필리6.4%↓"
+  "[뉴욕증시-1보]오픈AI·비트코인에발목잡힌연말랠리…필리6.4%↓",
+  "SKT,'사업총괄'체제로조직개편..신임임원대부분40대",
+  "[美증시특징주]반도체급락장서샌디스크강세…SK하이닉스낸드공장...",
+  "뉴욕증시,엔비디아·오픈AI겹악재에하락…나스닥2.4%↓",
+  "AI해킹공포에...비트코인,2년만에5만弗붕괴"
  ],
  "recent_sigs": [
   [
@@ -6143,9 +6143,13 @@
   [
    "2026-12-05T06:14:18.929095+09:00",
    "적극 옹호 푸틴 황은 불참할 젠슨 G20 트럼프"
+  ],
+  [
+   "2026-12-05T06:16:17.118006+09:00",
+   "나스닥 하락 겹악재에 뉴욕증시"
   ]
  ],
- "last_run": "2026-12-05T06:14:43.379137+09:00",
+ "last_run": "2026-12-05T06:16:33.023854+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
