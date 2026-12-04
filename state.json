@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://view.asiae.co.kr/article/2026120215450749462",
-  "https://www.dailysecu.com/news/articleView.html?idxno=209937",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=905508",
-  "https://www.m-i.kr/news/articleView.html?idxno=2026964",
-  "http://www.smedaily.co.kr/news/articleView.html?idxno=367043",
   "http://www.queen.co.kr/news/articleView.html?idxno=467356",
   "https://www.newsinside.kr/news/articleView.html?idxno=5063149",
   "https://www.news2day.co.kr/article/20261203500305",
@@ -2999,14 +2994,14 @@
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040041&t=NN",
   "https://www.ytn.co.kr/_ln/0104_202612041029129269",
   "https://www.mstoday.co.kr/news/articleView.html?idxno=200689",
-  "https://www.yna.co.kr/view/AKR20261204057500011?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261204057500011?input=1195m",
+  "https://www.jasm.co.kr/news/view/327395/?sc=Naver",
+  "https://www.ziksir.com/news/articleView.html?idxno=155734",
+  "https://www.mediawatch.kr/news/article.html?no=262004",
+  "https://www.kmib.co.kr/article/20261204500104",
+  "https://www.boannews.com/news/articleView.html?idxno=147764"
  ],
  "seen_titles": [
-  "프로농구재개…경기중계채널·순위?",
-  "벡터코리아,차세대플랫폼AXUMO공개",
-  "창조경제혁신센터7곳,8일‘로그인로컬’IR피칭행사개최…스타트...",
-  "[K자율주행]②美·中은달리며AI학습하는데…현대차'시간과의싸움...",
-  "코스피,외국인·기관쌍끌이매수에3.17%급등···5500선회복",
   "10월까지상승땐12월에오를확률77%…‘산타랠리’열쇠쥔FOMC·AI실...",
   "모바일청첩장개인정보대량유출…바른컴퍼니,두달도안돼또보안...",
   "원화스테이블코인역차별부터오발행까지…디지털자산법보완요구쏟...",
@@ -6001,7 +5996,12 @@
   "일주일새17%급등하자\"본전찾나\"개미들화색…추락하던코스피의...",
   "\"미상무장관,엔비디아중국반도체밀수수사방해\"",
   "엔비디아주춤한사이메모리질주…코스피5650선",
-  "[연합뉴스이시각헤드라인]-10:30"
+  "[연합뉴스이시각헤드라인]-10:30",
+  "'피클'접근제한확산하자…정부,'모두의AI'허용여부고심",
+  "AI넘어양자전환으로…부산지역기업기술혁신방안모색",
+  "젠슨황,美의회서中반도체밀수인정…불륜·안보논란집중추궁",
+  "“美상무부장관,엔비디아반도체中밀수수사방해”",
+  "[카드뉴스]카드사해킹,카드번호유출없어도위험…'부정결제취소'..."
  ],
  "recent_sigs": [
   [
@@ -7023,9 +7023,13 @@
   [
    "2026-12-04T10:32:16.665978+09:00",
    ""
+  ],
+  [
+   "2026-12-04T10:34:22.719544+09:00",
+   "카드사 취소 카드번호 부정결제 위험 없어도 유출"
   ]
  ],
- "last_run": "2026-12-04T10:32:42.144630+09:00",
+ "last_run": "2026-12-04T10:34:41.987230+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
