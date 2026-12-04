@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261203192900009?input=1195m",
-  "https://www.segye.com/newsView/20261203517190?OutUrl=naver",
-  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2402431",
-  "https://www.wikitree.co.kr/articles/1180221",
-  "https://www.jemin.com/news/articleView.html?idxno=849672",
-  "https://www.khan.co.kr/article/202612032011005",
-  "https://www.khan.co.kr/article/202612032013035",
-  "https://kr.aving.net/news/articleView.html?idxno=1817760",
-  "https://view.asiae.co.kr/article/2026120309293592846",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876792&plink=ORI&cooper=NAVER",
   "https://www.hankyung.com/article/202612036488i",
   "https://www.khan.co.kr/article/202612032016005",
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5234475",
@@ -2999,19 +2989,19 @@
   "https://www.hani.co.kr/arti/international/international_general/1290557.html",
   "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562871",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511198",
-  "https://www.segye.com/newsView/20261204508375?OutUrl=naver"
+  "https://www.segye.com/newsView/20261204508375?OutUrl=naver",
+  "https://www.ddaily.co.kr/page/view/2026120411371998928",
+  "http://www.koreastocknews.com/news/articleView.html?idxno=122678",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511202",
+  "https://biz.sbs.co.kr/article_hub/20000350868?division=NAVER",
+  "https://www.hankookilbo.com/news/article/A2026120410270003045?did=NA",
+  "https://www.bbc.com/korean/articles/c6eq4z0d7g03o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562961",
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562960",
+  "https://www.yna.co.kr/view/AKR20261204087300091?input=1195m",
+  "https://www.dailian.co.kr/news/view/1723484/?sc=Naver"
  ],
  "seen_titles": [
-  "앤트로픽·오픈AI등빅테크8개사,양자컴퓨터보안위협에공동대응",
-  "6일연속뛴코스피…\"바닥지났다\"vs\"6천피넘어야\"[분석+]",
-  "SK하이닉스,2027년조직개편·임원인사단행",
-  "'올시즌가장젠틀한선수는두산정수빈'2026KBO페어플레이상수상...",
-  "문경시,머큐리광통신서130억투자유치…광케이블공장이전",
-  "오픈AI·구글등빅테크8곳\"AI위협에암호체계전면개편해야\"",
-  "[인사]농협중앙회·농협경제지주외",
-  "SK브로드밴드,AI기반서비스기업전환본격화…AX추진실·사업개발실...",
-  "비트코인급락중사토시시대지갑3곳포함휴면주소4곳,24분새깨...",
-  "오픈AI·스페이스X,AI모델공급협력…머스크·올트먼경쟁속사업적...",
   "“KS5차전5회만루,사인미스에도득점…김도영방어법은말못해”",
   "SK신규임원112명,2023년이후최다…28.6%가1980년대생",
   "에이빙뉴스,美·日테크미디어와'CES2027'앞둔국내기업조명…12...",
@@ -6001,7 +5991,17 @@
   "비트코인13%폭락…AI의암호체계돌파가능성에시장공포",
   "AI에화내자경찰출동…대화실시간감시?",
   "한국전자인증·이니텍까지상승…블록체인보안주에돈몰린다",
-  "월가겨눴던워런의원,‘젠슨황스캔들’계기로엔비디아·빅테크..."
+  "월가겨눴던워런의원,‘젠슨황스캔들’계기로엔비디아·빅테크...",
+  "“어디로튈지모른다”AI에이전트피클에기업들잇따라‘빗장’",
+  "이마트미국투자법인,제조설계AI업체에베팅···신세계AI사업영...",
+  "하나증권\"악재보다호재에반응하는전기전자\"…삼성전기·대덕전자상...",
+  "\"CXMT,HBM생산확대·中AI칩지출,내수로전환가능성\"노무라",
+  "젠슨황엄호하던트럼프,청문회이후\"지지입장바꿀수도\"",
+  "젠슨황,'맹공격'상원청문회서'AI반도체중국밀반입'사실상인정",
+  "젠슨황“올해초까지내연관계…사랑한사이아냐”",
+  "증언뒤전격행사장에…젠슨황“그리웠다”",
+  "젠슨황\"메가스피드,제품상자점검막아판매금지기업등재\"",
+  "방미통위,방송재허가심사손질…재무위험따지고공적책임엔가점"
  ],
  "recent_sigs": [
   [
@@ -6995,9 +6995,25 @@
   [
    "2026-12-04T13:28:23.275587+09:00",
    "보안주에 한국전자인증 블록체인 몰린다 이니텍까지 상승"
+  ],
+  [
+   "2026-12-04T13:30:36.510429+09:00",
+   "AI에이전트 모른다 튈지 어디로 빗장 잇따라 기업들 피클에"
+  ],
+  [
+   "2026-12-04T13:30:36.510429+09:00",
+   "행사장에 증언 젠슨 전격 그리웠다"
+  ],
+  [
+   "2026-12-04T13:30:36.510429+09:00",
+   "젠슨 판매금지기업 막아 메가스피드 등재 점검 제품상자"
+  ],
+  [
+   "2026-12-04T13:30:36.510429+09:00",
+   "재허가 심사 재무위험 손질 공적책임엔 방송 따지고 가점"
   ]
  ],
- "last_run": "2026-12-04T13:28:39.822534+09:00",
+ "last_run": "2026-12-04T13:31:05.819684+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
