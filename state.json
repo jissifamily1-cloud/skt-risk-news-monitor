@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.tokenpost.kr/news/cryptocurrency/449092",
-  "https://www.hani.co.kr/arti/sports/baseball/1290566.html",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3772447",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002623",
   "http://www.newstomato.com/ReadNews.aspx?no=1323032&inflow=N",
   "https://weekly.hankooki.com/news/articleView.html?idxno=7197281",
   "http://www.kdfnews.com/news/articleView.html?idxno=191829",
@@ -2999,13 +2995,13 @@
   "https://www.newspim.com/news/view/20261205000019",
   "https://www.mt.co.kr/world/2026/12/05/2026120506502665085",
   "https://www.munhwa.com/article/11636430",
-  "https://www.mt.co.kr/tech/2026/12/04/2026120412493695750"
+  "https://www.mt.co.kr/tech/2026/12/04/2026120412493695750",
+  "https://biz.chosun.com/stock/finance/2026/12/05/Y3TXMDXILZCTLKT3WBW4RRCGZ4/",
+  "https://www.mediapen.com/news/view/1142611",
+  "https://www.news2day.co.kr/article/20261205500008",
+  "https://www.yna.co.kr/view/AKR20261205010100071?input=1195m"
  ],
  "seen_titles": [
-  "中칩밀반입인정한젠슨황…판매한칩도추적,조직도개편",
-  "\"영구사임이진정한리더십\"비판에도…젠슨황,퇴진거부",
-  "엔비디아칩수출통제강화우려…아시아AI인프라확장에도영향",
-  "프로야구KT,‘타점왕’힐리어드·‘후반기에이스’대니엘다잡았...",
   "대전도시공사펜싱권영호코치,'체육훈장백마장'수훈",
   "[비트코인폭락]가상자산개발진,양자컴대응책고심",
   "현대차,미·중협공에‘가격낮추고기술높이고’",
@@ -6001,7 +5997,11 @@
   "뉴욕증시,엔비디아등반도체약세에하락마감…나스닥2.4%↓",
   "엔비디아·오픈AI겹악재에비명…나스닥2.37%급락[뉴욕마감]",
   "“엔비디아칩으로훈련한中위성,이란美기지공격에활용돼”",
-  "YTN노조가낸청문기피신청부결…내년방송재허가시재무도평가"
+  "YTN노조가낸청문기피신청부결…내년방송재허가시재무도평가",
+  "뉴욕증시,엔비디아·AI악재에일제히하락…나스닥2.4%↓",
+  "[美증시]나스닥급락,3대지수동반조정…엔비디아폭락·오픈AI악재...",
+  "뉴욕증시,엔비디아발충격에반도체주'와르르'⋯공포지수18%급등",
+  "트럼프,TSMC美공장기공식서\"반도체지배해야미래지배\""
  ],
  "recent_sigs": [
   [
@@ -6207,9 +6207,17 @@
   [
    "2026-12-05T06:56:15.594215+09:00",
    "활용돼 엔비디아칩으로 위성 공격에 기지 훈련한 이란"
+  ],
+  [
+   "2026-12-05T07:00:37.635232+09:00",
+   "반도체주 뉴욕증시 엔비디아발 공포지수 와르르 급등 충격에"
+  ],
+  [
+   "2026-12-05T07:00:37.635232+09:00",
+   "미래 지배 TSMC 트럼프 반도체 공장 기공식서 지배해야"
   ]
  ],
- "last_run": "2026-12-05T06:58:31.625850+09:00",
+ "last_run": "2026-12-05T07:01:01.474611+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
