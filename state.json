@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002667",
   "https://www.gukjenews.com/news/articleView.html?idxno=3772707",
   "https://www.yna.co.kr/view/AKR20261203191551017?input=1195m",
   "https://www.newsis.com/view/NISX20261204_0003896465",
@@ -2999,10 +2998,10 @@
   "https://weekly.hankooki.com/news/articleView.html?idxno=7197461",
   "https://www.the-today.com/news/articleView.html?idxno=94609",
   "http://coinreaders.com/276256",
-  "http://coinreaders.com/276263"
+  "http://coinreaders.com/276263",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16294511"
  ],
  "seen_titles": [
-  "코스피,7거래일만에5%급락…오픈AI성장우려에매도사이드카",
   "美와전쟁중이란해커,AI붙인해킹시스템만들었다…\"차원이달라...",
   "AI로만든가짜목소리판별…TTA,성능평가기준마련",
   "김해시,탄소중립생태도시비전선포…2030년온실가스39.8%감축",
@@ -6001,7 +6000,8 @@
   "국감서해킹위험경고했는데…산업은행도뚫렸나",
   "중국,시속400㎞고속열차CR450개발완료",
   "[서학개미레이더]브로드컴주가,217억달러AI시험대…슈퍼위크개...",
-  "[AI나이트브리핑]4조달러넘긴AI…11일GPT-5API는퇴장"
+  "[AI나이트브리핑]4조달러넘긴AI…11일GPT-5API는퇴장",
+  "트럼프300%관세경고…한국반도체에매기면엔비디아는?"
  ],
  "recent_sigs": [
   [
@@ -6195,9 +6195,13 @@
   [
    "2026-12-05T21:06:16.266525+09:00",
    "뚫렸나 경고했는데 위험 산업은행도 국감서"
+  ],
+  [
+   "2026-12-05T21:18:15.376934+09:00",
+   "반도체에 엔비디아는 한국 트럼프 경고 관세 매기면"
   ]
  ],
- "last_run": "2026-12-05T21:16:31.535339+09:00",
+ "last_run": "2026-12-05T21:18:35.745818+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
