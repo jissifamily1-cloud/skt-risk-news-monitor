@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kukinews.com/article/view/kuk202612040126",
-  "http://www.popcornnews.net/news/articleView.html?idxno=142858",
-  "https://www.etoday.co.kr/news/view/2657070",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=305043",
-  "https://www.etoday.co.kr/news/view/2657069",
   "https://www.hani.co.kr/arti/economy/finance/1290572.html",
   "https://www.newsis.com/view/NISX20261204_0003896289",
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5234586",
@@ -2999,14 +2994,14 @@
   "https://view.asiae.co.kr/article/2026120509441050577",
   "https://www.mediapen.com/news/view/1142598",
   "https://economist.co.kr/article/view/ecn202612050003",
-  "https://www.news1.kr/world/usa-canada/6377059"
+  "https://www.news1.kr/world/usa-canada/6377059",
+  "https://view.asiae.co.kr/article/2026120509502158627",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448180",
+  "https://www.aitimes.com/news/articleView.html?idxno=218133",
+  "https://www.busan.com/view/busan/view.php?code=2026120509484915994",
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5234705"
  ],
  "seen_titles": [
-  "KT,투타핵심외인지켰다…힐리어드·대니엘재계약",
-  "KT,경영임원·상무보약25%축소…AX중심으로조직재정비",
-  "KT,경영임원·상무보25%줄였다…AX사업플랫폼·솔루션으로재편",
-  "[인사]'세대교체가속'박윤영KT대표\"반등·도약의해…젊은리더십...",
-  "‘오픈AI발급락’코스피도매도사이드카발동…코스닥이어양대시...",
   "코스피·코스닥시장매도사이드카…’오픈AI발충격’영향",
   "'오픈AI쇼크'韓증시덮쳤다…코스피·코스닥매도사이드카발동",
   "\"사임하라\"질타쏟아진청문회…젠슨황반응은?",
@@ -6001,7 +5996,12 @@
   "오픈AI성장둔화에AI인프라주급락…뉴욕증시기술주투매",
   "“언젠가빨래도갠다”…가사해방열쇠쥔삼성·LG‘로봇손’,CES...",
   "비트코인폭락에투자자'비명'…28개월만에5만달러선깨져",
-  "젠슨황10일美하원정보위비공개청문회…이달들어세번째"
+  "젠슨황10일美하원정보위비공개청문회…이달들어세번째",
+  "中연계해커,AI도구로美CIA·FBI전산망공격…사이버위협확산",
+  "NDF,1,316.30/1,316.70원…5.25원↓",
+  "젠슨황,청문회로사태키웠다…회계·이사회·미정부까지조사확대",
+  "청문회서무너진'AI황제'젠슨황…감시대상전락",
+  "중국연계해커들,미CIA·FBI해킹정황…AI보안도구악용"
  ],
  "recent_sigs": [
   [
@@ -6423,9 +6423,13 @@
   [
    "2026-12-05T09:42:16.269014+09:00",
    "000명 쇼크 털렸다 고용 주가"
+  ],
+  [
+   "2026-12-05T09:52:21.947844+09:00",
+   "청문회서 황제 감시대상 전락 젠슨황 무너진"
   ]
  ],
- "last_run": "2026-12-05T09:50:40.518631+09:00",
+ "last_run": "2026-12-05T09:52:38.509372+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
