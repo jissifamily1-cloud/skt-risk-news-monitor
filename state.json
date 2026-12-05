@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=147959",
-  "https://www.newsis.com/view/NISX20261204_0003896405",
-  "https://www.yna.co.kr/view/AKR20261204126400005?input=1195m",
   "https://www.newsis.com/view/NISX20261204_0003896399",
   "https://economist.co.kr/article/view/ecn202612040024",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4448119",
@@ -2999,12 +2996,12 @@
   "http://www.yonhapnewstv.co.kr/news/MYH20261205135118bdg",
   "https://www.moneystorm.kr/news/articleView.html?idxno=9239",
   "https://www.kgnews.co.kr/news/article.html?no=922527",
-  "http://www.spochoo.com/news/articleView.html?idxno=132737"
+  "http://www.spochoo.com/news/articleView.html?idxno=132737",
+  "https://www.sedaily.com/article/20123029",
+  "https://daily.hankooki.com/news/articleView.html?idxno=1432438",
+  "https://www.ddaily.co.kr/page/view/2026120509221122730"
  ],
  "seen_titles": [
-  "ktwiz,힐리어드·대니엘과‘재계약’으로동행이어간다",
-  "KT,경영임원·상무보25%줄였다⋯'젊은리더'전진배치(종합)",
-  "코스피,'오픈AI쇼크'로5%급락한5241마감...외인매도전환",
   "\"오픈AI쇼크\"삼성전자·SK하닉,6%대동반급락[핫스탁](종합)",
   "한·캐나다공동제작드라마·영화,자국작품으로인정",
   "박채근피클대표\"안전한서비스최우선…에이전트좋은기준만들어야...",
@@ -6001,13 +5998,12 @@
   "\"중국연계해커들,AI로CIA·FBI해킹\"",
   "[이용웅칼럼]디지털금의추락인가,신뢰의붕괴인가…비트코인의정...",
   "젠슨황,美의회서260번'모르쇠'…메시지삭제는인정",
-  "도무지낄끼빠빠못하는트럼프,이번엔MLB직장폐쇄사태개입시사....."
+  "도무지낄끼빠빠못하는트럼프,이번엔MLB직장폐쇄사태개입시사.....",
+  "모닝콜부터저녁식당예약까지…AI에이전트로어디까지해봤니?",
+  "AI투심급변에상승세꺾인코스피...다음주FOMC향방'촉각'",
+  "AI해킹도구'아르텍스'의습격…\"美CIA·FBI·농무부도피해\""
  ],
  "recent_sigs": [
-  [
-   "2026-12-05T08:00:42.745556+09:00",
-   "업계 AI에이전트 방안 논의 협력 시대 정부 열린다"
-  ],
   [
    "2026-12-05T08:04:16.819433+09:00",
    "도약 구조적 애질런트 수혜에 앤스로픽과 매출 3가지"
@@ -6343,9 +6339,13 @@
   [
    "2026-12-05T14:00:40.974660+09:00",
    "낄끼빠빠 시사 트럼프 도무지 직장폐쇄 이번엔 개입 사태 MLB 못하는"
+  ],
+  [
+   "2026-12-05T14:02:17.113559+09:00",
+   "저녁 에이전트로 모닝콜부터 식당 예약까지 어디까지 해봤니"
   ]
  ],
- "last_run": "2026-12-05T14:00:57.206360+09:00",
+ "last_run": "2026-12-05T14:02:32.736451+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
