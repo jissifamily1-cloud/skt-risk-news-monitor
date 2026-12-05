@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://zdnet.co.kr/view/?no=20261204160244",
-  "https://www.kbsm.net/news/view.php?idx=544611",
-  "https://www.bloter.net/news/articleView.html?idxno=680504",
-  "https://www.dongponews.net/news/articleView.html?idxno=62084",
-  "https://www.chosun.com/economy/tech_it/2026/12/04/6ELLZ43NKRF6PM7HCUW5AWUWDM/",
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091468",
   "https://www.ajunews.com/view/20261204155938040",
   "https://www.thelec.kr/news/articleView.html?idxno=66397",
@@ -2999,14 +2994,14 @@
   "https://zdnet.co.kr/view/?no=20261205154446",
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500726",
   "https://www.dailian.co.kr/news/view/1723586/?sc=Naver",
-  "https://www.sedaily.com/article/20123136"
+  "https://www.sedaily.com/article/20123136",
+  "https://www.sedaily.com/article/20123139",
+  "https://www.sedaily.com/article/20123140",
+  "https://www.sedaily.com/article/20123138",
+  "https://www.gokorea.kr/news/articleView.html?idxno=888234",
+  "https://www.sedaily.com/article/20123137"
  ],
  "seen_titles": [
-  "대전디자인진흥원,청년120명·30개팀실무프로젝트성과공유",
-  "되살아난AI수익성우려…코스피5241.55마감",
-  "구글,실시간음성·의료AI고도화…신규모델3종공개",
-  "5700선넘보던코스피,하루만에5240선으로곤두박질",
-  "[어바웃삼성重]해양데이터센터승부,삼성전자와'동맹모드'",
   "[특별기고]자율적창의성과타율적창의성",
   "KT,임원·상무보25%감축...AX조직강화",
   "[KT사단]경영임원25%축소…젊은리더·실행중심조직혁신",
@@ -6001,13 +5996,14 @@
   "우티마코\"펌웨어업데이트로양자내성암호기능제공\"",
   "[IT뒷담화]통신사추천'최적요금제',얼마나절약할수있을까",
   "젠슨황‘모른다·기억안나’…美하원서260회",
-  "젠슨황,AI칩밀반입·中밀약시인…트럼프‘손절’경고"
+  "젠슨황,AI칩밀반입·中밀약시인…트럼프‘손절’경고",
+  "AI·양자컴발암호체계‘비상’…美빅테크PQC전환속도전",
+  "트럼프“금리올리면경제죽어”…블랙아웃기간에워시통화폭로",
+  "AI·양자컴보안위협에‘비트코인’흔들…美금리인상까지겹악재",
+  "\"내가먼저접근\"…젠슨황,앨리스황과의관계전말털어놨다",
+  "오픈AI‘매출정체·적자눈덩이’…AI거품론재점화"
  ],
  "recent_sigs": [
-  [
-   "2026-12-05T10:08:17.539250+09:00",
-   "덮친 다시 급락에 나스닥 불안 월가"
-  ],
   [
    "2026-12-05T10:10:27.058728+09:00",
    "유출 공화당 트럼프 조건부 정조준 탄핵론까지 의혹에"
@@ -6247,9 +6243,17 @@
   [
    "2026-12-05T16:02:24.090831+09:00",
    "절약할 있을까 추천 얼마나 요금제 최적"
+  ],
+  [
+   "2026-12-05T16:10:26.344397+09:00",
+   "흔들 보안 위협에 겹악재 금리인상까지 양자컴 비트코인"
+  ],
+  [
+   "2026-12-05T16:10:26.344397+09:00",
+   "거품론 적자 눈덩이 매출 재점화 정체"
   ]
  ],
- "last_run": "2026-12-05T16:08:33.681540+09:00",
+ "last_run": "2026-12-05T16:10:46.846910+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
