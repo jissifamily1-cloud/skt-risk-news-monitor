@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720352",
-  "https://www.gameple.co.kr/news/articleView.html?idxno=217153",
-  "https://www.natv.go.kr/natv/news/newsView.do?newsId=514744",
-  "http://www.press9.kr/news/articleView.html?idxno=87708",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=305136",
   "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160286327451933",
   "https://news.tf.co.kr/read/world/2397263.htm",
   "https://www.jemin.com/news/articleView.html?idxno=849934",
@@ -2999,14 +2994,14 @@
   "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55007",
   "https://economist.co.kr/article/view/ecn202612010070",
   "https://biz.heraldcorp.com/article/10959569",
-  "https://www.newsis.com/view/NISX20261206_0003897335"
+  "https://www.newsis.com/view/NISX20261206_0003897335",
+  "https://www.yna.co.kr/view/AKR20261206015700017?input=1195m",
+  "https://www.the-today.com/news/articleView.html?idxno=94624",
+  "http://www.breaknews.com/1257108",
+  "https://zdnet.co.kr/view/?no=20261206095140",
+  "https://www.ytn.co.kr/_ln/0104_202612061001593650"
  ],
  "seen_titles": [
-  "강남구,코엑스서음성으로대중교통안내···AI키오스크실증",
-  "KT,임원규모25%줄이고젊은리더전진배치…AX사업재편속도",
-  "정부,'피클논란'에AI에이전트안전기준논의",
-  "일론머스크·샘알트먼화해했나…오픈AI,스페이스X에모델공급중단...",
-  "[AGF2026]실버팰리스시연,비발디'사계'가이리맛있다니",
   "국민주권의날,대통령기념사…안태훈\"재발방지,제도정비하겠다는...",
   "KB금융,'KB스타터스'혁신기업11곳추가선발",
   "[인사]KT(임원직무별)",
@@ -6001,7 +5996,12 @@
   "\"착한부자되겠다\"실리콘밸리가탐욕을감추는방식",
   "구리선의한계넘는다…AI데이터센터가빛에주목하는이유",
   "리처드텅바이낸스공동대표“한국디지털자산시장,기관·법인으로...",
-  "AI發암호붕괴공포에…오픈AI·앤트로픽,내년상반기PQC전환완료"
+  "AI發암호붕괴공포에…오픈AI·앤트로픽,내년상반기PQC전환완료",
+  "LGU+,야구방송중계에5G네트워크슬라이싱실증",
+  "中,후난농촌요리사들,고향의맛겨뤄",
+  "도널드트럼프관세·AI쇼크...코스피요동",
+  "비트코인,일주일새27%급락…4만달러마저위태",
+  "미의회대중강경론확산...백악관,젠슨황에발언지침"
  ],
  "recent_sigs": [
   [
@@ -6347,9 +6347,13 @@
   [
    "2026-12-06T10:00:36.082321+09:00",
    "분기보고서 중대 젠슨 제출 내부통제 논란에 결함 연기"
+  ],
+  [
+   "2026-12-06T10:06:14.228810+09:00",
+   "코스피 요동 관세 쇼크 도널드 트럼프"
   ]
  ],
- "last_run": "2026-12-06T10:04:30.894338+09:00",
+ "last_run": "2026-12-06T10:06:35.106137+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
