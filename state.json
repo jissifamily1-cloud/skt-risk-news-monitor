@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.jemin.com/news/articleView.html?idxno=849970",
-  "https://www.yna.co.kr/view/AKR20261204177800071?input=1195m",
   "https://www.edaily.co.kr/News/Read?newsId=01977846645675240&mediaCodeNo=257",
   "http://www.newsprime.co.kr/news/article.html?no=757784",
   "https://www.edaily.co.kr/News/Read?newsId=01941766645675240&mediaCodeNo=257",
@@ -2999,11 +2997,11 @@
   "https://www.ajunews.com/view/20261206131905392",
   "https://www.sedaily.com/article/20123298",
   "https://www.aitimes.com/news/articleView.html?idxno=218162",
-  "https://www.sedaily.com/article/20123302"
+  "https://www.sedaily.com/article/20123302",
+  "https://www.incheonilbo.com/news/articleView.html?idxno=1338688",
+  "https://www.sedaily.com/article/20123307"
  ],
  "seen_titles": [
-  "[피플H]\"AI거품론에흔들리지마라…반도체다음은미국소프트웨어\"",
-  "[선데이칼럼]챗GPT5년차,한국의소버린AI는세계1강과함께세계로",
   "비트코인6만달러붕괴에'부자아빠'저자기요사키금융시장폭락경고",
   "\"젠슨황빼면칩못만들어\"…입장바꾼트럼프,다시구원투수등판",
   "TSMC외국인지분율68%…20년만에최저수준",
@@ -6001,7 +5999,9 @@
   "방미통위,'쿠팡납치광고'논의지속...쟁점은'플랫폼책임'",
   "[단독]‘AI공포’비트코인또휘청…국내거래소보안은낙제점",
   "[AI모델신작]이미지·영상통합검색AI,SNS인기영상효과재현도...",
-  "오픈AI부인에도암호해독설확산…“FTX파산때같은신뢰위기”"
+  "오픈AI부인에도암호해독설확산…“FTX파산때같은신뢰위기”",
+  "기피시설몰리는수원오목천지구…주민반발확산",
+  "엔비디아“내부고발묻혔다”…재무보고중대결함시인"
  ],
  "recent_sigs": [
   [
@@ -6403,9 +6403,13 @@
   [
    "2026-12-06T17:50:25.436495+09:00",
    "신뢰위기 암호해독설 FTX 확산 같은 부인에도 파산때"
+  ],
+  [
+   "2026-12-06T17:52:16.034410+09:00",
+   "시인 중대 결함 묻혔다 내부고발 재무보고"
   ]
  ],
- "last_run": "2026-12-06T17:50:46.776739+09:00",
+ "last_run": "2026-12-06T17:52:34.675716+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
