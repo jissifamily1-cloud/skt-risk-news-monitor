@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sedaily.com/article/20123135",
-  "https://www.mk.co.kr/article/12226879",
-  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55004",
-  "https://www.ikbc.co.kr/article/view/kbc202612050027",
-  "https://www.aitimes.com/news/articleView.html?idxno=218136",
-  "https://www.hani.co.kr/arti/economy/finance/1290663.html",
-  "https://zdnet.co.kr/view/?no=20261205154446",
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500726",
   "https://www.dailian.co.kr/news/view/1723586/?sc=Naver",
   "https://www.sedaily.com/article/20123136",
@@ -2999,16 +2992,16 @@
   "https://www.tokenpost.kr/news/insights/450451",
   "https://www.tokenpost.kr/news/economy/450455",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511506",
-  "https://www.edaily.co.kr/News/Read?newsId=01430086645676224&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=01430086645676224&mediaCodeNo=257",
+  "http://www.opinionnews.co.kr/news/articleView.html?idxno=147990",
+  "https://www.econovill.com/news/articleView.html?idxno=759772",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070023&t=NN",
+  "https://biz.heraldcorp.com/article/10960725",
+  "https://www.dailian.co.kr/news/view/1723785/?sc=Naver",
+  "https://www.hankookilbo.com/news/article/A2026120708150000265?did=NA",
+  "https://www.newsis.com/view/NISX20261207_0003897917"
  ],
  "seen_titles": [
-  "강릉시,8일‘2026ITS포럼’개최",
-  "젠슨황\"앨리스황에내가먼저접근\"…하원청문회회의록공개",
-  "[단독]다날엔터음원플랫폼'오로라'해킹으로회원2,625명개인정보...",
-  "젠슨황,하원청문회서앨리스황과관계공개…\"내가먼저접근했다\"",
-  "[CEO파일]곽동신한미반도체회장,美시장도전장",
-  "트럼프\"TSMC,텍사스에도공장건설할것\"…애리조나공장기공식참석",
-  "주가‘50%’폭등했는데“잘먹고갑니다”…외국인들TSMC서줄줄이발...",
   "AI‘보안공포’에엑스게이트일주일새134%폭등[이주의Bull기둥]",
   "젠슨황은기억잃었고,이사회는본분잊었다",
   "\"내가먼저접근\"...젠슨황,불륜전말공개",
@@ -6001,7 +5994,14 @@
   "[온체인주식선물]SK하이닉스,정규장종가보다2.44%웃돈",
   "[국제금융브리핑]12월FOMC0.25%p인상전망...점도표·11월물가에쏠...",
   "NHN클라우드,광주데이터센터해킹…\"악성코드설치확인\"",
-  "로크웰·엔비디아,클라우드없이공장제어코드생성"
+  "로크웰·엔비디아,클라우드없이공장제어코드생성",
+  "[증시포인트]빅이벤트앞두고제한적흐름전망",
+  "연준추가긴축경계감…코스피,프리마켓반등에도변동성주목",
+  "나흘간30%폭락후'급반등'...'비트코인패닉'진정세",
+  "‘3%상승→5%하락’냉온탕오간코스피,‘검은금요일’딛고반등...",
+  "'부자아빠'도가상화폐손털었다...매도이유는",
+  "美법무부\"젠슨황,범죄증거없어\"…의회는상무부예산압박",
+  "NHN클라우드광주데이터센터해킹…\"개인정보유출확인안돼\""
  ],
  "recent_sigs": [
   [
@@ -6437,7 +6437,7 @@
    "클라우드 생성 코드 없이 제어 공장 로크웰"
   ]
  ],
- "last_run": "2026-12-07T08:34:32.704903+09:00",
+ "last_run": "2026-12-07T08:36:31.237280+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
