@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730609",
-  "https://m.sports.naver.com/general/article/065/0000305544",
-  "https://www.yna.co.kr/view/AKR20261204174000007?input=1195m",
   "https://m.sports.naver.com/general/article/065/0000305543",
   "https://m.sports.naver.com/basketball/article/065/0000305542",
   "https://www.newspim.com/news/view/20261204001163",
@@ -2999,12 +2996,12 @@
   "https://www.jemin.com/news/articleView.html?idxno=850302",
   "https://www.sedaily.com/article/20123187",
   "https://www.mk.co.kr/article/12227013",
-  "https://www.mediapen.com/news/view/1142694"
+  "https://www.mediapen.com/news/view/1142694",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731147",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/06/2026120650021.html",
+  "https://www.jemin.com/news/articleView.html?idxno=850303"
  ],
  "seen_titles": [
-  "[BK플레이어]‘데뷔전치른1순위신인’이동근,“농구를시작하고...",
-  "오전엔분명올랐는데…외국인‘변심’에5%급락",
-  "Anthropic’sIPOandPrivatePlacementGenerate$119.5Billion",
   "산업은행해킹정황…“퇴직연금정보등유출가능성”",
   "[포토]현대모비스선수단'화이팅하자피버스'",
   "프로농구데뷔전치른1순위신인이동근\"아직도꿈만같아요\"",
@@ -6001,7 +5998,10 @@
   "미국FBI,AI해킹확산에긴급경고…정부기관·민간기업사이버보안...",
   "코스피상승하자하락베팅늘어…공매도잔액15조넘겨[마켓시그널]",
   "밸류에이션정상화이어산타랠리나타날까?",
-  "[김이코의시장분석]급등락상시화된시장…왜?"
+  "[김이코의시장분석]급등락상시화된시장…왜?",
+  "1만관중몰린야구장서도끊김없이…LGU+5G중계실증",
+  "엔비디아회계쇼크+오픈AI매출부진'더블악재…韓증시,또'블랙먼...",
+  "폭스콘,11월매출49.3%급증…엔비디아AI서버수요에역대최대실적"
  ],
  "recent_sigs": [
   [
@@ -6371,9 +6371,17 @@
   [
    "2026-12-06T10:18:15.875600+09:00",
    "미국 정부기관 FBI 보안 긴급 민간기업 경고 확산에 사이버"
+  ],
+  [
+   "2026-12-06T10:22:17.598302+09:00",
+   "매출부진 회계쇼크 블랙 악재 증시 더블"
+  ],
+  [
+   "2026-12-06T10:22:17.598302+09:00",
+   "11월 역대 매출 폭스콘 실적 수요에 급증 서버"
   ]
  ],
- "last_run": "2026-12-06T10:20:41.116518+09:00",
+ "last_run": "2026-12-06T10:22:39.407515+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
