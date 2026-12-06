@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.startuptoday.co.kr/news/articleView.html?idxno=820980",
-  "https://news.bizwatch.co.kr/article/mobile/2026/12/04/0013",
-  "https://www.g-enews.com/view.php?ud=202612051006346302fda4f5ab74_1",
-  "https://www.g-enews.com/view.php?ud=202612051045537183fbbec65dfb_1",
-  "https://www.m-economynews.com/news/article.html?no=74021",
-  "https://www.mt.co.kr/world/2026/12/05/2026120510113414217",
-  "https://www.mk.co.kr/article/12226206",
   "https://www.ytn.co.kr/_ln/0102_202612051102084705",
   "https://www.newscj.com/news/articleView.html?idxno=3454899",
   "http://kor.theasian.asia/archives/424285",
@@ -2999,16 +2992,16 @@
   "https://www.etoday.co.kr/news/view/2657404",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070003&t=NN",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070001&t=NN",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070006&t=NN"
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070006&t=NN",
+  "https://economist.co.kr/article/view/ecn202611300049",
+  "https://www.slist.kr/news/articleView.html?idxno=787582",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=141568",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16295093",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=102707",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878925&plink=ORI&cooper=NAVER",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1733913"
  ],
  "seen_titles": [
-  "데이터용량대신‘잘터지는자리’산다…‘진짜5G’요금제어떻게...",
-  "알리바바,대형모델급성능에노트북서구동하는'큐원4-35B-A3B'공개",
-  "[뉴욕증시주간전망]금리인상·AI불안…기로에선월가",
-  "뉴욕증시,AI악재에일제히하락...나스닥2.37%급락",
-  "\"불륜젠슨황은복귀,상대임원은휴직\"…美내불공정논란점화",
-  "\"프로배출이전부가아니다\"...이상근대한유소년야구연맹회장,대만...",
-  "타이밍의미학이'대박'을만든다…프로야구FA시장움직이는계산법",
   "[주간증시]6일간의랠리끝낸코스피…FOMC앞두고다시시험대",
   "양자컴공포에흔들린코인시장…단기바닥론도'솔솔'",
   "\"AI뚫리고정부망까지털렸다\"…中연계해킹공세에美정보기관·AI업...",
@@ -6001,7 +5994,14 @@
   "젠슨황,이번엔손톱이문제?",
   "엔비디아·오픈AI겹악재에뉴욕증시일제히하락-[글로벌마감시황]",
   "오픈AI매출우려에AI주약세…방어주·금광주는강세-[美증시특징주...",
-  "WSJ\"오픈AI,IPO앞두고빨간불\"...글로벌증시잇단악재-[굿모닝글로..."
+  "WSJ\"오픈AI,IPO앞두고빨간불\"...글로벌증시잇단악재-[굿모닝글로...",
+  "데이터용량대신‘잘터지는자리’산다…5G요금제어떻게바뀔까...",
+  "비트코인,4만7000달러선회복…저점대비15%반등",
+  "AI암호해독공포…은행·증권·지급결제등금융인프라는안전한가",
+  "비트코인폭락,리플XRP도주간18%하락…반등에도거래위축",
+  "[월드프리즘]英기업부장관,AI독자규제법거부…\"미·중첨단기술...",
+  "방미통위,방송사재허가·재승인심사에'공적책임'배점20점확대",
+  "[쿠팡사태1년,책임의무게를묻다]③과징금은수천억,배상은하세월..."
  ],
  "recent_sigs": [
   [
@@ -6231,9 +6231,13 @@
   [
    "2026-12-07T06:58:22.326456+09:00",
    "방어주 약세 증시 특징주 강세 매출 금광주는 AI주 우려에"
+  ],
+  [
+   "2026-12-07T07:00:38.162238+09:00",
+   "과징금은 수천억 하세월 배상은"
   ]
  ],
- "last_run": "2026-12-07T06:58:47.054498+09:00",
+ "last_run": "2026-12-07T07:00:57.030087+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
