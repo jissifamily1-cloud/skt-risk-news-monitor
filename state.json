@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.gukjenews.com/news/articleView.html?idxno=3773204",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000090236",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3773224",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1734020",
-  "https://www.g-enews.com/view.php?ud=202612051334472521b065b72042_1",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612050024&t=NN",
   "https://www.ngonews.kr/news/articleView.html?idxno=245212",
   "http://www.beyondpost.co.kr/view.php?ud=20261205133547235092e75d13a3_30",
   "https://www.hidomin.com/news/articleView.html?idxno=732378",
@@ -2999,15 +2993,15 @@
   "https://www.hankyung.com/article/2026120728646",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511481",
   "https://www.g-enews.com/view.php?ud=2026120707591761829a1f309431_1",
-  "https://www.fnnews.com/news/202612070753251336"
+  "https://www.fnnews.com/news/202612070753251336",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790025.html",
+  "https://www.etoday.co.kr/news/view/2657428",
+  "https://dealsite.co.kr/articles/174116",
+  "https://www.newsis.com/view/NISX20261207_0003897804",
+  "https://dealsite.co.kr/articles/174084",
+  "https://www.pointe.co.kr/news/articleView.html?idxno=88930"
  ],
  "seen_titles": [
-  "엔비디아,〈패스오브엑자일2〉등DLSS및리플렉스지원작대거공개",
-  "[오피셜]페덱뺏긴삼성,그런데절망만할일일까…100만달러로다시...",
-  "1636년통신사행렬도,제작시기는1764년경추정",
-  "젠슨황,엔비디아칩中밀반입인정…트럼프마저황지지\"쉽게바뀔수...",
-  "[WIKI현장]SK브로드밴드,AI·양자기술로네트워크안정성높인다",
-  "“당신말한마디도안믿어”…美의회서난타당한젠슨황",
   "[GJ포토]부여군다섯번째'백년가게'인증현판식...'시골통닭'선정",
   "앤트로픽·오픈AI최신AI도국가급해킹에취약…보안수준3단계이하",
   "\"닉과주디,연인일까친구일까?\"주토피아3개봉일기대감높아지는이...",
@@ -6001,7 +5995,13 @@
   "\"증시반등이끈외국인·기관…소프트웨어·보안·로봇주목\"",
   "비트코인암호체계까지위협받나…아이씨티케이·아톤등양자보안주재...",
   "엔비디아회계위험새국면…메가스피드거래공시가쟁점",
-  "울산시·SK사장단회동…AI·친환경에너지협력모색"
+  "울산시·SK사장단회동…AI·친환경에너지협력모색",
+  "[정치뷰]정청래'독자노선'선언에與내분격화…靑만찬주목",
+  "[오늘의투자전략]\"변동성키우는슈퍼위크…코스피4950~5450선등락전...",
+  "[IPO캘린더][12월7~11일]엔키화이트햇코스닥상장…이나인페이·제...",
+  "[오늘의증시]美엔비디아·오픈AI악재에↓…코스피반발매수세유입...",
+  "[DCM레이더]회사채甲이된SK…수요10배주문에금리11bp낮춰",
+  "10년간5644억원가치창출한SK의실험,베이징S-Summit·칭화대달궜다"
  ],
  "recent_sigs": [
   [
@@ -6379,9 +6379,17 @@
   [
    "2026-12-07T08:04:17.426241+09:00",
    "국면 쟁점 메가스피드 회계위험 거래 공시가"
+  ],
+  [
+   "2026-12-07T08:06:15.532742+09:00",
+   "낮춰 주문에 11bp 수요 금리 10배 SK 회사채"
+  ],
+  [
+   "2026-12-07T08:06:15.532742+09:00",
+   "5644억원 10년간 베이징 창출한 Summit 칭화대 가치 SK의 달궜다 실험"
   ]
  ],
- "last_run": "2026-12-07T08:04:39.112470+09:00",
+ "last_run": "2026-12-07T08:06:39.145436+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
