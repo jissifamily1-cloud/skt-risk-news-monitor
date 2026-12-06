@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.kjdaily.com/article.php?aid=1796440321694531276",
-  "http://www.kjdaily.com/article.php?aid=1796440387694513276",
-  "http://www.kjdaily.com/article.php?aid=1796440329694529276",
-  "https://www.aitimes.kr/news/articleView.html?idxno=43054",
-  "https://www.newsis.com/view/NISX20261205_0003896993",
-  "https://view.asiae.co.kr/article/2026120512202367637",
   "https://www.ekn.kr/web/view.php?key=20261205021439177",
   "https://www.ddaily.co.kr/page/view/2026120512224678042",
   "https://zdnet.co.kr/view/?no=20261205122654",
@@ -2999,15 +2993,15 @@
   "https://mhnse.com/news/articleView.html?idxno=1717709",
   "https://www.edaily.co.kr/News/Read?newsId=01308726645676224&mediaCodeNo=257",
   "http://www.newsprime.co.kr/news/article.html?no=757955",
-  "https://biz.sbs.co.kr/article_hub/20000351101?division=NAVER"
+  "https://biz.sbs.co.kr/article_hub/20000351101?division=NAVER",
+  "https://basketkorea.com/news/newsview.php?ncode=1065566384297327",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448231",
+  "https://kpenews.com/View.aspx?No=4345849",
+  "http://www.newsprime.co.kr/news/article.html?no=757954",
+  "http://www.newsprime.co.kr/news/article.html?no=757956",
+  "http://www.newsprime.co.kr/news/article.html?no=757957"
  ],
  "seen_titles": [
-  "닛케이\"한일경제협력추진,韓의자신감발로…日각오됐나\"",
-  "'삼성초대형악재'구자욱이어페덱도이탈!日지바롯데와전격계약...",
-  "KT박윤영號조직쇄신…임원·상무보줄이고AX힘싣는다",
-  "프랑스BRED은행해킹…고객계좌정보유출로온라인뱅킹일시중단",
-  "[분석]쿠팡은AI전용검문소세우는데···사람침입도못막는해킹...",
-  "비트코인4만달러대추락…AI發암호공포",
   "삼성전자·SK하이닉스거래대금25%·66%↑…주간52조원육박",
   "반도체·AI전력ETF거래급증…SK하이닉스관련2.4조원",
   "美주식주간순매수엔비디아131%↑…속슬(SOXL)순매도",
@@ -6001,7 +5995,13 @@
   "가족들지켜보는가운데…유명밴드보컬,향년85세'별세'→음악계...",
   "美뉴욕증시,오늘부터23시간거래…오전10~11시만제외",
   "파이오링크,글로벌사이버보안강화'수혜'…\"제로트러스트타고보안...",
-  "오픈AI·앤트로픽공동발표\"인터넷암호약점발견…즉각위협은안돼\""
+  "오픈AI·앤트로픽공동발표\"인터넷암호약점발견…즉각위협은안돼\"",
+  "[게임리포트]“삐지는게아니다”허웅이바라본‘금쪽이’숀롱",
+  "NDF,1,316.30/1,316.70원…5.25원↓(재송)",
+  "하나증권“은행주증안펀드우려과도..자본비율영향제한적”",
+  "티엘비,소캠2출하에SSD·서버향ASP상승까지…\"역대최고실적경신...",
+  "지니언스,AI해킹이연보안슈퍼사이클'수혜'…\"실적으로증명하는...",
+  "라온시큐어,AI해킹확산속인증·접근통제'수혜'…에이전틱AI보안..."
  ],
  "recent_sigs": [
   [
@@ -6323,9 +6323,13 @@
   [
    "2026-12-07T07:42:21.781816+09:00",
    "즉각위협은 공동발표 앤트로픽 인터넷암호 약점발견"
+  ],
+  [
+   "2026-12-07T07:44:22.640545+09:00",
+   "인증 접근통제 확산 보안 수혜 에이전틱 라온시큐어"
   ]
  ],
- "last_run": "2026-12-07T07:42:38.283113+09:00",
+ "last_run": "2026-12-07T07:44:39.202653+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
