@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.globale.co.kr/news/articleView.html?idxno=42060",
-  "https://mhnse.com/news/articleView.html?idxno=1724426",
-  "https://www.vegannews.co.kr/news/article.html?no=416795",
-  "https://www.pressian.com/pages/articles/2026120418400633928",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195789",
-  "https://www.munhwa.com/article/11636476",
   "https://www.gukjenews.com/news/articleView.html?idxno=3773204",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000090236",
   "https://www.gukjenews.com/news/articleView.html?idxno=3773224",
@@ -2999,15 +2993,15 @@
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4448236",
   "http://www.newsdream.kr/news/articleView.html?idxno=123499",
   "https://view.asiae.co.kr/article/2026120416282574783",
-  "https://www.cstimes.com/news/articleView.html?idxno=730836"
+  "https://www.cstimes.com/news/articleView.html?idxno=730836",
+  "https://www.the-today.com/news/articleView.html?idxno=94667",
+  "https://www.viva100.com/article/20261206500586",
+  "https://www.hankyung.com/article/2026120728646",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511481",
+  "https://www.g-enews.com/view.php?ud=2026120707591761829a1f309431_1",
+  "https://www.fnnews.com/news/202612070753251336"
  ],
  "seen_titles": [
-  "또입장바꾼트럼프\"젠슨황물러나면반도체도없어\"[앵커리포트]",
-  "트럼프\"TSMC,텍사스에도반도체공장하나지을것\"",
-  "日닛케이\"추월당한日경제,韓대등한파트너로맞이할각오됐나\"",
-  "\"미국공장안지으면300%관세\"…한국도거론한트럼프",
-  "中위성도칩사용,‘내연녀매국’궁지몰린黃[트럼프스톡커]",
-  "하나투어,챗GPTAI에이전트와손잡았다…여행상품검색·비교방식바...",
   "엔비디아,〈패스오브엑자일2〉등DLSS및리플렉스지원작대거공개",
   "[오피셜]페덱뺏긴삼성,그런데절망만할일일까…100만달러로다시...",
   "1636년통신사행렬도,제작시기는1764년경추정",
@@ -6001,7 +5995,13 @@
   "반도체투심'갈대'…\"낙폭다운사이클수준,저가매집필요\"",
   "LG,전장·ESS에AI데이터센터·로봇까지…구광모의'선택과집중'결실",
   "양자보안株무더기상한가…진짜기술PQC보유기업은일부",
-  "광주군공항부지에메모리팹4기…호남반도체클러스터실행단계로"
+  "광주군공항부지에메모리팹4기…호남반도체클러스터실행단계로",
+  "증안펀드납입시작…18년만의가동,코스피는고점서42%아래",
+  "[오늘의브릿지경제1면][K바이오생존법]기술수출‘잭팟’의이면⋯...",
+  "\"증시반등이끈외국인·기관…소프트웨어·보안·로봇주목\"",
+  "비트코인암호체계까지위협받나…아이씨티케이·아톤등양자보안주재...",
+  "엔비디아회계위험새국면…메가스피드거래공시가쟁점",
+  "울산시·SK사장단회동…AI·친환경에너지협력모색"
  ],
  "recent_sigs": [
   [
@@ -6371,9 +6371,17 @@
   [
    "2026-12-07T08:02:16.833458+09:00",
    "군공항 4기 호남 광주 반도체 클러스터 실행 단계로 부지에 메모리"
+  ],
+  [
+   "2026-12-07T08:04:17.426241+09:00",
+   "회동 에너지 모색 SK 울산시 친환경 협력 사장단"
+  ],
+  [
+   "2026-12-07T08:04:17.426241+09:00",
+   "국면 쟁점 메가스피드 회계위험 거래 공시가"
   ]
  ],
- "last_run": "2026-12-07T08:02:41.007326+09:00",
+ "last_run": "2026-12-07T08:04:39.112470+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
