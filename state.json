@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291602&CMPT_CD=P0010",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290905&CMPT_CD=P0010",
-  "https://isplus.com/article/view/isp202612050016",
   "https://www.yna.co.kr/view/AKR20261205026100011?input=1195m",
   "https://www.newspim.com/news/view/20261204000864",
   "https://www.segye.com/newsView/20261204510941?OutUrl=naver",
@@ -2999,12 +2996,12 @@
   "https://www.news1.kr/industry/sb-founded/6376779",
   "https://biz.heraldcorp.com/article/10960625",
   "https://biz.sbs.co.kr/article_hub/20000351076?division=NAVER",
-  "https://www.edaily.co.kr/News/Read?newsId=01233286645676224&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=01233286645676224&mediaCodeNo=257",
+  "https://www.sedaily.com/article/20123392",
+  "https://www.hankyung.com/article/2026120727547",
+  "https://biz.sbs.co.kr/article_hub/20000351077?division=NAVER"
  ],
  "seen_titles": [
-  "\"엔비디아보고서지연에오픈AI실적난항겹쳤다\"…뉴욕증시3대지수...",
-  "젠슨황,美하원청문회서\"모른다·기억안난다\"260회…中반도체유...",
-  "젠슨황,美청문회서\"모른다·기억안난다\"답변260회연발",
   "젠슨황,美청문회서260번“모른다·기억안난다”답변",
   "‘아는형님’엄지원,발목180도꺾였는데5주만에걸었다…남다른...",
   "EU,오픈AI·앤트로픽'AI에이전트탈출'공식조사추진",
@@ -6001,7 +5998,10 @@
   "\"AI버블우려에사라진메가딜\"…11월스타트업투자'급랭'",
   "“美국가안보국,AI기업에‘암호해독연구일시중단요청’”…왜?",
   "\"내부통제에구멍\"…엔비디아,분기보고서제출미뤘다",
-  "“AI개발늦추겠다”던앤스로픽…더강력한AI모델2종이미확보"
+  "“AI개발늦추겠다”던앤스로픽…더강력한AI모델2종이미확보",
+  "“엔비디아비켜”구글TPUvs아마존트레이니움경쟁구도형성될까...",
+  "美법무,젠슨황거듭옹호…\"범죄저질렀다는증거없다\"",
+  "젠슨황\"모르겠다\"260번…트럼프도지지와선회'오락가락'[글로벌뉴..."
  ],
  "recent_sigs": [
   [
@@ -6143,9 +6143,21 @@
   [
    "2026-12-07T06:18:17.724840+09:00",
    "구멍 내부통제에 미뤘다 분기보고서 제출"
+  ],
+  [
+   "2026-12-07T06:20:28.324646+09:00",
+   "구도 vs TPU 트레이니움 형성될까 구글 비켜 경쟁 아마존"
+  ],
+  [
+   "2026-12-07T06:20:28.324646+09:00",
+   "오락가락 젠슨황 지지와 260번 트럼프도 모르겠다 글로벌 선회"
+  ],
+  [
+   "2026-12-07T06:20:28.324646+09:00",
+   "거듭 옹호 법무 범죄 저질렀다는 증거 없다 젠슨"
   ]
  ],
- "last_run": "2026-12-07T06:18:38.919843+09:00",
+ "last_run": "2026-12-07T06:20:51.156239+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
