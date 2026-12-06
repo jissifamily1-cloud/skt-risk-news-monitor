@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.gukjenews.com/news/articleView.html?idxno=3772850",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3772849",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563047",
-  "https://www.sedaily.com/article/20123065",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563048",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4448138",
   "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563046",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730490",
@@ -2999,14 +2994,14 @@
   "https://www.aitimes.com/news/articleView.html?idxno=218147",
   "https://www.jemin.com/news/articleView.html?idxno=850295",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490049.html",
-  "https://www.sidae.com/article/2026120608472920802"
+  "https://www.sidae.com/article/2026120608472920802",
+  "https://www.sisajournal-e.com/news/articleView.html?idxno=425536",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448199",
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=173806",
+  "https://www.sisajournal-e.com/news/articleView.html?idxno=425576",
+  "https://www.ekn.kr/web/view.php?key=20261205028109139"
  ],
  "seen_titles": [
-  "[AI예측]젠슨황‘연내퇴진’12%…청문회뒤7%p뛰었다",
-  "NH투자증권서고객2,800여명정보추가유출",
-  "‘그린라이트’박정연,90년대법대생위해외형부터바꾼다…채서희...",
-  "충남도의회,외연도당제전승·한중교류논의…공동조사제안",
-  "울산동구민간·가정어린이집연합회'보육인의밤'행사개최",
   "젠슨황“앨리스황과올해초까지성관계…사랑은아냐”",
   "젠슨황“복잡한공급망탓”…공화마저“당신말,못믿겠다”",
   "“스파이로생각안해”…기밀유출의혹부인",
@@ -6001,7 +5996,12 @@
   "중국연계해커,AI활용해미CIA·FBI등정부기관해킹의혹",
   "오픈AI·앤트로픽,인터넷암호보안취약점발견…2027년상반기차세대...",
   "[아이온의AI:온]속삭임이목소리로…내목소리를지켜주는AI",
-  "백악관,젠슨황청문회전지침제공…\"발언신중히하라\""
+  "백악관,젠슨황청문회전지침제공…\"발언신중히하라\"",
+  "[강소Tech위클리]선익시스템,OLED증착장비경쟁력입증···8.6세대4...",
+  "다시돌아온AI우려…SK하이닉스주가,자사주매입이떠받칠까",
+  "KB금융,'2026한국부자보고서'발간...UBS·WSJ도'부자조명'",
+  "5G단독모드전국망열렸지만···통신사별지원단말달라",
+  "외국인이끌고오픈AI가꺾었다…FOMC가분수령[주간증시]"
  ],
  "recent_sigs": [
   [
@@ -6271,9 +6271,21 @@
   [
    "2026-12-06T08:54:15.842093+09:00",
    "가입자 피클 위임 본인 권한 확인과 파악 어려워 범위"
+  ],
+  [
+   "2026-12-06T09:00:41.136910+09:00",
+   "5G 단독모드 열렸지만 전국망 단말 달라 지원 통신사별"
+  ],
+  [
+   "2026-12-06T09:00:41.136910+09:00",
+   "분수령 꺾었다 외국인이 오픈AI가 끌고 FOMC가"
+  ],
+  [
+   "2026-12-06T09:00:41.136910+09:00",
+   "WSJ도 부자 한국 조명 발간 UBS KB금융 보고서"
   ]
  ],
- "last_run": "2026-12-06T08:58:29.760163+09:00",
+ "last_run": "2026-12-06T09:01:07.853914+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
