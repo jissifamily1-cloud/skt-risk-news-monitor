@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sentv.co.kr/article/view/sentv202612050018",
-  "https://www.newsis.com/view/NISX20261204_0003896354",
-  "https://www.nocutnews.co.kr/news/6617524",
-  "https://www.boannews.com/news/articleView.html?idxno=147795",
   "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550021.html",
   "https://www.gukjenews.com/news/articleView.html?idxno=3773166",
   "https://www.gukjenews.com/news/articleView.html?idxno=3773156",
@@ -2999,13 +2995,13 @@
   "https://www.dailian.co.kr/news/view/1723764/?sc=Naver",
   "https://www.khan.co.kr/article/202612070715001",
   "https://www.sidae.com/article/2026120707112450342",
-  "https://www.newspim.com/news/view/20261207000010"
+  "https://www.newspim.com/news/view/20261207000010",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612060710270720107",
+  "https://www.g-enews.com/view.php?ud=202612070652477657fda4f5ab74_1",
+  "https://biz.sbs.co.kr/article_hub/20000351090?division=NAVER",
+  "https://www.g-enews.com/view.php?ud=202612070706225596fbbec65dfb_1"
  ],
  "seen_titles": [
-  "AI우려에도미증시버텼다…고용지표·이동평균선돌파주목",
-  "젠슨황파장에…엔비디아분기보고서제출연기",
-  "젠슨황이어러트닉도의회조사선상…트럼프는공개엄호",
-  "SK텔레콤주가12월1주차70,600원대마감변동성확대",
   "KT,2027년조직개편단행…경영부문신설하고현장중심인재발탁",
   "클로드디자인사이트14일종료…대화·댓글은못옮겨",
   "[NPB]삼성'우승청부사'마저…페덱,日지바롯데와'24억'계약",
@@ -6001,7 +5997,11 @@
   "'젠슨황스캔들'에회계신뢰도무너진엔비디아…분기보고서제출연...",
   "백악관새대변인“트럼프가원하는건대언론싸움꾼”",
   "젠슨황,청문회서포착된검은손톱…건강이상설제기",
-  "美법무장관,엔비디아와젠슨황적극옹호…\"범죄증거없다\""
+  "美법무장관,엔비디아와젠슨황적극옹호…\"범죄증거없다\"",
+  "[대경초대석]이용준극동대교수“금융보안,인간중심넘어AI자율보...",
+  "미NSA,민감AI암호연구중단요청하고민간연구규제방안저울질",
+  "[마켓브리핑]반등세보이던뉴욕증시,AI중심대규모매도세",
+  "엔비디아칩1426억원어치러시아로흘러갔다…순항미사일·드론잔해..."
  ],
  "recent_sigs": [
   [
@@ -6291,9 +6291,17 @@
   [
    "2026-12-07T07:18:15.938331+09:00",
    "젠슨 제기 포착된 검은 청문회서 손톱 건강이상설"
+  ],
+  [
+   "2026-12-07T07:22:19.034440+09:00",
+   "중심 대규모 보이던 뉴욕증시 매도세 반등세"
+  ],
+  [
+   "2026-12-07T07:22:19.034440+09:00",
+   "흘러갔다 순항미사일 1426억 원어치 드론 잔해 러시아로"
   ]
  ],
- "last_run": "2026-12-07T07:20:46.128854+09:00",
+ "last_run": "2026-12-07T07:22:37.727166+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
