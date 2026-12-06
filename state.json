@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newspim.com/news/view/20261205000099",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3773318",
-  "https://news.tf.co.kr/read/world/2397312.htm",
-  "https://www.ytn.co.kr/_ln/0102_202612051714396879",
-  "https://www.yna.co.kr/view/AKR20261205043500504?input=1195m",
-  "https://www.hankyung.com/article/2026120513727",
-  "https://www.dailysecu.com/news/articleView.html?idxno=209983",
-  "https://www.dailian.co.kr/news/view/1723599/?sc=Naver",
   "https://www.aitimes.com/news/articleView.html?idxno=218141",
   "https://www.dailysecu.com/news/articleView.html?idxno=209985",
   "https://www.insight.co.kr/news/584910",
@@ -2999,17 +2991,17 @@
   "https://www.edaily.co.kr/News/Read?newsId=01466166645676224&mediaCodeNo=257",
   "https://www.viva100.com/article/20261207500066",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720914",
-  "https://www.edaily.co.kr/News/Read?newsId=01462886645676224&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=01462886645676224&mediaCodeNo=257",
+  "https://view.asiae.co.kr/article/2026120708445497934",
+  "https://www.etoday.co.kr/news/view/2657466",
+  "https://www.straightnews.co.kr/news/articleView.html?idxno=317052",
+  "http://www.press9.kr/news/articleView.html?idxno=87736",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720911",
+  "https://view.asiae.co.kr/article/2026120708450500904",
+  "http://www.ikld.kr/news/articleView.html?idxno=345497",
+  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55012"
  ],
  "seen_titles": [
-  "[단독]웅진씽크빅해킹,보호자·자녀개인정보유출…자녀이름·생년...",
-  "[김재섭의뒤집어보기]이재명모두의AI에'데이터배당'제안,김대중...",
-  "[AGFON_AIR]읽기만하던소설'끝'…AI와쓰는세계관오픈",
-  "[이시각헤드라인]12월5일토요와이드(17시)",
-  "韓통신시장틈새노리는스타링크…가정용반값할인·해상용은인상",
-  "전기차충전업계,대기업·대형자본으로재편가속…초고속인프라등...",
-  "[인터뷰]이제민석기시대사장\"테이블하나에서시작한40년...전통과...",
-  "울산항만공사,2026년한국안전학회안전경영대상'우수상'수상",
   "젠슨황,비공개청문회서'모른다'122차례나…'기억안나'도연발",
   "산업은행도고객정보유출가능성...'근원대책'시급",
   "북한조선중앙통신창립80돌기념보고회열려",
@@ -6001,7 +5993,15 @@
   "GS네오텍,AWS'게임데이'출전3개팀모두입상",
   "NHN클라우드광주데이터센터해킹⋯피해범위조사중",
   "부자아빠기요사키,비트코인더사겠다더니결국'전량매도'…AI해킹...",
-  "\"10년쓸장비부터점검하라\"…美보안기업'암호전환'경고"
+  "\"10년쓸장비부터점검하라\"…美보안기업'암호전환'경고",
+  "타임XAI,삼성동제2데이터센터추진…최대주주와5MW사업검토",
+  "차바이오텍,K-바이오오픈이노베이션센터참여기업모집",
+  "비트코인,암호보안우려에한달새반값",
+  "차바이오텍,바이오창업기업13곳육성…글로벌사업화지원",
+  "마이클세일러,비트코인양자대응3단계내놨다…내양자서명준비부...",
+  "키움운용,'KIWOOM미국반도체TOP10커버드콜ETF'8일상장",
+  "에버스핀,'300만불수출의탑'수상",
+  "노후자금마저엔비디아에…AI주가폭락하면어쩌나"
  ],
  "recent_sigs": [
   [
@@ -6463,9 +6463,13 @@
   [
    "2026-12-07T08:46:15.522004+09:00",
    "암호 경고 점검하라 10년 장비부터 보안기업"
+  ],
+  [
+   "2026-12-07T08:48:14.844660+09:00",
+   "주가 폭락하면 엔비디아에 노후자금마저 어쩌나"
   ]
  ],
- "last_run": "2026-12-07T08:46:36.951375+09:00",
+ "last_run": "2026-12-07T08:48:35.951487+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
