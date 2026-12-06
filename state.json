@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kwnews.co.kr/article/20261204500056",
-  "https://www.hankyung.com/article/2026120513277",
-  "https://www.dailysecu.com/news/articleView.html?idxno=209979",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000090254",
-  "https://www.econovill.com/news/articleView.html?idxno=758367",
-  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5234747",
   "https://www.sedaily.com/article/20123135",
   "https://www.mk.co.kr/article/12226879",
   "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55004",
@@ -2999,15 +2993,15 @@
   "https://www.wikitree.co.kr/articles/1180901",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790073.html",
   "https://www.jasm.co.kr/news/view/327546/?sc=Naver",
-  "https://www.viva100.com/article/20261207500044"
+  "https://www.viva100.com/article/20261207500044",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=305257",
+  "https://www.ikbc.co.kr/article/view/kbc202612070012",
+  "https://www.tokenpost.kr/news/insights/450451",
+  "https://www.tokenpost.kr/news/economy/450455",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511506",
+  "https://www.edaily.co.kr/News/Read?newsId=01430086645676224&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "AIDC'그리드코드'도입에업계\"비용부담\"vs정부\"설비강제아냐\"",
-  "삼성은구자욱·페덱잃었고SSG는구자욱에베테랑들컴백…원태인행...",
-  "\"기억장애?\"질책당한젠슨황,美하원청문회서\"모른다\"260회반복",
-  "[오피셜]삼성충격또충격!터질것이터졌다,'308억구자욱퇴단'속...",
-  "영국국왕,빅테크들과AI개발10대원칙발표…\"통제권과책임은인간...",
-  "엔비디아,분기보고서제출연기…\"보고체계중대한결함\"",
   "강릉시,8일‘2026ITS포럼’개최",
   "젠슨황\"앨리스황에내가먼저접근\"…하원청문회회의록공개",
   "[단독]다날엔터음원플랫폼'오로라'해킹으로회원2,625명개인정보...",
@@ -6001,7 +5995,13 @@
   "파주시·국회·경기도손잡았다…평화경제특구유치전공동대응",
   "나흘간30%폭락한비트코인…10%반등후4만6000달러선",
   "대신증권\"티엘비,AI서버·소캠2출하수혜…목표가상향\"",
-  "미국안보국,오픈AI•앤트로픽등에암호해독연구중단요청⋯중국유..."
+  "미국안보국,오픈AI•앤트로픽등에암호해독연구중단요청⋯중국유...",
+  "[나스닥23시간거래]①각증권사들심기일전,유동성강화전망대처",
+  "[속보]국가AI거점광주데이터센터뚫렸다…NHN클라우드\"개인정보유출...",
+  "[온체인주식선물]SK하이닉스,정규장종가보다2.44%웃돈",
+  "[국제금융브리핑]12월FOMC0.25%p인상전망...점도표·11월물가에쏠...",
+  "NHN클라우드,광주데이터센터해킹…\"악성코드설치확인\"",
+  "로크웰·엔비디아,클라우드없이공장제어코드생성"
  ],
  "recent_sigs": [
   [
@@ -6431,9 +6431,13 @@
   [
    "2026-12-07T08:26:16.407501+09:00",
    "회복 보안 디센 앤트로픽 진화 5000달러대 비트코인 우려 4만"
+  ],
+  [
+   "2026-12-07T08:34:14.995953+09:00",
+   "클라우드 생성 코드 없이 제어 공장 로크웰"
   ]
  ],
- "last_run": "2026-12-07T08:32:37.764982+09:00",
+ "last_run": "2026-12-07T08:34:32.704903+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
