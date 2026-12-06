@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=250405",
-  "http://www.fnnews.com/news/202607071021529227",
   "http://www.fnnews.com/news/202607021827006060",
   "https://view.asiae.co.kr/article/2026062616565302401",
   "https://www.ekoreanews.co.kr/news/articleView.html?idxno=86671",
@@ -2999,11 +2997,11 @@
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731236",
   "https://www.imaeil.com/page/view/2026120616031582724",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612062009059530149",
-  "https://imnews.imbc.com/replay/2026/nwdesk/article/6871337_37004.html"
+  "https://imnews.imbc.com/replay/2026/nwdesk/article/6871337_37004.html",
+  "https://www.munhwa.com/article/11636652",
+  "https://www.imaeil.com/page/view/2026120620230113657"
  ],
  "seen_titles": [
-  "\"데이터센터매출2배급증\"…AMD,2분기115억달러사상최대실적",
-  "\"AI거품이라더니\"…삼성전자·SK하이닉스,사상최대실적으로답했다",
   "[세상보기]AI와인문역량",
   "AI와군비경쟁에치솟는광물수요",
   "[김대호진단]반도체열전(22)엔스로픽...인공지능AI남매의반란",
@@ -6001,7 +5999,9 @@
   "[단독]‘세계AI공동대응’청문회,서울서첫개최…‘서울선언’...",
   "AI암호해킹우려·가상화폐급락…양자내성암호대안으로주목",
   "LG유플러스,고척돔야구중계서‘5G슬라이싱’실증",
-  "정보기관수장부터AI투자자까지'AI역습'경고"
+  "정보기관수장부터AI투자자까지'AI역습'경고",
+  "“저는가상화폐몽땅팔았어요”부자아빠경고",
+  "[데스크칼럼]교육격차한숨속에,지역뿌리지운변명"
  ],
  "recent_sigs": [
   [
@@ -6359,9 +6359,13 @@
   [
    "2026-12-06T20:20:24.616769+09:00",
    "가상화폐 우려 AI암호 양자내성암호 급락 대안으로 주목"
+  ],
+  [
+   "2026-12-06T20:28:14.324058+09:00",
+   "한숨 격차 교육 변명 뿌리 속에 지운 지역"
   ]
  ],
- "last_run": "2026-12-06T20:26:32.110494+09:00",
+ "last_run": "2026-12-06T20:28:36.007414+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
