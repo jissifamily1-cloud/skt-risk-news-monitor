@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.joongang.co.kr/article/25484485",
-  "https://www.moneystorm.kr/news/articleView.html?idxno=9195",
   "https://www.econovill.com/news/articleView.html?idxno=759530",
   "https://www.jasm.co.kr/news/view/327358/?sc=Naver",
   "https://www.hankyung.com/article/2026120379136",
@@ -2999,11 +2997,11 @@
   "https://www.dt.co.kr/article/12099086",
   "https://www.insight.co.kr/news/584992",
   "https://www.fnnews.com/news/202612050840171328",
-  "https://www.fnnews.com/news/202612011403174918"
+  "https://www.fnnews.com/news/202612011403174918",
+  "http://www.osen.co.kr/article/G1112919807",
+  "https://zdnet.co.kr/view/?no=20261206123836"
  ],
  "seen_titles": [
-  "AI컴퍼니·세대교체'가속'…SK,임원112명발탁",
-  "SK,신규임원30%'80년대생'…'최태원장녀'최윤정도수펙스합류",
   "최태원장녀최윤정SK수펙스행…차세대리더전면배치",
   "대기업이찾는‘희한한전당포’…韓에만있는‘시한폭탄PRS’정체",
   "최태원장녀최윤정,SK그룹미래전략전면에…수펙스합류·바이오AX...",
@@ -6001,7 +5999,9 @@
   "가상자산거래소보안고삐…당국,소규모업체에‘100%콜드월렛’권...",
   "관중1만명속'주심시선'생중계...LGU+,5G슬라이싱실증",
   "산타랠리기대접고숨고르기…FOMC·물가가시험대[주간증시전망]",
-  "검색대신뜨는생성형AI...GEO광고업계새먹거리된다"
+  "검색대신뜨는생성형AI...GEO광고업계새먹거리된다",
+  "LG13승투수새유니폼입는다…47억구단옵션퇴짜맞은엔스,메츠가...",
+  "[ZD브리핑]델-구글-MS참석ACC2026열린다"
  ],
  "recent_sigs": [
   [
@@ -6335,9 +6335,13 @@
   [
    "2026-12-06T12:16:14.750070+09:00",
    "CEO에 백악관 발언 젠슨 지침 제공"
+  ],
+  [
+   "2026-12-06T12:42:15.445009+09:00",
+   "MS 구글 참석 열린다 ACC2026"
   ]
  ],
- "last_run": "2026-12-06T12:40:45.208033+09:00",
+ "last_run": "2026-12-06T12:42:34.338907+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
