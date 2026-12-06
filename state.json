@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ekn.kr/web/view.php?key=20261205021439177",
-  "https://www.ddaily.co.kr/page/view/2026120512224678042",
-  "https://zdnet.co.kr/view/?no=20261205122654",
-  "https://www.gokorea.kr/news/articleView.html?idxno=888223",
   "https://news.jtbc.co.kr/article/NB12331498?influxDiv=NAVER",
   "https://www.ytn.co.kr/_ln/0104_202612051226191571",
   "https://zdnet.co.kr/view/?no=20261205123144",
@@ -2999,13 +2995,13 @@
   "https://kpenews.com/View.aspx?No=4345849",
   "http://www.newsprime.co.kr/news/article.html?no=757954",
   "http://www.newsprime.co.kr/news/article.html?no=757956",
-  "http://www.newsprime.co.kr/news/article.html?no=757957"
+  "http://www.newsprime.co.kr/news/article.html?no=757957",
+  "https://www.sentv.co.kr/article/view/sentv202612070003",
+  "https://www.etoday.co.kr/news/view/2657417",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210011",
+  "https://www.etoday.co.kr/news/view/2657411"
  ],
  "seen_titles": [
-  "삼성전자·SK하이닉스거래대금25%·66%↑…주간52조원육박",
-  "반도체·AI전력ETF거래급증…SK하이닉스관련2.4조원",
-  "美주식주간순매수엔비디아131%↑…속슬(SOXL)순매도",
-  "\"초지능의통제권에서국가기술패권까지\"…글로벌AI수장들이제시한...",
   "'강압섭외'논란에입연박용택\"출연은선수선택…논란예상못했다...",
   "트럼프와결별한볼턴전안보보좌관,기밀불법보유로징역6개월",
   "“코스피5%폭락했는데”…美증시‘24시간거래’의공습[머니+]",
@@ -6001,7 +5997,11 @@
   "하나증권“은행주증안펀드우려과도..자본비율영향제한적”",
   "티엘비,소캠2출하에SSD·서버향ASP상승까지…\"역대최고실적경신...",
   "지니언스,AI해킹이연보안슈퍼사이클'수혜'…\"실적으로증명하는...",
-  "라온시큐어,AI해킹확산속인증·접근통제'수혜'…에이전틱AI보안..."
+  "라온시큐어,AI해킹확산속인증·접근통제'수혜'…에이전틱AI보안...",
+  "NHN클라우드,해킹사고발생…“개인정보유출확인안돼”",
+  "비트코인6%·이더리움7%급반등",
+  "NHN클라우드보안비상…광주리전해킹·평촌공공기관용클라우드디...",
+  "KB證“오픈AI흔들려도AI성장지속⋯삼전·닉스매수기회”"
  ],
  "recent_sigs": [
   [
@@ -6327,9 +6327,21 @@
   [
    "2026-12-07T07:44:22.640545+09:00",
    "인증 접근통제 확산 보안 수혜 에이전틱 라온시큐어"
+  ],
+  [
+   "2026-12-07T07:46:17.692172+09:00",
+   "삼전 KB 닉스 성장 흔들려도 기회 매수 지속"
+  ],
+  [
+   "2026-12-07T07:46:17.692172+09:00",
+   "급반등 이더리움 비트코인"
+  ],
+  [
+   "2026-12-07T07:46:17.692172+09:00",
+   "비상 광주 평촌 보안 NHN클라우드 리전 클라우드 공공기관용"
   ]
  ],
- "last_run": "2026-12-07T07:44:39.202653+09:00",
+ "last_run": "2026-12-07T07:46:38.771078+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
