@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ytn.co.kr/_ln/0102_202612051102084705",
-  "https://www.newscj.com/news/articleView.html?idxno=3454899",
-  "http://kor.theasian.asia/archives/424285",
-  "https://www.yna.co.kr/view/GYH20261205000100044?input=1363m",
-  "https://www.edaily.co.kr/News/Read?newsId=01895846645675568&mediaCodeNo=257",
-  "https://www.ytn.co.kr/_ln/0134_202612051106131476",
-  "https://zdnet.co.kr/view/?no=20261205110907",
-  "http://coinreaders.com/276145",
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291629&CMPT_CD=P0010",
   "https://www.etoday.co.kr/news/view/2657078",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720703",
@@ -2999,17 +2991,17 @@
   "https://www.topstarnews.net/news/articleView.html?idxno=16295093",
   "https://www.newsian.co.kr/news/articleView.html?idxno=102707",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878925&plink=ORI&cooper=NAVER",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733913"
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1733913",
+  "https://www.news1.kr/it-science/mobile/6377584",
+  "https://www.sedaily.com/article/20123353",
+  "https://www.mk.co.kr/article/12227315",
+  "https://www.koreatimes.co.kr/path/A2026120320210001401",
+  "https://www.chosun.com/economy/tech_it/2026/12/07/4P6SR5EIYVHUROMDKMXVUQVUV4/",
+  "https://www.news1.kr/world/international-economy/6377737",
+  "https://www.news1.kr/local/kangwon/6376849",
+  "https://www.etoday.co.kr/news/view/2656644"
  ],
  "seen_titles": [
-  "[주간증시]6일간의랠리끝낸코스피…FOMC앞두고다시시험대",
-  "양자컴공포에흔들린코인시장…단기바닥론도'솔솔'",
-  "\"AI뚫리고정부망까지털렸다\"…中연계해킹공세에美정보기관·AI업...",
-  "라쿠텐1198만계좌·쿠팡3000만명이상노출…보상검토와가치평가...",
-  "젠슨황,美하원청문회서“모른다·기억안난다”260회반복",
-  "젠슨황,의회증언서\"기억안나\"138번·\"모른다\"122번",
-  "‘AI기업’체질전환속도…SK네트웍스,전담조직띄웠다",
-  "산업은행도고객정보유출가능성...일상화된해킹",
   "엔비디아분기보고서제출연기…젠슨황조사에내부통제결함까지",
   "아자뉴스바이트20261205",
   "[그래픽]미국뉴욕증시주요반도체주하락률",
@@ -6001,7 +5993,15 @@
   "비트코인폭락,리플XRP도주간18%하락…반등에도거래위축",
   "[월드프리즘]英기업부장관,AI독자규제법거부…\"미·중첨단기술...",
   "방미통위,방송사재허가·재승인심사에'공적책임'배점20점확대",
-  "[쿠팡사태1년,책임의무게를묻다]③과징금은수천억,배상은하세월..."
+  "[쿠팡사태1년,책임의무게를묻다]③과징금은수천억,배상은하세월...",
+  "삼성·젠틀몬스터AI안경10일출격…메타와맞대결",
+  "중남미AI전환수요개척…韓기술기업30곳,아르헨티나집결",
+  "매경이전하는세상의지식(매-세-지,12월5일)",
+  "[Interview]Asglobaltraderewires,CitibetsonKorea'scross-borde",
+  "AI거점실리콘밸리건너편,美로봇거점‘로봇로우’뜬다",
+  "뉴욕증시불안한반등시험대…FOMC점도표·브로드컴실적주목[월가프...",
+  "개교80주년강원대,'1도1국립대학'출범…글로벌연구중심대학도약",
+  "12월첫째주유튜브영상순위[이투PICK순삭랭킹]"
  ],
  "recent_sigs": [
   [
@@ -6235,9 +6235,13 @@
   [
    "2026-12-07T07:00:38.162238+09:00",
    "과징금은 수천억 하세월 배상은"
+  ],
+  [
+   "2026-12-07T07:02:24.423277+09:00",
+   "유튜브 첫째 순위 영상 12월"
   ]
  ],
- "last_run": "2026-12-07T07:00:57.030087+09:00",
+ "last_run": "2026-12-07T07:02:43.804009+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
