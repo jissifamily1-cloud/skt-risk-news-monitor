@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fntoday.co.kr/news/articleView.html?idxno=403519",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=306498",
-  "https://www.ajunews.com/view/20261204080811596",
-  "https://www.newspim.com/news/view/20261204000054",
   "https://view.asiae.co.kr/article/2026120408064946483",
   "https://www.youthdaily.co.kr/news/article.html?no=230380",
   "https://www.newspim.com/news/view/20261203001032",
@@ -2999,13 +2995,13 @@
   "https://www.segye.com/newsView/20261206508641?OutUrl=naver",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002321",
   "https://www.segye.com/newsView/20261206508678?OutUrl=naver",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=305222"
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=305222",
+  "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093264",
+  "http://www.consumernews.co.kr/news/articleView.html?idxno=769843",
+  "https://www.sedaily.com/article/20123315",
+  "https://www.sedaily.com/article/20123314"
  ],
  "seen_titles": [
-  "트럼프\"젠슨황물러나면반도체도없어…베이브루스필요해\"",
-  "[미스터리경제]'이코노미스트2027세계전망'표지가경고하는것은?...",
-  "뉴욕증시,AI기술주매도세에혼조…美고용감소에연준금리결정주...",
-  "트럼프\"젠슨황물러나면반도체도없어…잃고싶지않다\"",
   "딥시크,이젠최첨단AI'오픈소스'공개안한다",
   "[해외시황]뉴욕증시,AI發보안위협우려에'혼조'…나스닥0.34%↑",
   "\"AI에뚫릴라\"…美정부·빅테크,2030년대비'암호교체'서두른다",
@@ -6001,7 +5997,11 @@
   "주식시장정상화강조한李…연말산타랠리올까",
   "4대은행중3곳'새수장'…세대교체·전문성으로새판짠다",
   "AI發암호체계위협고조…오픈AI·앤트로픽“내년차세대암호전환...",
-  "[상생경영]나석권CSES대표\"SPC통한경제적보상…사회혁신동력\""
+  "[상생경영]나석권CSES대표\"SPC통한경제적보상…사회혁신동력\"",
+  "안동과학대,도서관열람실을주민과함께쓰는AI배움터로",
+  "최태원의'사회적가치보상모델',5644억성과창출…글로벌무대로",
+  "오픈AI·앤트로픽,AWS타고韓금융·공기관두드린다",
+  "“CIA·FBI해킹그뒤엔중국”"
  ],
  "recent_sigs": [
   [
@@ -6411,9 +6411,17 @@
   [
    "2026-12-06T17:54:16.951929+09:00",
    "나석권 CSES 통한 경제적 보상 동력 대표 SPC 사회혁신"
+  ],
+  [
+   "2026-12-06T17:56:17.511590+09:00",
+   "AWS 금융 앤트로픽 두드린다 공기관 타고"
+  ],
+  [
+   "2026-12-06T17:56:17.511590+09:00",
+   "중국 뒤엔 FBI CIA"
   ]
  ],
- "last_run": "2026-12-06T17:54:35.989044+09:00",
+ "last_run": "2026-12-06T17:56:37.994891+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
