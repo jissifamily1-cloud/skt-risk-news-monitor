@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.m-economynews.com/news/article.html?no=74045",
-  "https://www.news1.kr/finance/general-stock/6377838",
-  "https://www.mk.co.kr/article/12227404",
-  "https://biz.heraldcorp.com/article/10960761",
-  "https://www.ytn.co.kr/_ln/0104_202612070853003601",
   "https://www.news1.kr/it-science/security-hacking/6377862",
   "https://www.kado.net/news/articleView.html?idxno=2089605",
   "https://www.newsis.com/view/NISX20261207_0003897962",
@@ -2999,14 +2994,14 @@
   "https://www.medipana.com/news/articleView.html?idxno=423583",
   "https://wemakenews.co.kr/news/view.php?no=27028",
   "https://www.newsian.co.kr/news/articleView.html?idxno=102778",
-  "https://www.iusm.co.kr/news/articleView.html?idxno=1071459"
+  "https://www.iusm.co.kr/news/articleView.html?idxno=1071459",
+  "http://www.breaknews.com/1257560",
+  "https://www.dynews.co.kr/news/articleView.html?idxno=877437",
+  "https://www.dynews.co.kr/news/articleView.html?idxno=877381",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881670&plink=ORI&cooper=NAVER",
+  "https://www.nocutnews.co.kr/news/6618329"
  ],
  "seen_titles": [
-  "LS증권\"코스피5,000선아래는매수기회…전력·원전주목\"",
-  "국민관심행사무료방송하면가점…방송재허가·재승인제도손질",
-  "[속보]11번가7485명개인정보유출…대부분판매자",
-  "11번가서7485명개인정보유출…외부비정상접근",
-  "SKT,해외여행객대상T로밍혜택…네이버페이최대1만포인트지급등",
   "사회적가치연구원텐센트S-Summit서SPC모델공유",
   "젠슨황복귀,미국AI산업거품론잠재울까",
   "KB證\"오픈AI매출부진에도AI성장성유효…삼전·하닉비중확대\"",
@@ -6001,7 +5996,12 @@
   "반도체·검색·챗봇기업이신약개발에뛰어든이유",
   "[단독]개인정보털렸던파르나스호텔,불과석달만에또털렸다.",
   "[증권픽]NH투자증권,양평·함양에'희망나무장학금'전달外",
-  "[사설]울산시·SK신산업맞손,추가투자로이어져야"
+  "[사설]울산시·SK신산업맞손,추가투자로이어져야",
+  "서울시'AI백과'오픈..근거원문까지제시하며답변",
+  "LG에너지솔루션,사이버공격에청주오창에너지플랜트포함글로벌생...",
+  "동양칼럼/개인정보보호는국민의권리이며정부의책무다",
+  "사이버공격에초유사태…LG엔솔전세계공장멈췄다",
+  "개인정보위원장\"KT해킹은폐확인되면추가처분검토\""
  ],
  "recent_sigs": [
   [
@@ -6847,9 +6847,13 @@
   [
    "2026-12-07T19:50:25.872542+09:00",
    "한양대 스마트워치 센서 개발 막는 일체형"
+  ],
+  [
+   "2026-12-07T20:00:43.935934+09:00",
+   "개인정보위원장 검토 ~KT 처분 추가 은폐 확인되면"
   ]
  ],
- "last_run": "2026-12-07T19:58:29.898110+09:00",
+ "last_run": "2026-12-07T20:01:00.047980+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
