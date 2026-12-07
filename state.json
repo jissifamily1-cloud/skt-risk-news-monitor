@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=629837",
-  "https://basketkorea.com/news/newsview.php?ncode=1065570918646844",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3773941",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3773949",
   "https://www.gukjenews.com/news/articleView.html?idxno=3773946",
   "https://www.gukjenews.com/news/articleView.html?idxno=3773947",
   "https://www.yna.co.kr/view/AKR20261207003251071?input=1195m",
@@ -2999,13 +2995,13 @@
   "https://health.chosun.com/site/data/html_dir/2026/12/07/2026120702868.html",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732161",
   "https://www.edaily.co.kr/News/Read?newsId=03945846645676224&mediaCodeNo=257",
-  "https://www.gnnews.co.kr/news/articleView.html?idxno=651088"
+  "https://www.gnnews.co.kr/news/articleView.html?idxno=651088",
+  "http://coinreaders.com/276663",
+  "http://www.sisafocus.co.kr/news/articleView.html?idxno=368596",
+  "https://www.ggilbo.com/news/articleView.html?idxno=1197964",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=891318"
  ],
  "seen_titles": [
-  "비트코인6338만원대상승,AI기술발전에따른디지털자산보안우려...",
-  "텍사스인스트루먼트,AI데이터센터전력반도체시장서존재감확대",
-  "SKAI,딜로이트피지컬AI생태계합류…합성데이터로산업화병목뚫는...",
-  "연말연시해외여행수요잡는다…SK텔레콤,출국전후아우르는로밍이...",
   "SKT,해외여행일정등록이벤트…로밍첫이용고객에N페이1만원",
   "오픈AI·앤트로픽,인터넷암호화새취약점발견…당장위험없다는데...",
   "젠슨황검게변한손톱…전문의\"조갑흑색증가능성\"",
@@ -6001,7 +5997,11 @@
   "세금으로만드는비대면진료앱,민간앱‘판박이’논란",
   "[시사플랫폼]“나스닥1일23시간거래…글로벌투자자금유입과시장...",
   "젠슨황손톱왜저래?온통거무스름...'건강이상설'확산",
-  "[천왕봉]Q-데이(정재모논설위원)"
+  "[천왕봉]Q-데이(정재모논설위원)",
+  "[연구·교통]사카나AI신경망통합…교통오차14.5%줄였다",
+  "[이슈]개인정보유출신고1000건돌파…기업책임·피해구제과제",
+  "[주식마감]연이은해킹사고에'보안주·양자컴퓨터주'불기둥...지니언...",
+  "KT,AI모델'믿:음'방탈출게임공개...오프라인고객접점↑"
  ],
  "recent_sigs": [
   [
@@ -6859,9 +6859,17 @@
   [
    "2026-12-07T19:38:16.526768+09:00",
    "정재모 논설위원 데이"
+  ],
+  [
+   "2026-12-07T19:42:16.475676+09:00",
+   "불기둥 해킹사고에 보안주 양자컴퓨터주 연이은 지니언"
+  ],
+  [
+   "2026-12-07T19:42:16.475676+09:00",
+   "방탈출 게임 공개 접점 모델 ~KT 고객 오프라인"
   ]
  ],
- "last_run": "2026-12-07T19:40:42.913451+09:00",
+ "last_run": "2026-12-07T19:42:35.330026+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
