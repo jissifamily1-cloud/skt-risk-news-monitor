@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070023&t=NN",
-  "https://biz.heraldcorp.com/article/10960725",
-  "https://www.dailian.co.kr/news/view/1723785/?sc=Naver",
-  "https://www.hankookilbo.com/news/article/A2026120708150000265?did=NA",
-  "https://www.newsis.com/view/NISX20261207_0003897917",
-  "https://www.ablenews.co.kr/news/articleView.html?idxno=235145",
-  "https://www.wikitree.co.kr/articles/1180904",
-  "https://www.kado.net/news/articleView.html?idxno=2089602",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=890934",
   "https://www.newspim.com/news/view/20261207000071",
   "https://www.kado.net/news/articleView.html?idxno=2089603",
@@ -2999,17 +2991,17 @@
   "https://www.ppss.kr/news/articleView.html?idxno=325349",
   "http://www.bizwnews.com/news/articleView.html?idxno=154346",
   "https://www.etoday.co.kr/news/view/2657912",
-  "https://www.jemin.com/news/articleView.html?idxno=850699"
+  "https://www.jemin.com/news/articleView.html?idxno=850699",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3774908",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3774888",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3774912",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3774916",
+  "https://www.sentv.co.kr/article/view/sentv202612070157",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=890968",
+  "https://biz.sbs.co.kr/article_hub/20000351206?division=NAVER",
+  "https://www.edaily.co.kr/News/Read?newsId=03880246645676224&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "[온체인주식선물]SK하이닉스,정규장종가보다2.44%웃돈",
-  "[국제금융브리핑]12월FOMC0.25%p인상전망...점도표·11월물가에쏠...",
-  "NHN클라우드,광주데이터센터해킹…\"악성코드설치확인\"",
-  "로크웰·엔비디아,클라우드없이공장제어코드생성",
-  "[증시포인트]빅이벤트앞두고제한적흐름전망",
-  "연준추가긴축경계감…코스피,프리마켓반등에도변동성주목",
-  "나흘간30%폭락후'급반등'...'비트코인패닉'진정세",
-  "‘3%상승→5%하락’냉온탕오간코스피,‘검은금요일’딛고반등...",
   "'부자아빠'도가상화폐손털었다...매도이유는",
   "美법무부\"젠슨황,범죄증거없어\"…의회는상무부예산압박",
   "NHN클라우드광주데이터센터해킹…\"개인정보유출확인안돼\"",
@@ -6001,7 +5993,15 @@
   "[칼럼]봇물터진해킹…숫자놀음에저당잡힌국민의개인정보",
   "반도체빼면PBR0.84배…여전한'코리아디스카운트'",
   "영천시,Pre-스타·스타기업5곳선정…글로벌강소기업육성박차",
-  "엔비디아,시가총액2조5,000억달러증발…AI반도체투자불안확산"
+  "엔비디아,시가총액2조5,000억달러증발…AI반도체투자불안확산",
+  "전문학서구청장,23년이어온'사랑의빵나눔'봉사동참…이웃사랑...",
+  "대전시의회조성칠의장,67개동복지만두레활동성과격려",
+  "대구시수성구청,청소년안전망정기회의...위기청소년통합지원논의",
+  "권오상서구청장,감염병대응평가최우수기관...대구시장상수상",
+  "연말증시FOMC시험대…산타랠리냐반짝반등이냐",
+  "SKT,연말연시해외여행수요공략…로밍혜택확대",
+  "[주간증시전망]“67만전자·470만닉스,못간다”…이제와서말바꾼...",
+  "서학개미또비명터지나…'젠슨황또짐싼다'베팅절반육박"
  ],
  "recent_sigs": [
   [
@@ -6915,9 +6915,13 @@
   [
    "2026-12-07T18:36:23.447405+09:00",
    "개인정보 봇물 터진 숫자놀음에 잡힌 저당 국민의"
+  ],
+  [
+   "2026-12-07T18:42:17.075775+09:00",
+   "67만전자 이제 470만닉스 와서 간다 바꾼"
   ]
  ],
- "last_run": "2026-12-07T18:40:40.983803+09:00",
+ "last_run": "2026-12-07T18:42:33.060989+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
