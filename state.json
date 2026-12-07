@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "http://www.popcornnews.net/news/articleView.html?idxno=143043",
-  "https://ditoday.com/ai-%ec%84%9c%eb%b9%84%ec%8a%a4-%ed%8b%b0%eb%a1%9c-%ec%97%b0%eb%a7%90-%ea%b8%b0%eb%b6%80%ea%b8%88-%ec%a0%84%eb%8b%ac-%eb%8f%85%ea%b1%b0-%ec%96%b4%eb%a5%b4%ec%8b%a0-%eb%82%9c%eb%b0%a9%eb%b9%84/",
-  "https://magazine.hankyung.com/business/article/202612074134b",
-  "https://www.thelec.kr/news/articleView.html?idxno=66446",
-  "http://www.snmnews.com/news/articleView.html?idxno=578351",
-  "https://www.cnbizm.com/news/articleView.html?idxno=323974",
-  "https://www.vegannews.co.kr/news/article.html?no=417911",
-  "https://www.kukinews.com/article/view/kuk202612070126",
-  "https://www.econovill.com/news/articleView.html?idxno=759862",
-  "https://www.viva100.com/article/20261207500790",
   "https://sports.donga.com/sports/article/all/20261207/135155857/1",
   "https://www.hankookilbo.com/news/article/A2026120714410001907?did=NA",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592650775283",
@@ -2999,19 +2989,19 @@
   "https://biz.sbs.co.kr/article_hub/20000351355?division=NAVER",
   "http://www.ftoday.co.kr/news/articleView.html?idxno=371437",
   "https://www.newspim.com/news/view/20261208000039",
-  "https://www.m-economynews.com/news/article.html?no=74101"
+  "https://www.m-economynews.com/news/article.html?no=74101",
+  "https://www.edaily.co.kr/News/Read?newsId=03558806645676224&mediaCodeNo=257",
+  "https://www.yna.co.kr/view/AKR20261207110600054?input=1195m",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=102795",
+  "https://www.straightnews.co.kr/news/articleView.html?idxno=317153",
+  "https://www.jasm.co.kr/news/view/327680/?sc=Naver",
+  "https://zdnet.co.kr/view/?no=20261207134122",
+  "https://www.obsnews.co.kr/news/articleView.html?idxno=1546330",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448441",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448442",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080029&t=NN"
  ],
  "seen_titles": [
-  "LG유플러스,AI개발·배포시간60%단축…AWS행사서기술공개",
-  "엔비디아B300중국밀수사건파장…미국·대만공조수사확대",
-  "젠슨황‘검은손톱’에건강이상설확산[자막뉴스]",
-  "\"AI해킹에AI로맞선다\"…타이거팀,AI자율모의해킹서비스'ARTEX타이...",
-  "'1조보안투자'내건KT…그룹사보안관리'시험대'",
-  "AI서비스티로,연말기부금전달…독거어르신난방비지원",
-  "암세포약점찾아낸구글AI…‘암정복’앞당길까",
-  "AI가찾아낸암호체계취약점,ECCP-256에무게",
-  "[황병성칼럼]반도체의빛과그늘",
-  "AI반도체성장에옵션수익더했다…키움운용,월분배ETF출시",
   "산업은행,퇴직연금·뱅킹사이트서개인신용정보유출확인",
   "산업은행,주민번호·직장주소까지털렸다",
   "LG엔솔랜섬웨어공격에글로벌공장멈춰…LGCNS도계열사클라우드PC...",
@@ -6001,7 +5991,17 @@
   "[기업이슈]잇따르는해킹사고에…보안주급등",
   "조직슬림화하고AX힘준KT박윤영號…'수익창출'본격시험대",
   "[월가콜]투자의견·목표가하향...엔비디아·마이크론·테슬라(12/7)",
-  "정부,LG에너지솔루션해킹현장조사...배터리핵심기술유출여부점검"
+  "정부,LG에너지솔루션해킹현장조사...배터리핵심기술유출여부점검",
+  "노소영,'노태우비자금의혹'증인신문하루전불출석신고",
+  "전남광주시정리추경곳곳허점…의무경비미편성질타",
+  "2026골든글러브상,최대관심사는7대1경쟁의외야수'세자리'",
+  "코스피,美반도체급락·테슬라합병무산에약세출발?",
+  "메리츠證\"삼성SDS,내년보안시장최대수혜주…목표가상향\"",
+  "AI에이전트시대주도권잡는다…AWS가이끄는생태계대전환",
+  "뉴욕증시,기술주약세에일제히하락…테슬라10.4%↓",
+  "LG엔솔글로벌셧다운의청구서…英재규어는해킹비용만4천억대",
+  "'해킹공격'LG엔솔,생산시설15곳중13곳생산재개",
+  "'강남호텔'예약정보까지털렸다...파르나스호텔해킹피해"
  ],
  "recent_sigs": [
   [
@@ -6487,9 +6487,13 @@
   [
    "2026-12-08T08:38:16.260879+09:00",
    "배터리 점검 정부 핵심기술 유출 여부 LG에너지솔루션 현장 조사"
+  ],
+  [
+   "2026-12-08T08:40:25.342168+09:00",
+   "파르나스호텔 강남 호텔 털렸다 정보까지 예약 피해"
   ]
  ],
- "last_run": "2026-12-08T08:38:45.175438+09:00",
+ "last_run": "2026-12-08T08:40:47.800263+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
