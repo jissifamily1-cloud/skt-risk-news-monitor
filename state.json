@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/it-science/security-hacking/6377862",
-  "https://www.kado.net/news/articleView.html?idxno=2089605",
-  "https://www.newsis.com/view/NISX20261207_0003897962",
   "https://biz.heraldcorp.com/article/10960699",
   "https://www.gukjenews.com/news/articleView.html?idxno=3773953",
   "http://www.e-platform.net/news/articleView.html?idxno=107639",
@@ -2999,12 +2996,12 @@
   "https://www.dynews.co.kr/news/articleView.html?idxno=877437",
   "https://www.dynews.co.kr/news/articleView.html?idxno=877381",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881670&plink=ORI&cooper=NAVER",
-  "https://www.nocutnews.co.kr/news/6618329"
+  "https://www.nocutnews.co.kr/news/6618329",
+  "https://www.edaily.co.kr/News/Read?newsId=03981926645676224&mediaCodeNo=257",
+  "https://www.hankyung.com/article/202612074206g",
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563384"
  ],
  "seen_titles": [
-  "사회적가치연구원텐센트S-Summit서SPC모델공유",
-  "젠슨황복귀,미국AI산업거품론잠재울까",
-  "KB證\"오픈AI매출부진에도AI성장성유효…삼전·하닉비중확대\"",
   "美거물들잡던한국계전직검사…젠슨황에도칼날세울까",
   "젠슨황감싸다고립된트럼프…美국민60%“복귀개입반대”,공화당...",
   "'거물잡던'한국계전직검사,젠슨황조사맡아[뉴스UP]",
@@ -6001,13 +5998,12 @@
   "LG에너지솔루션,사이버공격에청주오창에너지플랜트포함글로벌생...",
   "동양칼럼/개인정보보호는국민의권리이며정부의책무다",
   "사이버공격에초유사태…LG엔솔전세계공장멈췄다",
-  "개인정보위원장\"KT해킹은폐확인되면추가처분검토\""
+  "개인정보위원장\"KT해킹은폐확인되면추가처분검토\"",
+  "은행권암호전환에33조원…병주고약파는AI빅테크",
+  "소송에제재에몇년씩허송세월…\"이겨도진게임\"기업들한숨",
+  "달리는데운전대가제멋대로…생명위협하는자동차해킹"
  ],
  "recent_sigs": [
-  [
-   "2026-12-07T14:02:16.803795+09:00",
-   "정원 시중은행 5분의 연쇄 산은 보안인력 뚫었다 국책은행까지"
-  ],
   [
    "2026-12-07T14:04:15.493923+09:00",
    "~SKT 7만2600원 웃돌아 직전 저가도 장중 종가"
@@ -6851,9 +6847,21 @@
   [
    "2026-12-07T20:00:43.935934+09:00",
    "개인정보위원장 검토 ~KT 처분 추가 은폐 확인되면"
+  ],
+  [
+   "2026-12-07T20:02:24.785665+09:00",
+   "한숨 이겨도 제재에 허송세월 기업들 게임 소송에 몇년씩"
+  ],
+  [
+   "2026-12-07T20:02:24.785665+09:00",
+   "33조원 주고 파는 암호전환에 AI빅테크 은행권"
+  ],
+  [
+   "2026-12-07T20:02:24.785665+09:00",
+   "위협하는 달리는데 제멋대로 자동차 운전대가 생명"
   ]
  ],
- "last_run": "2026-12-07T20:01:00.047980+09:00",
+ "last_run": "2026-12-07T20:02:54.533246+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
