@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.g-enews.com/view.php?ud=202612041116153711e250e8e188_1",
-  "https://www.g-enews.com/view.php?ud=202612041056337739fda4f5ab74_1",
-  "https://www.edaily.co.kr/News/Read?newsId=02614166645675240&mediaCodeNo=257",
-  "https://view.asiae.co.kr/article/2026120409281684623",
-  "https://www.khan.co.kr/article/202612041022001",
-  "https://www.newspim.com/news/view/20261204000338",
-  "https://view.asiae.co.kr/article/2026120410010056628",
-  "https://www.hankyung.com/article/202612049187i",
-  "https://www.chosun.com/economy/money/2026/12/04/Q5SGXVI6XNAK3IZTRQQM2VNTPE/",
-  "https://www.newspim.com/news/view/20261204000239",
-  "https://www.etoday.co.kr/news/view/2656849",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=669369",
   "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/",
   "https://www.etoday.co.kr/news/view/2656798",
@@ -2999,20 +2988,20 @@
   "https://www.newsinside.kr/news/articleView.html?idxno=5065894",
   "https://www.sedaily.com/article/20123458",
   "http://www.newsfc.co.kr/news/articleView.html?idxno=83005",
-  "https://www.etoday.co.kr/news/view/2657554"
+  "https://www.etoday.co.kr/news/view/2657554",
+  "https://www.mt.co.kr/tech/2026/12/07/2026120709303368165",
+  "https://www.industrynews.co.kr/news/articleView.html?idxno=90927",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448272",
+  "https://www.fetv.co.kr/news/articleView.html?idxno=314883",
+  "https://www.lcnews.co.kr/news/articleView.html?idxno=212648",
+  "https://www.etnews.com/20261207000093",
+  "http://www.newsdream.kr/news/articleView.html?idxno=123768",
+  "https://www.joongangenews.com/news/articleView.html?idxno=569240",
+  "https://www.widedaily.com/news/articleView.html?idxno=305742",
+  "https://www.hankyung.com/article/2026120732406",
+  "https://www.etoday.co.kr/news/view/2657557"
  ],
  "seen_titles": [
-  "AI발암호쇼크…비트코인13%↓",
-  "암호쇼크촉발한오픈AI·앤스로픽의비공개연구",
-  "암호해독공포에비트코인'휘청'…보안·양자컴퓨팅주는'방긋'",
-  "앤스로픽,상장한달만에나스닥100…\"16조원매수수요\"",
-  "美NSA·빅테크,AI발암호체계위협경고⋯양자내성암호전환촉구",
-  "“AI에암호뚫릴수도”…비트코인2년만에5만달러선까지하락",
-  "앤스로픽,나스닥100입성한다…스페이스X이은초고속기록",
-  "\"무조건개방접었다\"…中딥시크,최첨단AI공개봉쇄조건꺼낸속사...",
-  "\"현비트코인보안공포는메시지전달실패탓…당장위협은AI\"",
-  "[크립토레이더]AI發암호체계위협에급락한비트코인…흔들리는신뢰",
-  "은행도정부도필요없다더니…“재산0원될수도”비트코인종말론...",
   "[특징주]비트코인14%급락에관련주도약세…양자컴퓨터공포확산",
   "코스피장초반상승세…코스닥은약보합전환",
   "삼전닉스만으론부족…증권가가꼽은내년'돈버는주식'[빈난새의빈...",
@@ -6001,7 +5990,18 @@
   "AI개발과배포한시스템에…LG유플러스\"소요시간60%이상단축\"",
   "오픈AI악재선반영·저가매수세에도…SK하이닉스1%하락전환[마켓시...",
   "NHN클라우드광주데이터센터해킹...고객사정보유출가능성",
-  "폴라리스오피스,AI해킹시대기업문서보안시장공략가속"
+  "폴라리스오피스,AI해킹시대기업문서보안시장공략가속",
+  "\"AI서비스까지시간,60%단축\"LGU+,AWS리인벤트서성과공개",
+  "코스피,장초반5300선돌파후상승폭반납…5250선서등락",
+  "[노현우의채권분석]AI투자에채권자경단출동…금통위원간담회촉각",
+  "이스트소프트,설치형AI에이전트'알비서'14일베타출시",
+  "차바이오텍,'K-바이오오픈이노베이션센터'입주기업13곳모집",
+  "영남이공대,생성형AI기반'초개인화학사챗봇'오픈…학생맞춤형...",
+  "[특징주]보안주연일불기둥…파이오링크·인스피언'상한가'",
+  "두나무,아세안당국자에업비트자금추적기술시연",
+  "[특징주]인스피언,보안테마매수세유입에상한가...SAP보안·EAI전문...",
+  "잇따른해킹사고에보안주강세…인스피어장초반'상한가'",
+  "KT에스테이트,쇼핑몰방탈출게임에‘믿:음K3.0Pro’활용"
  ],
  "recent_sigs": [
   [
@@ -6663,9 +6663,13 @@
   [
    "2026-12-07T09:44:17.201193+09:00",
    "저가매수세에도 SK하이닉스 마켓시 악재 하락 선반영"
+  ],
+  [
+   "2026-12-07T09:46:15.211669+09:00",
+   "활용 방탈출게임에 ~KT KT에스테이트 쇼핑몰 Pro"
   ]
  ],
- "last_run": "2026-12-07T09:44:33.162470+09:00",
+ "last_run": "2026-12-07T09:46:37.083306+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
