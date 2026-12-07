@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etoday.co.kr/news/view/2657029",
-  "https://www.newspim.com/news/view/20261204000739",
-  "https://kbench.com/?q=node%2F283908",
-  "https://www.newspim.com/news/view/20261204000721",
-  "https://www.edaily.co.kr/News/Read?newsId=02863446645675240&mediaCodeNo=257",
-  "https://www.naeil.com/news/read/611194",
-  "https://www.naeil.com/news/read/611195",
-  "https://www.newspim.com/news/view/20261204000600",
-  "https://www.edaily.co.kr/News/Read?newsId=02722406645675240&mediaCodeNo=257",
-  "https://www.etoday.co.kr/news/view/2656967",
-  "https://www.donga.com/news/Economy/article/all/20261204/135142943/1",
   "https://www.g-enews.com/view.php?ud=202612041116153711e250e8e188_1",
   "https://www.g-enews.com/view.php?ud=202612041056337739fda4f5ab74_1",
   "https://www.edaily.co.kr/News/Read?newsId=02614166645675240&mediaCodeNo=257",
@@ -2999,20 +2988,20 @@
   "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002429",
   "https://www.mt.co.kr/tech/2026/12/07/2026120709401480649",
   "https://www.getnews.co.kr/news/articleView.html?idxno=889736",
-  "https://www.itooza.com/common/iview.php?no=2026120709305911500"
+  "https://www.itooza.com/common/iview.php?no=2026120709305911500",
+  "http://www.osen.co.kr/article/G1112920131",
+  "https://www.ekn.kr/web/view.php?key=20261207020279531",
+  "https://www.joongangenews.com/news/articleView.html?idxno=569244",
+  "https://www.mstoday.co.kr/news/articleView.html?idxno=200699",
+  "https://www.seoulfn.com/news/articleView.html?idxno=645062",
+  "https://www.mt.co.kr/tech/2026/12/07/2026120709411166779",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070034&t=NN",
+  "https://www.newsinside.kr/news/articleView.html?idxno=5065894",
+  "https://www.sedaily.com/article/20123458",
+  "http://www.newsfc.co.kr/news/articleView.html?idxno=83005",
+  "https://www.etoday.co.kr/news/view/2657554"
  ],
  "seen_titles": [
-  "AI암호해독경고한美CEO에…英전사이버안보수장\"터무니없이무책...",
-  "앤스로픽에밀리고매출도정체…오픈AI,상장앞두고비상",
-  "AI암호해독경고에'예금뺄까'…美전문가\"집에현금두는게더위...",
-  "오픈AI,4분기매출목표미달비상…'GPT-6.2'부진에내년IPO전선먹구...",
-  "오픈AI,연말매출확대'비상'…내부목표치밑돌아",
-  "'오픈AI쇼크'에코스피4%급락…코스닥매도사이드카[장중시황]",
-  "“오픈AI,연환산매출목표치20%하회⋯상장구상에부담”",
-  "[특징주]오픈AI성장둔화우려에삼성전자·SK하이닉스하락전환",
-  "GTA6PC이식프로젝트중단…개발자,클로드AI취약점악용의혹",
-  "앤스로픽,21일나스닥100지수편입…120억달러수요기대",
-  "'오픈AI'매출부진소식에…잘나가던코스피,하락전환",
   "AI발암호쇼크…비트코인13%↓",
   "암호쇼크촉발한오픈AI·앤스로픽의비공개연구",
   "암호해독공포에비트코인'휘청'…보안·양자컴퓨팅주는'방긋'",
@@ -6001,7 +5990,18 @@
   "젠슨황사태에SK하이닉스·TSMC엔비디아매출의존위험부각…HBM최...",
   "라온시큐어,AI모의해킹·데이터보안솔루션'AI확인서'획득",
   "NHN클라우드,광주데이터센터해킹당해…\"외부인비인가접근·악성코...",
-  "[美주간탑]엔비디아,거래대금52.4조원1위...거래대금상위20선"
+  "[美주간탑]엔비디아,거래대금52.4조원1위...거래대금상위20선",
+  "LG와홍창기,이별의시간이오나…구자욱-원태인놓친두산-KIA2파전?...",
+  "[특징주]사이버보안위협고조…인스피언·파이오링크등사이버보안...",
+  "삼성생명,보험가입설계10초로단축…병력자동분석",
+  "AI암호위협에비트코인폭락…한달새46%",
+  "코스피,美AI주급락에도'삼전·닉스'동반강세···1%대상승출발",
+  "딥노이드\"의료AI모델,20개성능평가중19개서구글앞서\"",
+  "\"코인100%다팔았다\"...'부자아빠'손털더니'경고'",
+  "AI개발과배포한시스템에…LG유플러스\"소요시간60%이상단축\"",
+  "오픈AI악재선반영·저가매수세에도…SK하이닉스1%하락전환[마켓시...",
+  "NHN클라우드광주데이터센터해킹...고객사정보유출가능성",
+  "폴라리스오피스,AI해킹시대기업문서보안시장공략가속"
  ],
  "recent_sigs": [
   [
@@ -6659,9 +6659,13 @@
   [
    "2026-12-07T09:42:18.186710+09:00",
    "거래대금 4조원 20선 상위 1위"
+  ],
+  [
+   "2026-12-07T09:44:17.201193+09:00",
+   "저가매수세에도 SK하이닉스 마켓시 악재 하락 선반영"
   ]
  ],
- "last_run": "2026-12-07T09:42:37.071180+09:00",
+ "last_run": "2026-12-07T09:44:33.162470+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
