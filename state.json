@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.g-enews.com/view.php?ud=2026120712585415239a1f309431_1",
-  "https://news.jtbc.co.kr/article/NB12331695?influxDiv=NAVER",
-  "https://biz.chosun.com/industry/company/2026/12/07/R7KRUUVK2RCSJMXNKAGUFBAZYQ/",
-  "https://www.joongangenews.com/news/articleView.html?idxno=569236",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4448332",
   "https://www.naeil.com/news/read/611433",
   "https://www.naeil.com/news/read/611427",
@@ -2999,13 +2995,13 @@
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4448413",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=769904",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=769926",
-  "http://www.consumernews.co.kr/news/articleView.html?idxno=769888"
+  "http://www.consumernews.co.kr/news/articleView.html?idxno=769888",
+  "https://www.kbmaeil.com/article/20261205500047",
+  "https://www.seoul.co.kr/news/economy/securities/2026/12/08/20261208500006?wlog_tag3=naver",
+  "https://www.yna.co.kr/view/AKR20261207138800002?input=1195m",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080005&t=NN"
  ],
  "seen_titles": [
-  "[Invest]미장23시간거래시작...'대목'왔지만당국눈치보는증권사...",
-  "[조간브리핑]누리호의고향고흥,제2우주센터도품는다",
-  "AI악재에'덜컹덜컹'코스피…외국인이탈속오르락내리락",
-  "LG엔솔생산멈추고AI데이터센터도뚫렸다…산업계사이버비상",
   "美NSA,AI암호학연구에'빗장'…구글·오픈AI·앤트로픽중단·보류",
   "맥이해킹당했다면우선해야할일…애플PC보안대응법",
   "설정오류엮어순식간에관리자권한...FBI,AI자동화해킹경보",
@@ -6001,7 +5997,11 @@
   "[뉴욕증시-1보]엔비디아發불안에테슬라쇼크까지…필리4%급락",
   "[2026LG그룹10대뉴스]구광모회장글로벌AI동맹강화...LG전자로봇...",
   "SK㈜,에코플랜트배당파이키워투자금회수…2.3조들여내년2월완...",
-  "[2026은행권10대뉴스]4대지주순익20조눈앞....전방위'AI해킹'쇼..."
+  "[2026은행권10대뉴스]4대지주순익20조눈앞....전방위'AI해킹'쇼...",
+  "AI는달리는말,고삐는누가쥐나…세계의AI규제와우리가게",
+  "[서울데이터랩]미국증시,기술주와반도체약세에일제히하락마감",
+  "가상자산거래소'양자위협'대응속도…국내도암호전환착수",
+  "영재학교학생이학교서버해킹...기말고사는\"예정대료\""
  ],
  "recent_sigs": [
   [
@@ -6139,9 +6139,13 @@
   [
    "2026-12-08T06:12:16.215340+09:00",
    "4대 순익 눈앞 지주 20조 전방위"
+  ],
+  [
+   "2026-12-08T06:14:16.313245+09:00",
+   "예정대료 기말고사는 학교서버 영재학교 학생이"
   ]
  ],
- "last_run": "2026-12-08T06:12:40.207608+09:00",
+ "last_run": "2026-12-08T06:14:32.857365+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
