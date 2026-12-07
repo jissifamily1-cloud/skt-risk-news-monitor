@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mk.co.kr/article/12152947",
-  "https://www.fnnews.com/news/202609150925341503",
-  "https://www.hankyung.com/article/2026091546186",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=300880",
-  "https://www.g-enews.com/view.php?ud=202609121907047757fda4f5ab74_1",
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7183419",
-  "https://www.donga.com/news/It/article/all/20260910/134642935/1",
   "https://www.mk.co.kr/article/12147933",
   "https://www.edaily.co.kr/News/Read?newsId=03168486645578152&mediaCodeNo=257",
   "http://www.fnnews.com/news/202608201335100050",
@@ -2999,16 +2992,16 @@
   "https://www.etnews.com/20261207000368",
   "http://www.seouleconews.com/news/articleView.html?idxno=95501",
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092218",
-  "https://www.edaily.co.kr/News/Read?newsId=03309526645676224&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=03309526645676224&mediaCodeNo=257",
+  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005978717",
+  "https://www.sidae.com/article/2026120708402388971",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881383&plink=ORI&cooper=NAVER",
+  "https://www.epnc.co.kr/news/articleView.html?idxno=410846",
+  "https://www.jasm.co.kr/news/view/327635/?sc=Naver",
+  "https://www.etnews.com/20261207000341",
+  "https://www.pharmnews.com/news/articleView.html?idxno=308698"
  ],
  "seen_titles": [
-  "AI끼리살게했더니...인간이해독할수없는비밀언어를만들어냈다",
-  "[단독]“AI개발감속”외쳤지만,새모델공개주기1년새210→47일‘가...",
-  "코스피3%급락에도개미는샀다…'삼전닉스'에2.4조베팅",
-  "하이닉스하락맞힌증권사…이번엔삼성전자목표가내렸다",
-  "삼성전자27만원·SK하이닉스148만원…\"메모리비용한계도달\"진단한...",
-  "\"삼전닉스오를만큼올랐다\"…증권가'싸늘한전망'[분석+]",
-  "삼성전자·SK하이닉스,AI속도조절론에'휘청'…외인·기관4조넘게던...",
   "앤스로픽,전방위클로드악용사례공개...기업자율규제한계드러내",
   "[정인호객원기자칼럼]피지컬AI전략,데이터공유가필수적",
   "“4년뒤,임금희비갈린다…인지직업군0.3%뒷걸음질”[김현지의wi...",
@@ -6001,7 +5994,14 @@
   "LG유플러스도'스타링크'서비스판다…日KDDI와'재재판매'계약",
   "코스피,등락하다5,200대마감…환율2년2개월만에최저",
   "산업은행도해킹피해...개인정보13종유출",
-  "\"해킹도금융사책임\"...'조단위과징금부과'법안추진에,쟁점은"
+  "\"해킹도금융사책임\"...'조단위과징금부과'법안추진에,쟁점은",
+  "[구민정의크립토포커스]AI가뚫고양자컴퓨터가위협…보안쇼크에비...",
+  "AI쇼크에흔들린코스피…미금리·물가주목",
+  "[인터뷰]이광재\"민주당,오류수정할과감한용기있나질문…내년이...",
+  "SKT,연말연시해외여행고객대상로밍혜택확대",
+  "LGCNS,클라우드PC관리서버해킹흔적…접속일시중단",
+  "삼성전자,4분기에도D램가격20%올렸다…AI인프라투자수요견조",
+  "디지털헬스학회추계대회성황...AI·로봇이넓힌의료경계"
  ],
  "recent_sigs": [
   [
@@ -6863,9 +6863,17 @@
   [
    "2026-12-07T16:32:16.108962+09:00",
    "쟁점은 책임 과징금 부과 금융사 추진에 조단위 해킹도 법안"
+  ],
+  [
+   "2026-12-07T16:34:15.785977+09:00",
+   "의료 넓힌 성황 디지털헬스학회 경계 로봇이 추계대회"
+  ],
+  [
+   "2026-12-07T16:34:15.785977+09:00",
+   "가격 삼성전자 D램 견조 올렸다 수요 4분기에도 투자 인프라"
   ]
  ],
- "last_run": "2026-12-07T16:32:37.958399+09:00",
+ "last_run": "2026-12-07T16:34:39.965028+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
