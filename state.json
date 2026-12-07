@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nbntv.co.kr/news/articleView.html?idxno=4028533",
-  "https://www.naeil.com/news/read/611447",
-  "https://www.news1.kr/it-science/security-hacking/6378324",
   "http://www.breaknews.com/1257293",
   "http://www.inews24.com/view/2034599",
   "https://www.thepublic.kr/news/articleView.html?idxno=330191",
@@ -2999,12 +2996,12 @@
   "https://www.hankyung.com/article/2026120853127",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=769784",
   "https://www.dailian.co.kr/news/view/1724292/?sc=Naver",
-  "http://www.consumernews.co.kr/news/articleView.html?idxno=769682"
+  "http://www.consumernews.co.kr/news/articleView.html?idxno=769682",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071102342290213",
+  "https://www.thefairnews.co.kr/news/articleView.html?idxno=96856",
+  "http://coinreaders.com/276772"
  ],
  "seen_titles": [
-  "여행일정등록하면로밍혜택",
-  "비트코인흔든‘AI창’…오픈AI·앤트로픽‘양자방패’로막는다",
-  "\"美증시,밸류에이션잣대마비…월가'이익버블'논란\"",
   "오픈AI·앤스로픽,암호교체앞당긴다",
   "LG엔솔,해킹사태에전세계생산라인일시중단...랜섬웨어침입추정",
   "[이번주증시전망]12월FOMC·11월CPI주목…내년금리경로가늠",
@@ -6001,7 +5998,10 @@
   "비트코인급락,국내거래액2.3배↑…'김치프리미엄'올해최고치",
   "[2026소비자10대뉴스]AI·K-뷰티날았지만…해킹·전쟁발고물가에...",
   "흔들리는장동혁,움직이는당권주자들…전당대회시계빨라졌나등[12...",
-  "빨리보내준다더니…KT알파쇼핑서산에넥스소파3달간배송질질끌다..."
+  "빨리보내준다더니…KT알파쇼핑서산에넥스소파3달간배송질질끌다...",
+  "[2026년을빛낸건축사사무소]해안종합건축사사무소",
+  "[뉴욕증시]테슬라·엔비디아급락…나스닥1.49%↓",
+  "AI거품붕괴?...엔비디아(NVDA)반토막·오라클(ORCL)70%폭락"
  ],
  "recent_sigs": [
   [
@@ -6159,9 +6159,13 @@
   [
    "2026-12-08T06:22:16.181205+09:00",
    "전당대회 움직이는 당권주자들 빨라졌나 시계 흔들리는 장동혁"
+  ],
+  [
+   "2026-12-08T06:24:25.990900+09:00",
+   "붕괴 거품 반토막 오라클 폭락 ORCL NVDA"
   ]
  ],
- "last_run": "2026-12-08T06:22:42.838535+09:00",
+ "last_run": "2026-12-08T06:24:42.652476+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
