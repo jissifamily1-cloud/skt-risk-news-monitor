@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=260596",
-  "http://www.finomy.com/news/articleView.html?idxno=269004",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490240.html",
-  "https://www.asiaa.co.kr/news/articleView.html?idxno=274363",
-  "https://news.dealsitetv.com/articles/179689",
-  "https://www.fetv.co.kr/news/articleView.html?idxno=314782",
-  "http://www.worktoday.co.kr/news/articleView.html?idxno=93161",
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7197137",
-  "https://www.newsis.com/view/NISX20261204_0003896463",
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085484",
   "https://www.pressian.com/pages/articles/2026120417120888820",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=769689",
   "https://www.dailypharm.com/user/news/345350?REFERER=NP",
@@ -2999,19 +2989,19 @@
   "https://www.fntoday.co.kr/news/articleView.html?idxno=403934",
   "https://www.fntoday.co.kr/news/articleView.html?idxno=403935",
   "http://www.the-biz.co.kr/news/articleView.html?idxno=732881",
-  "https://www.newspim.com/news/view/20261207000280"
+  "https://www.newspim.com/news/view/20261207000280",
+  "https://economist.co.kr/article/view/ecn202612070003",
+  "https://www.ziksir.com/news/articleView.html?idxno=155953",
+  "http://www.joseilbo.com/news/news_read.php?uid=581214&class=10",
+  "https://www.ddaily.co.kr/page/view/2026120709523506229",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=890990",
+  "https://www.nextdaily.co.kr/news/articleView.html?idxno=255726",
+  "https://www.seoultimes.news/news/article.html?no=2000103170",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=891007",
+  "https://www.namdonews.com/news/articleView.html?idxno=931483",
+  "https://www.job-post.co.kr/news/articleView.html?idxno=243271"
  ],
  "seen_titles": [
-  "웅진씽크빅해킹에고객자녀이름·진단이력까지…개인정보212건유출",
-  "[증시UP&DOWN]5240선밀린코스피,증안펀드·저가매수에반등모색",
-  "[10년전그날]재계총수9인국정조사출석…정경유착의혹집중추궁",
-  "오픈AI·앤트로픽,암호연구공동성명…미정부양자내성전환권고지...",
-  "중국개발자들,앤트로픽·오픈AI막히자제미나이4증류시도…성과는...",
-  "롯데신유열·SK최윤정,바이오사업성과업고그룹내위상'쑥쑥'",
-  "[현장]SKT,AI센터'투자세액공제'어려워···분업구조반영해야",
-  "SKT,갤럭시체험이벤트…30만원이용권·갤럭시북경품",
-  "[A주간서머리]경제·산업계\"4대은행장교체...석유최고가격제첫...",
-  "[재계투데이]SKT,삼성전자와갤럭시연말체험이벤트外",
   "[SK그룹인사&조직]①주요CEO지킨SK,신규임원은32%늘렸다",
   "SK브로드밴드,조직개편…AX추진실신설해AI전환가속",
   "[인사]SK브로드밴드",
@@ -6001,7 +5991,17 @@
   "엔비디아CEO젠슨황,미의회조사서\"기억장애있느냐\"질문받아…\"...",
   "CIA국장\"러시아,올겨울우크라이나전쟁끝내지않을것\"…이란에는...",
   "양자컴퓨터시대…지금쓰는스마트폰바꿔야할까?",
-  "美NSA,AI개발막후서사실상규제자역할…미공개모델까지심사"
+  "美NSA,AI개발막후서사실상규제자역할…미공개모델까지심사",
+  "LGU+,AI개발부터서비스배포까지걸리는시간60%이상단축",
+  "농협경제지주,AI활용한농업경제혁신추진…실무과제26건개발",
+  "삼정KPMG,피지컬AI·AI홈·모빌리티등‘CES2027’5대트렌드제시",
+  "라온시큐어,원해커·원태그'AI확인서'획득…에이전틱보안라인업강...",
+  "아우토크립트,CES2027참가",
+  "SKT,연말연시해외여행객대상'T로밍여행일정등록이벤트'진행",
+  "KT에스테이트,NC이스트폴서AI방탈출게임운영…‘믿:음K3.0Pro’적...",
+  "[개장]오픈AI발악재여진지속…코스피장초반하락전환",
+  "[특징주]파이오링크,기업해킹사고속보안주강세에상한가",
+  "오픈AI매출성장정체,또다른의구심으로...삼성전자,20만원안착할..."
  ],
  "recent_sigs": [
   [
@@ -6707,9 +6707,13 @@
   [
    "2026-12-07T09:58:18.733573+09:00",
    "끝내지 이란에는 올겨울 국장 전쟁 러시아 우크라이나 CIA 않을"
+  ],
+  [
+   "2026-12-07T10:00:38.769430+09:00",
+   "의구심으로 정체 20만원 안착할 삼성전자 다른 성장 매출"
   ]
  ],
- "last_run": "2026-12-07T09:58:40.797290+09:00",
+ "last_run": "2026-12-07T10:00:54.856143+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
