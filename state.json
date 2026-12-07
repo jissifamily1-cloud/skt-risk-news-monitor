@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "http://www.econotelling.com/news/articleView.html?idxno=21825",
-  "https://www.mk.co.kr/article/12227343",
-  "https://www.mt.co.kr/world/2026/12/07/2026120705060994300",
-  "https://www.ytn.co.kr/_ln/0104_202612070553433665",
-  "https://www.joongang.co.kr/article/25485153",
-  "https://www.fnnews.com/news/202612061536313902",
-  "https://www.seoul.co.kr/news/international/USA-amrica/2026/12/07/20261207008002?wlog_tag3=naver",
-  "https://www.seoul.co.kr/news/international/USA-amrica/2026/12/07/20261207008001?wlog_tag3=naver",
-  "https://www.hani.co.kr/arti/international/america/1290785.html",
   "https://www.fnnews.com/news/202612061922271227",
   "https://www.goodnews1.com/news/articleView.html?idxno=467073",
   "https://www.jemin.com/news/articleView.html?idxno=850536",
@@ -2999,18 +2990,18 @@
   "https://www.g-enews.com/view.php?ud=202612071645564201153ddfb15a_1",
   "https://www.news1.kr/photos/8251618",
   "https://www.news1.kr/photos/8251616",
-  "https://www.news1.kr/photos/8251617"
+  "https://www.news1.kr/photos/8251617",
+  "https://www.welfarenews.net/news/articleView.html?idxno=213319",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3774744",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721098",
+  "https://www.dt.co.kr/article/12099341",
+  "http://www.popcornnews.net/news/articleView.html?idxno=143114",
+  "https://www.livebiz.today/news/articleView.html?idxno=207328",
+  "https://www.news1.kr/industry/general-industry/6378763",
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000090916",
+  "https://www.news1.kr/it-science/security-hacking/6378754"
  ],
  "seen_titles": [
-  "美법무,'젠슨황리스크'또방어막…\"범죄혐의조사아냐\"",
-  "엔비디아젠슨황범죄증거없다…연방법무부,청문회후입장밝혀",
-  "“모른다”“기억안난다”…젠슨황260번답변회피",
-  "美법무\"엔비디아·젠슨황범죄저질렀다는증거없어\"",
-  "美CIA국장\"젠슨황,앨리스황과의불륜당국에신고했어야\"",
-  "트럼프\"젠슨황이경영에전념하도록해야\"",
-  "조갑흑색증?무좀?…젠슨황청문회서포착된‘검은손톱’화제",
-  "\"젠슨황,무좀아냐?\"검은손톱에술렁...의사는'이증상'언급",
-  "여전히젠슨황감싸는트럼프행정부...의회,책임추궁본격화",
   "백악관새대변인“트럼프,北과팔씨름하듯‘언론투사’원해”",
   "\"젠슨황과악수조심하라\"농담까지…검게변한손톱,방치했다간큰일...",
   "트럼프에등돌린공화…11명이탈땐탄핵가시화",
@@ -6001,7 +5992,16 @@
   "LG에너지솔루션,중단한글로벌생산재가동",
   "오라클신용위험최고치…'오픈AI리스크'채권시장번졌다",
   "AI발암호체계위협에사이버보안주'들썩'…PQC전환기대",
-  "LG에너지솔루션,해킹피해확산방지위해생산시설가동중단"
+  "LG에너지솔루션,해킹피해확산방지위해생산시설가동중단",
+  "장애인신문뉴스브리핑'(2026.12.04)",
+  "\"신청안하면매달생돈나갑니다\"통신비월최대3만6850원감면혜택...",
+  "나스닥23시간거래본격화...韓증시뒤쳐지나",
+  "산업은행,퇴직연금사이트뚫렸다…200여명주민번호등유출",
+  "LG유플러스,AI개발·배포시간60%이상단축…운영효율높여",
+  "과기정통부,LG에너지솔루션·LGCNS해킹사고조사착수",
+  "LG엔솔,해킹공격에멈췄던美공장7곳생산재개…순차재가동(종합...",
+  "산업은행해킹으로고객216명정보유출…금융당국현장점검",
+  "LG엔솔,개인정보유출도개보위신고…11월임직원유출로추정"
  ],
  "recent_sigs": [
   [
@@ -6869,7 +6869,7 @@
    "중단 확산 LG에너지솔루션 가동 방지 생산시설 피해"
   ]
  ],
- "last_run": "2026-12-07T16:52:35.223660+09:00",
+ "last_run": "2026-12-07T16:54:31.854187+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
