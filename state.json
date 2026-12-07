@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kukinews.com/article/view/kuk202612030163",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002534",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=889976",
-  "http://www.ttlnews.com/news/articleView.html?idxno=3169083",
-  "http://www.segyebiz.com/newsView/20261203516166?OutUrl=naver",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=890141",
-  "http://www.ttlnews.com/news/articleView.html?idxno=3169089",
-  "https://theviewers.co.kr/View.aspx?No=4342255",
   "https://www.segye.com/newsView/20261203515672?OutUrl=naver",
   "https://www.nextdaily.co.kr/news/articleView.html?idxno=255658",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085407",
@@ -2999,17 +2991,17 @@
   "https://www.topdaily.kr/articles/113345",
   "https://www.newspim.com/news/view/20261207000815",
   "https://www.nbntv.co.kr/news/articleView.html?idxno=4028520",
-  "https://www.imaeil.com/page/view/2026120709300093180"
+  "https://www.imaeil.com/page/view/2026120709300093180",
+  "https://www.sportsseoul.com/news/read/1654756",
+  "https://www.newsis.com/view/NISX20261207_0003898632",
+  "https://game.donga.com/125466/",
+  "https://www.etnews.com/20261207000360",
+  "https://biz.sbs.co.kr/article_hub/20000351220?division=NAVER",
+  "https://www.news2day.co.kr/article/20261207500173",
+  "http://www.newskr.kr/news/articleView.html?idxno=108618",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=9295"
  ],
  "seen_titles": [
-  "SKICT계열사,AI중심조직재편…통신·반도체시너지강화(종합)",
-  "SKB,2027년조직개편·임원인사시행…AI네이티브전환본격화",
-  "SKB,'AX추진실·사업개발실'신설…AI전환·신사업발굴가속",
-  "SK브로드밴드,‘AX추진실’신설…AI전환·성장동력확보",
-  "SK브로드밴드'AX추진실·사업개발실'신설",
-  "아기상어애니메이션,예매1만돌파",
-  "SK그룹,미래성장조직확대·차세대리더전진배치…2027년인사",
-  "SKT,통신·AI유기적연결…한명진사업총괄체제로",
   "SK텔레콤,통신·AI사업통합…'사업총괄'신설로성장가속",
   "SK텔레콤,'사업총괄'체제로재편…MNO·AI역량결집",
   "SKT,통신·AI통합사업총괄신설…한명진사장선임",
@@ -6001,7 +5993,15 @@
   "\"한패스,이나인페이해킹반사수혜…4Q흑자전환전망\"",
   "[종합]해킹에흔들린LG…재계,스마트팩토리보안비상",
   "스마트마케팅인포·KTM&S,소상공인디지털사업지원업무협약",
-  "차량사이버공격5년새13배넘게늘어…해킹으로주행중시동끄기도"
+  "차량사이버공격5년새13배넘게늘어…해킹으로주행중시동끄기도",
+  "‘SCREENXLED관론칭’오윤동본부장“프레임늘리기NO,한땀한땀수...",
+  "\"크리스마스도취소\"…AI보안위협에암호화폐개발자들'비상'",
+  "유니티설문“게임개발자98.8%,AI도입후생산성향상체감”",
+  "AWS·앤트로픽,고객데이터센터서'클로드'구동…금융·공공AI수요겨...",
+  "[취재여담]실거래내년으로밀렸지만예금토큰준비'착착'…은행권고...",
+  "KT에스테이트,쇼핑몰에AI접목한이색방탈출콘텐츠선보여",
+  "산업은행도해킹에뚫렸다…주민번호·계좌정보까지유출",
+  "[비즈인사이트]금융·가상자산이어산업시설까지뚫리나…해킹공포..."
  ],
  "recent_sigs": [
   [
@@ -6903,9 +6903,13 @@
   [
    "2026-12-07T14:54:16.669756+09:00",
    "넘게 끄기도 차량 13배 늘어 해킹으로 공격 시동 사이버 주행 5년"
+  ],
+  [
+   "2026-12-07T14:56:15.442492+09:00",
+   "가상자산 공포 산업시설까지 이어 뚫리나 금융"
   ]
  ],
- "last_run": "2026-12-07T14:54:45.041684+09:00",
+ "last_run": "2026-12-07T14:56:29.880003+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
