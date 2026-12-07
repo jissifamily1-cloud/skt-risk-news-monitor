@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.chosun.com/it-science/ict/2026/12/04/HGBCFFRWUVGB3F7BDXEUSAOENU/",
-  "https://www.sedaily.com/article/20123012",
-  "https://news.unn.net/news/articleView.html?idxno=601904",
-  "https://www.meconomynews.com/news/articleView.html?idxno=204480",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=905526",
-  "http://www.segyebiz.com/newsView/20261203516472?OutUrl=naver",
-  "https://thetracker.co.kr/View.aspx?No=4342323",
-  "https://www.newsinside.kr/news/articleView.html?idxno=5063149",
-  "https://www.joongang.co.kr/article/25484378",
-  "https://www.pointe.co.kr/news/articleView.html?idxno=88851",
-  "http://www.metroseoul.co.kr/article/20261203500505",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=890137",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=769691",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720405",
@@ -2999,20 +2988,20 @@
   "https://www.mydaily.co.kr/page/view/2026120714391796038",
   "https://www.hankyung.com/article/2026120741907",
   "https://news.tf.co.kr/read/economy/2397817.htm",
-  "https://www.viva100.com/article/20261207500757"
+  "https://www.viva100.com/article/20261207500757",
+  "https://www.1conomynews.co.kr/news/articleView.html?idxno=51881",
+  "https://www.fetv.co.kr/news/articleView.html?idxno=314932",
+  "https://www.starnewskorea.com/sports/2026/12/07/2026120714393473460",
+  "https://www.mk.co.kr/article/12227780",
+  "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/07/2026120780124.html",
+  "https://www.news1.kr/finance/market-exr/6378395",
+  "https://www.ytn.co.kr/_ln/0102_202612071440184814",
+  "https://kpenews.com/View.aspx?No=4346166",
+  "https://www.joongangenews.com/news/articleView.html?idxno=569401",
+  "https://www.newsis.com/view/NISX20261207_0003898613",
+  "https://magazine.hankyung.com/business/article/202612074220b"
  ],
  "seen_titles": [
-  "\"AIDC세액공제,반도체수준으로높여야\"",
-  "AI비서경쟁,이제단말기까지…메타,40만원‘뮤즈참’승부수",
-  "무단결제·허위후기...책임은누가?‘관리사각지대’놓인AI대리거...",
-  "[비즈톡톡]네이버·아마존,외부AI비서차단…플랫폼업체들은왜문...",
-  "연말배당투자처찾는개미들…고분배에절세효과기대까지[ETF줌인...",
-  "[2027정시/세종대학교]'DigiLogAI+'전략으로글로벌도약…'Vision203...",
-  "SK브로드밴드,2027년조직개편...AX추진실·사업개발실신설",
-  "SK브로드밴드조직개편…AX추진실·사업개발실신설로AI전환속도",
-  "SKB,전사AX컨트롤타워구축…미래성장동력키운다",
-  "SKT,양대CIC접고사업총괄체제로…통신·AI성장기어통합",
-  "SKB,AI전환전담조직신설…사업개발강화해미래성장동력찾는다",
   "SK임원인사,AI힘주고젊은피전진배치…최태원장녀수펙스합류",
   "SK브로드밴드,'AI네이티브기업'전환본격화…2027년조직개편·임원...",
   "SK브로드밴드,AX추진실신설…신규임원8명발탁",
@@ -6001,7 +5990,18 @@
   "전상현4년56억원에KIA남는다…FA1년앞두고다년계약체결,KIA오프...",
   "'노태우비자금의혹'노소영증인신문하루전'불출석신고'",
   "산업은행해킹으로주민번호·계좌번호등고객정보유출…금감원현장...",
-  "LNG냉열로AI데이터센터냉각…울산시·SK협력모색"
+  "LNG냉열로AI데이터센터냉각…울산시·SK협력모색",
+  "LG계열사잇단보안악재…그룹차원위기관리과제",
+  "LG그룹,전계열사'클라우드PC'접속중단…엔솔은공장'셧다운'",
+  "[오피셜]'초대박'KIA'공식발표'4년총액56억원에투수전상현과구...",
+  "데이터전문기업바이텍씨스템,무역의날‘300만불수출의탑’수상",
+  "\"부산해양인프라와스타트업기술잇는다\"…부산창경,OSA연계스마트...",
+  "'FOMC경계감'코스피5200선보합권…삼전닉스1%대하락[장중시황]",
+  "코스피·코스닥,장내내오르내려...변동성장세",
+  "SKT는통합·KT는감축·LGU+는재편..AI수익화승부수",
+  "SK텔레콤주가,12월7일장중72,700원3.56퍼센트상승",
+  "엔비디아대만직원,AI서버中밀수가담…\"일본경유지로활용\"",
+  "“엔비디아GPU때문?”NHN클라우드해킹"
  ],
  "recent_sigs": [
   [
@@ -6891,9 +6891,13 @@
   [
    "2026-12-07T14:42:21.897190+09:00",
    "냉열로 모색 냉각 SK 협력 데이터센터 울산시 LNG"
+  ],
+  [
+   "2026-12-07T14:44:16.495025+09:00",
+   "GPU때문 NHN클라우드"
   ]
  ],
- "last_run": "2026-12-07T14:42:38.293166+09:00",
+ "last_run": "2026-12-07T14:44:33.403537+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
