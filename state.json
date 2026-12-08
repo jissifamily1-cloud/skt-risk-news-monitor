@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fnnews.com/news/202612081138093378",
-  "https://www.mt.co.kr/world/2026/12/08/2026120815062971432",
-  "https://biz.chosun.com/international/international_general/2026/12/08/MCWVNJTEWVCCLNXV6U54QUQEUY/",
-  "https://www.newspim.com/news/view/20261208001077",
-  "https://www.industrynews.co.kr/news/articleView.html?idxno=91057",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721423",
-  "https://www.asiatime.co.kr/article/20261208500362",
-  "https://www.metroseoul.co.kr/article/20261208500625",
-  "https://www.aitimes.com/news/articleView.html?idxno=218153",
-  "https://www.m-i.kr/news/articleView.html?idxno=2028561",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883240&plink=ORI&cooper=NAVER",
   "http://www.popcornnews.net/news/articleView.html?idxno=143263",
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4123506",
@@ -2999,19 +2989,19 @@
   "https://www.edaily.co.kr/News/Read?newsId=01941766645676880&mediaCodeNo=257",
   "https://www.mt.co.kr/policy/2026/12/08/2026120815274832225",
   "https://www.etnews.com/20261209000029",
-  "http://www.newsroad.co.kr/news/articleView.html?idxno=69161"
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69161",
+  "https://www.newspost.kr/news/articleView.html?idxno=228216",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081502346510456",
+  "https://www.ddaily.co.kr/page/view/2026120715575768767",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69162",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/6872007_37012.html",
+  "https://www.nocutnews.co.kr/news/6619014",
+  "https://www.ajunews.com/view/20261209081337280",
+  "https://www.newsis.com/view/NISX20261209_0003901173",
+  "https://news.tf.co.kr/read/economy/2398576.htm",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69160"
  ],
  "seen_titles": [
-  "[분석]개인정보570만건털린NHN페이코···카드번호없이도돈움직...",
-  "[현장]내년출범10주년'제6회서울도시건축비엔날레'서막…주제는...",
-  "[마감시황]외국인매도에도기관매수세에코스피2%반등…5300선회복",
-  "日증시혼조마감…닛케이지수3거래일만에6만선회복",
-  "KBC광주방송'보도본부장-보도국장'겸직…왜?",
-  "한국·일본초고령사회통신피해막는다...보호제도운영사례공유",
-  "LG유플러스,U+일상비일상의틈'서청년예술작품전시…AI부터도예까지",
-  "엔비디아,韓6G생태계지원군나섰다…정부·통신사전방위협력",
-  "엔비디아Q-10제출연기…주가추가급락부를4가지경우[오미주]",
-  "동남아밀수단속강화에…中,엔비디아AI칩유럽우회해반입",
   "[일본증시]닛케이,3일만에반등...엔비디아우려완화에6만선회복",
   "15.6인치화면에AI음성제어까지…KGM,'렉스턴PHEV'실내공개",
   "시바이누일간소각률3005%'껑충'…가격반등신호일까",
@@ -6001,7 +5991,17 @@
   "\"사고나면늦는다\"…아우토크립트,피지컬AI보안선점나선다",
   "서울시개인정보유출보험한도20억원…\"해킹대응책마련해야\"",
   "오픈AI,한국대표로정기현전LG전자부사장영입",
-  "나스닥0.8%반등…\"엔비디아흔들려도AI투자심리변화주목\""
+  "나스닥0.8%반등…\"엔비디아흔들려도AI투자심리변화주목\"",
+  "SK텔레콤,2026한국의경영대상CX부문대상…고객중심경영성과",
+  "[부산ㆍ경남대학브리핑모음(12월9일)]동의대앵커사업단,초당약품...",
+  "[AWS리인벤트2026]슈퍼유저가바뀌었다…AWS,칩부터계약까지에이...",
+  "[증시전망대]FOMC앞둔코스피,'빅이벤트'경계속추가상승vs차익...",
+  "뉴욕증시,기술주강세에일제히상승",
+  "SK텔레콤,2026한국의경영대상CX부문대상",
+  "오픈AI,정기현전LG전자부사장신임한국대표로선임",
+  "오픈AI한국대표에정기현전LG전자부사장선임",
+  "오픈AI,신임한국대표에정기현전LG전자부사장선임",
+  "엔비디아,6년전멜라녹스인수때中과'이면합의'…딥시크돌풍의..."
  ],
  "recent_sigs": [
   [
@@ -6563,9 +6563,13 @@
   [
    "2026-12-09T08:22:16.360760+09:00",
    "변화 흔들려도 투자심리 반등 주목 나스닥"
+  ],
+  [
+   "2026-12-09T08:24:14.794903+09:00",
+   "딥시크 합의 멜라녹스 돌풍의 이면 인수 6년"
   ]
  ],
- "last_run": "2026-12-09T08:22:35.362107+09:00",
+ "last_run": "2026-12-09T08:24:33.808633+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
