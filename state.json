@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newstnt.com/news/articleView.html?idxno=732773",
-  "https://www.mt.co.kr/industry/2026/12/07/2026120716385074583",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878900&plink=ORI&cooper=NAVER",
-  "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319820",
-  "https://www.g-enews.com/view.php?ud=20261207144524660338169980b3_1",
-  "https://www.huffingtonpost.kr/article/262726",
-  "http://www.popcornnews.net/news/articleView.html?idxno=143123",
-  "https://www.nspna.com/news/?newsid=839474",
-  "https://www.gameshot.net/common/con_view.php?code=GA6b166d9e2c370",
   "http://www.finomy.com/news/articleView.html?idxno=269010",
   "https://www.businesspost.co.kr/BP?command=article_view&num=453885",
   "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925385",
@@ -2999,18 +2990,18 @@
   "https://sateconomy.co.kr/news/view/1065574458016372",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721346",
   "https://www.junggi.co.kr/news/articleView.html?idxno=38807",
-  "https://www.hankyung.com/article/202612085976i"
+  "https://www.hankyung.com/article/202612085976i",
+  "http://www.srtimes.kr/news/articleView.html?idxno=219736",
+  "https://www.fnnews.com/news/202612081017284969",
+  "https://www.mediapen.com/news/view/1143204",
+  "https://byline.network/?p=9004111222630964",
+  "https://www.yna.co.kr/view/AKR20261208065400017?input=1195m",
+  "https://www.sentv.co.kr/article/view/sentv202612080079",
+  "https://www.womentimes.co.kr/news/articleView.html?idxno=108618",
+  "https://www.mdtoday.co.kr/news/articleView.html?idxno=630136",
+  "https://www.mt.co.kr/world/2026/12/08/2026120809450427894"
  ],
  "seen_titles": [
-  "보안·AI주권에불붙은AIDC경쟁…PEF·구조화금융활용커진다[시그...",
-  "\"그간미뤄온개인정보보호숙제…AI가더빠르게청구하고있어\"",
-  "대전시,사이버침해·CCTV관제센터점검…24시간대응체계확인",
-  "배터리셧다운\"최악의충격\"…사이버공격이반도체향한다면?",
-  "방미통위,유진이엔티청문주재자기피신청논의…3:2로부결",
-  "울산시-SK그룹,AI·친환경에너지협력확대",
-  "[코인지형도]해킹속'암호화폐'불신...'양자내성암호기술'시장출...",
-  "LG에너지솔루션해킹에공장멈추자LG화학'비상':김동춘실적자금조...",
-  "KT자체AI'믿:음K3.0Pro',쇼핑몰방탈출게임에적용",
   "[사업진행리포트]파주평화경제특구지정앞두고국회토론·현장점검...",
   "'배그만들던회사가왜AI데이터센터를?'크래프톤의파격변신",
   "[2026결산]배터리3사,북미전기차부진에ESS'확대'",
@@ -6001,7 +5992,16 @@
   "메리츠증권,AI투자전략공유까지확대…\"다른투자자전략참고\"",
   "비트코인반등에도불안지속…ETF유출·금리부담겹쳤다",
   "원달러환율연저점경신1314.4원…WTI1.88%↓",
-  "CIA\"푸틴,우크라종전의사없어…내년봄에도전황지속\""
+  "CIA\"푸틴,우크라종전의사없어…내년봄에도전황지속\"",
+  "우리투자증권,역삼동WM특화점포개설…고액자산가공략확대",
+  "TSMC·삼성전자·인텔에60%집중…NH아문디운용,파운드리ETF상장",
+  "[2026결산-금융]4대은행장인사…비은행CEO발탁·세대교체",
+  "인스피언,SAP데이터암호화솔루션에양자내성암호적용",
+  "SKT,리벨리온2세대NPU'리벨서버'40대도입",
+  "LG유플러스,강남‘일상비일상의틈’서청년작가기획전개최",
+  "KT,'napnap(냅냅)'앱출시...구글플레이·애플앱스토어다운로드개...",
+  "﻿파르나스호텔앤리조트,해킹으로고객개인정보유출…\"예약금·추가...",
+  "공장멈추고IPO무산되고…아시아기업,AI해킹에흔들"
  ],
  "recent_sigs": [
   [
@@ -6805,7 +6805,7 @@
    "지속 내년 CIA 전황 우크라 푸틴 봄에도 없어 종전 의사"
   ]
  ],
- "last_run": "2026-12-08T10:22:33.772681+09:00",
+ "last_run": "2026-12-08T10:24:29.086142+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
