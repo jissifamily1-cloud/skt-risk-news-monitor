@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ajunews.com/view/20261207173306635",
-  "https://www.news1.kr/it-science/mobile/6377584",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3774831",
-  "https://www.datanet.co.kr/news/articleView.html?idxno=300977",
-  "https://www.mk.co.kr/article/12228107",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002677",
-  "https://www.aitimes.com/news/articleView.html?idxno=218191",
-  "https://www.mk.co.kr/article/12228098",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878925&plink=ORI&cooper=NAVER",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733913",
-  "https://www.mk.co.kr/article/12228100",
   "https://www.mk.co.kr/article/12228108",
   "https://www.hankookilbo.com/news/article/A2026120714540005328?did=NA",
   "https://www.jemin.com/news/articleView.html?idxno=850671",
@@ -2999,20 +2988,20 @@
   "http://www.yonhapnewstv.co.kr/news/MYH20261208102443dxB",
   "https://www.nocutnews.co.kr/news/6618486",
   "https://www.slist.kr/news/articleView.html?idxno=788076",
-  "https://www.sidae.com/article/2026120809080559636"
+  "https://www.sidae.com/article/2026120809080559636",
+  "https://www.gpkorea.com/news/articleView.html?idxno=149423",
+  "https://economist.co.kr/article/view/ecn202611300049",
+  "http://www.newsdream.kr/news/articleView.html?idxno=123877",
+  "https://www.straightnews.co.kr/news/articleView.html?idxno=317171",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=300993",
+  "http://www.seouleconews.com/news/articleView.html?idxno=95505",
+  "https://www.hankookilbo.com/news/article/A2026120809550002241?did=NA",
+  "http://www.worktoday.co.kr/news/articleView.html?idxno=93403",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=141716",
+  "https://www.mstoday.co.kr/news/articleView.html?idxno=200723",
+  "https://www.joongangenews.com/news/articleView.html?idxno=569556"
  ],
  "seen_titles": [
-  "국책은행마저뚫렸다…산업은행고객216명개인정보유출",
-  "'모두의AI'국민AI시대열까…대중화·수익화가관건",
-  "KIA,필승조전상현과4년56억다년계약…FA포수김태군도3년25억잔...",
-  "삼성·젠틀몬스터AI안경10일출격…메타와맞대결",
-  "김해교회,김해시에희망상자380박스기탁…3,800만원상당",
-  "타임XAI,삼성동제2데이터센터공동사업참여검토",
-  "바이낸스\"디지털자산,새지갑에옮긴다\"",
-  "[기자의눈]AI가던진교육및국가시험의근본적과제",
-  "월200달러AI구독비교했더니...구글'AI울트라'가가장많은작업지...",
-  "美정부\"AI암호연구멈춰라\"",
-  "방미통위,방송사재허가·재승인심사에'공적책임'배점20점확대",
   "[쿠팡사태1년,책임의무게를묻다]③과징금은수천억,배상은하세월...",
   "美FBI,앨리스황수사…의회는러트닉정조준",
   "서학개미,젠슨황복귀에환호…지난주2600억원쓸어담았다",
@@ -6001,7 +5990,18 @@
   "코스피,5,200선회복…코스닥700선등락",
   "미반도체주약세에하락출발코스피,5100선에서약보합세",
   "LG유플러스,청년작가전시'영프레임즈'개최",
-  "KT'냅냅'개통…데이터덜쓸수록포인트더준다"
+  "KT'냅냅'개통…데이터덜쓸수록포인트더준다",
+  "'모아이'전승훈,군병원서비둘기와소통?…'신병더무비'포스터공개",
+  "데이터용량대신‘잘터지는자리’산다…5G요금제어떻게바뀔까...",
+  "메리츠증권,오픈API범위확대…Super365플랜연계추진",
+  "코스피,외국인매도에0.56%↓…5190선약세",
+  "강병탁AI스페라대표,'2026년한국범죄학회정기학술대회'참여",
+  "강남파르나스호텔마저,고객예약정보유출…결제요청메시지주의당...",
+  "SKT'모두의AI'에국산AI반도체서버쓴다...\"소버린AI경쟁력\"",
+  "SK텔레콤,고객경험혁신으로경영대상수상…신뢰회복노력결실",
+  "KT,디지털통신브랜드'냅냅'정식출시…데이터사용량따라포인트...",
+  "앤트로픽CEO\"중국안멈추면美AI도못멈춰\"",
+  "젠슨황리스크에내부통제손보는엔비디아…창립33년만에CCO신설"
  ],
  "recent_sigs": [
   [
@@ -6807,9 +6807,13 @@
   [
    "2026-12-08T10:26:16.152961+09:00",
    "예측 산출부터 ~SKT 통신망 통신량 용량 공연장 AI로 행사장"
+  ],
+  [
+   "2026-12-08T10:30:33.175243+09:00",
+   "CEO AI도 멈추면 중국 앤트로픽 멈춰"
   ]
  ],
- "last_run": "2026-12-08T10:28:31.336907+09:00",
+ "last_run": "2026-12-08T10:30:49.105275+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
