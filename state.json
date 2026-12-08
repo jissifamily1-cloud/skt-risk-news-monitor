@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "http://www.ttlnews.com/news/articleView.html?idxno=3170506",
-  "https://www.hankyung.com/article/202612087069h",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3775975",
-  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262077",
-  "https://news.ifm.kr/news/articleView.html?idxno=486715",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092805",
-  "https://www.newsis.com/view/NISX20261208_0003900557",
-  "https://www.mediaus.co.kr/news/articleView.html?idxno=319402",
-  "https://www.ppss.kr/news/articleView.html?idxno=325205",
-  "https://www.updownnews.co.kr/news/articleView.html?idxno=319942",
   "https://www.fnnews.com/news/202612081138093378",
   "https://www.mt.co.kr/world/2026/12/08/2026120815062971432",
   "https://biz.chosun.com/international/international_general/2026/12/08/MCWVNJTEWVCCLNXV6U54QUQEUY/",
@@ -2999,19 +2989,19 @@
   "https://www.dailybrief.co.kr/news/articleView.html?idxno=7536",
   "https://www.edaily.co.kr/News/Read?newsId=01935206645676880&mediaCodeNo=257",
   "https://www.newsquest.co.kr/news/articleView.html?idxno=306742",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003121"
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003121",
+  "https://view.asiae.co.kr/article/2026120908190242090",
+  "https://www.m-i.kr/news/articleView.html?idxno=2028739",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721568",
+  "https://view.asiae.co.kr/article/2026120908185739600",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721565",
+  "https://www.nbntv.co.kr/news/articleView.html?idxno=4028630",
+  "https://www.edaily.co.kr/News/Read?newsId=01941766645676880&mediaCodeNo=257",
+  "https://www.mt.co.kr/policy/2026/12/08/2026120815274832225",
+  "https://www.etnews.com/20261209000029",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69161"
  ],
  "seen_titles": [
-  "AI에뚫린타원곡선암호…'중국도찾아낼라'美초비상",
-  "[AWS리인벤트2026]슈퍼유저가바뀌었다…AWS,칩부터계약까지에이...",
-  "코스피,장중하락딛고2%올라5300선회복...코스닥3%대급등",
-  "AI투자전망흔들려도HBM은버팀목…삼성전자·SK하이닉스반등이어갈...",
-  "[특징주]메타AI에이전트유럽진출에생성형AI주급등…코난테크놀...",
-  "서울여대,올해전국4개대학만받은정보보호교육과정인정",
-  "SK텔레콤,2026한국의경영대상CX부문대상…고객중심경영성과",
-  "추경호대구시장,최태원대한상의회장만나휴머노이드·AI분야투자...",
-  "최태원대한상의회장대구방문으로'AI시티,AI인재도시대구'부상",
-  "대구시수성구청,수성일자리센터IT기업탐방운영...청년구직자13명...",
   "[분석]개인정보570만건털린NHN페이코···카드번호없이도돈움직...",
   "[현장]내년출범10주년'제6회서울도시건축비엔날레'서막…주제는...",
   "[마감시황]외국인매도에도기관매수세에코스피2%반등…5300선회복",
@@ -6001,7 +5991,17 @@
   "현대카드,가맹점주개인정보80여만건유출",
   "\"앨리스황뿐아니다\"…中정보당국,엔비디아고객사임원들과도접촉",
   "[굿모닝!글로벌뉴욕증시]FOMC결과발표앞두고일부반도체및소프...",
-  "[기자의눈]해킹위기에도빛난LG엔솔의저력…제조강국의조건"
+  "[기자의눈]해킹위기에도빛난LG엔솔의저력…제조강국의조건",
+  "국내대기업임원도'기술중심'으로…R&D임원비중10년새4%P↑",
+  "프로야구골든글러브…'97%'김도영·눈물의구자욱으로빛났다",
+  "마이크로소프트\"인류,AI통제력잃어…강력한법적규제촉구\"",
+  "최종현학술원\"한국AI반도체,선수는있지만팀이없다\"",
+  "美반도체봉쇄의역설…동남아서커지는중국AI연산망",
+  "옵티,자체데이터인프라구축및서비스라인업다각화추진",
+  "\"사고나면늦는다\"…아우토크립트,피지컬AI보안선점나선다",
+  "서울시개인정보유출보험한도20억원…\"해킹대응책마련해야\"",
+  "오픈AI,한국대표로정기현전LG전자부사장영입",
+  "나스닥0.8%반등…\"엔비디아흔들려도AI투자심리변화주목\""
  ],
  "recent_sigs": [
   [
@@ -6555,9 +6555,17 @@
   [
    "2026-12-09T08:20:27.281309+09:00",
    "제조강국의 조건 빛난 LG엔솔의 위기에도 저력"
+  ],
+  [
+   "2026-12-09T08:22:16.360760+09:00",
+   "LG전자 영입 부사장 한국대표로 정기현"
+  ],
+  [
+   "2026-12-09T08:22:16.360760+09:00",
+   "변화 흔들려도 투자심리 반등 주목 나스닥"
   ]
  ],
- "last_run": "2026-12-09T08:20:44.555225+09:00",
+ "last_run": "2026-12-09T08:22:35.362107+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
