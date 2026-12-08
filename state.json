@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/photos/8253510",
-  "https://www.goodmorningcc.com/news/articleView.html?idxno=457354",
-  "https://www.autodaily.co.kr/news/articleView.html?idxno=602862",
-  "https://view.asiae.co.kr/article/2026120816190642033",
-  "https://www.edaily.co.kr/News/Read?newsId=03644086645676552&mediaCodeNo=257",
-  "https://www.edaily.co.kr/News/Read?newsId=03630966645676552&mediaCodeNo=257",
-  "https://www.huffingtonpost.kr/article/262747",
   "http://www.4th.kr/news/articleView.html?idxno=2123661",
   "https://www.fnnews.com/news/202612081543234480",
   "https://www.aitimes.com/news/articleView.html?idxno=218213",
@@ -2999,16 +2992,16 @@
   "https://www.jasm.co.kr/news/view/327781/?sc=Naver",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733820",
   "https://www.ajunews.com/view/20261209081138263",
-  "https://news.bbsi.co.kr/news/articleView.html?idxno=4123506"
+  "https://news.bbsi.co.kr/news/articleView.html?idxno=4123506",
+  "https://www.fnnews.com/news/202612090712243772",
+  "http://www.segyebiz.com/newsView/20261209503006?OutUrl=naver",
+  "https://www.tokenpost.kr/news/insights/451843",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733121",
+  "http://www.press9.kr/news/articleView.html?idxno=87953",
+  "https://www.tokenpost.kr/news/economy/451844",
+  "https://www.viva100.com/article/20261208501216"
  ],
  "seen_titles": [
-  "[인사]더뉴스그룹,류영현전KBC광주방송대표부회장선임",
-  "코스피하락세끊어냈지만…외인순매도지속·거래대금'바닥'",
-  "코스피,외인1조매도에도2%반등...5300선회복[마감시황]",
-  "LG엔솔'사이버공격'왜확산됐나…전문가들\"경영정보통합과보안영...",
-  "대구찾은최태원회장\"AI가대학교육에가져올긍정적인변화와가...",
-  "대구찾은최태원회장\"AI로지역경제·인재유출뒤집을있어\"",
-  "대구일정마친최태원SK회장",
   "KT인재개발원개발갈등확산…빗속대전서구청앞집회",
   "KT,5G무제한요금제'냅냅'출시⋯데이터사용량따라최대1만5000포인...",
   "中암시장서2배뛴엔비디아반도체…\"밀수업체유럽눈돌려\"",
@@ -6001,7 +5994,14 @@
   "비트코인,고점대비68%하락...\"큰강세장1~3년걸릴수도\"",
   "MS사장“AI가초래할대재앙위험에미의원들체념”",
   "[마켓프리뷰]美FOMC앞두고숨죽인증시…삼전닉스,프리마켓서1%대하...",
-  "크리에이터불공정계약막는다…표준계약서3종도입추진"
+  "크리에이터불공정계약막는다…표준계약서3종도입추진",
+  "비트코인추락에...앤트로픽\"암호해독연구에클로드사용금지\"[글로벌...",
+  "[뉴욕증시]보안·기술주강세…나스닥0.8%↑",
+  "[온체인주식선물]SK하이닉스,정규장종가보다1.57%할인",
+  "방미통위,크리에이터표준계약서3종도입논의",
+  "SKT,AI-RAN으로로봇제어까지…6G네트워크기술공개",
+  "[국제금융브리핑]엔비디아中정보기관연루의혹확산...美10월무역...",
+  "[오늘의브릿지경제1면]특명!脫엔비디아···AMD손잡는빅테크들"
  ],
  "recent_sigs": [
   [
@@ -6579,9 +6579,17 @@
   [
    "2026-12-09T08:30:32.399502+09:00",
    "반등 연말 정책 랠리 기술주 시동 기대감 중국증시 9일"
+  ],
+  [
+   "2026-12-09T08:34:15.485898+09:00",
+   "연루 정보기관 무역 의혹 확산 10월"
+  ],
+  [
+   "2026-12-09T08:34:15.485898+09:00",
+   "빅테크들 손잡는 AMD 특명"
   ]
  ],
- "last_run": "2026-12-09T08:32:33.293909+09:00",
+ "last_run": "2026-12-09T08:34:39.616237+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
