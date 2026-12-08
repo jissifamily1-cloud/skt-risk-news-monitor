@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hellot.net/news/article.html?no=117004",
-  "https://www.fntoday.co.kr/news/articleView.html?idxno=404542",
   "https://www.news1.kr/photos/8253426",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890173.html",
   "https://www.stnsports.co.kr/news/articleView.html?idxno=326454",
@@ -2999,11 +2997,11 @@
   "https://www.topstarnews.net/news/articleView.html?idxno=16296931",
   "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235297",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883979&plink=ORI&cooper=NAVER",
-  "https://www.hankyung.com/article/2026120979047"
+  "https://www.hankyung.com/article/2026120979047",
+  "https://biz.sbs.co.kr/article_hub/20000351602?division=NAVER",
+  "https://www.fnnews.com/news/202612090723418019"
  ],
  "seen_titles": [
-  "AI소프트웨어부터로봇까지…셀바스AI·로보티즈주가'기세등등'",
-  "김포시,AI·빅데이터기반행정혁신…통합데이터플랫폼구축",
   "경찰,‘개인정보유출’NH투자증권·삼성증권내사",
   "남아공최대항만더반항,사이버공격으로운영중단…터미널복구작...",
   "KT·엔비디아,AI기반6G핵심기술공동개발",
@@ -6001,7 +5999,9 @@
   "코스피야간선물0.85%하락…삼성전자·SK하이닉스전망",
   "자고일어나면개인정보유출…금융계·산업계안뚫린곳없다",
   "앤트로픽\"클로드로암호해독금지\"",
-  "임원되는사람,따로있었다…'별다는공식'봤더니"
+  "임원되는사람,따로있었다…'별다는공식'봤더니",
+  "암호체계깨는AI…은행권,'양자내성암호'도입준비",
+  "정기선·최태원함께대구아동복지시설방문"
  ],
  "recent_sigs": [
   [
@@ -6395,9 +6395,13 @@
   [
    "2026-12-09T07:26:17.330924+09:00",
    "봤더니 다는 임원 따로 있었다 사람 되는"
+  ],
+  [
+   "2026-12-09T07:28:17.069067+09:00",
+   "정기선 함께 대구 아동복지시설 방문"
   ]
  ],
- "last_run": "2026-12-09T07:26:32.951124+09:00",
+ "last_run": "2026-12-09T07:28:33.186324+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
