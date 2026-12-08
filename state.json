@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.econovill.com/news/articleView.html?idxno=760019",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=305709",
-  "https://www.newsis.com/view/NISX20261208_0003900451",
-  "https://news.tf.co.kr/read/economy/2398457.htm",
-  "https://www.metroseoul.co.kr/article/20261208501028",
-  "https://www.veritas-a.com/news/articleView.html?idxno=641781",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=305711",
-  "https://www.widedaily.com/news/articleView.html?idxno=305793",
-  "https://www.sisajournal-e.com/news/articleView.html?idxno=425640",
   "http://www.financialreview.co.kr/news/articleView.html?idxno=46971",
   "http://www.kjdaily.com/article.php?aid=1796715415694824276",
   "http://www.newstomato.com/ReadNews.aspx?no=1323439&inflow=N",
@@ -2999,18 +2990,18 @@
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4123502",
   "https://www.sedaily.com/article/20124441",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003186",
-  "https://www.etoday.co.kr/news/view/2658579"
+  "https://www.etoday.co.kr/news/view/2658579",
+  "https://www.raonnews.com/news/article.html?no=63468",
+  "https://www.mk.co.kr/article/12229547",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090031&t=NN",
+  "https://www.obsnews.co.kr/news/articleView.html?idxno=1546405",
+  "https://www.youthdaily.co.kr/news/article.html?no=230976",
+  "https://www.seoultimes.news/news/article.html?no=2000103266",
+  "http://www.lkp.news/news/articleView.html?idxno=86888",
+  "https://www.sedaily.com/article/20124443",
+  "https://www.newsis.com/view/NISI20261209_0021561111"
  ],
  "seen_titles": [
-  "美AI쇼크이겨낸코스피,2%오른5,328마감",
-  "글로벌AI에이전트경쟁본격화···국내시장도출격채비",
-  "[단독]600만명개인정보털린페이코,NHN클라우드통보후에알았다",
-  "델\"2027년은에이전틱거버넌스시대…기업IT전면재편\"",
-  "사이버보안비상에도1년5개월째낮잠자고있는'국가사이버보안법'",
-  "[이슈]LG에너지솔루션,사이버공격이틀만에공장13곳복구…9일전...",
-  "최태원대한상의회장\"대구,최첨단AI시티될수있다\"",
-  "LG유플러스,신진작가조명전'영프레임즈'개최",
-  "젠슨황넘어핵심경영진으로…엔비디아中반도체밀반출스캔들확산",
   "거래소·금투협이어예탁결제원도해킹에뚫렸다…금융권보안비상",
   "끝모를사이버위협…AI해킹확산에기업보안비상",
   "KAIST부설한국영재해킹파문..AI시대영재학교내신마저공정성위기",
@@ -6001,7 +5992,16 @@
   "노소영또불출석...공소청\"SNS엔칡캐는사진올려\"",
   "FOMC앞두고삼전닉스하락…“적극적매수세제한”[마켓시그널]",
   "메타이용자보호6년째최하위…EU선개선의무화",
-  "최태원·정기선,취약계층아동보금자리개선지원…낡은집고치고놀..."
+  "최태원·정기선,취약계층아동보금자리개선지원…낡은집고치고놀...",
+  "AI발암호위협속보안인증서수명내년또단축…금융권'갱신자동화...",
+  "“AI대재앙오기전에정신차려라”…美의원에경고날린MS사장",
+  "[하창봉머니인사이트]2027년기점\"보안이슈AI강화촉진·로봇산업...",
+  "방미통위,'크리에이터권익보호'논의",
+  "30대그룹기술·연구임원10년새516명↑…네이버·SK하이닉스·SKT40...",
+  "[뉴스앤데이터]30대그룹기술·연구임원10년새42%증가…경영·...",
+  "대미통상압박속호남반도체용수점검…수자원공사,군공항·댐잇달...",
+  "신임오픈AI코리아대표에정기현前LG전자부사장",
+  "대외경제장관회의참석한김종철방미통위위원장"
  ],
  "recent_sigs": [
   [
@@ -6655,9 +6655,13 @@
   [
    "2026-12-09T08:48:14.851306+09:00",
    "이번엔 스캔들 앱러빈 겨냥 업체 예견한 공매도"
+  ],
+  [
+   "2026-12-09T08:52:15.675750+09:00",
+   "위원장 대외경제장관회의 참석한 김종철"
   ]
  ],
- "last_run": "2026-12-09T08:50:38.121984+09:00",
+ "last_run": "2026-12-09T08:52:36.833613+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
