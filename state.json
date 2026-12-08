@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "http://www.finomy.com/news/articleView.html?idxno=269010",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453885",
-  "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925385",
-  "https://www.fetv.co.kr/news/articleView.html?idxno=314953",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453884",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=410851",
-  "https://www.mk.co.kr/article/12228077",
-  "https://www.newsis.com/view/NISX20261207_0003898760",
-  "http://www.00news.co.kr/news/articleView.html?idxno=108686",
   "https://www.obsnews.co.kr/news/articleView.html?idxno=1546249",
   "http://www.popcornnews.net/news/articleView.html?idxno=143124",
   "https://economist.co.kr/article/view/ecn202611300049",
@@ -2999,18 +2990,18 @@
   "https://www.sentv.co.kr/article/view/sentv202612080079",
   "https://www.womentimes.co.kr/news/articleView.html?idxno=108618",
   "https://www.mdtoday.co.kr/news/articleView.html?idxno=630136",
-  "https://www.mt.co.kr/world/2026/12/08/2026120809450427894"
+  "https://www.mt.co.kr/world/2026/12/08/2026120809450427894",
+  "http://www.bokuennews.com/news/article.html?no=288330",
+  "http://www.smedaily.co.kr/news/articleView.html?idxno=367192",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575926665145",
+  "https://biz.heraldcorp.com/article/10962218",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878900&plink=ORI&cooper=NAVER",
+  "https://news.tf.co.kr/read/economy/2398106.htm",
+  "https://www.khan.co.kr/article/202612081023001",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=141714",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576073390532"
  ],
  "seen_titles": [
-  "[사업진행리포트]파주평화경제특구지정앞두고국회토론·현장점검...",
-  "'배그만들던회사가왜AI데이터센터를?'크래프톤의파격변신",
-  "[2026결산]배터리3사,북미전기차부진에ESS'확대'",
-  "산업은행주민번호·계좌번호포함고객정보유출확인,유출고객에개...",
-  "대전시,안심도시구현사이버공격·범죄등대응보안체계유지만전",
-  "LG그룹해킹'큰불'피해간LG유플러스…자체업무·보안투자부각",
-  "네이버'피클'막고자체AI에이전트출시임박,'AI비서'주도권싸움...",
-  "LG유플러스,'AWS리인벤트'서AI개발·서비스속도향상성과공개",
-  "손정의는왜엔비디아를팔고오픈AI에650억달러를걸었나[한눈에보는...",
   "[G20정상회의D-7]'트럼프식다자주의'시험대…미중회담주목",
   "['클릭'증시]엔비디아겹악재·사우디피격에반등좌절",
   "임형도의경제노트(64회)",
@@ -6001,7 +5992,16 @@
   "LG유플러스,강남‘일상비일상의틈’서청년작가기획전개최",
   "KT,'napnap(냅냅)'앱출시...구글플레이·애플앱스토어다운로드개...",
   "﻿파르나스호텔앤리조트,해킹으로고객개인정보유출…\"예약금·추가...",
-  "공장멈추고IPO무산되고…아시아기업,AI해킹에흔들"
+  "공장멈추고IPO무산되고…아시아기업,AI해킹에흔들",
+  "농협경제지주,본격적AI전환나서",
+  "미국발AI삭풍에코스피5160대로메모리정점론…SK하이닉스2%↓",
+  "한화생명,영업현장‘FPAI비서’오픈…약관조회부터사후관리·맞춤...",
+  "[단독]스테이블코인앞둔은행권,‘양자위협’에자금세탁방지공조...",
+  "방미통위,유진이엔티청문주재자기피신청논의…3:2로부결",
+  "SKT,국산AI반도체도입확대…'모두의AI'활용",
+  "SKT,모두의AI·사내에이전트에국산AI서버쓴다",
+  "SK텔레콤,AI로공연장·행사장통신량예측…통신망용량산출부터이...",
+  "[메가이슈]LG엔솔,해킹에멈췄던공장다시돈다…글로벌15곳중13곳..."
  ],
  "recent_sigs": [
   [
@@ -6803,9 +6803,13 @@
   [
    "2026-12-08T10:22:17.040933+09:00",
    "지속 내년 CIA 전황 우크라 푸틴 봄에도 없어 종전 의사"
+  ],
+  [
+   "2026-12-08T10:26:16.152961+09:00",
+   "예측 산출부터 ~SKT 통신망 통신량 용량 공연장 AI로 행사장"
   ]
  ],
- "last_run": "2026-12-08T10:24:29.086142+09:00",
+ "last_run": "2026-12-08T10:26:38.251540+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
