@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733068",
-  "https://daily.hankooki.com/news/articleView.html?idxno=1433197",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3775861",
-  "https://sports.hankooki.com/news/articleView.html?idxno=6944970",
   "https://economist.co.kr/article/view/ecn202612080038",
   "https://www.news1.kr/finance/general-finance/6379878",
   "https://daily.hankooki.com/news/articleView.html?idxno=1433371",
@@ -2999,13 +2995,13 @@
   "https://www.bigtanews.co.kr/article/view/big202612080021",
   "https://www.g-enews.com/view.php?ud=202612090627152574e250e8e188_1",
   "https://www.hankyung.com/article/2026120978597",
-  "https://www.kyeonggi.com/article/20261208580537"
+  "https://www.kyeonggi.com/article/20261208580537",
+  "https://www.joongang.co.kr/article/25485881",
+  "https://www.news2day.co.kr/article/20261208500122",
+  "https://www.newscj.com/news/articleView.html?idxno=3455700",
+  "http://www.beyondpost.co.kr/view.php?ud=2026120906235323572aaae0046f_30"
  ],
  "seen_titles": [
-  "美NSA“AI로암호해독연구하려면허가받아라”",
-  "NHN페이코,개인570만·가맹점36만회원정보유출",
-  "부산스타트업8개사,인도·대만시장진출기반확대",
-  "파르나스호텔,두달만에또개인정보유출",
   "경찰,NH투자·삼성증권개인정보유출내사",
   "SKT,국산AI반도체'리벨100'서버40대도입…\"토큰처리량8배\"",
   "최태원대한상의회장,대구서지역대학총장들과간담회",
@@ -6001,7 +5997,11 @@
   "[증권리포트분석]③정지윤·손민영2종목적중1위",
   "[뉴욕증시]팔란티어·마이크로소프트강세에3대지수일제히상승마...",
   "\"젠슨황은부인했는데…\"美검찰공소장봤더니'반전'",
-  "“행정중심에서지역공동체중심으로”…경기언론인클럽,경기도형통..."
+  "“행정중심에서지역공동체중심으로”…경기언론인클럽,경기도형통...",
+  "NSA“외국정보기관,美AI기업적극노린다”…엿새만에또경고",
+  "[N2모닝경제브리핑-12월9일]美증시,3대지수동반상승…반도체주...",
+  "사이버공격에생산·물류차질…산업계긴장",
+  "반도체기술주,美연준금리결정앞두고'눈치작전'...앤트로픽,1%반..."
  ],
  "recent_sigs": [
   [
@@ -6231,9 +6231,13 @@
   [
    "2026-12-09T06:34:16.036528+09:00",
    "봤더니 황은 공소장 젠슨 반전 검찰 부인했는데"
+  ],
+  [
+   "2026-12-09T06:36:16.604438+09:00",
+   "금리결정 기술주 눈치 연준 앤트로픽 작전 반도체 앞두고"
   ]
  ],
- "last_run": "2026-12-09T06:34:42.642483+09:00",
+ "last_run": "2026-12-09T06:36:37.163908+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
