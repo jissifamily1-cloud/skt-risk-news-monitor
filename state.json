@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ytn.co.kr/_ln/0102_202611211504504105",
-  "https://www.ytn.co.kr/_ln/0102_202611211303456578",
-  "https://www.ytn.co.kr/_ln/0102_202611211116080371",
-  "https://www.sidae.com/article/2026112109495755160",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4445853",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=173384",
-  "https://www.mediapen.com/news/view/1138967",
   "https://imnews.imbc.com/replay/2026/nw2500/article/6867400_36989.html",
   "https://www.dt.co.kr/article/12096369",
   "https://imnews.imbc.com/replay/2026/nwdesk/article/6867371_37004.html",
@@ -2999,16 +2992,16 @@
   "https://www.newsquest.co.kr/news/articleView.html?idxno=306722",
   "https://www.livebiz.today/news/articleView.html?idxno=207366",
   "https://www.ppss.kr/news/articleView.html?idxno=325511",
-  "https://www.kmib.co.kr/article/20261208500879"
+  "https://www.kmib.co.kr/article/20261208500879",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081425155960444",
+  "https://www.job-post.co.kr/news/articleView.html?idxno=243848",
+  "https://www.geconomy.co.kr/news/article.html?no=326691",
+  "https://www.yna.co.kr/view/PYH20261208123700003?input=1196m",
+  "https://www.cctoday.co.kr/news/articleView.html?idxno=2241728",
+  "https://www.fnnews.com/news/202612081430192211",
+  "https://www.metroseoul.co.kr/article/20261208500208"
  ],
  "seen_titles": [
-  "[마감시황]코스피,161.42포인트(-3.31%)내린4708.54마감",
-  "18년만에꺼낸'증안펀드'카드···어떻게작동할까",
-  "[성공예감]AI서사의구심,순환금융위험,코스피반토막,금리상승…...",
-  "[시장따라잡기]한한령완화기대감속뚜렷한수혜예상업종은?",
-  "[특징주]SK텔레콤,앤트로픽상장후하락세…장중7%대급락",
-  "배재규한투운용대표\"오픈AI·엔트로픽희생될수있어\"경고",
-  "美증시폭락부른5가지악재…韓반도체·전력설비불안",
   "[뉴공아카이브]주식아가방:AI악재에무너진5천피…급락의진짜원...",
   "\"엔비디아·연준기준금리등악재동시다발…자신시장동반하락\"<iM證...",
   "[이시각시황]뉴욕발공포에코스피4700선붕괴…반도체급락속로봇...",
@@ -6001,7 +5994,14 @@
   "SK텔레콤,한국의경영대상CX부문대상…고객중심경영성과",
   "KT·엔비디아,마이크로AI엣지·시맨틱통신·AI-RAN3개분야협력",
   "NHN페이코해킹에606만회원정보유출…주민번호·신분증사본까지",
-  "대구시-대한상의경제간담회…최태원SK그룹회장도참석"
+  "대구시-대한상의경제간담회…최태원SK그룹회장도참석",
+  "[CAR브리프]KGMㆍHL만도ㆍ쏘카ㆍ벤츠ㆍBMWㆍ렉서스ㆍ아우디ㆍBYDㆍ타타...",
+  "KTcs5.50%상승…3분기매출감소에도영업이익늘어",
+  "파크골프송년특집…2026년을빛낸이름",
+  "최태원회장,대구시-대한상공회의소경제간담회발언",
+  "엔비디아연구장비지원…연세대에6GAI-RAN거점조성",
+  "대구찾은최태원\"AI시대지역인재육성방안고민해야\"",
+  "엔비디아25%급락…서학개미는‘줍줍’"
  ],
  "recent_sigs": [
   [
@@ -6947,9 +6947,21 @@
   [
    "2026-12-08T14:40:26.222502+09:00",
    "대한상의 경제간담회 참석 대구시 SK그룹 회장도"
+  ],
+  [
+   "2026-12-08T14:42:15.672907+09:00",
+   "찾은 육성 대구 지역인재 방안 고민해야 시대"
+  ],
+  [
+   "2026-12-08T14:42:15.672907+09:00",
+   "지원 거점 연구장비 연세대에 6G 조성 RAN"
+  ],
+  [
+   "2026-12-08T14:42:15.672907+09:00",
+   "서학개미는 줍줍 급락"
   ]
  ],
- "last_run": "2026-12-08T14:40:41.944386+09:00",
+ "last_run": "2026-12-08T14:42:40.205323+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
