@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mediawatch.kr/news/article.html?no=262065",
-  "https://www.chosun.com/national/court_law/2026/12/08/KSG7VF5LU5HVTOEZ7EAU7X5C6A/",
-  "https://www.ceoscoredaily.com/page/view/2026120815255305887",
-  "https://www.mt.co.kr/tech/2026/12/08/2026120815324481884",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563497",
-  "https://biz.heraldcorp.com/article/10962918",
-  "https://www.yna.co.kr/view/AKR20261208135800017?input=1195m",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1027174",
-  "https://www.m-i.kr/news/articleView.html?idxno=2028563",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16296562",
-  "https://www.insight.co.kr/news/585319",
   "https://www.yna.co.kr/view/AKR20261208146600008?input=1195m",
   "https://www.m-i.kr/news/articleView.html?idxno=2028530",
   "http://www.fieldnews.kr/news/articleView.html?idxno=33747",
@@ -2999,20 +2988,20 @@
   "https://www.fnnews.com/news/202612090820362423",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=891878",
   "https://www.edaily.co.kr/News/Read?newsId=01974566645676880&mediaCodeNo=257",
-  "https://news.knn.co.kr/news/article/195539"
+  "https://news.knn.co.kr/news/article/195539",
+  "https://econotimes.com/Lawsuit-Alleges-ChatGPT-Engaged-With-Teen-s-Attack-Planning-Before-Tumbler-Ridge-Shooting-1784706",
+  "http://www.popcornnews.net/news/articleView.html?idxno=143313",
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=55690",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448656",
+  "https://www.etoday.co.kr/news/view/2658550",
+  "http://www.joseilbo.com/news/news_read.php?uid=581376&class=33",
+  "https://www.decenter.kr/article/20124436",
+  "https://www.edaily.co.kr/News/Read?newsId=01987686645676880&mediaCodeNo=257",
+  "https://www.etoday.co.kr/news/view/2658541",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000002912",
+  "https://www.newspim.com/news/view/20261209000091"
  ],
  "seen_titles": [
-  "이나인페이,해킹여파에IPO일정변경…증권신고서에과징금·소송위...",
-  "크리에이터불공정계약막는다…표준계약서3종도입추진",
-  "KGM,'렉스턴PHEV'실내첫공개…\"가족이머무는디지털라운지\"",
-  "김대권수성구청장,무료상담실신규상담관2명위촉...생활밀착상담...",
-  "'하락출발'코스피,2%오르며5300선회복",
-  "코스피,외인1조매도뚫고5,328선반등…기관·기타법인순매수가견...",
-  "대구성림아동원찾은최태원SK회장",
-  "노소영,노태우비자금사건증인신문또불출석…공소청“수사차질...",
-  "노소영‘盧비자금의혹’공판전증인신문또불출석...내년1월로연...",
-  "KT,엔비디아와6GAI‘맞손’…“로봇·자율차등‘피지컬AI’선제...",
-  "김선욱엔비디아코리아상무\"AI데이터센터구축,시간이돈\"…韓기업...",
   "젠슨황,재산34조증여세회피논란…“세금10.5조편법회피”",
   "정부,22일까지10조원규모대미투자금추가송금…韓기업참여검토",
   "방미통위,크리에이터표준계약서3종도입논의",
@@ -6001,7 +5990,18 @@
   "발달장애작가가직접작품해설…SC제일은행등4곳서전시",
   "고가AI모델의존도낮춘시선AI…기업용코딩시장공략",
   "HD현대1%나눔재단·대한상의,아동복지시설환경개선…정기선·최태원...",
-  "한국과학영재학교에서교내서버해킹..성적유출"
+  "한국과학영재학교에서교내서버해킹..성적유출",
+  "LawsuitAllegesChatGPTEngagedWithTeen’sAttackPlanningBeforeTu",
+  "한화證\"LG씨엔에스,GPU서비스·금융권수주로성장…목표가↑\"",
+  "MS주도기술주반등…하이닉스제외반도체약세",
+  "\"고점대비70%급락한TTM테크놀로지스…월가,AI·방산쌍끌이반등...",
+  "연준의입바라보는외환시장⋯\"1320원지지여부확인\"[환율전망]",
+  "금융권,뚫린보안망에무너지는신뢰…당국전수점검에도피해확산",
+  "비트코인4만7000달러대횡보…美금리결정앞두고반등주춤[디센터...",
+  "오픈AI,한국대표에정기현전LG전자부사장",
+  "美법무부,엔비디아칩‘中밀수혐의’로중국기업인기소",
+  "오픈AI,정기현한국대표선임…소비자사업총괄",
+  "[AIMY뉴스]9일중국증시'정책기대감·기술주반등,연말랠리시동..."
  ],
  "recent_sigs": [
   [
@@ -6571,9 +6571,17 @@
   [
    "2026-12-09T08:28:15.114430+09:00",
    "한국과학영재학교에서 서버 유출 성적 교내"
+  ],
+  [
+   "2026-12-09T08:30:32.399502+09:00",
+   "한국 소비자 사업 선임 총괄 정기현 대표"
+  ],
+  [
+   "2026-12-09T08:30:32.399502+09:00",
+   "반등 연말 정책 랠리 기술주 시동 기대감 중국증시 9일"
   ]
  ],
- "last_run": "2026-12-09T08:28:31.316219+09:00",
+ "last_run": "2026-12-09T08:30:55.603569+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
