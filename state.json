@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ajunews.com/view/20261208092035552",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448476",
-  "https://www.itworld.co.kr/article/4257739/fbi-ai-공격엔-선先-자동-대응·후後-검토미-정부-차원.html",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721315",
-  "https://www.sedaily.com/article/20123949",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=634328",
-  "https://www.hani.co.kr/arti/economy/marketing/1290982.html",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881661&plink=ORI&cooper=NAVER",
-  "https://www.newspim.com/news/view/20261208000248",
   "https://www.kpinews.kr/newsView/1065591632545633",
   "https://www.autodaily.co.kr/news/articleView.html?idxno=602844",
   "https://www.newsian.co.kr/news/articleView.html?idxno=102806",
@@ -2999,18 +2990,18 @@
   "https://www.news1.kr/sports/baseball/6380286",
   "https://www.hani.co.kr/arti/economy/it/1291093.html",
   "https://www.ajunews.com/view/20261208155334200",
-  "https://www.huffingtonpost.kr/article/262765"
+  "https://www.huffingtonpost.kr/article/262765",
+  "https://mhnse.com/news/articleView.html?idxno=1729457",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=891804",
+  "https://www.fnnews.com/news/202612081818150743",
+  "https://www.edaily.co.kr/News/Read?newsId=04122966645676552&mediaCodeNo=257",
+  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723518",
+  "https://www.sedaily.com/article/20124333",
+  "https://www.jemin.com/news/articleView.html?idxno=850846",
+  "https://www.sedaily.com/article/20124334",
+  "https://www.fnnews.com/news/202612081818117977"
  ],
  "seen_titles": [
-  "[이채정의엮어읽기]AI열쇠대AI자물쇠,창과방패의싸움",
-  "한화생명,보험설계사위한'FPAI비서'오픈...업무편의성제고",
-  "美야간장첫날아시아수요예상치2배넘었다",
-  "코스피,반도체고점론재점화에1%대↓…5150선후퇴",
-  "NDF,1,311.30/1,311.70원…1.90원↓",
-  "AI가암호뚫자…中미니맥스,신형'M4'매개변수공개보류",
-  "SKT,국산AI반도체서버40대도입…소버린AI생태계강화",
-  "SKT,국산NPU'리벨서버'도입…소버린AI경쟁력강화",
-  "\"덜쓴5G데이터포인트로적립\"…KT'냅냅'개통시작",
   "테슬라-스페이스X합병무산‥뉴욕증시하락",
   "KG모빌리티'렉스턴PHEV'실내디자인소개…15.6인치디스플레이·23개...",
   "“AI와대화하며주식거래한다”…메리츠증권,오픈API전면개편",
@@ -6001,7 +5992,16 @@
   "'MVP'김도영,3루수부문골든글러브수상…득표율97%'압도적'",
   "NHN페이코고객606만명개인정보유출…광주AIDC타고판교센터까지털...",
   "中HBM3E추격따돌리는삼성·SK…1년주기세대교체가속",
-  "NHN클라우드해킹에간편결제'페이코'도털렸다,악성프로그램공격에..."
+  "NHN클라우드해킹에간편결제'페이코'도털렸다,악성프로그램공격에...",
+  "어쩌면마지막3루수골든글러브…김도영,득표율97%로화려한'유종의...",
+  "KIA김도영,2년만에2번째3루수골든글러브…득표율97.0%",
+  "내년서울도시건축비엔날레…AI로미래도시실험",
+  "“이용자보호강화”Vs“지분규제로보안위협”…금감원-전문가충...",
+  "최태원대한상의회장,대구상의서지역대학과AI인재양성협력모색",
+  "[투자의창]전략자산의함정",
+  "한국예탁결제원해킹피해…개인주주주소유출,증권대행사이트폐쇄",
+  "法공백에무차별공격대응못해…‘AI發해킹’예산도되레삭감",
+  "병원해킹해\"매출10%내놔라\"...경찰,랜섬웨어공격대응나섰다"
  ],
  "recent_sigs": [
   [
@@ -7271,9 +7271,21 @@
   [
    "2026-12-08T18:16:16.801971+09:00",
    "키운 정부와 딥시크 합의 됐다 우회로 젠슨 비밀"
+  ],
+  [
+   "2026-12-08T18:20:29.865190+09:00",
+   "함정 전략자산의"
+  ],
+  [
+   "2026-12-08T18:20:29.865190+09:00",
+   "공백에 못해 삭감 예산도 공격 무차별 되레 대응"
+  ],
+  [
+   "2026-12-08T18:20:29.865190+09:00",
+   "해킹해 병원 매출 대응나섰다 공격 랜섬웨어 경찰 내놔라"
   ]
  ],
- "last_run": "2026-12-08T18:18:37.630228+09:00",
+ "last_run": "2026-12-08T18:20:54.333144+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
