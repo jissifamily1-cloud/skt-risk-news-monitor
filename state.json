@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.betanews.net/article/view/beta202612080032",
-  "https://www.newscj.com/news/articleView.html?idxno=3455700",
-  "https://www.edaily.co.kr/News/Read?newsId=03299686645676552&mediaCodeNo=257",
-  "https://www.bloter.net/news/articleView.html?idxno=680692",
-  "https://zdnet.co.kr/view/?no=20261208151616",
-  "https://biz.sbs.co.kr/article_hub/20000351460?division=NAVER",
-  "https://biz.sbs.co.kr/article_hub/20000351459?division=NAVER",
-  "https://www.chosun.com/economy/tech_it/2026/12/08/VSIVS3RI3NATVAQNS5W3I6EHNE/",
   "https://www.cstimes.com/news/articleView.html?idxno=731056",
   "https://www.viva100.com/article/20261208500898",
   "https://www.nocutnews.co.kr/news/6618738",
@@ -2999,17 +2991,17 @@
   "https://news.mtn.co.kr/article/2026120906254028626",
   "https://biz.sbs.co.kr/article_hub/20000351582?division=NAVER",
   "https://www.news1.kr/world/usa-canada/6380435",
-  "https://www.pressian.com/pages/articles/2026120906250820382"
+  "https://www.pressian.com/pages/articles/2026120906250820382",
+  "https://www.sedaily.com/article/20124415",
+  "http://www.inews24.com/view/2035321",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448638",
+  "https://www.news2day.co.kr/article/20261208500249",
+  "https://www.mt.co.kr/world/2026/12/09/2026120905533417257",
+  "https://www.etoday.co.kr/news/view/2658501",
+  "https://www.yna.co.kr/view/AKR20261208155600017?input=1195m",
+  "https://thetracker.co.kr/View.aspx?No=4349552"
  ],
  "seen_titles": [
-  "NHN페이코해킹에개인정보570만건유출",
-  "[단독]해킹당한산업은행,100억들여방어망강화…화이트해커투입",
-  "[T나는보안]\"공장까지세우는해킹\"...공급망흔드는새보안위협에...",
-  "ClaudeOpus5.5MatchesBestHumanBaselineUsingAbout43%ofResource",
-  "[사진]'국민소통포럼'AI인프라-기술설명하는김선욱담당",
-  "중국수출규제에ASML불똥…네덜란드통상장관긴급방미",
-  "생산망분리·AI탐지·협력사점검…韓기업사이버공격대응전략",
-  "지역경제침체에전산교체까지…BNK금융,12년만에'원뱅크'꺼낸이유",
   "노소영,'노태우일가비자금'증인신문두차례불출석…내년1월로연...",
   "SK,대구거점으로동남권AI인재키운다…실무협의체구성",
   "LG유플러스,'U+일상비일상의틈'서청년아티스트기획전'영프레임즈'...",
@@ -6001,7 +5993,15 @@
   "기술주반등에3대지수일제히상승…나스닥0.84%↑[뉴욕마감]",
   "[외신헤드라인]MS\"AI통제불능우려\"…정부규제촉구",
   "[뉴욕마감]연준금리결정앞두고기술주반등…나스닥0.84%상승",
-  "추경호대구시장·최태원SK그룹회장만났다"
+  "추경호대구시장·최태원SK그룹회장만났다",
+  "[단독]의사행세하며‘3000억대투자사기’…피해자1만명추정",
+  "내년HBM4가격두배전망⋯범용D램·낸드는고점",
+  "[뉴욕증시]반도체비껴간기술주매수세…3대지수동반강세마감",
+  "[N2포커스]류진‘3연임’vs최태원‘후임찾기’…양대경제단체리...",
+  "\"메가스피드,엔비디아칩'유출창구'\"…美법무부,中사업가추가기...",
+  "앤스로픽,클로드암호해독에‘빗장’⋯비트코인4만7000달러회복",
+  "NHN페이코해킹의경고…클라우드뚫리면고객사도위험하다",
+  "[단독]삼성전자,엔비디아찜한'텐서메시'에투자"
  ],
  "recent_sigs": [
   [
@@ -6203,9 +6203,25 @@
   [
    "2026-12-09T06:28:16.022158+09:00",
    "기술주 일제히 나스닥 지수 상승 3대 반등에"
+  ],
+  [
+   "2026-12-09T06:32:15.660924+09:00",
+   "찾기 vs 양대 경제단체 후임 류진 3연임"
+  ],
+  [
+   "2026-12-09T06:32:15.660924+09:00",
+   "빗장 회복 비트코인 클로드 4만7000달러 암호해독에"
+  ],
+  [
+   "2026-12-09T06:32:15.660924+09:00",
+   "경고 뚫리면 위험하다 고객사도 해킹의 클라우드 NHN페이코"
+  ],
+  [
+   "2026-12-09T06:32:15.660924+09:00",
+   "투자 삼성전자 찜한 텐서메시"
   ]
  ],
- "last_run": "2026-12-09T06:30:49.700042+09:00",
+ "last_run": "2026-12-09T06:32:42.517818+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
