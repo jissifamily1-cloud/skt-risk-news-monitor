@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://theviewers.co.kr/View.aspx?No=4347810",
-  "https://www.edaily.co.kr/News/Read?newsId=03289846645676552&mediaCodeNo=257",
-  "https://www.yna.co.kr/view/PYH20261208143900013?input=1196m",
-  "https://news.mtn.co.kr/article/2026120815023916485",
-  "https://www.yna.co.kr/view/PYH20261208143100013?input=1196m",
-  "https://www.yna.co.kr/view/PYH20261208143300013?input=1196m",
-  "https://www.yna.co.kr/view/PYH20261208143700013?input=1196m",
-  "https://www.yna.co.kr/view/PYH20261208142900013?input=1196m",
   "https://www.yna.co.kr/view/PYH20261208143500013?input=1196m",
   "https://www.tjb.co.kr/news05/bodo/view/id/107032",
   "https://econotimes.com/Claude-Opus-5-5-Matches-Best-Human-Baseline-Using-About-43-of-Resources-1784442",
@@ -2999,17 +2991,17 @@
   "https://www.viva100.com/article/20261207500650",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090003&t=NN",
   "https://www.viva100.com/article/20261208500719",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883870&plink=ORI&cooper=NAVER"
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883870&plink=ORI&cooper=NAVER",
+  "https://biz.sbs.co.kr/article_hub/20000351589?division=NAVER",
+  "https://biz.heraldcorp.com/article/10963203",
+  "https://www.viva100.com/article/20261208500956",
+  "https://biz.sbs.co.kr/article_hub/20000351586?division=NAVER",
+  "https://www.dailian.co.kr/news/view/1724828/?sc=Naver",
+  "https://biz.sbs.co.kr/article_hub/20000351587?division=NAVER",
+  "https://www.bntnews.co.kr/article/view/bnt202612090010",
+  "https://www.newsis.com/view/NISX20261208_0003900901"
  ],
  "seen_titles": [
-  "AI가해킹하고AI도해킹당한다…\"생산설비,물류시스템도위협\"",
-  "챗GPT에\"범행선언문작성해\"명령한총격범…오픈AI,신고묵살",
-  "[단독]예탁결제원도해킹공격...\"정보유출규모파악中\"",
-  "[서학개미레이더]스트래티지(MSTR)64.40달러34개월최저…‘머스크가...",
-  "\"AI에약점들킨'타원곡선암호'…미국,중국도찾아낼라우려\"",
-  "[마켓H]AI투자회의론확산…코스피산타랠리물건너가나",
-  "마음AI,CES2027서'일하는피지컬AI'공개",
-  "코스피-2%에서뒤집혔다…외국인8,000억팔아도",
   "‘노태우일가비자금의혹’노소영증인신문또공회전…내년1월로...",
   "엔비디아'진실공방'…법무총괄,젠슨황과엇갈린의회증언",
   "\"중국,동남아'AI칩밀수'경로막히자유럽으로선회\"",
@@ -6001,7 +5993,15 @@
   "[AMD의반격①]엔비디아‘폐쇄완성품’에맞선‘개방연합군’⋯AI...",
   "오픈AI성장자신감에빅테크반등…주택건설주는수요둔화에약세-[美...",
   "[AMD의반격②]‘脫엔비디아’대세론⋯빅테크‘AI칩투트랙’본격...",
-  "\"앨리스황회사전·현직임원들,중국정보기관접촉\""
+  "\"앨리스황회사전·현직임원들,중국정보기관접촉\"",
+  "美안보국,AI암호해독연구중단설반박…스파이위협공동대응",
+  "“클로드로암호해독금지”…‘AI발코인붕괴론’에앤트로픽긴급...",
+  "[AMD의반격③]GPU만의세상아니다⋯AI반도체패권,‘시스템최적화...",
+  "[속보]FOMC앞둔뉴욕증시3대지수,기술주반등에일제히상승마감",
+  "조희대탄핵본회의직행수순…국민의힘,與이탈표·후폭풍주시등[...",
+  "앨리스황외임직원도中정보기관접촉의혹…美정보당국조사",
+  "젠슨황불륜후폭풍……中반도체밀반출의혹현실로",
+  "[오늘의주요일정]과기정통부·방미통위·개보위(12월9일수요일)"
  ],
  "recent_sigs": [
   [
@@ -6187,9 +6187,17 @@
   [
    "2026-12-09T06:20:25.028724+09:00",
    "중국 앨리스 현직 회사 접촉 정보기관 임원들"
+  ],
+  [
+   "2026-12-09T06:22:24.244648+09:00",
+   "반도체 의혹 밀반출 불륜 후폭풍 현실로 젠슨황"
+  ],
+  [
+   "2026-12-09T06:22:24.244648+09:00",
+   "수요일 과기정통부 12월9일"
   ]
  ],
- "last_run": "2026-12-09T06:20:50.190417+09:00",
+ "last_run": "2026-12-09T06:22:46.490518+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
