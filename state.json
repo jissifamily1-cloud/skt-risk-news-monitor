@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newsfc.co.kr/news/articleView.html?idxno=83043",
-  "https://www.insight.co.kr/news/585286",
-  "https://www.imaeil.com/page/view/2026120815221015702",
   "https://www.newstnt.com/news/articleView.html?idxno=732934",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=669601",
   "https://www.goodnews1.com/news/articleView.html?idxno=467159",
@@ -2999,12 +2996,12 @@
   "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003359",
   "https://www.mediapen.com/news/view/1143405",
   "https://www.sidae.com/article/2026120810343259249",
-  "https://www.gametoc.co.kr/news/articleView.html?idxno=113858"
+  "https://www.gametoc.co.kr/news/articleView.html?idxno=113858",
+  "https://www.jemin.com/news/articleView.html?idxno=850876",
+  "https://www.enetnews.co.kr/news/articleView.html?idxno=57237",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090010&t=NN"
  ],
  "seen_titles": [
-  "NHN페이코,회원606만명개인정보유출…'주민번호·계좌번호'도포함",
-  "LGU+,강남복합문화공간서청년창작자기획전개최",
-  "사이버공격에대한민국제조업의심장이멈췄다",
   "서울도시건축비엔날레10주년…시민목소리건축에담는다",
   "NHN클라우드뚫은해커,페이코606만명정보도털어",
   "미증시첫야간거래…아시아수요,예상치2배↑",
@@ -6001,7 +5998,10 @@
   "[굿모닝美증시]뉴욕증시,기술주반등에일제히상승…연준금리가...",
   "[美증시특징주]신원보안세일포인트11%급등…사이버보안'화끈랠리...",
   "해킹에멈춘대기업…원전위험한데'차르'없다",
-  "미국법무부,엔비디아GPU서버'중국밀반출'혐의3명기소"
+  "미국법무부,엔비디아GPU서버'중국밀반출'혐의3명기소",
+  "뉴욕증시,빅테크매수세에반등…나스닥0.85%상승·연준금리촉각",
+  "[브랜드평판]SK텔레콤,통신상장기업12월1위...KT,LG유플러스뒤쫓...",
+  "엔비디아'신뢰의시험대'지난41일총정리...월가진단과향후분수령..."
  ],
  "recent_sigs": [
   [
@@ -6251,9 +6251,17 @@
   [
    "2026-12-09T06:44:16.280423+09:00",
    "미국 GPU서버 기소 3명 법무부 중국 혐의 밀반출"
+  ],
+  [
+   "2026-12-09T06:46:20.010159+09:00",
+   "~LGU 통신 LG유플러스 상장기업 뒤쫓 1위 ~KT 12월 ~SKT"
+  ],
+  [
+   "2026-12-09T06:46:20.010159+09:00",
+   "지난 41일 정리 월가 진단과 향후 신뢰의 분수령 시험대"
   ]
  ],
- "last_run": "2026-12-09T06:44:40.881572+09:00",
+ "last_run": "2026-12-09T06:46:41.444171+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
