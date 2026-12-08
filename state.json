@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732036",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261207183335QVb",
-  "http://www.yonhapnewstv.co.kr/news/AKR20261207183437i4t",
-  "https://www.ppss.kr/news/articleView.html?idxno=325349",
-  "http://www.bizwnews.com/news/articleView.html?idxno=154346",
-  "https://www.etoday.co.kr/news/view/2657912",
-  "https://www.jemin.com/news/articleView.html?idxno=850699",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3774908",
   "https://www.gukjenews.com/news/articleView.html?idxno=3774888",
   "https://www.gukjenews.com/news/articleView.html?idxno=3774912",
   "https://www.gukjenews.com/news/articleView.html?idxno=3774916",
@@ -2999,17 +2991,17 @@
   "http://www.newsprime.co.kr/news/article.html?no=758124",
   "http://www.newswell.co.kr/news/articleView.html?idxno=24335",
   "http://www.newskr.kr/news/articleView.html?idxno=108646",
-  "https://www.ekn.kr/web/view.php?key=20261208020152769"
+  "https://www.ekn.kr/web/view.php?key=20261208020152769",
+  "https://www.boannews.com/news/articleView.html?idxno=147836",
+  "https://www.fashionbiz.co.kr/article/231683",
+  "https://view.asiae.co.kr/article/2026120811000513713",
+  "https://www.ddaily.co.kr/page/view/2026120810540635401",
+  "https://www.joongangenews.com/news/articleView.html?idxno=569538",
+  "https://sateconomy.co.kr/news/view/1065576857828868",
+  "https://www.fnnews.com/news/202612080829209717",
+  "https://view.asiae.co.kr/article/2026120810151362671"
  ],
  "seen_titles": [
-  "비트코인'데드캣바운스'경고…20%폭등뒤마지막대폭락오나",
-  "산타오기전에계좌녹겠네…‘사탄랠리’현실되나?[이슈콘서트]",
-  "美증시야간거래개막…AI기술주에투자집중",
-  "\"독일,우크라군사작전지원확대…'표적정보'제공\"",
-  "[칼럼]봇물터진해킹…숫자놀음에저당잡힌국민의개인정보",
-  "반도체빼면PBR0.84배…여전한'코리아디스카운트'",
-  "영천시,Pre-스타·스타기업5곳선정…글로벌강소기업육성박차",
-  "엔비디아,시가총액2조5,000억달러증발…AI반도체투자불안확산",
   "전문학서구청장,23년이어온'사랑의빵나눔'봉사동참…이웃사랑...",
   "대전시의회조성칠의장,67개동복지만두레활동성과격려",
   "대구시수성구청,청소년안전망정기회의...위기청소년통합지원논의",
@@ -6001,7 +5993,15 @@
   "송경희개보위원장\"티빙조사완료,내년1분기심의\"",
   "KT,데이터적게쓰면포인트로돌려받는'냅냅'서비스",
   "코스피5200선턱걸이…바이오폭락·AI주급등",
-  "[김병헌의체인지]해킹에멈춰선대기업,제조강국에대한경고음"
+  "[김병헌의체인지]해킹에멈춰선대기업,제조강국에대한경고음",
+  "AI암호연구에보안인가요구검토...미국NSA,연구제한방안저울...",
+  "“더저렴한상품찾아줘”...현대홈쇼핑,AI로5060쇼핑지원",
+  "이찬진금감원장,포용금융실3년만에다시만든다…연말부서장승진...",
+  "SKT,국산AI반도체활용확대…'모두의AI'에도적용",
+  "'고객이곧업의본질'…SK텔레콤,한국의경영대상CX부문대상",
+  "KT,단일요금제통신브랜드‘냅냅’출시…디지털고객층공략",
+  "예측시장,젠슨황CEO엔비디아떠날가능성반반",
+  "[사설]스마트팩토리와AI해킹…위협받는게배터리공장뿐일까"
  ],
  "recent_sigs": [
   [
@@ -6887,9 +6887,17 @@
   [
    "2026-12-08T11:00:37.177662+09:00",
    "멈춰선 제조강국에 경고음 대기업 해킹에"
+  ],
+  [
+   "2026-12-08T11:02:15.249260+09:00",
+   "떠날 젠슨 예측 가능성 반반 시장 CEO"
+  ],
+  [
+   "2026-12-08T11:02:15.249260+09:00",
+   "공장뿐일까 받는 스마트팩토리와 배터리 위협"
   ]
  ],
- "last_run": "2026-12-08T11:01:02.183759+09:00",
+ "last_run": "2026-12-08T11:02:36.567659+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
