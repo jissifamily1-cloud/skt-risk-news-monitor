@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.4th.kr/news/articleView.html?idxno=2123661",
-  "https://www.fnnews.com/news/202612081543234480",
-  "https://www.aitimes.com/news/articleView.html?idxno=218213",
-  "https://news.tf.co.kr/read/economy/2398445.htm",
-  "https://www.ajunews.com/view/20261208151903010",
-  "https://www.aitimes.com/news/articleView.html?idxno=218172",
   "https://www.hankyung.com/article/202612087078i",
   "https://www.mt.co.kr/tech/2026/12/08/2026120815481464422",
   "https://www.pointe.co.kr/news/articleView.html?idxno=89047",
@@ -2999,15 +2993,15 @@
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733121",
   "http://www.press9.kr/news/articleView.html?idxno=87953",
   "https://www.tokenpost.kr/news/economy/451844",
-  "https://www.viva100.com/article/20261208501216"
+  "https://www.viva100.com/article/20261208501216",
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=173888",
+  "https://www.kbmaeil.com/article/20261209500027",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003318",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990049.html",
+  "https://www.news1.kr/industry/general-industry/6380502",
+  "https://www.fnnews.com/news/202612090813011889"
  ],
  "seen_titles": [
-  "KT인재개발원개발갈등확산…빗속대전서구청앞집회",
-  "KT,5G무제한요금제'냅냅'출시⋯데이터사용량따라최대1만5000포인...",
-  "中암시장서2배뛴엔비디아반도체…\"밀수업체유럽눈돌려\"",
-  "\"美불신·中北위협,기댈곳은서로뿐\"…한일관계21세기들어최상",
-  "공장멈춘AI發해킹…\"랜섬웨어급증43.8%↑\"",
-  "LG에너지솔루션김동명해킹사고에AI제조혁신후퇴하나:보안투자매...",
   "'모두의AI'챗GPT에물어보니…카카오·SKT각축KT열세",
   "\"승자없는자멸적경쟁\"…'AI대부'벤지오의경고",
   "AI가60년된수학난제풀었나…450만줄증명코드공개",
@@ -6001,7 +5995,13 @@
   "방미통위,크리에이터표준계약서3종도입논의",
   "SKT,AI-RAN으로로봇제어까지…6G네트워크기술공개",
   "[국제금융브리핑]엔비디아中정보기관연루의혹확산...美10월무역...",
-  "[오늘의브릿지경제1면]특명!脫엔비디아···AMD손잡는빅테크들"
+  "[오늘의브릿지경제1면]특명!脫엔비디아···AMD손잡는빅테크들",
+  "MS2인자의고강도경고…\"AI,통제벗어나고있다\"",
+  "코스피2%반등…美금리결정앞두고숨고르나",
+  "\"안전하지않으면가동않는다\"…위기때빛난구광모의경영철학",
+  "'첨단스마트팩토리'가약점으로…반도체·전력도한곳뚫리면'마비'",
+  "정기선HD현대회장,대구아동원찾아\"더큰꿈키워가길\"격려",
+  "젠슨황스캔들후폭풍,엔비디아신용등급강등위기"
  ],
  "recent_sigs": [
   [
@@ -6587,9 +6587,13 @@
   [
    "2026-12-09T08:34:15.485898+09:00",
    "빅테크들 손잡는 AMD 특명"
+  ],
+  [
+   "2026-12-09T08:36:14.662422+09:00",
+   "강등 젠슨 위기 신용등급 스캔들 후폭풍"
   ]
  ],
- "last_run": "2026-12-09T08:34:39.616237+09:00",
+ "last_run": "2026-12-09T08:36:36.031582+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
