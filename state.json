@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ytn.co.kr/_ln/0103_202612081626445450",
-  "https://www.hani.co.kr/arti/opinion/column/1291053.html",
-  "https://www.newspim.com/news/view/20261208001083",
-  "https://www.sentv.co.kr/article/view/sentv202612080234",
-  "https://www.mhj21.com/news/articleView.html?idxno=255177",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=410906",
-  "http://www.breaknews.com/1257238",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=173879",
   "https://www.seoulfn.com/news/articleView.html?idxno=645261",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=305501",
   "https://www.etnews.com/20261208000389",
@@ -2999,17 +2991,17 @@
   "https://www.aitimes.com/news/articleView.html?idxno=218172",
   "https://biz.sbs.co.kr/article_hub/20000351609?division=NAVER",
   "https://www.newspim.com/news/view/20261209000069",
-  "https://www.news1.kr/politics/assembly/6380527"
+  "https://www.news1.kr/politics/assembly/6380527",
+  "https://www.mydaily.co.kr/page/view/2026120817594946504",
+  "https://www.kado.net/news/articleView.html?idxno=2090200",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990055.html",
+  "https://www.ekn.kr/web/view.php?key=20261209028548356",
+  "https://www.sidae.com/article/2026120908261618001",
+  "https://byline.network/?p=9004111222631117",
+  "https://www.hankyung.com/article/202612098081i",
+  "https://www.etoday.co.kr/news/view/2658555"
  ],
  "seen_titles": [
-  "[기고]누가버튼을눌렀는가",
-  "SKT,처리량8배높인국산NPU'리벨서버'도입",
-  "KT·엔비디아,'AI기반6G'공동연구…피지컬AI네트워크선점나서",
-  "8조원해킹당한바이낸스,'양자내성보안'에135억투입",
-  "국민대·조폐공사,AI가전기신호엿들어칩털어가는해킹막는다",
-  "한국예탁결제원도해킹공격받았다…\"정보유출여부파악중\"",
-  "KCC도해킹피해...운송기사등6만여명정보유출",
-  "그린스펀의‘속옷지수’와2027년한국경제[아침햇발]",
   "강릉시,'ITS세계총회유산'잇는다…\"스마트교통도시로도약\"",
   "코스피,기관'사자'에2%반등…5328선마감",
   "\"AI가암호깼다\"루머에비트코인30%급락…디지털엑스\"실제공격미...",
@@ -6001,7 +5993,15 @@
   "[12월7일]\"시키지않은연구까지했다\"...문제를푸는AI에서문제를찾...",
   "[굿모닝마켓]뉴욕증시3거래일만에반등…기술주저가매력부각",
   "[모닝리포트]\"오브젠,3분기흑자전환…AI보안사업으로성장동력확...",
-  "정부전산망AI해킹시도없다더니…행안부\"현재기술로파악어려워..."
+  "정부전산망AI해킹시도없다더니…행안부\"현재기술로파악어려워...",
+  "'와대박'90승1위팀은어떻게단돈2억에한때ML특급유망주를품었...",
+  "비트코인68%폭락에9주연속하락'역대최장약세장'",
+  "[아이온의AI:온]폭풍전야의코스피눈치싸움",
+  "[개인정보,안전지대가없다①]커피한잔·여행예약도불안…일상파...",
+  "정기선회장,대구서HD현대나눔현장챙겨",
+  "오픈AI,정기현신임한국대표선임",
+  "갈피못잡는증시,‘운명의18시간’온다…엔비디아·Fed·CPI에쏠린...",
+  "엔비디아,젠슨복귀급등분거의반납⋯분기보고서추가연기가능성..."
  ],
  "recent_sigs": [
   [
@@ -6615,9 +6615,17 @@
   [
    "2026-12-09T08:40:24.910242+09:00",
    "전산망 행안부 현재 없다더니 기술로 파악 정부 어려워 시도"
+  ],
+  [
+   "2026-12-09T08:42:16.769144+09:00",
+   "불안 커피 일상 예약도 여행"
+  ],
+  [
+   "2026-12-09T08:42:16.769144+09:00",
+   "잡는 갈피 증시 쏠린 온다 운명의 CPI에 18시간 Fed"
   ]
  ],
- "last_run": "2026-12-09T08:40:40.330058+09:00",
+ "last_run": "2026-12-09T08:42:37.946485+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
