@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "http://www.yonhapnewstv.co.kr/news/AKR202612081559379QG",
-  "https://www.koreaherald.com/article/10962765",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081346181960429",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3775943",
   "https://www.dailian.co.kr/news/view/1724649/?sc=Naver",
   "http://www.popcornnews.net/news/articleView.html?idxno=143259",
   "http://coinreaders.com/276963",
@@ -2999,13 +2995,13 @@
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=195551",
   "https://zdnet.co.kr/view/?no=20261202045240",
   "https://it.chosun.com/news/articleView.html?idxno=3000000002756",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883804&plink=ORI&cooper=NAVER"
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883804&plink=ORI&cooper=NAVER",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=9343",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261209075249QgB",
+  "https://biz.chosun.com/international/international_general/2026/12/09/UOPI66S64RHILJWF5YBDNAI5HA/",
+  "https://www.smartbizn.com/news/articleView.html?idxno=161884"
  ],
  "seen_titles": [
-  "정부,엔비디아와손잡고AI기지국육성…연구·실증거점구축",
-  "정부·엔비디아,연세대에지능형기지국연구거점",
-  "과기정통부·엔비디아,6G시대AI기지국생태계키운다",
-  "과기정통부·엔비디아,AI-RAN생태계육성협력…연세대에거점구축",
   "과기정통부,엔비디아와AI-RAN협력본격화…피지컬AI시대대비",
   "과기정통부·엔비디아,AI-RAN생태계협력MoU…연세대에연구거점마...",
   "NHN페이코해킹으로개인정보570만건유출…“결제·카드정보는제외...",
@@ -6001,7 +5997,11 @@
   "[인공지능줌인]경쟁과수익압박속에서도'AI안전'을택한앤트로픽...",
   "샘알트먼\"2027년AI르네상스온다…지금과다른세상열릴것\"",
   "피클논란은혁신저해의문제가아닌검증할수단의문제[이승현의AI...",
-  "[글로벌마켓시황]3대지수일제히상승…엔비디아5거래일연속하락"
+  "[글로벌마켓시황]3대지수일제히상승…엔비디아5거래일연속하락",
+  "[금융라운지]'5년과제를1년으로'…AI·양자컴퓨터이중위협에은행...",
+  "[3분증시]뉴욕증시,기술주강세에사흘만에반등마감",
+  "美검찰,앨리스황연계中기업인기소…엔비디아칩밀반출혐의",
+  "엔비디아,고점대비46%추락···젠슨황옥죄는美당국"
  ],
  "recent_sigs": [
   [
@@ -6435,9 +6435,13 @@
   [
    "2026-12-09T07:50:26.267638+09:00",
    "80만건 예탁결제원도 전방위 유출 뚫려 현대카드 확산 금융권"
+  ],
+  [
+   "2026-12-09T07:54:19.769961+09:00",
+   "추락 대비 젠슨 고점 당국 옥죄는"
   ]
  ],
- "last_run": "2026-12-09T07:52:28.615899+09:00",
+ "last_run": "2026-12-09T07:54:41.738381+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
