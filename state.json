@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/PYH20261208143500013?input=1196m",
   "https://www.tjb.co.kr/news05/bodo/view/id/107032",
   "https://econotimes.com/Claude-Opus-5-5-Matches-Best-Human-Baseline-Using-About-43-of-Resources-1784442",
   "https://www.mt.co.kr/tech/2026/12/08/2026120815125699018",
@@ -2999,10 +2998,10 @@
   "https://www.dailian.co.kr/news/view/1724828/?sc=Naver",
   "https://biz.sbs.co.kr/article_hub/20000351587?division=NAVER",
   "https://www.bntnews.co.kr/article/view/bnt202612090010",
-  "https://www.newsis.com/view/NISX20261208_0003900901"
+  "https://www.newsis.com/view/NISX20261208_0003900901",
+  "https://www.news1.kr/world/usa-canada/6380434"
  ],
  "seen_titles": [
-  "‘노태우일가비자금의혹’노소영증인신문또공회전…내년1월로...",
   "엔비디아'진실공방'…법무총괄,젠슨황과엇갈린의회증언",
   "\"중국,동남아'AI칩밀수'경로막히자유럽으로선회\"",
   "[단독]\"해킹정황1년도안돼서또?\"…투믹스,외부공격으로장애",
@@ -6001,7 +6000,8 @@
   "조희대탄핵본회의직행수순…국민의힘,與이탈표·후폭풍주시등[...",
   "앨리스황외임직원도中정보기관접촉의혹…美정보당국조사",
   "젠슨황불륜후폭풍……中반도체밀반출의혹현실로",
-  "[오늘의주요일정]과기정통부·방미통위·개보위(12월9일수요일)"
+  "[오늘의주요일정]과기정통부·방미통위·개보위(12월9일수요일)",
+  "美반도체지수0.65%하락…마이크론2%↓·SK하이닉스ADR2.45%↑"
  ],
  "recent_sigs": [
   [
@@ -6195,9 +6195,13 @@
   [
    "2026-12-09T06:22:24.244648+09:00",
    "수요일 과기정통부 12월9일"
+  ],
+  [
+   "2026-12-09T06:24:15.962956+09:00",
+   "ADR SK하이닉스 하락 반도체지수 마이크론"
   ]
  ],
- "last_run": "2026-12-09T06:22:46.490518+09:00",
+ "last_run": "2026-12-09T06:24:31.705007+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
