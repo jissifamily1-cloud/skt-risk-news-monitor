@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mk.co.kr/article/12147933",
-  "https://www.edaily.co.kr/News/Read?newsId=03168486645578152&mediaCodeNo=257",
-  "http://www.fnnews.com/news/202608201335100050",
-  "https://www.edaily.co.kr/news/newspath.asp?newsid=03663766645548632",
-  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005898710",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=142891",
-  "https://www.ddaily.co.kr/page/view/2026081009172588187",
-  "https://www.etoday.co.kr/news/view/2611582",
-  "https://www.ddaily.co.kr/page/view/2026080509453173722",
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7176812",
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2292005",
   "https://newscham.net/articles/117005",
   "https://www.g-enews.com/view.php?ud=202607252218095193906806b77b_1",
   "https://weekly.hankooki.com/news/articleView.html?idxno=7175935",
@@ -2999,20 +2988,20 @@
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092696",
   "https://www.joongang.co.kr/article/25485632",
   "https://www.jemin.com/news/articleView.html?idxno=850786",
-  "https://www.m-i.kr/news/articleView.html?idxno=2028438"
+  "https://www.m-i.kr/news/articleView.html?idxno=2028438",
+  "http://www.the-biz.co.kr/news/articleView.html?idxno=732983",
+  "https://www.edaily.co.kr/News/Read?newsId=03194726645676552&mediaCodeNo=257",
+  "https://www.imaeil.com/page/view/2026120814454194972",
+  "https://www.metroseoul.co.kr/article/20261208500709",
+  "https://news.unn.net/news/articleView.html?idxno=602180",
+  "http://www.joseilbo.com/news/news_read.php?uid=581333&class=79",
+  "https://www.hinews.co.kr/view.php?ud=2026120814413783459284fa285d_48",
+  "https://www.inthenews.co.kr/news/article.html?no=95631",
+  "https://www.cstimes.com/news/articleView.html?idxno=731037",
+  "https://www.joongang.co.kr/article/25485635",
+  "https://www.aitimes.com/news/articleView.html?idxno=218218"
  ],
  "seen_titles": [
-  "9월마지막주ETF시장,코스닥·반도체·전고체배터리강세",
-  "앤스로픽내달상장추진…희망공모액135조원역대최대전망",
-  "AI로전방위해킹…기업·금융권보안체계점검·개편필요",
-  "[만물상]헌책방의‘AI퇴직금’?",
-  "63만원vs27만원…‘대장주’삼성전자주가향방은",
-  "AI거물20여명불러모은트럼프⋯규제대신‘자율통제’",
-  "국빈만찬빠진아모데이백악관독대…트럼프,AI가드레일풀까",
-  "국가도기업도‘AI감속’딜레마…“통제필요하지만뒤처지면끝장...",
-  "\"63만원간다\"VS\"27만원하락\"…삼성전자목표주가온도차",
-  "[야고부-석민]AI(인공지능)의반란",
-  "MS부회장의경고\"AI가무섭다면기업세금부터줄여야\"",
   "트럼프“AI통제수단이미있어⋯안전성논의는사기극”",
   "AI끼리살게했더니...인간이해독할수없는비밀언어를만들어냈다",
   "[단독]“AI개발감속”외쳤지만,새모델공개주기1년새210→47일‘가...",
@@ -6001,7 +5990,18 @@
   "[포토]KT-엔비디아,'6G동맹'…\"차세대AI네트워크혁신\"",
   "“젠슨황,내연녀조사받자대책회의”…‘스파이의심’에도불륜?",
   "NHN페이코해킹에606만회원정보노출…주민번호·신분증까지유출",
-  "저축은행'해킹과의싸움'…퇴근하면전원부터끊는다"
+  "저축은행'해킹과의싸움'…퇴근하면전원부터끊는다",
+  "쇼핑주도권쥔AI…유통업계'생존공식'바뀐다",
+  "\"3천만원잃고10년뒤보려고했는데\"...주식폭락에뜻밖'조언'",
+  "NHN클라우드광주데이터센터뚫리니우수수…페이코570만명개인정보...",
+  "잠들지않는美증시…아시아투자수요예상치2배넘어",
+  "서울여대지능정보보호학부,정보보호분야SQF대학교육과정인정획득",
+  "통화요약넘어대국민AI로…SKT,국산AI칩320개도입",
+  "LG유플러스,‘U+일상비일상의틈’청년아티스트기획전열어",
+  "KT,남은데이터는포인트로돌려받는요금제‘냅냅’정식출시",
+  "KT,엔비디아와AI기반6G기술연구…마이크로AI엣지·시맨틱통신·...",
+  "34조원주식물려주며세금10조원회피시도…NYT,젠슨황의‘편법절...",
+  "엔비디아주주,젠슨황과이사회제소…복귀결정책임추궁"
  ],
  "recent_sigs": [
   [
@@ -6967,9 +6967,17 @@
   [
    "2026-12-08T14:46:17.367456+09:00",
    "해킹과의 싸움 전원부터 저축은행 끊는다 퇴근하면"
+  ],
+  [
+   "2026-12-08T14:48:15.629695+09:00",
+   "AI로 대국민 넘어 통화요약 AI칩 320개 도입 ~SKT 국산"
+  ],
+  [
+   "2026-12-08T14:48:15.629695+09:00",
+   "책임 결정 젠슨 복귀 주주 황과 추궁 제소 이사회"
   ]
  ],
- "last_run": "2026-12-08T14:46:36.169301+09:00",
+ "last_run": "2026-12-08T14:48:40.196115+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
