@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sedaily.com/article/20124161",
-  "https://www.news1.kr/world/usa-canada/6379831",
-  "https://www.newspim.com/news/view/20261208000882",
   "https://www.ddaily.co.kr/page/view/2026120812174893008",
   "https://www.nocutnews.co.kr/news/6618727",
   "https://www.ceoscoredaily.com/page/view/2026120814433907753",
@@ -2999,12 +2996,12 @@
   "https://www.kmib.co.kr/article/20261209500027",
   "https://www.news1.kr/world/usa-canada/6380432",
   "https://www.mediapen.com/news/view/1143403",
-  "https://view.asiae.co.kr/article/2026120906143434561"
+  "https://view.asiae.co.kr/article/2026120906143434561",
+  "https://www.seoul.co.kr/news/economy/2026/12/09/20261209500004?wlog_tag3=naver",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/6871966_37012.html",
+  "https://www.g-enews.com/view.php?ud=202612082211249490c8c1c064d_1"
  ],
  "seen_titles": [
-  "인텔리안테크,'6GVisionFest'참가…\"차세대기술공개\"",
-  "계명대,전국5개대학과‘대학혁신공동성과포럼’개최",
-  "가온칩스,폐쇄망AI에이전트설계업무적용",
   "SK텔레콤,국산NPU기반'리벨서버'40대도입…소버린AI경쟁력강화",
   "최태원\"AI로대구경제발전·인재유출문제해결…과감한도전필요...",
   "KT,엔비디아와6G핵심기술협력…통신국사에GPU넣어AI엣지로쓴다",
@@ -6001,7 +5998,10 @@
   "비트코인붕괴위기…앤트로픽,자사AI암호해독활용금지",
   "암호체계붕괴우려에…앤트로픽,AI로암호해독연구금지",
   "[美증시특징주]시스코시스템즈급등…차세대암호체계교체수요폭발...",
-  "美NSA,AI암호해독연구제동설일축…\"기술발전늦추지않아\""
+  "美NSA,AI암호해독연구제동설일축…\"기술발전늦추지않아\"",
+  "[서울데이터랩]미국증시,기술주강세에상승마감…나스닥0.84%·다우...",
+  "페이코600만명정보유출‥카드사도뚫렸다",
+  "美·中‘휴머노이드패권전’…美‘엔비디아칩봉쇄’,中‘부품공..."
  ],
  "recent_sigs": [
   [
@@ -6167,9 +6167,13 @@
   [
    "2026-12-09T06:16:21.604082+09:00",
    "발전 일축 늦추지 연구 기술 암호 해독 NSA 제동설 않아"
+  ],
+  [
+   "2026-12-09T06:18:15.899641+09:00",
+   "봉쇄 패권전 휴머노이드 부품"
   ]
  ],
- "last_run": "2026-12-09T06:16:38.003403+09:00",
+ "last_run": "2026-12-09T06:18:37.699394+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
