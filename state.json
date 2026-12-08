@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mt.co.kr/society/2026/12/08/2026120815220641183",
-  "https://biz.chosun.com/it-science/ict/2026/12/08/QXJD4KSORJDNFD3CU3NF7TXQ3I/",
-  "http://www.cctimes.kr/news/articleView.html?idxno=941250",
-  "https://www.pointe.co.kr/news/articleView.html?idxno=89045",
   "http://www.breaknews.com/1257791",
   "https://imnews.imbc.com/replay/2026/nw1400/article/6871822_36974.html",
   "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526178",
@@ -2999,13 +2995,13 @@
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090014&t=NN",
   "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0800&key=20261209.99099002756",
   "https://www.g-enews.com/view.php?ud=2026120822332197300c8c1c064d_1",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512306"
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512306",
+  "https://www.newdaily.co.kr/site/data/html/2026/12/09/2026120950023.html",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=453801",
+  "https://www.seoulfn.com/news/articleView.html?idxno=645294",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=141771"
  ],
  "seen_titles": [
-  "NHN페이코해킹에606만회원정보유출···주민번호·계좌번호까지",
-  "[오늘의통신]SKT·KT·LG유플러스",
-  "LG유플러스,'영프레임즈'기획전개최…청년창작자지원확대",
-  "해킹대응늘어난저축은행…보안인력붙잡기도벅차",
   "“무서워서못살겠다”…AI로무장한해커들의대공습[이슈+]",
   "실행해도잠잠한랜섬웨어…훔친정보는AI로골라협박",
   "NHN클라우드뚫리자페이코줄줄이…회원570만명개인정보유출",
@@ -6001,7 +5997,11 @@
   "\"AI에다뚫린다\"...해킹공포에보안주줄줄이'급반등'",
   "“통역사들뭐먹고사나”···인텔리전트아이웨어써보니",
   "프랑스미스트랄AI,차량충돌시뮬레이션수초내구현‘크래시다이...",
-  "SK텔레콤평판지수10.83%상승…KT·LG유플러스와격차"
+  "SK텔레콤평판지수10.83%상승…KT·LG유플러스와격차",
+  "김도영,3루수'골든글러브'수상…최고득표율97%",
+  "[WhoIs?]권혁웅한화생명대표이사부회장",
+  "[뉴욕증시]반도체빠진기술주반등,엔비디아'반토막'···MS4%↑·시...",
+  "해킹한번에공장멈추고부품·물류까지차질…초연결제조업의역설"
  ],
  "recent_sigs": [
   [
@@ -6283,9 +6283,13 @@
   [
    "2026-12-09T06:58:16.680607+09:00",
    "~SKT ~LGU 격차 평판지수 LG유플러스와 ~KT 상승"
+  ],
+  [
+   "2026-12-09T07:00:39.476739+09:00",
+   "공장 물류까지 부품 제조업의 번에 멈추고 차질 초연결 역설"
   ]
  ],
- "last_run": "2026-12-09T06:58:35.680830+09:00",
+ "last_run": "2026-12-09T07:00:58.454755+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
