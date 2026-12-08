@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.cstimes.com/news/articleView.html?idxno=731056",
-  "https://www.viva100.com/article/20261208500898",
-  "https://www.nocutnews.co.kr/news/6618738",
-  "https://www.newsis.com/view/NISX20261208_0003900478",
-  "https://www.gokorea.kr/news/articleView.html?idxno=888608",
-  "https://www.nocutnews.co.kr/news/6618736",
-  "https://www.m-i.kr/news/articleView.html?idxno=2028509",
-  "https://www.nocutnews.co.kr/news/6618737",
-  "http://www.newsroad.co.kr/news/articleView.html?idxno=69129",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733068",
   "https://daily.hankooki.com/news/articleView.html?idxno=1433197",
   "https://www.gukjenews.com/news/articleView.html?idxno=3775861",
@@ -2999,18 +2990,18 @@
   "https://www.mt.co.kr/world/2026/12/09/2026120905533417257",
   "https://www.etoday.co.kr/news/view/2658501",
   "https://www.yna.co.kr/view/AKR20261208155600017?input=1195m",
-  "https://thetracker.co.kr/View.aspx?No=4349552"
+  "https://thetracker.co.kr/View.aspx?No=4349552",
+  "https://www.edaily.co.kr/News/Read?newsId=01571126645676880&mediaCodeNo=257",
+  "https://www.mk.co.kr/article/12229471",
+  "https://www.fnnews.com/news/202612090622286897",
+  "https://www.sedaily.com/article/20124369",
+  "https://econotimes.com/Claude-Opus-5-5-Matches-Best-Human-Baseline-Using-About-43-of-Resources-1784442",
+  "https://www.bigtanews.co.kr/article/view/big202612080021",
+  "https://www.g-enews.com/view.php?ud=202612090627152574e250e8e188_1",
+  "https://www.hankyung.com/article/2026120978597",
+  "https://www.kyeonggi.com/article/20261208580537"
  ],
  "seen_titles": [
-  "노소영,'노태우일가비자금'증인신문두차례불출석…내년1월로연...",
-  "SK,대구거점으로동남권AI인재키운다…실무협의체구성",
-  "LG유플러스,'U+일상비일상의틈'서청년아티스트기획전'영프레임즈'...",
-  "사이버공격에생산·물류차질…산업계긴장",
-  "美정부잇단해킹피해…이번엔국무부결제망",
-  "인텔리안테크,6G비전페스트서'저궤도위성통신'단말출품",
-  "과기연전도출연연처우개선용예산1187억원반영촉구",
-  "[셀럽의한수]1300원대→1200원중반원화가치대반격시작",
-  "[투자전략따라잡기]\"코스피9300갈수있어\"강력한신호는'이것'",
   "美NSA“AI로암호해독연구하려면허가받아라”",
   "NHN페이코,개인570만·가맹점36만회원정보유출",
   "부산스타트업8개사,인도·대만시장진출기반확대",
@@ -6001,7 +5992,16 @@
   "\"메가스피드,엔비디아칩'유출창구'\"…美법무부,中사업가추가기...",
   "앤스로픽,클로드암호해독에‘빗장’⋯비트코인4만7000달러회복",
   "NHN페이코해킹의경고…클라우드뚫리면고객사도위험하다",
-  "[단독]삼성전자,엔비디아찜한'텐서메시'에투자"
+  "[단독]삼성전자,엔비디아찜한'텐서메시'에투자",
+  "엘니뇨발폭염·폭우남일아냐…“선제적재난관리체계로전환해야”",
+  "앤트로픽,AI활용암호해독연구금지…보안전문가도예외없어",
+  "비트코인4만달러대추락…가상자산시장떠난'부자아빠'",
+  "JP모건,코스피목표치6월보다42%낮춰…내년7200제시[줍줍리포트]",
+  "ClaudeOpus5.5MatchesBestHumanBaselineUsingAbout43%ofResource",
+  "[증권리포트분석]③정지윤·손민영2종목적중1위",
+  "[뉴욕증시]팔란티어·마이크로소프트강세에3대지수일제히상승마...",
+  "\"젠슨황은부인했는데…\"美검찰공소장봤더니'반전'",
+  "“행정중심에서지역공동체중심으로”…경기언론인클럽,경기도형통..."
  ],
  "recent_sigs": [
   [
@@ -6219,9 +6219,21 @@
   [
    "2026-12-09T06:32:15.660924+09:00",
    "투자 삼성전자 찜한 텐서메시"
+  ],
+  [
+   "2026-12-09T06:34:16.036528+09:00",
+   "2종목 1위 적중 손민영 정지윤"
+  ],
+  [
+   "2026-12-09T06:34:16.036528+09:00",
+   "경기도형 행정 중심에서 지역공동체 경기언론인클럽 중심으로"
+  ],
+  [
+   "2026-12-09T06:34:16.036528+09:00",
+   "봤더니 황은 공소장 젠슨 반전 검찰 부인했는데"
   ]
  ],
- "last_run": "2026-12-09T06:32:42.517818+09:00",
+ "last_run": "2026-12-09T06:34:42.642483+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
