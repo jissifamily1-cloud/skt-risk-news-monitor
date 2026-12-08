@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nspna.com/news/?newsid=839521",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453956",
-  "https://www.techm.kr/news/articleView.html?idxno=158160",
-  "https://www.newscj.com/news/articleView.html?idxno=3455714",
-  "https://www.jemin.com/news/articleView.html?idxno=850789",
   "https://www.hankyung.com/article/2026120859131",
   "https://www.newsian.co.kr/news/articleView.html?idxno=102833",
   "https://daily.hankooki.com/news/articleView.html?idxno=1432941",
@@ -2999,14 +2994,14 @@
   "https://www.topstarnews.net/news/articleView.html?idxno=16296914",
   "https://www.dailian.co.kr/news/view/1724572/?sc=Naver",
   "https://www.gokorea.kr/news/articleView.html?idxno=888654",
-  "https://www.newdaily.co.kr/site/data/html/2026/12/09/2026120950025.html"
+  "https://www.newdaily.co.kr/site/data/html/2026/12/09/2026120950025.html",
+  "https://www.kukinews.com/article/view/kuk202612090008?mtm_campaign=naver",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=634626",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210074",
+  "https://www.donga.com/news/Inter/article/all/20261209/135166191/2",
+  "https://biz.heraldcorp.com/article/10963234"
  ],
  "seen_titles": [
-  "속초해경,정보보안최우수관서선정…보안사고'0건'",
-  "AWS\"AI시스템노린공격9개월새9배…AI해커도포착\"",
-  "간편결제'페이코'대규모개인정보유출",
-  "[STPICK]NHN페이코해킹에606만회원정보유출…NHN그룹보안관리도...",
-  "엔비디아,창사33년만에첫준법감시책임자뽑는다",
   "NHN페이코해킹에606만명정보유출",
   "NHN페이코,해킹으로개인정보유출",
   "NHN페이코해킹으로개인정보570만건유출",
@@ -6001,7 +5996,12 @@
   "미국증시빅테크반등에나스닥0.84%상승…엔비디아는약세",
   "남용수한투운용본부장“AI투자2막,돈버는기업에주목해야”[진...",
   "페이코해킹파장…클라우드뚫리면고객사도연쇄피해",
-  "AI발해킹우려에美사이버보안주반등…세일포인트11%급등"
+  "AI발해킹우려에美사이버보안주반등…세일포인트11%급등",
+  "앤트로픽,자사AI모델암호해독활용금지…새정책도입",
+  "앤트로픽암호해독금지비트코인4만7299달러…미국금리결정도변수",
+  "AWS,자율보안서비스'AWSContinuum'기능3종추가",
+  "“앨리스황말고더있다…메가스피드임원진다수,中정보기관접촉”",
+  "집수리부터놀이공간까지…최태원·정기선,취약아동지원확대"
  ],
  "recent_sigs": [
   [
@@ -6351,9 +6351,13 @@
   [
    "2026-12-09T07:10:38.000661+09:00",
    "주목해야 버는 기업에 남용수 한투운용 본부장 2막 투자"
+  ],
+  [
+   "2026-12-09T07:12:16.831904+09:00",
+   "취약아동 확대 집수리부터 놀이공간까지 정기선 지원"
   ]
  ],
- "last_run": "2026-12-09T07:10:54.091152+09:00",
+ "last_run": "2026-12-09T07:12:36.220583+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
