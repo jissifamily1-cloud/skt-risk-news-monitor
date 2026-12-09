@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.joongdo.co.kr/web/view.php?key=20261208010002927",
-  "https://www.asiatime.co.kr/article/20261203500336",
-  "http://www.lkp.news/news/articleView.html?idxno=86719",
-  "https://www.ddaily.co.kr/page/view/2026120210461970698",
-  "https://sjbnews.com/news/news.php?number=894791",
-  "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436466",
-  "https://www.dt.co.kr/article/12099619",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733199",
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2319452",
-  "https://www.dt.co.kr/article/12099618",
-  "https://news.jtbc.co.kr/article/NB12331968?influxDiv=NAVER",
   "https://www.kukinews.com/article/view/kuk202612080221?mtm_campaign=naver",
   "https://www.nocutnews.co.kr/news/6618965",
   "https://www.news1.kr/sports/baseball/6380319",
@@ -2999,20 +2988,20 @@
   "https://www.thepowernews.co.kr/view.php?ud=202612091103473595de3f0aa1be_7",
   "https://www.widedaily.com/news/articleView.html?idxno=306011",
   "https://economist.co.kr/article/view/ecn202612090012",
-  "https://www.etoday.co.kr/news/view/2658747"
+  "https://www.etoday.co.kr/news/view/2658747",
+  "https://www.insight.co.kr/news/585326",
+  "https://www.bntnews.co.kr/article/view/bnt202612090194",
+  "https://www.munhwa.com/article/11637374",
+  "https://www.segye.com/newsView/20261209506437?OutUrl=naver",
+  "http://www.fieldnews.kr/news/articleView.html?idxno=33760",
+  "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/09/2026120980064.html",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=305808",
+  "https://www.womentimes.co.kr/news/articleView.html?idxno=108658",
+  "https://www.lcnews.co.kr/news/articleView.html?idxno=212810",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578619580614",
+  "https://www.newsis.com/view/NISX20261209_0003901623"
  ],
  "seen_titles": [
-  "남자프로농구3~7위한경기차…자고나면뒤집힌순위",
-  "안뚫린곳있나?NHN페이코606만명정보유출",
-  "젠슨황부부,34조원엔비디아주식상속·증여세어떻게줄였나",
-  "현대카드,외부해킹으로가맹점주80여만명개인정보유출",
-  "한국예탁결제원도해킹공격당해…개인주주정보유출",
-  "‘해킹’LG엔솔매출손실최대3000억추산",
-  "'육성'도'FA'도대성공…한화허인서·강백호나란히황금장갑",
-  "‘최적요금제’고지시행…통신비인하물꼬틀까",
-  "글로벌통신비도미노인상속SK텔레콤도합류하나...5GSA발요금제재...",
-  "단통법이후‘불공정판매’살핀다…17일민관협의체킥오프",
-  "대주코레스?AIT에너지,AI데이터센터냉각시장진출",
   "허인서부터김도영까지…2026KBO골든글러브영광의주인공은",
   "5년걸릴일을1년안에…전세계,암호전환'초비상'",
   "최태원회장대구방문…‘AI인재양성’협력기대",
@@ -6001,7 +5990,18 @@
   "LG유플러스,6G미래서비스선보여…로봇·가전연결기술전시",
   "[특징주]우림피티에스,대기업휴머노이드공급망경쟁·로봇주강세에...",
   "\"앨리스황만中스파이아니었다\"…메가스피드'스파이게이트'파문",
-  "비트플래닛\"양자전환경고에밀린비트코인⋯회복은ETF자금유입이..."
+  "비트플래닛\"양자전환경고에밀린비트코인⋯회복은ETF자금유입이...",
+  "IPTV가대세라는데...우리집케이블TV,계속써도될까",
+  "'호프'OTT넷플릭스공개일",
+  "[속보]한준호임명반대53.9%…찬성은24.5%-KSOI",
+  "청문회하루앞둔한준호,장관임명반대53.9%…찬성두배넘어",
+  "박찬대인천시장,글로벌기업에6G·AI실증도시제안…첨단산업협력...",
+  "NHN페이코,신분증사본까지탈탈털렸다…606만회원정보유출'날벼락...",
+  "SK하이닉스·SKT·네이버40%돌파…30대그룹기술·연구임원급증",
+  "삼성전자,SKT·KT와석유화학공장·조선소AIRAN구축·피지컬AI실증",
+  "HD현대1%나눔재단,대구아동복지시설환경개선…누적73개소지원",
+  "\"선수는있지만팀이없다\"…한국AI반도체,엔비디아넘을해법은",
+  "최태원·정기선,대구아동원찾았다…취약계층아동주거환경개선나..."
  ],
  "recent_sigs": [
   [
@@ -7175,9 +7175,13 @@
   [
    "2026-12-09T11:08:14.059084+09:00",
    "경고에 ETF 회복은 양자 비트코인 자금 비트플래닛 밀린 유입이"
+  ],
+  [
+   "2026-12-09T11:10:25.703447+09:00",
+   "호프 공개일 OTT 넷플릭스"
   ]
  ],
- "last_run": "2026-12-09T11:08:36.076694+09:00",
+ "last_run": "2026-12-09T11:10:44.535675+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
