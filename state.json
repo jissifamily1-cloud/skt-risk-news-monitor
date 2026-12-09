@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.m-i.kr/news/articleView.html?idxno=2028935",
-  "https://www.m-i.kr/news/articleView.html?idxno=2028757",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=305873",
-  "https://www.ajunews.com/view/20261209142802004",
-  "https://www.thelec.kr/news/articleView.html?idxno=66565",
-  "https://www.asiatime.co.kr/article/20261209500378",
-  "https://www.topdaily.kr/articles/113396",
-  "https://www.yna.co.kr/view/PYH20261209159100013?input=1196m",
   "https://www.yna.co.kr/view/PYH20261209159000013?input=1196m",
   "https://www.yna.co.kr/view/PYH20261209158900013?input=1196m",
   "https://www.yna.co.kr/view/PYH20261209158300013?input=1196m",
@@ -2999,17 +2991,17 @@
   "https://www.ytn.co.kr/_ln/0134_202612100805181122",
   "https://www.sentv.co.kr/article/view/sentv202612100014",
   "http://www.inews24.com/view/2035819",
-  "https://www.g-enews.com/view.php?ud=20261210083214492744093b5d4e_1"
+  "https://www.g-enews.com/view.php?ud=20261210083214492744093b5d4e_1",
+  "https://view.asiae.co.kr/article/2026121008421770227",
+  "http://www.nongaek.com/news/articleView.html?idxno=97795",
+  "https://www.sentv.co.kr/article/view/sentv202612100017",
+  "https://www.joongangenews.com/news/articleView.html?idxno=570086",
+  "https://www.news1.kr/world/international-economy/6381962",
+  "https://weekly.khan.co.kr/article/202612100841001",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886068&plink=ORI&cooper=NAVER",
+  "https://www.youthdaily.co.kr/news/article.html?no=231024"
  ],
  "seen_titles": [
-  "AI가암호약점찾자빗장건앤트로픽…양자내성암호전환까지시간번...",
-  "700만장흥행한'붉은사막'…자체엔진경쟁력차기작으로이어갈까",
-  "모건스탠리선정'AI도입확대수혜주8'",
-  "[6G비전페스트2026]이통3사,6G핵심은'피지컬AI'…통신망이로봇...",
-  "수수료분급앞두고…금감원,GA사업비규제우회점검예고",
-  "기업성장포럼참석하는최태원회장",
-  "제3차기업성장포럼'기업성장과청년일자리위해'",
-  "발언하는이형일부총리",
   "잇단금융권해킹에...금감원,보험사·GA보안강화주문",
   "'기업성장과청년일자리위해'",
   "국내에선하루가멀다하고AI해킹으로개인정보털리는데...호주선해킹...",
@@ -6001,7 +5993,15 @@
   "\"수업시간에쏘면더주목받아\"...'총기난사'판짜준챗GPT[자막뉴스...",
   "AI데이터센터공조시장,360억달러성장…삼성·LG주도권경쟁",
   "뉴욕증시,연준추가긴축예고에'출렁'⋯3대지수혼조세",
-  "대신증권\"LG씨엔에스,AI해킹급증에보안주목..목표가상향\""
+  "대신증권\"LG씨엔에스,AI해킹급증에보안주목..목표가상향\"",
+  "美,동남아4개국AI칩수출규제…넥사다이내믹스,한·일공급망재편...",
+  "[오늘의사설]\"법치엔오점이될대법원장탄핵무리수\"",
+  "SKT,노타와독자AI모델최적화…첫응답시간17.2%단축",
+  "엔비디아,젠슨황연봉1달러로삭감…1억8900만달러주식보상도포기",
+  "뉴욕증시선물상승…연준긴축에도엔비디아·브로드컴시간외강세",
+  "젠슨황,연봉‘658억원→1300원’",
+  "엔비디아,젠슨황연봉1달러로삭감…2천500억원주식보상박탈",
+  "삼성·LG냉각사업축은'칠러'…엔비디아'45도냉각수'변수"
  ],
  "recent_sigs": [
   [
@@ -6443,9 +6443,13 @@
   [
    "2026-12-10T08:40:27.727721+09:00",
    "17개국 당국 IP 산업은행 종료 전날 동원 해킹에 합동조사"
+  ],
+  [
+   "2026-12-10T08:44:15.544166+09:00",
+   "축은 변수 LG 냉각수 칠러 삼성 냉각사업 45도"
   ]
  ],
- "last_run": "2026-12-10T08:42:35.970056+09:00",
+ "last_run": "2026-12-10T08:44:34.851952+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
