@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.the-today.com/news/articleView.html?idxno=94839",
-  "https://www.newsis.com/view/NISX20261209_0003901732",
-  "https://www.etnews.com/20261209000322",
-  "https://www.ytn.co.kr/_ln/0102_202612091425274091",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=329312",
   "http://www.newsfc.co.kr/news/articleView.html?idxno=83049",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721727",
@@ -2999,13 +2995,13 @@
   "https://www.edaily.co.kr/News/Read?newsId=01633446645677208&mediaCodeNo=257",
   "https://www.news1.kr/world/international-economy/6381860",
   "https://www.newspim.com/news/view/20261210000032",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512761"
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512761",
+  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005980745",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448852",
+  "https://www.hani.co.kr/arti/international/america/1291336.html",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210124"
  ],
  "seen_titles": [
-  "SOOP,해킹피해발생…회원개인정보·인증토큰유출",
-  "호주도AI해킹대란...최대유통업체온라인쇼핑이틀째마비",
-  "네이버클라우드군전용AI데이터센터공백민간인프라로메운다",
-  "[현장]로봇·스마트글라스깨우는‘AI네트워크’…미리만나본6G시...",
   "이소영중기부장관\"대한민국'글로벌스타트업'허브로만들것\"",
   "[동정]이용우부여군수",
   "구글,이미지모델'나노바나나3'공개…사물·텍스트개별편집지원",
@@ -6001,7 +5997,11 @@
   "[MUSTKNOW5]FOMC·브로드컴호실적·엔비디아분기보고서제출…증시안...",
   "엔비디아,분기보고서지각제출…젠슨황연봉1달러만받기로",
   "머스크도놀란중국태양광굴기,신규설치미국의5배",
-  "마이크론급등에메모리반도체훈풍…삼성전자·SK하이닉스매수봇물..."
+  "마이크론급등에메모리반도체훈풍…삼성전자·SK하이닉스매수봇물...",
+  "증시오늘'핫이슈'…\"뉴욕증시,매파연준에출렁\"",
+  "엔비디아,지연된분기보고서제출…내부통제미비인정(상보)",
+  "[속보]엔비디아,젠슨황연봉1달러로삭감…2500억원대주식보상권...",
+  "[단독]서울시통합건강증진사업지원단해킹,탈퇴회원포함2,832명개..."
  ],
  "recent_sigs": [
   [
@@ -6267,9 +6267,13 @@
   [
    "2026-12-10T07:06:15.809681+09:00",
    "연봉 젠슨 삭감 1달러로 첨단 반도체 공급 중단 중국향"
+  ],
+  [
+   "2026-12-10T07:18:16.405857+09:00",
+   "통합건강증진사업지원단 서울시 회원 포함 탈퇴 832명"
   ]
  ],
- "last_run": "2026-12-10T07:16:31.890616+09:00",
+ "last_run": "2026-12-10T07:18:32.249476+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
