@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.seoul.co.kr/news/sport/baseball/2026/12/08/20261208500306?wlog_tag3=naver",
-  "https://www.edaily.co.kr/News/Read?newsId=04201686645676552&mediaCodeNo=257",
-  "https://www.news1.kr/photos/8253762",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733208",
-  "http://www.4th.kr/news/articleView.html?idxno=2123742",
-  "https://www.insight.co.kr/news/585326",
-  "https://www.jbnews.com/news/articleView.html?idxno=1517932",
-  "https://www.etoday.co.kr/news/view/2658479",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003327",
-  "https://www.ytn.co.kr/_ln/0107_202612081907473693",
   "http://news.ebs.co.kr/ebsnews/allView/60798535/N",
   "https://biz.heraldcorp.com/article/10963092",
   "https://www.jemin.com/news/articleView.html?idxno=850857",
@@ -2999,19 +2989,19 @@
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091039459110581",
   "https://www.ytn.co.kr/_ln/0104_202612091057385159",
   "https://www.khan.co.kr/article/202612091102001",
-  "https://www.itdaily.kr/news/articleView.html?idxno=243554"
+  "https://www.itdaily.kr/news/articleView.html?idxno=243554",
+  "http://www.00news.co.kr/news/articleView.html?idxno=108716",
+  "https://www.esgeconomy.com/news/articleView.html?idxno=17700",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3776632",
+  "https://www.businessplus.kr/news/articleView.html?idxno=121183",
+  "https://www.bbc.com/korean/articles/c60qj9qly399o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=634696",
+  "https://www.econovill.com/news/articleView.html?idxno=760113",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884558&plink=ORI&cooper=NAVER",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950129.html",
+  "http://www.newswell.co.kr/news/articleView.html?idxno=24398"
  ],
  "seen_titles": [
-  "KBO골든글러브시상식수상자들",
-  "ChristiansUniteAgainstaNewNemesis:A.I.Personhood",
-  "MBN뉴스7주요뉴스(12월8일화요일)",
-  "현대카드,가맹점주개인정보80여만건유출확인",
-  "금융권해킹카드업계로확산…현대카드,가맹점주80만명개인정보유...",
-  "InsideOpenAI’sScrambletoStopA.I.AgentsFromGoingRogue",
-  "97%득표율김도영MVP,수비상이어골든글러브까지석권...국내선수로...",
-  "LG엔솔공장멈추고日최대IPO무산…사이버공격에기업들'비상'",
-  "이강철감독과대화나누는김도영",
-  "현대카드해킹으로가맹점주80만명정보유출…“연락처·주소등”",
   "소상공인80만명신상털렸다…현대카드,대규모해킹피해",
   "IPTV가대세라는데...우리집케이블TV,계속써도될까",
   "9위한화허인서·강백호2명골든글러브'1위'…KIA김도영득표율97%...",
@@ -6001,7 +5991,17 @@
   "최태원ㆍ정기선,대구아동복지시설방문…취약계층주거환경개선",
   "젠슨황은부인했지만...미검찰\"메가스피드가유출창구\"",
   "미국방수권법합의안에대중반도체수출통제3법모두담겼다",
-  "S2W,AI기반모의해킹플랫폼'아트라'출시"
+  "S2W,AI기반모의해킹플랫폼'아트라'출시",
+  "노소영불출석에'노태우비자금'수사시계공회전",
+  "엔지니어전성시대...30대그룹기술·연구임원10년간42%↑",
+  "세종시교육청·배재대,직무체험프로그램공동개발·운영",
+  "업스테이지'솔라미니4.5'공개…中알리바바최신AI모델성능따라...",
+  "AI,BBC취재진에'폭탄제조및폭파법'알려줘",
+  "[기업家]앤트로픽⑤ㅣ클로드경쟁력에몸값급등…지수편입·저작권...",
+  "HD현대,아동복지시설환경개선…정기선회장\"아이들더큰꿈키워가...",
+  "엔비디아투자자,\"젠슨황왜복귀시켰나?\"이사회제소",
+  "LG엔솔해킹사태에긴장한K배터리,패권경쟁속기술보안비상",
+  "KT,6G비전페스트서'미래통신기술'총출동"
  ],
  "recent_sigs": [
   [
@@ -7163,9 +7163,13 @@
   [
    "2026-12-09T11:04:24.041980+09:00",
    "담겼다 국방수권법 모두 반도체 합의안에 대중 3법 수출통제"
+  ],
+  [
+   "2026-12-09T11:06:14.272496+09:00",
+   "비전페스트서 6G ~KT 총출동 미래 통신기술"
   ]
  ],
- "last_run": "2026-12-09T11:04:44.259550+09:00",
+ "last_run": "2026-12-09T11:06:35.612434+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
