@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mediajeju.com/news/articleView.html?idxno=367537",
-  "https://www.mt.co.kr/tech/2026/11/25/2026112417372012164",
-  "https://www.ziksir.com/news/articleView.html?idxno=154600",
-  "https://view.asiae.co.kr/article/2026112509005554396",
-  "https://www.mk.co.kr/article/12217484",
   "http://www.newstomato.com/ReadNews.aspx?no=1321665&inflow=N",
   "https://zdnet.co.kr/view/?no=20261124101239",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=717408",
@@ -2999,14 +2994,14 @@
   "https://www.ebn.co.kr/news/articleView.html?idxno=1734273",
   "https://www.g-enews.com/view.php?ud=2026120913013357fda4f5ab74_1",
   "https://www.mk.co.kr/article/12229838",
-  "https://www.ekn.kr/web/view.php?key=20261209024410714"
+  "https://www.ekn.kr/web/view.php?key=20261209024410714",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884826&plink=ORI&cooper=NAVER",
+  "https://www.boannews.com/news/articleView.html?idxno=147884",
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=55712",
+  "https://www.cstimes.com/news/articleView.html?idxno=731236",
+  "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89650"
  ],
  "seen_titles": [
-  "美스마트폰출하량9%뚝…연말특수도'먹구름'",
-  "\"통신덜끊기고배터리아낄까\"…7년만에'5G2막'열린다",
-  "AI가전화하고결제하는시대…법적책임기준은여전히공백",
-  "이통3사,12월1일5G단독모드상용화...과기정통부\"통신서비스혁신...",
-  "통신3사,AI에이전트고객센터대리통화제한…개인정보유출·오남용...",
   "\"고객님,AI세요?\"⋯통신사,AI에이전트전화에어떻게대응하나[QnA]",
   "사람대신전화걸고계약하는AI…업무대리어디까지",
   "\"AI커닝,꼼짝마\"…빅테크는메타데이터,이통사는통신사실확인자료...",
@@ -6001,7 +5996,12 @@
   "[현장]정재헌'AI두뇌'·박윤영'통신영토확장'·홍범식'연결혁신...",
   "암호화위협커지자에이톰컴퓨팅,59억달러수준몸값에3.5억달러끌...",
   "해킹안당한업권이없다…이번엔현대카드80만명",
-  "[해킹에멈춰선제조강국①]반도체-배터리-자동차…‘연결이곧급소..."
+  "[해킹에멈춰선제조강국①]반도체-배터리-자동차…‘연결이곧급소...",
+  "블룸버그\"AI수요둔화우려에메모리슈퍼사이클균열\"",
+  "경찰청-KISA,병원노린랜섬웨어'나이트스파이어'주의보",
+  "언론인출신권로미부사장,SK그룹홍보총괄",
+  "HD현대1%나눔재단,대구아동복지시설에1억원지원",
+  "사이버보안'급소'된클라우드...잇따르는해킹에경고등"
  ],
  "recent_sigs": [
   [
@@ -7067,9 +7067,13 @@
   [
    "2026-12-09T13:38:16.108096+09:00",
    "자동차 연결이 반도체 급소 배터리"
+  ],
+  [
+   "2026-12-09T13:40:26.639225+09:00",
+   "출신 부사장 권로미 언론인 총괄 홍보 SK그룹"
   ]
  ],
- "last_run": "2026-12-09T13:38:34.592559+09:00",
+ "last_run": "2026-12-09T13:40:41.849296+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
