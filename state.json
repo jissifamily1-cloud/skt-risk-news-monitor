@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.gukjenews.com/news/articleView.html?idxno=3776123",
-  "https://sports.hankooki.com/news/articleView.html?idxno=6944990",
-  "https://www.safetimes.co.kr/news/articleView.html?idxno=248369",
-  "https://www.sedaily.com/article/20124347",
-  "https://www.imaeil.com/page/view/2026120818211294399",
-  "https://www.yna.co.kr/view/AKR20261208177600002?input=1195m",
-  "https://www.news1.kr/finance/insurance-card/6380294",
-  "https://www.mydaily.co.kr/page/view/2026120818172345486",
-  "https://www.insight.co.kr/news/585266",
-  "http://www.osen.co.kr/article/G1112920879",
-  "https://www.starnewskorea.com/sports/2026/12/08/2026120817503326370",
   "https://www.news1.kr/sports/baseball/6380135",
   "http://www.queen.co.kr/news/articleView.html?idxno=467626",
   "https://www.e-science.co.kr/news/articleView.html?idxno=141793",
@@ -2999,20 +2988,20 @@
   "https://www.seoultimes.news/news/article.html?no=2000103287",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=329268",
   "https://www.newsquest.co.kr/news/articleView.html?idxno=306784",
-  "https://www.datanet.co.kr/news/articleView.html?idxno=301060"
+  "https://www.datanet.co.kr/news/articleView.html?idxno=301060",
+  "http://www.osen.co.kr/article/G1112921136",
+  "https://www.ajunews.com/view/20261209101248028",
+  "https://biz.chosun.com/policy/politics/assembly/2026/12/09/QFFKBB5GAZCABO2BMKLVQPAHVQ/",
+  "http://www.ddanzi.com/901339114",
+  "https://www.news1.kr/world/usa-canada/6380843",
+  "https://www.seoultimes.news/news/article.html?no=2000103284",
+  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502410",
+  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502370",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261209104216EfL",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000002946",
+  "https://www.metroseoul.co.kr/article/20261209500083"
  ],
  "seen_titles": [
-  "최태원대한상의회장,대구성림아동원새창작공간찾아",
-  "[포토뉴스]대구의젊음인재양성을위해SK그룹이나선다.추경호·최...",
-  "과기부-엔비디아,지능형기지국생태계협력양각서체결",
-  "[속보]'2026KBO골든글러브'외야수부문레이예스ㆍ힐리어드ㆍ구자욱",
-  "클라우드뚫으면계열사정보전체가‘먹잇감’[사이버테러비상]",
-  "[취재후일담]해킹위협에도예산·인력줄였던산업은행…'효율'의민...",
-  "'FA대박'구자욱,황금장갑도품었다…외야수4년연속수상",
-  "역대최고불운남…최원준,208안타치고도골든글러브수상실패[초점...",
-  "미NSA,AI기업에\"AI암호연구보류해달라\"",
-  "간편결제페이코,606만건...현대카드는80만명정보유출",
-  "\"허리아프다더니칡캐러가\"노소영구인요청한공소청…법원은'불...",
   "[속보]현대카드해킹으로가맹점주80만명정보유출",
   "카드업계도뚫렸다…현대카드,해킹공격으로개인정보유출",
   "다행히불상사없었다,구자욱'SSG'소속으로5번째GG받다…\"삼성일...",
@@ -6001,7 +5990,18 @@
   "KT,‘6G비전페스트’서차세대통신기술공개…AI엣지부터산업용...",
   "[2026결산-재계]재계의선택...보상·투자·승계·빅딜",
   "통신국사3500곳이AI연산거점으로…KT가그리는6G시대",
-  "잇단해킹사고로인한정보유출에'API보안'중요성부각"
+  "잇단해킹사고로인한정보유출에'API보안'중요성부각",
+  "삼성전자통신장비가'피지컬AI'구현에필수적인'하이퍼AI네트워크...",
+  "역대최대글로벌스타트업축제'컴업2026'개막...55개국463개사집결",
+  "한준호임명반대53.9%·찬성24.5%[KSOI]",
+  "[뉴공아카이브]청년위원회:”나빼고다부자“SNS속오마카세·오...",
+  "백악관,AI발사이버위협대응논의에금융·전력·물류기업소집",
+  "SK텔레콤,‘6G비전페스트’서차세대AI통신기술공개…로봇부터...",
+  "SKT,기지국을로봇두뇌로···6G기반피지컬AI기술공개",
+  "KT,전국3500여개통신국사AI인프라활용추진···6G기술공개",
+  "엔비디아주주,젠슨황복귀시킨이사회제소",
+  "젠슨황스캔들불똥…美,엔비디아칩밀반출中임원기소",
+  "KT밀리의서재,연말독서시상식‘2026밀리어워즈’성료"
  ],
  "recent_sigs": [
   [
@@ -7099,9 +7099,13 @@
   [
    "2026-12-09T10:42:15.744103+09:00",
    "해킹사고로 잇단 API 보안 유출에 인한 중요성 부각 정보"
+  ],
+  [
+   "2026-12-09T10:44:20.868384+09:00",
+   "연말 KT밀리의서재 시상식 성료 밀리어워즈 독서 ~KT"
   ]
  ],
- "last_run": "2026-12-09T10:42:41.300512+09:00",
+ "last_run": "2026-12-09T10:44:40.258287+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
