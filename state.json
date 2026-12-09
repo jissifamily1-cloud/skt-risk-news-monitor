@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news2day.co.kr/article/20261208500122",
-  "https://www.newscj.com/news/articleView.html?idxno=3455700",
-  "http://www.beyondpost.co.kr/view.php?ud=2026120906235323572aaae0046f_30",
-  "https://biz.heraldcorp.com/article/10963209",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090005&t=NN",
-  "https://www.chosun.com/economy/tech_it/2026/12/08/VSIVS3RI3NATVAQNS5W3I6EHNE/",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512295",
-  "https://www.sedaily.com/article/20124419",
-  "https://www.newsis.com/view/NISX20261209_0003901081",
-  "https://www.yna.co.kr/view/AKR20261209010800009?input=1195m",
   "https://www.hidomin.com/news/articleView.html?idxno=732941",
   "https://www.newspim.com/news/view/20261209000041",
   "https://www.edaily.co.kr/News/Read?newsId=01617046645676880&mediaCodeNo=257",
@@ -2999,19 +2989,19 @@
   "https://news.tf.co.kr/read/photomovie/2399005.htm",
   "https://www.dailysecu.com/news/articleView.html?idxno=210103",
   "http://www.newsfc.co.kr/news/articleView.html?idxno=83078",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000091711"
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000091711",
+  "https://www.ajunews.com/view/20261209160523550",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3776969",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3777075",
+  "https://www.mk.co.kr/article/12230028",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448798",
+  "https://daily.hankooki.com/news/articleView.html?idxno=1433892",
+  "https://www.smartbizn.com/news/articleView.html?idxno=162000",
+  "https://news.tf.co.kr/read/economy/2399017.htm",
+  "https://www.ngetnews.com/news/articleView.html?idxno=556833",
+  "https://www.m-i.kr/news/articleView.html?idxno=2029096"
  ],
  "seen_titles": [
-  "[AMD의반격③]GPU만의세상아니다⋯AI반도체패권,‘시스템최적화...",
-  "[속보]FOMC앞둔뉴욕증시3대지수,기술주반등에일제히상승마감",
-  "조희대탄핵본회의직행수순…국민의힘,與이탈표·후폭풍주시등[...",
-  "앨리스황외임직원도中정보기관접촉의혹…美정보당국조사",
-  "젠슨황불륜후폭풍……中반도체밀반출의혹현실로",
-  "[오늘의주요일정]과기정통부·방미통위·개보위(12월9일수요일)",
-  "美반도체지수0.65%하락…마이크론2%↓·SK하이닉스ADR2.45%↑",
-  "[뉴욕증시]기술주,나흘만에반등…엔비디아,5일연속하락",
-  "은행권양자컴퓨터보안위협‘비상’…양자내성암호도입준비",
-  "메타,소형모델'뮤즈엠버1.1'출시…성능높이고작업비용절반으로",
   "미국증시반도체주는?...AMD'뚝'vs시놉시스·CDNS'껑충'",
   "기술주반등에3대지수일제히상승…나스닥0.84%↑[뉴욕마감]",
   "[외신헤드라인]MS\"AI통제불능우려\"…정부규제촉구",
@@ -6001,7 +5991,17 @@
   "제3차기업성장포럼...'청년의일자리와기업의성장을위해모이다'[T...",
   "LG유플러스,'6G비전페스트'서AI기반자율네트워크·피지컬AI기술...",
   "GA까지번진'해킹'…금감원,보험사에수탁사보안관리강화주문",
-  "NHN페이코해킹파장…이미탈퇴한회원개인정보도유출확인"
+  "NHN페이코해킹파장…이미탈퇴한회원개인정보도유출확인",
+  "박찬대인천시장,자동차·로봇·항공에6G접목...AI혁신도시구상공...",
+  "추경호대구시장,대한결핵협회에특별성금100만원전달...결핵퇴치앞...",
+  "김제시,네트워크한마당·성과공유회개최…주민등500여명참석",
+  "롯데하이마트,결혼앞둔언니도,폰바꾸는동생도하이마트로가요~",
+  "JP모건\"美증시AI불확실성여전…신중한태도유지해야\"",
+  "[게임Pick]넷마블'뱀피르',신규서버'ONE'오픈등",
+  "코스피,반도체주약세에5260선마감···외국인9220억순매도",
+  "금감원,보험사에보안강화주문…외부업체관리압박",
+  "'기본수법'에뚫리고7시간'깜깜'…SOOP보안의세가지의문[이슈더...",
+  "엔비디아,연세대에6G공동연구거점구축추진"
  ],
  "recent_sigs": [
   [
@@ -7057,7 +7057,7 @@
    "하락 앞둔 보고서 마감 경계감 코스피 FOMC"
   ]
  ],
- "last_run": "2026-12-09T16:12:30.139656+09:00",
+ "last_run": "2026-12-09T16:14:29.758001+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
