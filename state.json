@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mt.co.kr/world/2026/12/09/2026120913215390036",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721722",
-  "https://www.sportsworldi.com/newsView/20261209508646",
-  "http://www.4th.kr/news/articleView.html?idxno=2123763",
-  "https://www.seoul.co.kr/news/international/2026/12/09/20261209500142?wlog_tag3=naver",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=305868",
-  "http://www.newstomato.com/ReadNews.aspx?no=1323563&inflow=N",
-  "https://www.bloter.net/news/articleView.html?idxno=680828",
-  "http://www.newsprime.co.kr/news/article.html?no=758436",
-  "https://www.econovill.com/news/articleView.html?idxno=760161",
-  "https://www.mstoday.co.kr/news/articleView.html?idxno=200740",
   "https://www.newsis.com/view/NISX20261209_0003901962",
   "https://www.mydaily.co.kr/page/view/2026120821150751223",
   "https://www.etnews.com/20261209000309",
@@ -2999,20 +2988,20 @@
   "https://www.womennews.co.kr/news/articleView.html?idxno=285519",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100010&t=NN",
   "https://www.sedaily.com/article/20124928",
-  "https://www.bntnews.co.kr/article/view/bnt202612100019"
+  "https://www.bntnews.co.kr/article/view/bnt202612100019",
+  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55063",
+  "https://biz.sbs.co.kr/article_hub/20000351849?division=NAVER",
+  "https://www.sedaily.com/article/20124894",
+  "https://biz.chosun.com/international/international_economy/2026/12/10/5LJHZFCIIZHMPAD7IH6EN2MX4U/",
+  "https://www.newdaily.co.kr/site/data/html/2026/12/10/2026121050019.html",
+  "https://www.g-enews.com/view.php?ud=20261210065137698e250e8e188_1",
+  "https://biz.sbs.co.kr/article_hub/20000351851?division=NAVER",
+  "https://www.news1.kr/finance/blockchain-fintech/6381608",
+  "https://www.jemin.com/news/articleView.html?idxno=851058",
+  "https://www.slist.kr/news/articleView.html?idxno=788563",
+  "https://www.munhwa.com/article/11637584"
  ],
  "seen_titles": [
-  "'6G비전페스타2026'개막식",
-  "LG유플러스,로봇AI인프라구축…통신망활용범위확대",
-  "구글올해의검색어상위권에AI도구·월드컵·민생지원금·반도체주",
-  "SOOP,외부해킹에일부회원정보·계정연동토큰유출",
-  "인터넷방송플랫폼SOOP도해킹피해…일부이용자정보유출",
-  "통신3사수장,송도집결…'6G'시대주도권확보총력[TF현장]",
-  "버라이즌CEO,일론머스크에선전포고…\"수천억달러쏟아도경쟁력없...",
-  "최종현학술원“한국AI반도체,선수는있지만팀이없다”…시스템경...",
-  "금감원,보험사에'수탁사보안'관리주문…내년GA편법영업집중점...",
-  "한국공들이는오픈AI…정기현신임대표앞세워소비자접점넓힌다",
-  "홍범식LGU+대표\"AI고속도로,6G네트워크지능이받친다\"",
   "中HBM추격예상보다빠르다…K-메모리초격차'시험대'",
   "성큼다가온6G…통신3사,AI네트워크경쟁본격화",
   "금감원,보험사개인정보관리·GA감독강화···내부통제고삐",
@@ -6001,7 +5990,18 @@
   "뉴욕증시,기준금리인상에도반도체강세에혼조...나스닥0.16%↑",
   "뉴욕증시혼조마감…매파연준에도장막판반등-[글로벌마감시황]",
   "브로드컴,AI칩매출245%급증...엔비디아사태에도낙관전망제시[마...",
-  "엔비디아,분기보고서지각제출…상장폐지고비넘겨"
+  "엔비디아,분기보고서지각제출…상장폐지고비넘겨",
+  "AI거품걱정하는뉴욕,혁명꿈꾸는실리콘밸리",
+  "[증시전략]점도표상내년에추가두차례인상…고금리이어지나?",
+  "구글,양자컴퓨터첫외부배치…‘과학명문’MIT와손잡는다",
+  "뉴욕증시,美연준금리인상·추가긴축예고에혼조세마감",
+  "자사주매입제한풀린마이크론11%폭등…반도체주일제히반등",
+  "브로드컴,AI칩매출245%폭증'깜짝실적'…1분기가이던스도예상상...",
+  "열차대란피했다…철도노사,막판극적합의",
+  "[팀장칼럼]'크립토강화도조약'이되어버린디지털자산법",
+  "엔비디아,지연된분기보고서제출…회계내부통제결함에중국수출의...",
+  "엔비디아,분기보고서마감직전제출…재무내부통제논란속시한준...",
+  "“앨리스황외메가스피드경영진다수,中정보기관접촉”"
  ],
  "recent_sigs": [
   [
@@ -6227,9 +6227,13 @@
   [
    "2026-12-10T06:54:22.366403+09:00",
    "하드웨어로 넘어 로봇 뛰어드나 개발"
+  ],
+  [
+   "2026-12-10T07:00:39.673561+09:00",
+   "정보기관 앨리스 메가스피드 경영진 다수 접촉"
   ]
  ],
- "last_run": "2026-12-10T06:58:32.099356+09:00",
+ "last_run": "2026-12-10T07:00:56.733392+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
