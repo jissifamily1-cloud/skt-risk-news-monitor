@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ddaily.co.kr/page/view/2026120914581745707",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=148118",
-  "https://www.hankyung.com/article/202612098138r",
-  "https://www.ddaily.co.kr/page/view/2026120914571939808",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292835&CMPT_CD=P0010",
-  "https://news.bizwatch.co.kr/article/mobile/2026/12/09/0025",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292843&CMPT_CD=P0010",
-  "https://biz.heraldcorp.com/article/10964048",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512567",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721745",
-  "https://www.bloter.net/news/articleView.html?idxno=680832",
   "https://biz.sbs.co.kr/article_hub/20000351731?division=NAVER",
   "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55047",
   "https://www.hankookilbo.com/news/article/A2026120908480000095?did=NA",
@@ -2999,20 +2988,20 @@
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093380",
   "https://biz.sbs.co.kr/article_hub/20000351875?division=NAVER",
   "https://www.ajunews.com/view/20261210081615607",
-  "https://www.kyeonggi.com/article/20261210580032"
+  "https://www.kyeonggi.com/article/20261210580032",
+  "https://www.ajunews.com/view/20261210080753577",
+  "https://www.wsobi.com/news/articleView.html?idxno=400340",
+  "https://biz.sbs.co.kr/article_hub/20000351876?division=NAVER",
+  "https://www.sedaily.com/article/20124942",
+  "https://www.wikitree.co.kr/articles/1181942",
+  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262157",
+  "https://www.newspim.com/news/view/20261210000039",
+  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0400&key=20261210.99099003276",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=892402",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448866",
+  "https://www.edaily.co.kr/News/Read?newsId=01958166645677208&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "현대카드,해킹으로가맹점주개인정보80만건유출",
-  "S2W,자율형AI모의해킹플랫폼아트라출시...상시취약점점검지원",
-  "HD현대1%나눔재단'제7차다함께나눔프로젝트'행사진행·'제4회HD현대...",
-  "메타·LG거친정기현,오픈AI한국대표로…'소비자사업'총괄",
-  "배경훈부총리\"2030년글로벌6GAI네트워크점유율20%도전\"",
-  "ETRI,온디바이스AI스케일업밸리육성성과공유…전남광주AI광역망...",
-  "배경훈\"2030년글로벌6G·AI네트워크시장20%도전\"",
-  "스타트업축제'컴업2026'개막…55개국참여'역대최대규모'",
-  "KT투수,7년연애끝새신랑된다…배제성,오는13일웨딩마치",
-  "벨톤보청기,'2026벨톤포럼in전라도'성료…'소음속청취'주제",
-  "삼성은M&A,LG는기술개발…AI냉각시장경쟁격화",
   "배경훈\"글로벌6G·AI네트워크20%잡겠다\"…통신산업재도약시동",
   "\"계정·웹서비스보안허점파고든해커…침해사고원인89.2%\"",
   "옥타코리아,'AI에이전트보안'사업강화…내년금융권시장본격공략",
@@ -6001,7 +5990,18 @@
   "[뉴욕증시]매파적FOMC에도반도체주반등…나스닥0.16%↑",
   "[기업이슈]피지컬AI기대감에…모처럼웃은현대차그룹주",
   "SKT,노타와'A.XK2'경량화…AI응답속도·처리효율높여",
-  "복귀한젠슨황,연봉1달러로삭감…현금·주식보상도중단"
+  "복귀한젠슨황,연봉1달러로삭감…현금·주식보상도중단",
+  "[아주증시포커스]RIA절세혜택믿고국장돌아온서학개미…미장에남...",
+  "가온전선-LS전선,美AI데이터센터버스덕트단일공급계약체결...장애...",
+  "[어제장오늘장]'슈퍼목요일'개막…반도체반등·외국인귀환할까",
+  "美금리인상에도반도체주강세…삼전·닉스3~5%대↑[코주부]",
+  "기준금리인상에출렁인미국증시…낙폭만회한결정적동력은?",
+  "[넥스트-샷]금리올려도칩은못참아···마이크론11%뛰고브로드컴...",
+  "[특징주]美반도체株랠리에'S7'강세…삼전4%·하이닉스5%↑",
+  "엔비디아,젠슨황연봉1달러로삭감…2500억주식보상포기",
+  "젠슨황,1.9억달러주식보상포기…기본연봉1달러로",
+  "엔비디아,젠슨황CEO기본급1달러…주식보상전액포기(종합)",
+  "암호해독빨라지는양자컴…구글\"5분걸릴연산21초로\""
  ],
  "recent_sigs": [
   [
@@ -6411,9 +6411,17 @@
   [
    "2026-12-10T08:24:21.450492+09:00",
    "큐네스티 관계를 씨엔티테크 세대의 새로운 NXVP 시장으로 시놀"
+  ],
+  [
+   "2026-12-10T08:30:34.372966+09:00",
+   "양자컴 5분 연산 걸릴 암호 해독 21초로 구글 빨라지는"
+  ],
+  [
+   "2026-12-10T08:30:34.372966+09:00",
+   "전액 보상 CEO 포기 1달러 젠슨 주식 기본급"
   ]
  ],
- "last_run": "2026-12-10T08:28:32.158509+09:00",
+ "last_run": "2026-12-10T08:30:56.812638+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
