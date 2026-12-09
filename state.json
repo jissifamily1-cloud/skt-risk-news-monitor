@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "http://www.yonhapnewstv.co.kr/news/MYH20261121144933f1B",
-  "https://www.livebiz.today/news/articleView.html?idxno=206764",
-  "https://www.ytn.co.kr/_ln/0102_202611211504504105",
-  "https://www.ytn.co.kr/_ln/0102_202611211303456578",
-  "https://www.ytn.co.kr/_ln/0102_202611211116080371",
-  "https://www.sidae.com/article/2026112109495755160",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4445853",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=173384",
-  "https://www.mediapen.com/news/view/1138967",
-  "https://imnews.imbc.com/replay/2026/nw2500/article/6867400_36989.html",
-  "https://www.dt.co.kr/article/12096369",
   "https://imnews.imbc.com/replay/2026/nwdesk/article/6867371_37004.html",
   "https://www.mk.co.kr/article/12214753",
   "https://www.nocutnews.co.kr/news/6610354",
@@ -2999,20 +2988,20 @@
   "https://www.yna.co.kr/view/PYH20261209099700013?input=1196m",
   "https://www.yna.co.kr/view/PYH20261209099600013?input=1196m",
   "https://www.yna.co.kr/view/PYH20261209099800013?input=1196m",
-  "https://www.yna.co.kr/view/PYH20261209100400013?input=1196m"
+  "https://www.yna.co.kr/view/PYH20261209100400013?input=1196m",
+  "https://www.etnews.com/20261209000351",
+  "https://www.mediaus.co.kr/news/articleView.html?idxno=319474",
+  "https://www.edaily.co.kr/News/Read?newsId=03486646645676880&mediaCodeNo=257",
+  "https://www.edaily.co.kr/News/Read?newsId=03489926645676880&mediaCodeNo=257",
+  "https://www.news1.kr/it-science/internet-platform/6381264",
+  "https://biz.sbs.co.kr/article_hub/20000351730?division=NAVER",
+  "https://www.job-post.co.kr/news/articleView.html?idxno=244189",
+  "https://www.edaily.co.kr/News/Read?newsId=03493206645676880&mediaCodeNo=257",
+  "http://www.iminju.net/news/articleView.html?idxno=173829",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591861448257",
+  "https://www.ajunews.com/view/20261209142446995"
  ],
  "seen_titles": [
-  "[특징주]SK텔레콤,앤트로픽상장후하락세…장중7%대급락",
-  "배재규한투운용대표\"오픈AI·엔트로픽희생될수있어\"경고",
-  "美증시폭락부른5가지악재…韓반도체·전력설비불안",
-  "[뉴공아카이브]주식아가방:AI악재에무너진5천피…급락의진짜원...",
-  "\"엔비디아·연준기준금리등악재동시다발…자신시장동반하락\"<iM證...",
-  "[이시각시황]뉴욕발공포에코스피4700선붕괴…반도체급락속로봇...",
-  "AI발'빚폭탄'에장기계약회의론확산…기로에선한국반도체",
-  "[마켓무버]뉴욕증시급락…엔비디아회계조사에AI투매확산",
-  "KB증권\"악재소화시간…반등트리거는물가상승압력완화\"",
-  "\"AI시대병목은데이터접근에있다\"",
-  "[증시AI충격파]\"코스피,이미IT버블붕괴수준…급락주반등가능성\"",
   "iM증권“SK텔레콤,앤트로픽상장에주가급락…2GWAIDC가치주목”",
   "[증시전략]\"또검은월요일오나\"…뉴욕증시폭락에코스피초긴장",
   "[김태형의AI트렌드맵<2>AI기업의바이오진출]바이브코딩다음먹...",
@@ -6001,7 +5990,18 @@
   "‘젠슨황사태’여파…NDAA에대중‘반도체통제3법’모두반영",
   "[GAM]엔비디아공급망의숨겨진연결고리'리퉁전자'…미중패권경쟁新...",
   "금감원,AI해킹확산에보험사·GA보안'고삐'…수수료변칙영업도정...",
-  "현대카드,해킹공격으로가맹점정보80만건유출"
+  "현대카드,해킹공격으로가맹점정보80만건유출",
+  "지란지교소프트,'나모크로스뷰어'문서열람·보안기능강화",
+  "글로벌스타트업축제'컴업2026'개막…역대최대규모",
+  "배경훈부총리\"양자내성암호전환시점,더앞당길수있어\"",
+  "엘티메트릭,대용량라이다뷰어무료배포",
+  "네이버클라우드\"보안독파모,국방AX사업에도활용\"",
+  "이해진,네이버경영진소집…AI위기돌파주문",
+  "LG유플러스,'6G비전페스트2026'참가…AI·통신결합미래서비스공...",
+  "SOOP도해킹에이용자개인정보유출…취약점공격",
+  "SOOP해킹에회원개인정보유출…피해규모비공개",
+  "SOOP,외부해킹으로회원개인정보유출…\"아이디·인증토큰등포함\"",
+  "전수점검에도금융권해킹확산…보안체계재정비시급"
  ],
  "recent_sigs": [
   [
@@ -7039,9 +7039,13 @@
   [
    "2026-12-09T14:48:15.934124+09:00",
    "미중 공급망의 연결고리 리퉁전자 숨겨진 패권경쟁"
+  ],
+  [
+   "2026-12-09T14:50:25.064926+09:00",
+   "보안체계 금융권 확산 전수점검에도 재정비 시급"
   ]
  ],
- "last_run": "2026-12-09T14:48:40.336736+09:00",
+ "last_run": "2026-12-09T14:50:47.156692+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
