@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "http://www.sisunnews.co.kr/news/articleView.html?idxno=251320",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990174.html",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090128&t=NN",
-  "https://www.imaeil.com/page/view/2026120914394892675",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950265.html",
-  "https://www.jemin.com/news/articleView.html?idxno=850939",
-  "http://www.paxetv.com/news/articleView.html?idxno=289036",
   "http://www.paxetv.com/news/articleView.html?idxno=289037",
   "https://www.edaily.co.kr/News/Read?newsId=03516166645676880&mediaCodeNo=257",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=305879",
@@ -2999,16 +2992,16 @@
   "https://news.mtn.co.kr/article/2026121008124266015",
   "https://www.mk.co.kr/article/12230585",
   "https://www.etoday.co.kr/news/view/2659080",
-  "https://www.joongang.co.kr/article/25486272"
+  "https://www.joongang.co.kr/article/25486272",
+  "https://www.donga.com/news/Economy/article/all/20261210/135173930/2",
+  "https://www.news1.kr/finance/general-stock/6381897",
+  "https://www.dt.co.kr/article/12099912",
+  "https://www.hankyung.com/article/2026121006277",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512782",
+  "https://www.ngonews.kr/news/articleView.html?idxno=245641",
+  "https://www.epnc.co.kr/news/articleView.html?idxno=410989"
  ],
  "seen_titles": [
-  "SOOP도해킹에이용자개인정보유출…취약점공격",
-  "SOOP해킹에회원개인정보유출…피해규모비공개",
-  "SOOP,외부해킹으로회원개인정보유출…\"아이디·인증토큰등포함\"",
-  "전수점검에도금융권해킹확산…보안체계재정비시급",
-  "통신3사'6G비전페스트2026'서AI기반미래기술공개",
-  "계룡시,주거용위반건축물양성화...전용면적85㎡이하다세대주택...",
-  "사이오닉에이아이,공공업무특화AI기능선봬…실무자활용교육진...",
   "삼전19조빅딜에상한가찍은‘삼성공조’…“삼성과무관합니다”결...",
   "삼성전자19조베팅'냉각시장'경쟁뜨겁다…\"AI인프라투자에새먹거...",
   "902일만에발견한전산오류…전자금융사고보고기한법제화추진",
@@ -6001,7 +5994,14 @@
   "엔비디아,젠슨황기본연봉1달러로삭감…분기보고서지연제출",
   "복귀한젠슨황연봉1300원받는다…미확정주식보상도포기",
   "엔비디아,분기보고서마감일에극적제출⋯젠슨황연봉은1달러[마켓...",
-  "양자컴퓨터해킹공포진정에비트코인5%대반등…폭은작아"
+  "양자컴퓨터해킹공포진정에비트코인5%대반등…폭은작아",
+  "美금리인상에도뉴욕증시낙폭만회…반도체주뒷심",
+  "美반도체급등…프리마켓삼성전자3%·SK하이닉스5%상승",
+  "삼전3.8%·하닉4.9%급등…프리마켓반도체훈풍",
+  "엔비디아돌아온젠슨황…연봉150만달러서1달러로'뚝'",
+  "엔비디아최악시나리오피했다…한미반도체·리노공업·삼성전자·SK하...",
+  "엔비디아,젠슨황연봉1달러로삭감…1억8900만달러주식도포기",
+  "지니언스\"AI해킹위협속EDR공공조달시장1위수성\"…3분기49.6%점..."
  ],
  "recent_sigs": [
   [
@@ -6397,7 +6397,7 @@
    "양자컴퓨터 작아 진정에 반등 폭은 비트코인 공포"
   ]
  ],
- "last_run": "2026-12-10T08:16:33.515748+09:00",
+ "last_run": "2026-12-10T08:18:32.488176+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
