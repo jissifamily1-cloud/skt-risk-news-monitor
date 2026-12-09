@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newstomato.com/ReadNews.aspx?no=1321665&inflow=N",
-  "https://zdnet.co.kr/view/?no=20261124101239",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=717408",
-  "http://www.newstomato.com/ReadNews.aspx?no=1321495&inflow=N",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2495802",
-  "https://www.hankyung.com/article/202611233202g",
-  "https://www.sedaily.com/article/20117764",
-  "http://www.newsprime.co.kr/news/article.html?no=756010",
   "https://www.cnbizm.com/news/articleView.html?idxno=322285",
   "https://www.yna.co.kr/view/AKR20261123020900017?input=1195m",
   "https://economist.co.kr/article/view/ecn202611180029",
@@ -2999,17 +2991,17 @@
   "https://www.boannews.com/news/articleView.html?idxno=147884",
   "https://www.koreareport.co.kr/news/articleView.html?idxno=55712",
   "https://www.cstimes.com/news/articleView.html?idxno=731236",
-  "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89650"
+  "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89650",
+  "https://news.tf.co.kr/read/economy/2398872.htm",
+  "https://www.mt.co.kr/industry/2026/12/09/2026120910444683243",
+  "https://zdnet.co.kr/view/?no=20261209133855",
+  "https://www.etnews.com/20261209000241",
+  "https://www.sentv.co.kr/article/view/sentv202612090156",
+  "https://www.eroun.net/news/articleView.html?idxno=98191",
+  "https://www.mk.co.kr/article/12229842",
+  "https://www.bloter.net/news/articleView.html?idxno=680831"
  ],
  "seen_titles": [
-  "\"고객님,AI세요?\"⋯통신사,AI에이전트전화에어떻게대응하나[QnA]",
-  "사람대신전화걸고계약하는AI…업무대리어디까지",
-  "\"AI커닝,꼼짝마\"…빅테크는메타데이터,이통사는통신사실확인자료...",
-  "싱가포르이통시장3사체제복귀…요금경쟁장기화에통합수순",
-  "보이스피싱위험가족에게알린다…LGU+,'가족보호알리미'출시",
-  "이통사가국민선정‘맛집’?…이유알고보니“그럴만하네”",
-  "(알뜰폰의역설)②자회사규제강화나선국회…통신3사쏠림커지나",
-  "SKT·KT·LG유플·네이버,AI에이전트가건고객센터상담막는다",
   "단기할인·경품혜택에알뜰폰끼리번호이동사상최대",
   "(알뜰폰의역설)①성장둔화에도매대가난항…통신3사저가요금제공세",
   "휴대폰명의도용막는'가입제한서비스'···기존가입자는직접챙겨...",
@@ -6001,7 +5993,15 @@
   "경찰청-KISA,병원노린랜섬웨어'나이트스파이어'주의보",
   "언론인출신권로미부사장,SK그룹홍보총괄",
   "HD현대1%나눔재단,대구아동복지시설에1억원지원",
-  "사이버보안'급소'된클라우드...잇따르는해킹에경고등"
+  "사이버보안'급소'된클라우드...잇따르는해킹에경고등",
+  "CDMA성공신화30년…배경훈\"6G로통신산업재도약\"[TF현장]",
+  "\"韓AI반도체,선수만있고팀없다\"…최종현학술원보고서발간",
+  "비드래프트,AI재학습없이한국어정답률4.7배높였다",
+  "초격차스타트업3곳,베를린국제무대서수상…에스와이피글로벌IR...",
+  "KT,6G비전페스트서AI연산지원하는차세대통신망공개",
+  "엔비디아·MS·오픈AI·노션,AI에이전트표준동맹출범…업무문맥...",
+  "“AI해킹시도없다”단언한행안부장관...이젠“가능성배제않해...",
+  "[어바웃C]'CPO·CISO겸직'장선영현대카드상무,80만건해킹수습·..."
  ],
  "recent_sigs": [
   [
@@ -7071,9 +7071,13 @@
   [
    "2026-12-09T13:40:26.639225+09:00",
    "출신 부사장 권로미 언론인 총괄 홍보 SK그룹"
+  ],
+  [
+   "2026-12-09T13:42:14.694853+09:00",
+   "업무 MS 동맹 노션 출범 문맥 표준 에이전트"
   ]
  ],
- "last_run": "2026-12-09T13:40:41.849296+09:00",
+ "last_run": "2026-12-09T13:42:34.291796+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
