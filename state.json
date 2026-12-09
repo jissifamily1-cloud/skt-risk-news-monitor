@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/09/20261209019008?wlog_tag3=naver",
-  "https://www.segye.com/newsView/20261208515087?OutUrl=naver",
-  "https://www.segye.com/newsView/20261208513282?OutUrl=naver",
-  "https://www.hani.co.kr/arti/politics/politics_general/1291139.html",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883848&plink=ORI&cooper=NAVER",
-  "https://www.edaily.co.kr/News/Read?newsId=01213606645676880&mediaCodeNo=257",
   "https://www.newsis.com/view/NISX20261209_0003901069",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512289",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512286",
@@ -2999,15 +2993,15 @@
   "https://www.inthenews.co.kr/news/article.html?no=95688",
   "http://www.yonhapnewstv.co.kr/news/AKR20261209135335923",
   "https://www.globalepic.co.kr/view.php?ud=2026120913522679086cf2d78c68_29",
-  "https://www.newsis.com/view/NISX20261209_0003901791"
+  "https://www.newsis.com/view/NISX20261209_0003901791",
+  "https://www.segye.com/newsView/20261209507087?OutUrl=naver",
+  "https://www.mstoday.co.kr/news/articleView.html?idxno=200737",
+  "https://www.the-today.com/news/articleView.html?idxno=94838",
+  "https://www.thepowernews.co.kr/view.php?ud=2026120913535229176cf2d78c68_7",
+  "https://www.chosun.com/economy/tech_it/2026/12/09/BYWQWYOZARDF7KF7PCEJH7LJIM/",
+  "https://www.segye.com/newsView/20261209509533?OutUrl=naver"
  ],
  "seen_titles": [
-  "“암호해독에AI사용금지”앤트로픽,새정책도입",
-  "비트코인추락에...앤트로픽,자사AI모델암호해독활용금지",
-  "비트코인추락에…앤트로픽,자사AI모델암호해독활용금지",
-  "AI코딩비용부담커진다…구글,고성능제미나이API가격두배로",
-  "마이크로소프트“AI가인간통제벗어나고있다”…위험기능법적금...",
-  "앤트로픽,클로드암호해독악용막는다…사이버보호조치강화",
   "온라인성착취감시부터의료·쉼터지원까지…서울시안심온센터,청소...",
   "\"내가할일을'피클'에게\"…AI에이전트시장'토종·외산'격돌",
   "미안보국\"AI기술발전늦추지않아...스파이위협에공동대응\"",
@@ -6001,13 +5995,15 @@
   "최종현학술원,AI반도체경쟁핵심은'고객맞춤형시스템’…미래전략...",
   "구글나노바나나3직접써보니…경쟁사대비아쉬운결과물?",
   "에스와이피,독일베를린서글로벌IR진행…국내스타트업3곳수상",
-  "해킹도벅찬데AI에이전트결제까지확산…카드사보안대응과제는"
+  "해킹도벅찬데AI에이전트결제까지확산…카드사보안대응과제는",
+  "MS도AI속도조절론동참…美정부에규제촉구",
+  "美기술주반등에도코스피후퇴…'슈퍼목요일'긴장",
+  "SK텔레콤희망퇴직으로15%짐싼다…마케팅·네트워크일부통합추진",
+  "에스와이피,베를린IR서투자미팅40여건…스타트업3곳수상",
+  "‘공용관리실’도해킹에뚫려...클라우드공용망보안구멍비상",
+  "챗GPT가짜준시나리오대로8명살해…무력화된오픈AI안전장치도마..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-09T07:56:15.753106+09:00",
-   "인간 초당적 벗어나고 MS 안전법 있다 통제 촉구"
-  ],
   [
    "2026-12-09T07:58:16.818097+09:00",
    "차량의 기지국이 로봇 6G 두뇌 통신 진화한다 페스 ~SKT 비전"
@@ -7095,9 +7091,17 @@
   [
    "2026-12-09T13:56:15.381724+09:00",
    "확산 결제까지 대응 에이전트 카드사 과제는 벅찬데 해킹도 보안"
+  ],
+  [
+   "2026-12-09T13:58:16.516318+09:00",
+   "챗GPT가 안전장치 시나리오대로 짜준 살해 도마 8명 무력화된"
+  ],
+  [
+   "2026-12-09T13:58:16.516318+09:00",
+   "뚫려 관리실 공용망 해킹에 공용 보안 클라우드 구멍 비상"
   ]
  ],
- "last_run": "2026-12-09T13:56:34.118235+09:00",
+ "last_run": "2026-12-09T13:58:37.917844+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
