@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "http://coinreaders.com/276983",
-  "https://view.asiae.co.kr/article/2026120808532961686",
-  "https://www.g-enews.com/view.php?ud=202612071446033590923c501012_1",
-  "https://www.news1.kr/bio/welfare-medical/6380204",
-  "https://www.m-i.kr/news/articleView.html?idxno=2028621",
-  "https://www.joongang.co.kr/article/25485707",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003137",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721502",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=905993",
-  "https://www.insight.co.kr/news/585329",
-  "https://www.yna.co.kr/view/AKR20261208166700054?input=1195m",
   "http://www.rookie.co.kr/news/articleView.html?idxno=132011",
   "http://www.inews24.com/view/2035244",
   "http://www.osen.co.kr/article/G1112920817",
@@ -2999,20 +2988,20 @@
   "https://www.epnc.co.kr/news/articleView.html?idxno=410942",
   "https://www.mt.co.kr/tech/2026/12/09/2026120909392076015",
   "https://www.etnews.com/20261209000094",
-  "https://www.ezyeconomy.com/news/articleView.html?idxno=242644"
+  "https://www.ezyeconomy.com/news/articleView.html?idxno=242644",
+  "https://www.news1.kr/it-science/security-hacking/6380529",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721624",
+  "https://www.news1.kr/world/international-economy/6380754",
+  "https://www.widedaily.com/news/articleView.html?idxno=305997",
+  "https://www.peoplewatch.co.kr/article/view/ppw202612090006",
+  "http://www.beyondpost.co.kr/view.php?ud=20261209094706588be44c0aacd_30",
+  "http://coinreaders.com/277200",
+  "https://www.wikitree.co.kr/articles/1181611",
+  "https://www.etnews.com/20261209000101",
+  "https://www.etnews.com/20261209000099",
+  "https://www.boannews.com/news/articleView.html?idxno=147872"
  ],
  "seen_titles": [
-  "김장겸\"방송이어신문·뉴스통신까지…李정권,전방위여론통제획...",
-  "개인넘어기업으로,VDI도무력화...사이버테러안전지대없다",
-  "KAI,시너지IB투자와우주항공혁신기업지원협력",
-  "KAI,시너지IB투자와항공우주유망기업발굴맞손",
-  "NHN클라우드·LGCNS잇단사이버침해…국가·기업정보자산'위협'",
-  "비트코인,나스닥·테슬라폭락에도버텼다…연준금리인상충격도이...",
-  "디지털엑스\"비트코인30%급락,확인되지않은공포가키워\"",
-  "[2027증시기상도①]상저하고vs상고하저…코스피반등기대속향방...",
-  "의료정보지키고진료공백막는다…민관보안협의체출범",
-  "추경호대구시장,최태원회장과AI인재양성·투자확대논의",
-  "중국,엔비디아AI칩동남아밀수길막히자유럽으로우회반입",
   "삼성넥스트새수장에알버트김…삼성·SK,글로벌투자경쟁가속",
   "한국예탁결제원도해킹공격...자본시장핵심인프라까지뚫리나",
   "예탁결제원증권대행사이트해킹공격…개인주주정보유출",
@@ -6001,7 +5990,18 @@
   "오픈AI,정기현신임한국대표선임…국내소비자사업총괄",
   "KT,로봇두뇌역할에드론탐지까지…6G기술선보인다",
   "우리금융그륩,보안관제'자동차단'체제로…AI해킹골든타임줄인다",
-  "카드사·금융유관기관까지뚫렸다...금융권해킹확산에당국비상"
+  "카드사·금융유관기관까지뚫렸다...금융권해킹확산에당국비상",
+  "대통령님,오늘도저는다털렸습니다[강은성의감]",
+  "레드햇,'레드햇AI3.6'에오픈셸탑재...격리된환경에서AI에이전트...",
+  "\"AI발메모리슈퍼사이클균열\"…1년내가격정점전망에목표가하향",
+  "지슨,iM뱅크와무선백도어탐지시스템공급계약…금융권보안영토...",
+  "[2026재계승계지도]①바이오에서수펙스로…SK최윤정,그룹경영수업...",
+  "코스피,FOMC경계감속1.6%하락출발…삼전·닉스동반약세",
+  "엔비디아(NVDA)이사회줄소송위기...공시위반벼랑끝",
+  "“어느브랜드가좋을까?”…AI에가전제품추천물었더니'반전'",
+  "[신간]망중립성정책지침서…'AI시대,인터넷패러다임의전환'",
+  "케이업김정열대표,중기부장관상수상…병원AI검색최적화시장선...",
+  "[카드뉴스]\"올리브영790명유출,일반고객은45명뿐?\"…해킹아닌'시..."
  ],
  "recent_sigs": [
   [
@@ -6883,9 +6883,29 @@
   [
    "2026-12-09T09:52:15.425700+09:00",
    "유관기관까지 비상 금융 확산에 당국 금융권 카드사 뚫렸다"
+  ],
+  [
+   "2026-12-09T09:54:14.852831+09:00",
+   "수펙스로 경영수업 최윤정 SK 바이오에서"
+  ],
+  [
+   "2026-12-09T09:54:14.852831+09:00",
+   "인터넷 정책 지침서 중립성 시대 패러다임의"
+  ],
+  [
+   "2026-12-09T09:54:14.852831+09:00",
+   "위반 NVDA 공시 줄소송 이사회 위기 벼랑"
+  ],
+  [
+   "2026-12-09T09:54:14.852831+09:00",
+   "최적화 중기부 수상 병원 시장 케이업 대표 검색 김정열 장관상"
+  ],
+  [
+   "2026-12-09T09:54:14.852831+09:00",
+   "일반 아닌 790명 유출 올리브영 45명뿐 고객은"
   ]
  ],
- "last_run": "2026-12-09T09:52:40.047423+09:00",
+ "last_run": "2026-12-09T09:54:46.897633+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
