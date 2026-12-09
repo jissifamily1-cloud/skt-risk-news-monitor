@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newstomato.com/ReadNews.aspx?no=1323577&inflow=N",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=305891",
-  "https://www.kukinews.com/article/view/kuk202612090131?mtm_campaign=naver",
-  "https://www.news1.kr/it-science/cc-newmedia/6381110",
-  "https://www.joongangenews.com/news/articleView.html?idxno=569819",
   "https://www.ddaily.co.kr/page/view/2026120914581745707",
   "http://www.opinionnews.co.kr/news/articleView.html?idxno=148118",
   "https://www.hankyung.com/article/202612098138r",
@@ -2999,14 +2994,14 @@
   "https://www.m-i.kr/news/articleView.html?idxno=2029265",
   "https://www.edaily.co.kr/News/Read?newsId=01951606645677208&mediaCodeNo=257",
   "https://www.m-i.kr/news/articleView.html?idxno=2029281",
-  "https://www.tfmedia.co.kr/news/article.html?no=209630"
+  "https://www.tfmedia.co.kr/news/article.html?no=209630",
+  "https://biz.sbs.co.kr/article_hub/20000351874?division=NAVER",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093380",
+  "https://biz.sbs.co.kr/article_hub/20000351875?division=NAVER",
+  "https://www.ajunews.com/view/20261210081615607",
+  "https://www.kyeonggi.com/article/20261210580032"
  ],
  "seen_titles": [
-  "이통3사,‘6G비전페스트’서미래통신기술공개…피지컬AI시대준...",
-  "고점대비68%폭락한비트코인,425일간의약세/디지털금의위기인가...",
-  "30대그룹,기술·연구임원10년새500여명늘어…비중·증가폭모두...",
-  "美5개주,앤스로픽지수조기편입반발…\"연기금위험노출\"",
-  "SOOP,외부해킹으로일부회원개인정보유출",
   "현대카드,해킹으로가맹점주개인정보80만건유출",
   "S2W,자율형AI모의해킹플랫폼아트라출시...상시취약점점검지원",
   "HD현대1%나눔재단'제7차다함께나눔프로젝트'행사진행·'제4회HD현대...",
@@ -6001,7 +5996,12 @@
   "매파연준에출렁...워시발언에낙폭줄이며혼조[뉴욕증시]",
   "구글양자보고서에비트코인6.5%↑…가상자산주동반강세",
   "'불륜추문'젠슨황연봉1달러…2천500억원주식보상박탈",
-  "루비오美국무\"반도체유출·수출통제위반,완전하고철저히조사\""
+  "루비오美국무\"반도체유출·수출통제위반,완전하고철저히조사\"",
+  "[굿모닝마켓]뉴욕증시,매파연준에출렁…낙폭만회하며보합권마감",
+  "[뉴욕증시]매파적FOMC에도반도체주반등…나스닥0.16%↑",
+  "[기업이슈]피지컬AI기대감에…모처럼웃은현대차그룹주",
+  "SKT,노타와'A.XK2'경량화…AI응답속도·처리효율높여",
+  "복귀한젠슨황,연봉1달러로삭감…현금·주식보상도중단"
  ],
  "recent_sigs": [
   [
@@ -6413,7 +6413,7 @@
    "큐네스티 관계를 씨엔티테크 세대의 새로운 NXVP 시장으로 시놀"
   ]
  ],
- "last_run": "2026-12-10T08:26:32.815384+09:00",
+ "last_run": "2026-12-10T08:28:32.158509+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
