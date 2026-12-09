@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261208186900017?input=1195m",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890258.html",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890256.html",
-  "https://news.jtbc.co.kr/article/NB12331999?influxDiv=NAVER",
-  "https://www.xportsnews.com/article/2227244",
-  "https://tjmbc.co.kr/NewsArticle/877778",
-  "https://www.news1.kr/society/court-prosecution/6380367",
-  "https://www.tbc.co.kr/news/view?pno=20261208154713AE09797&id=214308",
   "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024320",
   "https://www.news1.kr/sports/baseball/6380362",
   "http://coinreaders.com/277027",
@@ -2999,17 +2991,17 @@
   "https://econotimes.com/Hayes-Warns-AI-Driven-Cyberattacks-Could-Spur-Fed-Intervention-1784772",
   "https://www.jemin.com/news/articleView.html?idxno=850914",
   "https://www.gukjenews.com/news/articleView.html?idxno=3776711",
-  "https://biz.chosun.com/it-science/ict/2026/12/09/FSKP5VPOBNC4NK576224D7URDQ/"
+  "https://biz.chosun.com/it-science/ict/2026/12/09/FSKP5VPOBNC4NK576224D7URDQ/",
+  "https://www.hani.co.kr/arti/society/society_general/1291125.html",
+  "https://www.polinews.co.kr/news/articleView.html?idxno=750307",
+  "https://www.sportsseoul.com/news/read/1655421",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3776712",
+  "http://enews.imbc.com/News/RetrieveNewsInfo/527572",
+  "https://www.cstimes.com/news/articleView.html?idxno=731252",
+  "https://www.munhwa.com/article/11637410",
+  "https://www.metroseoul.co.kr/article/20261209500371"
  ],
  "seen_titles": [
-  "예탁결제원증권대행홈페이지′외부해킹정황′",
-  "‘2026시상식’KIA김도영독무대",
-  "피델리티3억4000만달러유입에비트코인ETF자금이탈멈췄다",
-  "KTandNvidiatoExpandPartnershipinAI-PoweredTelecommunications",
-  "한국예탁결제원도해킹…주주정보유출",
-  "市,지역하도급률'37.02%'목표치초과달성",
-  "AI비서닷츠로일할땐음성으로…\"고민만말해도답변품질달라\"",
-  "LG엔솔공장2곳은사흘째중단…LG그룹이틀째'클라우드'차단",
   "NHN페이코600만명개인정보유출…동시다발해킹피해'비상'",
   "해킹당한NHN페이코'개인정보570만건유출'서울청이수사",
   "구자욱\"어젯밤부터생각,제대로표현하고싶었다\"…팬들위해편지준...",
@@ -6001,7 +5993,15 @@
   "HayesWarnsAI-DrivenCyberattacksCouldSpurFedIntervention",
   "삼성전자,SKT·KT와피지컬AI실증성공…산업용로봇부터6G까지기술...",
   "HD현대·SK,취약계층주거환경개선확대…전국73개시설·69가구지원",
-  "MS“AI,인간통제벗어나는중…정부가위험모델출시막을권한가..."
+  "MS“AI,인간통제벗어나는중…정부가위험모델출시막을권한가...",
+  "노소영‘건강상불출석’에공소청“칡캐고아프리카가”…법원은...",
+  "한화시스템,태양광400㎿사업수주···AI에너지관리로사업영역...",
+  "노시환ML진출무산은아쉽지만…‘5년만의GG’강백호“한편으론...",
+  "창원시,제야의종타종행사시민참여자모집",
+  "배두나,박병은과6년만에'가족계획2'로…\"애틋했다\"",
+  "KT,통신국사활용한AI엣지와로봇전시·기술체험등…6G비전페스...",
+  "[단독]해킹홍역치른뒤에이제야…관제인프라‘4중방어막’구축",
+  "LG전자,해킹여파에사흘째사내업무시스템‘먹통’"
  ],
  "recent_sigs": [
   [
@@ -7299,9 +7299,17 @@
   [
    "2026-12-09T11:52:15.879103+09:00",
    "두려운 부른 노래 가장 군인들이 순간 영국"
+  ],
+  [
+   "2026-12-09T11:56:15.561171+09:00",
+   "치른 4중 홍역 방어막 구축 관제 이제야 뒤에 인프라"
+  ],
+  [
+   "2026-12-09T11:56:15.561171+09:00",
+   "사흘째 LG전자 업무시스템 먹통 여파에 사내"
   ]
  ],
- "last_run": "2026-12-09T11:54:31.425728+09:00",
+ "last_run": "2026-12-09T11:56:34.715544+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
