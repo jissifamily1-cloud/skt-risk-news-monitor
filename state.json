@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://news.jtbc.co.kr/article/NB12332316?influxDiv=NAVER",
-  "https://www.etnews.com/20261210000255",
-  "http://enews.imbc.com/News/RetrieveNewsInfo/527704",
-  "https://www.naeil.com/news/read/611848",
   "https://www.naeil.com/news/read/611937",
   "https://ditoday.com/%ec%98%a4%ed%94%88ai-%ec%8b%a0%ea%b7%9c-%ec%b1%97gpt-%ec%95%88%ec%a0%84%ec%9e%a5%ec%b9%98-%eb%b0%9c%ed%91%9c-%ed%8f%ad%eb%a0%a5-%ec%9c%84%ed%97%98-%ea%b0%90%ec%a7%80%ed%95%98%eb%a9%b4-%eb%8c%80/",
   "https://www.gukjenews.com/news/articleView.html?idxno=3778010",
@@ -2999,13 +2995,13 @@
   "https://basketkorea.com/news/newsview.php?ncode=1065555696370639",
   "https://www.safetimes.co.kr/news/articleView.html?idxno=248421",
   "https://www.munhwa.com/article/11637903",
-  "https://biz.sbs.co.kr/article_hub/20000352103?division=NAVER"
+  "https://biz.sbs.co.kr/article_hub/20000352103?division=NAVER",
+  "https://www.maniareport.com/view.php?ud=2026121107031810191b55a0d56_19",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69327",
+  "https://www.mediapen.com/news/view/1144041",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003125"
  ],
  "seen_titles": [
-  "AI시대이용자보호새과제는…동의의결제도입등논의",
-  "[6G비전페스트2026]에릭슨·노키아·화웨이총출동…韓협력모색",
-  "차주영·유연석,50년뛰어넘는파격로맨스…'나의트로이카'출연",
-  "청와대,국가사이버안보전략발표…국가보안AI개발",
   "아이스크림미디어,45만명정보유출",
   "오픈AI,신규챗GPT안전장치발표...폭력위험감지하면대화종료한다",
   "함안군,대암이태준선생추모기념식개최…게르체험관현판제막",
@@ -6001,7 +5997,11 @@
   "[BK프리뷰]‘전체3순위고찬유데뷔임박’SK,화력살아난KCC와격...",
   "[오늘의주요일정·11일]천대엽대법원장권한대행첫출근",
   "[속보]‘엔비디아5.5%급락’…금리인상+AI거품우려까지...뉴욕증시...",
-  "[이슈분석]'트럼프식다자주의'시험대G20임박…미중회담주목"
+  "[이슈분석]'트럼프식다자주의'시험대G20임박…미중회담주목",
+  "'성적이좋았어도잡았을까?'김현수이어홍창기까지놓친LG…차명석...",
+  "\"연준금리정책미쳤다\"트럼프격앙…AI투자불안에뉴욕증시2%대급...",
+  "[美증시]IBM최고경영자\"10년내양자컴퓨팅서연간300억달러매출\"",
+  "엔비디아,中밀반출차단위해해외AI칩임대추진"
  ],
  "recent_sigs": [
   [
@@ -6257,7 +6257,7 @@
    "다자주의 임박 주목 트럼프식 미중회담 G20 시험대"
   ]
  ],
- "last_run": "2026-12-11T07:06:42.661410+09:00",
+ "last_run": "2026-12-11T07:08:31.541690+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
