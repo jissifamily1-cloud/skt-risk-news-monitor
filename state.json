@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mediapen.com/news/view/1143704",
-  "https://www.newsis.com/view/NISX20261210_0003902887",
-  "https://www.news1.kr/world/usa-canada/6381227",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=173914",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=148140",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=306823",
-  "https://www.newsis.com/view/NISX20261210_0003902918",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=306824",
   "https://news.mtn.co.kr/article/2026121008124266015",
   "https://www.mk.co.kr/article/12230585",
   "https://www.etoday.co.kr/news/view/2659080",
@@ -2999,17 +2991,17 @@
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=196085",
   "https://view.asiae.co.kr/article/2026120914320088192",
   "https://www.bloter.net/news/articleView.html?idxno=680981",
-  "https://www.seoulfn.com/news/articleView.html?idxno=645514"
+  "https://www.seoulfn.com/news/articleView.html?idxno=645514",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3778505",
+  "https://www.etnews.com/20261210000497",
+  "https://www.newsis.com/view/NISX20261210_0003904303",
+  "https://www.mk.co.kr/article/12231252",
+  "https://www.newsis.com/view/NISX20261210_0003904268",
+  "https://news.mtn.co.kr/article/2026121016300098503",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887472&plink=ORI&cooper=NAVER",
+  "https://www.etnews.com/20261210000498"
  ],
  "seen_titles": [
-  "비트코인,'해킹우려과도'구글보고서훈풍에급등…5만달러회복",
-  "EU,한국부품등'메이드인유럽'인정놓고이견…합의못해",
-  "45초만에뚫린챗GPT안전장치…8명숨진총기난사의시작",
-  "美매파적금리인상에도...반도체주뛰며뉴욕증시는'선방'",
-  "마이크론,자사주매입제한풀리면서주가11%급등",
-  "[굿모닝!글로벌뉴욕증시]FOMC금리인상에도매수세유입되며혼조마...",
-  "'슈퍼목요일'프리마켓서삼성전자4%↑SK하닉5%↑",
-  "[박정식의국내주식시황]반도체섹터저가매수세재유입으로증시반...",
   "엔비디아,젠슨황기본연봉1달러로삭감…분기보고서지연제출",
   "복귀한젠슨황연봉1300원받는다…미확정주식보상도포기",
   "엔비디아,분기보고서마감일에극적제출⋯젠슨황연봉은1달러[마켓...",
@@ -6001,7 +5993,15 @@
   "[게임NOW]넷마블·펄어비스·컴투스·카카오게임즈·넥슨",
   "[크립토레이더]‘앤스로픽주식이20종류?’…토큰화증권‘파편화...",
   "'모두의AI'출격앞둔SKT,노타와손잡은이유는",
-  "[일문일답]\"중소금융사해킹피해60억원···고객자금탈취없어\""
+  "[일문일답]\"중소금융사해킹피해60억원···고객자금탈취없어\"",
+  "울산항만공사,2026년항만보안우수사례경진대회'최우수상'수상",
+  "KIET“산단피지컬AI공동학습시급…데이터기준없으면해외테스트...",
+  "[올댓차이나]대만증시,美반도체주급등에반등마감…0.64%↑",
+  "래미안아니어도쓴다…삼성물산주거관리앱'홈닉'인기",
+  "스타링크이어아마존도韓오나…아마존레오\"이통사와경쟁아닌협...",
+  "금융위,해킹피해계좌경찰신고전에도즉시동결",
+  "'불륜의대가'젠슨황연봉1달러…임시CEO였던임원은돈방석",
+  "“양자컴해킹공포벗어나제도권안착원년으로”…포스텍블록체인..."
  ],
  "recent_sigs": [
   [
@@ -6879,9 +6879,17 @@
   [
    "2026-12-10T17:36:17.202591+09:00",
    "모두의 출격 ~SKT 앞둔 손잡은 노타와 이유는"
+  ],
+  [
+   "2026-12-10T17:38:16.415479+09:00",
+   "아닌 아마존 아마존도 이통사와 스타링크 경쟁 오나 레오 이어"
+  ],
+  [
+   "2026-12-10T17:38:16.415479+09:00",
+   "공포 제도권 안착 벗어나 양자컴 블록체인 포스텍 원년으로"
   ]
  ],
- "last_run": "2026-12-10T17:36:36.720478+09:00",
+ "last_run": "2026-12-10T17:38:38.715144+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
