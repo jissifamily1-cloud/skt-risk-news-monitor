@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.womennews.co.kr/news/articleView.html?idxno=285510",
-  "https://www.khan.co.kr/article/202612092032005",
-  "https://www.khan.co.kr/article/202612092036035",
-  "http://www.worktoday.co.kr/news/articleView.html?idxno=93536",
-  "http://www.osen.co.kr/article/G1112921280",
-  "https://biz.heraldcorp.com/article/10963554",
-  "https://www.yna.co.kr/view/PYH20261209215300530?input=1196m",
-  "https://www.segye.com/newsView/20261209515414?OutUrl=naver",
-  "http://www.4th.kr/news/articleView.html?idxno=2123832",
   "https://www.businesskorea.co.kr/news/articleView.html?idxno=283337",
   "https://www.thepublic.kr/news/articleView.html?idxno=330776",
   "https://news.knn.co.kr/news/article/195589",
@@ -2999,18 +2990,18 @@
   "https://www.edaily.co.kr/News/Read?newsId=02768326645677208&mediaCodeNo=257",
   "http://www.newstomato.com/ReadNews.aspx?no=1323672&inflow=N",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=669673",
-  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723854"
+  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723854",
+  "https://econotimes.com/Broadcom-AI-Semiconductor-Revenue-Soars-245-CEO-Does-Not-Reaffirm-230B-FY2028-AI-Target-1785007",
+  "https://www.thepublic.kr/news/articleView.html?idxno=330838",
+  "https://www.datasom.co.kr/news/articleView.html?idxno=211222",
+  "https://kr.aving.net/news/articleView.html?idxno=1818016",
+  "https://www.munhwa.com/article/11637732",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=635107",
+  "https://www.job-post.co.kr/news/articleView.html?idxno=244352",
+  "https://www.munhwa.com/article/11637729",
+  "https://www.newsis.com/view/NISX20261210_0003903415"
  ],
  "seen_titles": [
-  "삼성전자“SKT·KT와피지컬AI실증”",
-  "빅테크들‘AI암호해독’빗장…‘암호권력’독점우려커진다",
-  "경영복귀후체질개선나선이해진의장,AI인프라·해외사업강조",
-  "잠실에서44홈런때린그가‘타자천국’라팍에온다면…‘300홈런’...",
-  "미국에서삼성투자알리는‘이사람’,“지금이한국의황금기”…누...",
-  "최용철소방청장,판교데이터센터배터리안전관리실태점검",
-  "최대어정리끝난FA…이젠‘외야수쟁탈전’",
-  "글로벌항공IT장애…대한항공등예약·발권차질",
-  "SamsungElectronicsDemonstratesPhysicalAIServiceswithSKTeleco",
   "한컴위드,AI위협에PQC전환앞당긴다…\"내년상반기전제품군에적용...",
   "학생이학교서버무단접속...넉달간몰랐다",
   "미의회,대중AI칩·장비봉쇄강화…삼성·SK기존중국공장제외",
@@ -6001,7 +5992,16 @@
   "ASML\"美수출통제강화,기술우위훼손·中보복초래\"",
   "'교사정보등45만건유출'…아이스크림미디어과징금17억",
   "SKT,기지국연동순찰로봇시연",
-  "천안아산역폭파협박의청구서…징역1년에손해배상870만원"
+  "천안아산역폭파협박의청구서…징역1년에손해배상870만원",
+  "BroadcomAISemiconductorRevenueSoars245%;CEODoesNotReaffirm$2",
+  "뉴욕증시,매파연준에S&P500·나스닥장중1%대↓...워시발언에낙폭...",
+  "[분석]같은시장,다른선택···삼성·LG의냉각사업전략",
+  "AI·HPC인프라'저장비용·냉각효율'이관건…HPE,하이브리드스토리...",
+  "택시기사가외교부염탐…英,이란복수국적자기소",
+  "SKT,노타와'A.XK2'경량화…첫응답17.2%빨라졌다",
+  "LG유플러스,구독플랫폼'유독'에AI회의록서비스'티로'출시",
+  "불륜의대가…젠슨황‘연봉1달러’",
+  "엔비디아\"지난해12월메가스피드관련檢대배심소환장받았다\""
  ],
  "recent_sigs": [
   [
@@ -7047,9 +7047,13 @@
   [
    "2026-12-10T11:56:16.653866+09:00",
    "ASML 강화 우위 기술 수출 보복 훼손 통제 초래"
+  ],
+  [
+   "2026-12-10T12:00:41.135804+09:00",
+   "메가스피드 지난해 받았다 12월 소환장 대배심"
   ]
  ],
- "last_run": "2026-12-10T11:58:37.923445+09:00",
+ "last_run": "2026-12-10T12:01:03.664924+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
