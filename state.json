@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://platum.kr/archives/300721",
-  "https://www.theguru.co.kr/news/article.html?no=110869",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=892418",
   "https://www.news1.kr/it-science/cc-newmedia/6381982",
   "https://www.etoday.co.kr/news/view/2659112",
   "https://www.raonnews.com/news/article.html?no=63511",
@@ -2999,12 +2996,12 @@
   "https://www.tokenpost.kr/news/cryptocurrency/452691",
   "https://www.aitimes.com/news/articleView.html?idxno=218296",
   "http://www.gndomin.com/news/articleView.html?idxno=500501",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=306912"
+  "https://www.newsquest.co.kr/news/articleView.html?idxno=306912",
+  "https://www.m-i.kr/news/articleView.html?idxno=2028757",
+  "https://www.ajunews.com/view/20261210143653303",
+  "https://www.newsis.com/view/NISX20261210_0003904345"
  ],
  "seen_titles": [
-  "한국스타트업10곳,베트남하노이'테크페스트'에공동전시관…AI·배...",
-  "현대차보스턴다이내믹스'스팟',美국가핵안보국원전시설사찰훈련...",
-  "오토노머스에이투지,AI사업우수사례",
   "SKT,노타와독자AI모델경량화…응답시간17.2%단축",
   "엔비디아,젠슨연봉1달러로삭감⋯수천억주식보상권도박탈",
   "금융사AI해킹,공격문턱낮아졌다…코딩AI가6분만에접근키발견",
@@ -6001,17 +5998,12 @@
   "금리인상에AI투자부담확대…데이터센터자금조달압박",
   "오픈AI,AI에이전트16개로자동차설계개선…공기저항9.3%감소예측",
   "칼럼-수능AI커닝논란을넘어,외장전두엽시대의생존법(2)",
-  "\"영업현금흐름41.5%반토막·유형자산축소…'보안수혜주'LG씨엔에스..."
+  "\"영업현금흐름41.5%반토막·유형자산축소…'보안수혜주'LG씨엔에스...",
+  "[기획]여행검색부터예약·결제까지…AI發고객확보경쟁본격화",
+  "[기술보안망지키기총력]LG엔솔사태에놀란정부,내년1월핵심기술...",
+  "통신·플랫폼'동의의결제'도입눈앞…방미통위\"면죄부막고신속구..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-10T12:18:16.213670+09:00",
-   "합병 성사 테슬라 협상 스페이스X 중단에도 가능성 내년"
-  ],
-  [
-   "2026-12-10T12:18:16.213670+09:00",
-   "침해 잇단 해킹에 확인 유출은 보험업권 정황 삼성화재 긴장 외부"
-  ],
   [
    "2026-12-10T12:20:28.506995+09:00",
    "검찰 자료 메가스피드 요구 지난해부터 엔비디아에"
@@ -6903,9 +6895,13 @@
   [
    "2026-12-10T18:14:16.042544+09:00",
    "수능 외장 넘어 전두엽 시대의 생존법 칼럼 커닝 논란을"
+  ],
+  [
+   "2026-12-10T18:18:17.408147+09:00",
+   "도입 통신 막고 플랫폼 동의의결제 신속 눈앞 면죄부"
   ]
  ],
- "last_run": "2026-12-10T18:16:33.177014+09:00",
+ "last_run": "2026-12-10T18:18:33.038372+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
