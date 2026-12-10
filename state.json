@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kado.net/news/articleView.html?idxno=2090491",
-  "https://biz.heraldcorp.com/article/10964852",
-  "https://view.asiae.co.kr/article/2026121007591522720",
-  "https://www.ajunews.com/view/20261210075624558",
-  "https://www.newspim.com/news/view/20261209000687",
-  "https://www.m-economynews.com/news/article.html?no=74214",
-  "https://www.newspim.com/news/view/20261210000043",
-  "https://www.etnews.com/20261210000031",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563785",
-  "https://dealsite.co.kr/articles/174390",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448860",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050025.html",
   "http://www.datanews.co.kr/news/article.html?no=148097",
   "https://www.yna.co.kr/view/AKR20261210024400008?input=1195m",
@@ -2999,20 +2988,20 @@
   "https://www.mk.co.kr/article/12231196",
   "https://www.newspim.com/news/view/20261209000320",
   "https://www.boannews.com/news/articleView.html?idxno=147916",
-  "https://www.huffingtonpost.kr/article/262832"
+  "https://www.huffingtonpost.kr/article/262832",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513006",
+  "https://www.mt.co.kr/industry/2026/12/10/2026121012065657188",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513046",
+  "https://www.hankyung.com/article/2026121026531",
+  "https://www.aitimes.com/news/articleView.html?idxno=218316",
+  "http://www.newstomato.com/ReadNews.aspx?no=1323719&inflow=N",
+  "https://www.bigtanews.co.kr/article/view/big202612100021",
+  "https://www.newspim.com/news/view/20261210000041",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=890315",
+  "https://www.busan.com/view/busan/view.php?code=2026121017271207149",
+  "https://www.edaily.co.kr/News/Read?newsId=04050806645677208&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "젠슨황연봉1달러로삭감…주식보상1억8900만달러포기",
-  "이해진,네이버임원진모아전략논의…“AI팩토리·해외사업집중”",
-  "지니언스,AI해킹위협속공공EDR조달시장7년연속1위수성",
-  "메타'뮤즈'韓출시…국내AI에이전트경쟁본격화",
-  "[2027해외유망주]셀레스티카②'500달러돌파'183%상승예고",
-  "AI데이터센터냉각시장급성장...삼성·LG,글로벌주도권경쟁본격화",
-  "엔비디아,젠슨황연봉'1달러'로…2028회계연도까지성과보상도없어",
-  "엔비디아,젠슨황연봉1달러로삭감",
-  "젠슨황연봉1달러만지급…2500억원주식보상도몰수",
-  "스마트폰팔아도적자…삼성,갤럭시AI유료화승부수",
-  "\"매파적FOMC에도불확실성완화…반도체중심코스피회복기대\"",
   "[속보]美금리인상에도삼전4%·닉스5.7%급등…마이크론11%급등",
   "지니언스,공공EDR시장절반확보…AI보안수요잡는다",
   "[마켓뷰]엔비디아발최악시나리오피했다…코스피상승출발전망",
@@ -6001,7 +5990,18 @@
   "'국산AI칩'공공기관서선구매…정부,K팹리스판로지원",
   "[AI그래픽뉴스]오픈AI·앤스로픽충격연구에월가패닉…이사회최우...",
   "정부,국가사이버안보전략수립...국가차원AI보안모델개발추진",
-  "[허프생각]최태원의사업재편과반토막난SK이노베이션주가:34만소..."
+  "[허프생각]최태원의사업재편과반토막난SK이노베이션주가:34만소...",
+  "금융사보안허점에60억원털렸다…금융당국,자금이체차단망구축",
+  "엔씨하이,日ILS서비교견적플랫폼'세모'시연..대만기업과MOU",
+  "양자보안전환서두르는코인업계…비트코인은'합의'관건",
+  "'제번스역설'깨지나…AI사용두배뛸때,매출제자리",
+  "암호학자들,클로드암호해독제한에반발…\"정당한연구도차단\"",
+  "한·미부터미·중까지…'관세·핵잠·전작권'시험대",
+  "[증시오늘]코스피1.71%올라5350선마감",
+  "[AIMY뉴스]10일중국증시'연준추가금리인상부담속AI·반도체선...",
+  "LG유플러스,구독플랫폼'유독'에AI회의록티로출시",
+  "암호체계붕괴위험vs증거없는공포마케팅[AI해킹공포논란]",
+  "한국정보통신법학회,15일동계학술대회…첫학술상시상"
  ],
  "recent_sigs": [
   [
@@ -6867,9 +6867,17 @@
   [
    "2026-12-10T17:28:16.408460+09:00",
    "SK이노베이션 최태원의 34만 주가 사업재편과 반토막"
+  ],
+  [
+   "2026-12-10T17:30:34.689527+09:00",
+   "공포 암호체계 마케팅 위험 증거 붕괴 없는 vs"
+  ],
+  [
+   "2026-12-10T17:30:34.689527+09:00",
+   "학술대회 학술상 한국정보통신법학회 동계 15일 시상"
   ]
  ],
- "last_run": "2026-12-10T17:28:37.434486+09:00",
+ "last_run": "2026-12-10T17:30:56.604323+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
