@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261210_0003902997",
   "http://www.press9.kr/news/articleView.html?idxno=88069",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4448859",
   "https://www.joongangenews.com/news/articleView.html?idxno=570096",
@@ -2999,10 +2998,10 @@
   "https://www.segye.com/newsView/20261210516140?OutUrl=naver",
   "https://www.news1.kr/sports/baseball/6383180",
   "https://futurechosun.com/?p=169340",
-  "https://www.fnnews.com/news/202612101828223079"
+  "https://www.fnnews.com/news/202612101828223079",
+  "https://www.fnnews.com/news/202612101819116946"
  ],
  "seen_titles": [
-  "SKT,노타와독자AI모델몸집줄였다…첫응답시간17%단축",
   "SKT,AI모델응답속도17%개선…노타와'A.XK2'경량화",
   "연준석달만금리인상과엔비디아분기보고서제출등이시각주요뉴스",
   "엔비디아,유예기간마지막날분기보고서제출…공시의무불이행모면",
@@ -6001,7 +6000,8 @@
   "美‘반도체3법’동맹국도대중수출통제압박",
   "프로야구키움,잔류군야수코치로이해창코치영입",
   "[더나은미래경제브리핑]AMRO,내년韓경제4%대성장전망,美연준금...",
-  "내년엔피지컬AI가핵심…국민성장펀드40兆투입한다"
+  "내년엔피지컬AI가핵심…국민성장펀드40兆투입한다",
+  "성능·가격강점은옛말...중국AI모델,미국산에밀려나"
  ],
  "recent_sigs": [
   [
@@ -6903,9 +6903,13 @@
   [
    "2026-12-10T18:26:28.245489+09:00",
    "압박 3법 동맹국도 대중수출 통제 반도체"
+  ],
+  [
+   "2026-12-10T18:32:17.844185+09:00",
+   "성능 밀려나 강점은 모델 미국산에 옛말 중국 가격"
   ]
  ],
- "last_run": "2026-12-10T18:30:54.302084+09:00",
+ "last_run": "2026-12-10T18:32:37.185167+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
