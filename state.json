@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55069",
-  "https://www.news1.kr/it-science/security-hacking/6382485",
-  "https://news.bizwatch.co.kr/article/mobile/2026/12/10/0014",
-  "https://www.joongangenews.com/news/articleView.html?idxno=570088",
-  "https://www.dt.co.kr/article/12099929",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735321",
-  "https://www.sidae.com/article/2026121010380415779",
   "https://www.hankyung.com/article/202612101753i",
   "https://www.dailian.co.kr/news/view/1725697/?sc=Naver",
   "https://www.etnews.com/20261210000178",
@@ -2999,16 +2992,16 @@
   "https://view.asiae.co.kr/article/2026121108112515024",
   "https://www.newsquest.co.kr/news/articleView.html?idxno=306914",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513203",
-  "https://www.chosun.com/economy/tech_it/2026/12/11/MPXUW3BBZJCOTJXUU4H2NQQ6GE/"
+  "https://www.chosun.com/economy/tech_it/2026/12/11/MPXUW3BBZJCOTJXUU4H2NQQ6GE/",
+  "https://www.economytalk.kr/news/articleView.html?idxno=425827",
+  "https://www.edaily.co.kr/News/Read?newsId=01849926645677536&mediaCodeNo=257",
+  "https://zdnet.co.kr/view/?no=20261210113047",
+  "https://news.bbsi.co.kr/news/articleView.html?idxno=4123958",
+  "https://www.fnnews.com/news/202612110746244790",
+  "https://www.ddaily.co.kr/page/view/2026121108143380571",
+  "https://www.yna.co.kr/view/AKR20261211024700008?input=1195m"
  ],
  "seen_titles": [
-  "뻥뚫린반도체수출통제,의도한빈틈일까",
-  "개인정보위,보안취약기업에긴급기술지원…보안전문가연결해준다",
-  "개인정보위,중소기업·공공기관정보보호기술지원나선다",
-  "LG유플러스,유독에AI회의록'티로'출시…AI구독상품13종확대",
-  "금융권해킹47건·60억무단이체…중소금융사보안망죈다",
-  "전금업등해킹으로60억원피해…“등록IP·계좌만허용‘화이트리...",
-  "해킹취약한중소금융사…AI점검·24시간관제지원",
   "최근두달간핀테크40곳해킹피해...60억원무단이체",
   "해킹취약점발견되면서비스중단…금융위,PG·온투업보안규제강화",
   "금융위,핀테크해킹막는다…중소업체웹서비스24시간무상관제",
@@ -6001,7 +5994,14 @@
   "오브젠,AI보안게이트웨이'ZAET'출시…기업데이터보안시장공략",
   "[굿모닝!글로벌뉴욕증시]AI자금조달우려및Fed추가금리인상우려...",
   "LG계열사연쇄해킹에정부나선다…민관합동조사단구성",
-  "‘AI해킹’의습격…사무실구석방치된오랜프린터기까지뚫린다"
+  "‘AI해킹’의습격…사무실구석방치된오랜프린터기까지뚫린다",
+  "\"뮤즈·닷츠로헤쳐모여\"…G마켓·11번가,AI에이전트합류승부수",
+  "美증시급락·강달러쇼크…환율1330원대로상승[외환브리핑]",
+  "개보위,기술지원도우미로...협의회개최시스템가동",
+  "개보위,개인정보유출긴급기술지원본격가동",
+  "'역대최대IPO'이끈앤스로픽CEO아모데이,타임지'올해의인물'선...",
+  "젠슨황,美하원정보위서'베라루빈'임대모델제시…'위치추적'전...",
+  "흥국증권,SK목표가↑…\"호실적·주주환원확대기대\""
  ],
  "recent_sigs": [
   [
@@ -6387,9 +6387,13 @@
   [
    "2026-12-11T08:14:17.486819+09:00",
    "사무실 프린터기까지 습격 방치된 오랜 뚫린다 구석"
+  ],
+  [
+   "2026-12-11T08:16:16.297775+09:00",
+   "확대 기대 SK 주주환원 호실적 목표가 흥국증권"
   ]
  ],
- "last_run": "2026-12-11T08:14:38.914608+09:00",
+ "last_run": "2026-12-11T08:16:37.500782+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
