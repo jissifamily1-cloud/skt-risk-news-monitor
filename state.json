@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etoday.co.kr/news/view/2659071",
-  "https://www.smarttoday.co.kr/ko-kr/articles/114472",
-  "https://biz.sbs.co.kr/article_hub/20000351873?division=NAVER",
-  "https://biz.heraldcorp.com/article/10964840",
-  "http://www.popcornnews.net/news/articleView.html?idxno=143496",
   "https://www.ytn.co.kr/_ln/0104_202612100750344547",
   "https://www.nbntv.co.kr/news/articleView.html?idxno=4028713",
   "https://www.mt.co.kr/tech/2026/12/10/2026121007510999023",
@@ -2999,14 +2994,14 @@
   "https://www.econovill.com/news/articleView.html?idxno=760386",
   "https://www.todayeconomic.com/news/article.html?no=33220",
   "https://www.wolyo.co.kr/news/articleView.html?idxno=321937",
-  "https://www.asiatime.co.kr/article/20261210500445"
+  "https://www.asiatime.co.kr/article/20261210500445",
+  "https://www.news1.kr/it-science/internet-platform/6382986",
+  "https://www.ytn.co.kr/_ln/0101_202612091421503190",
+  "https://www.news1.kr/industry/sb-founded/6383056",
+  "https://www.jejusori.net/news/articleView.html?idxno=509184",
+  "https://www.fnnews.com/news/202612091046032957"
  ],
  "seen_titles": [
-  "엔비디아,분기보고서마감49분앞두고제출..시간외서2%대급등",
-  "엔비디아,마감어겼던분기보고서뒤늦게제출",
-  "금리올린연준에출렁인뉴욕증시…반도체株반등에낙폭만회[투자36...",
-  "하나증권\"미국증시하루23시간거래…온체인시장과야간거래경쟁...",
-  "뉴욕증시,금리인상에우려·안도교차...혼조마감",
   "보람상조계좌새더니···웅진프리드라이프도유출가능성",
   "지니언스,공공EDR시장절반차지…3분기누적점유율49.6%",
   "[美증시특징주]비트코인5만달러회복가상화폐테마급등…마라홀딩...",
@@ -6001,17 +5996,14 @@
   "[단독]금감원,연말조직개편서'IT보안국'신설유력",
   "페이코,탈퇴회원개인정보도유출…606만명정보털렸다",
   "우마무스메일본,NHN테코러스해킹에'2주점검'…\"AWS로이전\"",
-  "“韓사이버보안사고안다”…사이벡서,AI로해킹·방어훈련하며시..."
+  "“韓사이버보안사고안다”…사이벡서,AI로해킹·방어훈련하며시...",
+  "AI기술부터산업혁신까지…'2026대한민국AX미래혁신대상'개최",
+  "한준호청문회D-1...해명에도늘어나는의혹[뉴스퀘어2PM]",
+  "\"방산은대기업만하나요\"…컴업2026둘째날'스타트업사업화열기'",
+  "차별학습하고일상감시하는AI…\"인권은안전할까?\"",
+  "[단독]\"양자컴퓨터해킹막아라\"..금융권,연내'양자내성암호'전환논..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-10T11:20:25.926022+09:00",
-   "공익법인 계열 태영 SM 임원 이사장 아님 오류 공시 사조 관계"
-  ],
-  [
-   "2026-12-10T11:20:25.926022+09:00",
-   "했다 교사 9개월간 대응 아이스크림미디어 경보 받고도"
-  ],
   [
    "2026-12-10T11:22:15.831564+09:00",
    "청소년 14세 움직임 정부 제한 SNS"
@@ -6867,9 +6859,17 @@
   [
    "2026-12-10T17:18:16.460371+09:00",
    "사이벡서 방어 안다 사이버보안 사고 훈련하며 AI로"
+  ],
+  [
+   "2026-12-10T17:20:26.529685+09:00",
+   "학습하고 감시하는 안전할까 차별 인권은 일상"
+  ],
+  [
+   "2026-12-10T17:20:26.529685+09:00",
+   "막아라 금융권 양자컴퓨터 연내 양자내성암호"
   ]
  ],
- "last_run": "2026-12-10T17:18:32.705503+09:00",
+ "last_run": "2026-12-10T17:20:47.876719+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
