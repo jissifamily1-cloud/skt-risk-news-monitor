@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.gokorea.kr/news/articleView.html?idxno=888819",
-  "https://www.newsq.co.kr/news/articleView.html?idxno=501258",
-  "https://econotimes.com/Kobeissi-Warns-AI-Identified-Method-May-Threaten-ECC-Within-One-to-Two-Years-1785043",
-  "https://www.mk.co.kr/article/12230899",
-  "https://www.mk.co.kr/article/12230900",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886817&plink=ORI&cooper=NAVER",
-  "https://www.viva100.com/article/20261210500692",
-  "https://www.dailysecu.com/news/articleView.html?idxno=210136",
   "https://www.metroseoul.co.kr/article/20261210500382",
   "https://www.mk.co.kr/article/12230906",
   "https://www.datanet.co.kr/news/articleView.html?idxno=301111",
@@ -2999,17 +2991,17 @@
   "https://www.slist.kr/news/articleView.html?idxno=788920",
   "https://www.newspim.com/news/view/20261210001045",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513188",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000003127"
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003127",
+  "https://www.bntnews.co.kr/article/view/bnt202612110030",
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=405918",
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=405919",
+  "https://www.jemin.com/news/articleView.html?idxno=851248",
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=405922",
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=405923",
+  "https://www.m-economynews.com/news/article.html?no=74273",
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=405916"
  ],
  "seen_titles": [
-  "KT희망나눔재단,하반기희망나눔인상…AI돌봄부터네팔재난구호까지",
-  "K뷰티고공행진,민관공동'짝퉁차단'총력[뉴스Q]",
-  "KobeissiWarnsAI-IdentifiedMethodMayThreatenECCWithinOnetoTwo",
-  "초등교사20만명인데개인정보45만건유출…아이스크림미디어에과징금...",
-  "SK텔레콤,노타와AI모델20%경량화…첫응답속도17%개선해",
-  "미상원차기은행위원장,AI기업에'초강력규제'예고",
-  "[쇼츠]불륜후복귀한젠슨황,기본연봉이고작1달러?",
-  "국가안보실,AI해킹대응국가전략공개…독자적사이버보안AI모델...",
   "방미통위,학계와생성형AI시대이용자보호방향논의",
   "리비안,도심주행보조로테슬라추격…차량비서엔클로드",
   "자이스·차바이오텍,'자이스이미징센터'구축·운영맞손",
@@ -6001,7 +5993,15 @@
   "김민하·주종혁·심은경출연'낮과밤은서로에게',오늘(11일)IPTV·VOD...",
   "쿠팡은9조물류투자...네이버1조로배송격차줄일수있나",
   "\"칩만으론부족하다\"...AI서버인프라확장에대덕전자·ISC어깨편다",
-  "美사이버사령부도해킹당해…공군SW에선中코드발견"
+  "美사이버사령부도해킹당해…공군SW에선中코드발견",
+  "신병더무비,군대괴담회오픈",
+  "미국AI모델,중국과기술격차다시확대…글로벌상위10위권서중국...",
+  "타임지,앤트로픽CEO다리오아모데이'2026년올해의인물'선정…\"AI가...",
+  "테슬라,347.87달러마감…5거래일연속하락에주가18%증발",
+  "미국가사이버국장지명자\"향후18개월간사이버위협계속될것\"…연...",
+  "미국가사이버국장지명자\"양자내성암호체계전환에71억달러이상필...",
+  "뉴욕증시,AI자금난·추가금리인상우려에3%대급락",
+  "엔비디아황CEO\"중국으로반출된칩있다\"…미하원정보위서인정예..."
  ],
  "recent_sigs": [
   [
@@ -6315,9 +6315,13 @@
   [
    "2026-12-11T07:36:16.282171+09:00",
    "공군 SW에선 당해 발견 사이버사령부도 코드"
+  ],
+  [
+   "2026-12-11T07:38:15.381157+09:00",
+   "하원 정보위서 CEO 반출된 중국으로 인정 있다"
   ]
  ],
- "last_run": "2026-12-11T07:36:37.672809+09:00",
+ "last_run": "2026-12-11T07:38:36.222349+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
