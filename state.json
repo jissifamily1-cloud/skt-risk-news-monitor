@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "http://www.osen.co.kr/article/G1112921273",
-  "http://www.worktoday.co.kr/news/articleView.html?idxno=93535",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731886",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261209201649qW2",
-  "https://www.newsis.com/view/NISX20261209_0003902694",
-  "https://www.khan.co.kr/article/202612092016015",
-  "https://imnews.imbc.com/replay/2026/nwdesk/article/6872182_37004.html",
-  "https://imnews.imbc.com/replay/2026/nwdesk/article/6872183_37004.html",
-  "https://news.jtbc.co.kr/article/NB12332167?influxDiv=NAVER",
   "https://www.newstnt.com/news/articleView.html?idxno=733356",
   "https://www.obsnews.co.kr/news/articleView.html?idxno=1546564",
   "https://www.obsnews.co.kr/news/articleView.html?idxno=1546563",
@@ -2999,18 +2990,18 @@
   "https://www.gukjenews.com/news/articleView.html?idxno=3777896",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721795",
   "https://www.aitimes.com/news/articleView.html?idxno=218281",
-  "https://news.tf.co.kr/read/economy/2399429.htm"
+  "https://news.tf.co.kr/read/economy/2399429.htm",
+  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196078",
+  "http://www.koreastocknews.com/news/articleView.html?idxno=122789",
+  "http://www.finomy.com/news/articleView.html?idxno=269514",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=635129",
+  "https://dhnews.co.kr/news/view/1065580656320831",
+  "https://www.tokenpost.kr/news/cryptocurrency/452525",
+  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196088",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721796",
+  "http://www.kjdaily.com/article.php?aid=1796871022695062276"
  ],
  "seen_titles": [
-  "업스테이지,독자개발AI모델'솔라미니4.5'공개…미·중기술추...",
-  "[성공예감]같은주식인데4배차이?대주주만웃는한국증시–홍춘욱...",
-  "코스피,1%대하락마감…'슈퍼목요일'경계감",
-  "[올댓차이나]대만증시,美반도체주약세에반락마감…0.88%↓",
-  "오픈AI한국대표에정기현씨",
-  "총격범과학살시나리오쓴챗GPT‥\"경찰엔신고안할게\"",
-  "LG엔솔완전정상화는아직‥LG그룹클라우드접속차단도장기화",
-  "[단독]'노태우일가152억'흐름기록한'김옥숙메모'찾았다",
-  "[공시]12월10일,코스피상장사56개종목자사주매수신청",
   "수원·광명돔구장도전장…치열한전국경쟁뚫을까",
   "경기북부\"AI선점\"…산업기반·인력해결해야",
   "대만생명보험사2곳해킹으로고객정보54만5천여유출",
@@ -6001,7 +5992,16 @@
   "창원시,배후도시단독주택지재정비주민의견수렴'2차회의'개최",
   "방미통위,방송AI활용윤리원칙제정…보도·시사기준강화",
   "SKT,노타와'A.XK2'경량화...'모두의AI'응답속도높인다",
-  "'해킹공포'덜어낸비트코인…닷새만에5만달러선복귀"
+  "'해킹공포'덜어낸비트코인…닷새만에5만달러선복귀",
+  "[WIKI현장]\"평일엔전기차,주말엔하이브리드\"…KGM의렉스턴PHEV승...",
+  "KGM,'렉스턴PHEV테크프리뷰'···5대분야개발키워드는'READY'",
+  "[데일리토픽]삼성전자,AI기지국으로공장순찰·조선소용접로봇실...",
+  "시스템반도체관련주강세…파두·고영·리노공업상승,오디텍보합",
+  "서울디지털대,교육·행정AI전환본격추진",
+  "양자위협에비트코인공동체대응빨라져…전통금융도불확실성직면",
+  "LG에너지솔루션,글로벌셧다운매듭…실적에미치는영향'제한적'분석...",
+  "방미통위,알리익스프레스에과징금13억원…다크패턴제재",
+  "SOXL(속슬)집중매수…테슬라·엔비디아도담아"
  ],
  "recent_sigs": [
   [
@@ -7039,9 +7039,13 @@
   [
    "2026-12-10T11:48:15.604686+09:00",
    "미토스5와 내려받는 대결서 대등했다 누구나"
+  ],
+  [
+   "2026-12-10T11:54:25.031308+09:00",
+   "테슬라 SOXL 매수 속슬 담아 엔비디아도 집중"
   ]
  ],
- "last_run": "2026-12-10T11:52:33.587577+09:00",
+ "last_run": "2026-12-10T11:54:41.509508+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
