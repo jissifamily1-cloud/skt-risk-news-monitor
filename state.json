@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etnews.com/20261209000101",
-  "https://www.nocutnews.co.kr/news/6619924",
-  "https://www.etnews.com/20261209000099",
-  "https://www.wikitree.co.kr/articles/1181611",
-  "https://www.munhwa.com/article/11637745",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100086&t=NN",
   "http://www.econonews.co.kr/news/articleView.html?idxno=448478",
   "http://www.yonhapnewstv.co.kr/news/AKR20261210120537n5j",
   "https://www.slist.kr/news/articleView.html?idxno=788767",
@@ -2999,15 +2993,15 @@
   "https://www.fnnews.com/news/202612110608327059",
   "https://www.peoplewatch.co.kr/article/view/ppw202612090006",
   "http://www.4th.kr/news/articleView.html?idxno=2123947",
-  "https://www.sportsseoul.com/news/read/1655819"
+  "https://www.sportsseoul.com/news/read/1655819",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090959126160561",
+  "http://www.consumernews.co.kr/news/articleView.html?idxno=770233",
+  "https://www.chosun.com/economy/int_economy/2026/12/11/CTJQK5ZUWFAA3CBDWFZWT7JS5I/",
+  "https://www.news1.kr/world/international-economy/6383332",
+  "https://biz.sbs.co.kr/article_hub/20000352100?division=NAVER",
+  "https://www.edaily.co.kr/News/Read?newsId=01374326645677536&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "[신간]망중립성정책지침서…'AI시대,인터넷패러다임의전환'",
-  "네이버,내년부터자정전주문하면서울전지역오늘·새벽배송",
-  "케이업김정열대표,중기부장관상수상…병원AI검색최적화시장선...",
-  "“어느브랜드가좋을까?”…AI에가전제품추천물었더니'반전'",
-  "10大전략기술시설‘사이버보안장성’구축한다",
-  "불륜파문에이미지'나락'…미국인절반\"젠슨황비호감\"",
   "젠슨황엔비디아CEO기본급연1달러…임원4명에주식보상6000만달...",
   "젠슨황,미국'비호감인물'로추락…여론46%부정평가",
   "AI에가상기업경영맡긴日실험...실적요구하자'매출부풀리기'",
@@ -6001,7 +5995,13 @@
   "청문회다시출석한젠슨황,해외AI시스템공급방식전면개편약속",
   "[2026재계승계지도]①바이오에서수펙스로…SK최윤정,그룹경영수업...",
   "뉴욕증시3%대폭락...AI투자위축·인플레공포",
-  "‘3336만팔로워’아이유,SNS게시물싹사라졌다…컴백신호탄?"
+  "‘3336만팔로워’아이유,SNS게시물싹사라졌다…컴백신호탄?",
+  "차세대전력ㆍ냉각기술선점…건설업계,AI데이터센터수주승부수",
+  "AI시켜후기썼더니'베스트리뷰'선정…온라인몰에'가짜경험담'범...",
+  "[속보]AI데이터센터공사중단에추가긴축우려까지…뉴욕증시3대...",
+  "美반도체지수4.69%급락…AI데이터센터자금난에투매재개",
+  "또다시청문회선젠슨황\"불륜,심각한실수…보안판단부족\"",
+  "미사이버사령부도해킹피해..\"2개내부망적대세력이공격\""
  ],
  "recent_sigs": [
   [
@@ -6163,9 +6163,13 @@
   [
    "2026-12-11T06:18:22.140738+09:00",
    "출석한 약속 해외 공급 전면 시스템 다시 개편 청문회 젠슨"
+  ],
+  [
+   "2026-12-11T06:22:16.046038+09:00",
+   "공격 2개 내부망 피해 사이버사령부도 적대세력이"
   ]
  ],
- "last_run": "2026-12-11T06:20:43.805158+09:00",
+ "last_run": "2026-12-11T06:22:34.963661+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
