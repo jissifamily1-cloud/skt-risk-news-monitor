@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "http://news.ebs.co.kr/ebsnews/allView/60798888/N",
-  "https://www.news1.kr/it-science/security-hacking/6381743",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885369&plink=ORI&cooper=NAVER",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448821",
-  "https://www.kbmaeil.com/article/20261209500146",
-  "https://www.ytn.co.kr/_ln/0104_202612090930192072",
-  "https://www.jemin.com/news/articleView.html?idxno=850999",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3777366",
-  "https://www.newspim.com/news/view/20261209001233",
-  "http://www.jndn.com/article.php?aid=1796811799444711001",
-  "https://www.mfgkr.com/news/articleView.html?idxno=28572",
   "http://www.worktoday.co.kr/news/articleView.html?idxno=93526",
   "https://www.itdaily.kr/news/articleView.html?idxno=243576",
   "https://www.lawissue.co.kr/view.php?ud=202612091927244340204ead0791_12",
@@ -2999,20 +2988,20 @@
   "https://www.news2day.co.kr/article/20261210500158",
   "https://www.edaily.co.kr/News/Read?newsId=02709286645677208&mediaCodeNo=257",
   "https://www.munhwa.com/article/11637680",
-  "https://www.news1.kr/world/usa-canada/6382439"
+  "https://www.news1.kr/world/usa-canada/6382439",
+  "https://www.lawissue.co.kr/view.php?ud=202612091915318210204ead0791_12",
+  "https://www.ajunews.com/view/20261210112406676",
+  "https://www.thepublic.kr/news/articleView.html?idxno=330817",
+  "https://dealsite.co.kr/articles/174430",
+  "https://biz.heraldcorp.com/article/10965386",
+  "http://www.inews24.com/view/2035944",
+  "http://www.inews24.com/view/2035749",
+  "https://dealsite.co.kr/articles/174433",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=635098",
+  "https://www.nongmin.com/article/20261210500171",
+  "https://www.hidomin.com/news/articleView.html?idxno=733170"
  ],
  "seen_titles": [
-  "배경훈\"AI해킹대비부족…변수10조개프런티어급모델도전\"",
-  "방미통위,새디지털윤리비전선포…'신뢰·책임·안전'강조",
-  "[亞증시-종합]일제히하락…美FOMC결과대기",
-  "AI대전환에과감한도전을권한최태원회장",
-  "MS\"AI이미인간통제벗어나...'신경어'로서로대화\"",
-  "구글2026올해의검색어한국1위제미나이…월드컵·민생지원금뒤이...",
-  "제주시평준화일반고10개교로확대…3270명모집",
-  "'모두의AI'14일베일벗는다…SKT·KT·카카오무료AI첫선",
-  "삼성이재용·SK최태원,신년초부터광주행왜?",
-  "로크웰·엔비디아,공장안에서PLC코드생성하는AI에이전트시연",
-  "[칼럼]대한민국은이미뚫렸다....인공지능(AI)이해킹의손익계산을...",
   "큐브리드,국산DBMS개발·보급공로로행안부장관표창",
   "노크,AI인터랙티브스토리플랫폼공식작가선발추진",
   "딥시크이후中AI굴기가속…오픈AI·앤트로픽사용량급감",
@@ -6001,7 +5990,18 @@
   "추경호·최태원,대구‘AI시티’대전환시동…SK와협력본격화",
   "“금융위거래소지분제한되레공공성훼손…투자·경쟁위축”",
   "‘반성해’…젠슨황연봉“1달러만책정”,2500억주식보상포기",
-  "트럼프'엔비디아주주'논란…美하원'대통령주식매수금지법'가결"
+  "트럼프'엔비디아주주'논란…美하원'대통령주식매수금지법'가결",
+  "SK텔레콤,AI-RAN기반피지컬AI기술공개…6G핵심기술전시",
+  "기습한파에도빈틈없이…서울시,취약계층보호·한파쉼터확대",
+  "이재환전한국관광공사부사장,'문화가여행이되는순간'출간…\"K-컬...",
+  "[오늘의게임·콘텐츠소식]펄어비스신작'도깨비'신규게임플레이...",
+  "“美의회,법안에中반도체통제명문화…미중갈등심화전망”",
+  "브로드컴,AI반도체매출245%급증…연매출1000억달러돌파",
+  "무료체험이라더니결제유도⋯中알리익스프레스에과징금13억",
+  "[IT는지금]SKT,노타와'A.XK2'경량화外",
+  "LG유플러스'유독'에AI회의록'티로'선봬",
+  "“1년일해도1달러”…젠슨황의파격적인복귀조건",
+  "이대통령,LG엔솔해킹사태에\"10대국가전략기술시설보안점검\""
  ],
  "recent_sigs": [
   [
@@ -7005,7 +7005,7 @@
    "제한 거래소 경쟁 지분 금융위 위축 훼손 되레 투자 공공성"
   ]
  ],
- "last_run": "2026-12-10T11:28:37.252270+09:00",
+ "last_run": "2026-12-10T11:30:47.006231+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
