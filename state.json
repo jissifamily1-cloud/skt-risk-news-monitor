@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dt.co.kr/article/12099477",
-  "https://dealsite.co.kr/articles/174272",
-  "https://www.aitimes.kr/news/articleView.html?idxno=43081",
-  "https://www.mk.co.kr/article/12228609",
-  "https://econotimes.com/Amazon-Leads-Bids-for-Teesside-Site-That-Could-Become-UK-s-Largest-Data-Center-1784394",
-  "https://www.eroun.net/news/articleView.html?idxno=97967",
-  "https://www.mt.co.kr/stock/2026/12/08/2026120809194416216",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=283138",
   "https://econotimes.com/Anthropic-Identified-OpenAI-Reproduced-Elliptic-Curve-Weakness-1784370",
   "http://coinreaders.com/276844",
   "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?partner=naver",
@@ -2999,17 +2991,17 @@
   "https://www.dailysecu.com/news/articleView.html?idxno=210141",
   "http://www.bizwnews.com/news/articleView.html?idxno=154810",
   "https://monthly.chosun.com/news/articleView.html?idxno=72231",
-  "http://www.ftoday.co.kr/news/articleView.html?idxno=371727"
+  "http://www.ftoday.co.kr/news/articleView.html?idxno=371727",
+  "https://www.itdaily.kr/news/articleView.html?idxno=243595",
+  "https://www.greened.kr/news/articleView.html?idxno=357081",
+  "https://www.asiatime.co.kr/article/20261210500306",
+  "https://biz.heraldcorp.com/article/10965545",
+  "https://www.etnews.com/20261210000084",
+  "http://www.4th.kr/news/articleView.html?idxno=2123885",
+  "http://www.finomy.com/news/articleView.html?idxno=269519",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293166&CMPT_CD=P0010"
  ],
  "seen_titles": [
-  "피클은안되고'모두의AI'는된다?…AI비서경쟁새변수",
-  "AI에이전트간기술장벽허문다…오픈AI·마이크로소프트·엔비디아·...",
-  "KospiopenslowerasU.S.AIstockstumble",
-  "AmazonLeadsBidsforTeessideSiteThatCouldBecomeUK’sLargestData",
-  "미국가안보국,AI암호학연구광범위통제검토…빅테크연구중단·...",
-  "쿼리파이,사내AI비용·권한한곳서관리'AI게이트웨이'출시",
-  "BitcoinReboundsasGlobalFirmsBackQuantum-ResistantSecurityPus",
-  "AnthropicIdentified,OpenAIReproducedElliptic-CurveWeakness",
   "폭락장에도'줍줍'...비트마인(BMNR),이더리움(ETH)5%장악눈앞",
   "A.I.MayThreatenVitalToolforDigitalSecurity,N.S.A.Fears",
   "'인버스크레이머'징크스깨졌다?...비트코인(BTC)양자공포매도선언...",
@@ -6001,17 +5993,17 @@
   "싸이터,선박사이버보안기술'싸이터-TM'으로과기정통부장관상수상",
   "라우프-SK텔레콤,'2026대한민국디지털광고대상'디지털PR부문우수...",
   "중국이어대만까지…엔비디아,반도체수출통제'경고등'",
-  "함샤우트글로벌,'2026대한민국디지털광고대상'2년연속3관왕"
+  "함샤우트글로벌,'2026대한민국디지털광고대상'2년연속3관왕",
+  "LGU+,구독플랫폼유독에AI회의록'티로'선봬",
+  "[데이터뉴스룸]정보통신業50곳매출외형3조넘게불어…나이스정보...",
+  "아이폰이용자68%,삼성손들었다…'갤럭시Z폴드8'구매선호1위",
+  "챗GPT에“ㅋㅋ”보낸나,환경파괴범?…‘물먹는질문’알고보니따...",
+  "해커지갑으로전락한중소PG사…2차영세기업도미노파산위기",
+  "인간뇌를선점하라…AI시대'뇌칩전쟁'본격화",
+  "LG유플러스,유독에AI회의록'티로'추가···월1만3900원부터",
+  "엔비디아,젠슨황CEO기본급1달러로깎았다"
  ],
  "recent_sigs": [
-  [
-   "2026-12-10T08:10:27.608086+09:00",
-   "제안 보상 기업이 문턱서 성장 멈춘다 질적"
-  ],
-  [
-   "2026-12-10T08:12:14.996412+09:00",
-   "경고 위반 1곳 중대 수출통제 고객 벌금 대만"
-  ],
   [
    "2026-12-10T08:14:17.349170+09:00",
    "5만달러 비트코인 회복 구글보고서 훈풍에 급등 과도 해킹우려"
@@ -6919,9 +6911,13 @@
   [
    "2026-12-10T14:10:25.129764+09:00",
    "반도체 중국 수출통제 이어 경고등 대만까지"
+  ],
+  [
+   "2026-12-10T14:12:16.814707+09:00",
+   "매출 50곳 나이스정보 넘게 불어 정보통신 외형 3조"
   ]
  ],
- "last_run": "2026-12-10T14:10:47.713122+09:00",
+ "last_run": "2026-12-10T14:12:33.419894+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
