@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "http://www.inews24.com/view/2036003",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093685",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=411058",
-  "https://www.mk.co.kr/article/12230965",
-  "https://www.hellot.net/news/article.html?no=117085",
-  "https://econotimes.com/Broadcom-s-Anthropic-Relationship-Supports-2028-AI-Outlook-Analyst-Says-1785086",
-  "https://www.joongang.co.kr/article/25486192",
-  "https://www.slist.kr/news/articleView.html?idxno=788798",
-  "https://www.dailysecu.com/news/articleView.html?idxno=210145",
   "https://www.imaeil.com/page/view/2026121014541291071",
   "https://it.chosun.com/news/articleView.html?idxno=3000000003063",
   "https://www.newsquest.co.kr/news/articleView.html?idxno=306892",
@@ -2999,18 +2990,18 @@
   "https://www.mt.co.kr/tech/2026/12/11/2026121109103765023",
   "https://www.the-today.com/news/articleView.html?idxno=94933",
   "https://www.busan.com/view/busan/view.php?code=2026121109082990189",
-  "http://coinreaders.com/277869"
+  "http://coinreaders.com/277869",
+  "https://www.joongangenews.com/news/articleView.html?idxno=570288",
+  "https://www.hinews.co.kr/view.php?ud=2026121109130286519284fa285d_48",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=454239",
+  "https://www.mk.co.kr/article/12231677",
+  "https://www.hankyung.com/article/2026121136336",
+  "https://www.thepowernews.co.kr/view.php?ud=202612101449014516de3f0aa1be_7",
+  "https://www.viva100.com/article/20261211500056",
+  "http://www.newskr.kr/news/articleView.html?idxno=108782",
+  "https://econotimes.com/OpenAI-says-its-AI-model-approaches-experts-in-molecule-analysis-1785421"
  ],
  "seen_titles": [
-  "자이스,차바이오텍과손잡고국내바이오기업신약개발돕는다",
-  "원광대연구팀,AI음성인식오류로치매·파킨슨병인지기능평가가능...",
-  "KISA,'화이트햇스쿨'통해화이트해커412명배출",
-  "AI의역설…생산성높아졌지만스타트업절반신규채용·외주줄였다",
-  "구글클라우드,전세계기업에제미나이에이전트공식출시",
-  "Broadcom’sAnthropicRelationshipSupports2028AIOutlook,Analyst",
-  "[김성재의마켓나우]‘거버넌스브레이크’가필요한AI빅테크",
-  "TSMC,AI반도체수요에11월매출63.5%급증…170억달러기록",
-  "AI스페라,사이버위협인텔리전스기술력으로과기정통부장관표창수...",
   "전금업·온투업해킹47건·60억무단이체…'화이트리스트·즉시계좌동...",
   "'보안원도못믿겠네'…은행권,화이트해커직접배치해킹대비",
   "\"지분법손익반토막에현금창출력까지'뚝'…LG,상장자회사편중리스...",
@@ -6001,7 +5992,16 @@
   "사진보여주고말로물으면답한다…카카오,스마트폰용AI모델공개",
   "이재명정부와SK최태원…비자금수사독립성시험대(2부)",
   "AI기업들자금조달우려에뉴욕증시3%안팎크게하락",
-  "엔비디아(NVDA),125달러깨질까?...폴리마켓서신저가확률'뚝'"
+  "엔비디아(NVDA),125달러깨질까?...폴리마켓서신저가확률'뚝'",
+  "SK하이닉스,일본서첫반도체기술세미나…글로벌AI인재네트워크...",
+  "피지벤처스,예술기업·대기업협업잇는'PRISM-ACONNECT2026'성수서...",
+  "NH투자\"다음주코스피5000~5900전망,대외불확실성완화에반등기대...",
+  "[속보]美AI자금난공포에코스피4%대급락…삼전4%·하이닉스6%‘...",
+  "'보안새내기주'엔키화이트햇,상장첫날184%급등",
+  "코웨이,고객7만8000명개인정보유출…900명은금융정보일부포함",
+  "[통신업계소식]LG유플러스,연말멤버십혜택주단위로늘린‘플러...",
+  "코스피·코스닥동반폭락…개장7분만에매도사이드카",
+  "OpenAIsaysitsAImodelapproachesexpertsinmoleculeanalysis"
  ],
  "recent_sigs": [
   [
@@ -6547,9 +6547,17 @@
   [
    "2026-12-11T09:14:16.370841+09:00",
    "확률 신저가 폴리마켓서 깨질까 NVDA 125달러"
+  ],
+  [
+   "2026-12-11T09:16:18.588277+09:00",
+   "폭락 코스닥 개장 7분 코스피 동반 만에 매도 사이드카"
+  ],
+  [
+   "2026-12-11T09:16:18.588277+09:00",
+   "molecule model experts analysis approaches says in its"
   ]
  ],
- "last_run": "2026-12-11T09:14:39.712899+09:00",
+ "last_run": "2026-12-11T09:16:37.661763+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
