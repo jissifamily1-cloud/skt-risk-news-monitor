@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008859387&plink=ORI&cooper=NAVER",
-  "https://www.lcnews.co.kr/news/articleView.html?idxno=211867",
-  "https://www.yna.co.kr/view/AKR20261123133200009?input=1195m",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2495790",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8720015",
-  "https://biz.sbs.co.kr/article_hub/20000348119?division=NAVER",
-  "https://www.ajunews.com/view/20261123131025902",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4446026",
-  "https://dealsite.co.kr/articles/173298",
   "http://www.ddanzi.com/899447264",
   "https://www.news2day.co.kr/article/20261123500049",
   "https://biz.sbs.co.kr/article_hub/20000348089?division=NAVER",
@@ -2999,18 +2990,18 @@
   "https://www.mk.co.kr/article/12232147",
   "https://zdnet.co.kr/view/?no=20261211164553",
   "https://www.newsis.com/view/NISX20261211_0003905712",
-  "https://www.newspim.com/news/view/20261211000994"
+  "https://www.newspim.com/news/view/20261211000994",
+  "https://www.gosiweek.com/article/1065600170184321",
+  "https://www.dongponews.net/news/articleView.html?idxno=62238",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722159",
+  "https://www.techm.kr/news/articleView.html?idxno=158279",
+  "https://www.joongang.co.kr/article/25486807",
+  "https://www.mt.co.kr/economy/2026/12/11/2026121116464537592",
+  "https://www.econovill.com/news/articleView.html?idxno=760538",
+  "https://news.dealsitetv.com/articles/179958",
+  "https://www.boannews.com/news/articleView.html?idxno=147952"
  ],
  "seen_titles": [
-  "대형호재?트럼프대통령이직접나섰다|구제된젠슨황,엔비디아제...",
-  "‘에브리씽랠리’→‘에브리씽크래시’,주식·비트코인·금·구리도...",
-  "AI규제·미금리인상,코스피주요변수로부각",
-  "[시대만필]AGI시대,정답이아니라생각을평가하라",
-  "앤트로픽IPO성공에도…채권은'정크본드등급'예상",
-  "앤트로픽IPO성공했지만…채권등급은정크본드?",
-  "[마감시황]코스피,161.42포인트(-3.31%)내린4708.54마감",
-  "앤트로픽IPO성공에도채권은정크본드등급예상",
-  "18년만에꺼낸'증안펀드'카드···어떻게작동할까",
   "[성공예감]AI서사의구심,순환금융위험,코스피반토막,금리상승…...",
   "[시장따라잡기]한한령완화기대감속뚜렷한수혜예상업종은?",
   "[특징주]SK텔레콤,앤트로픽상장후하락세…장중7%대급락",
@@ -6001,7 +5992,16 @@
   "外人‘셀코리아’10개월째…올해증시서233조순유출",
   "CU도털렸다…BGF리테일,해킹으로개인정보497건유출",
   "\"같은클라우드침해인데\"…정부,LG해킹'합조단'서두른까닭",
-  "신현송한은총재\"주요국과같은속도로금리올릴필요없어\""
+  "신현송한은총재\"주요국과같은속도로금리올릴필요없어\"",
+  "서울의겨울밤52일간빛으로물든다…서울윈터페스티벌12일광화문서...",
+  "[현장]27개국한인벤처네트워크'INKE'…K벤처해외진출힘싣는다",
+  "[데일리픽]엇갈린비트·이더·XRP…부품공급망눈길로봇으로",
+  "AI에이전트가모델수십번호출...기술기업들\"비용줄이세요\"",
+  "“내비서되고남비서는사절”…메타,왓츠앱서‘인스팅트’차단,...",
+  "신현송\"전세계와같은속도로금리올리는건아냐…정책재량확보\"",
+  "LG유플러스6G공모전대상·우수상\"통신망으로어르신지킨다\"",
+  "[증권투데이]예탁결제원,증권대행홈페이지해킹…주주63명개인정보...",
+  "알뜰폰업계,KISA모의해킹받는다...전수체크리스트점검도"
  ],
  "recent_sigs": [
   [
@@ -6731,9 +6731,13 @@
   [
    "2026-12-11T17:06:24.901277+09:00",
    "한은총재 속도로 필요 주요국과 없어 금리 신현송 같은 올릴"
+  ],
+  [
+   "2026-12-11T17:08:15.059242+09:00",
+   "비용 호출 에이전트가 줄이세요 기술 수십번 모델 기업들"
   ]
  ],
- "last_run": "2026-12-11T17:06:41.374289+09:00",
+ "last_run": "2026-12-11T17:08:34.998633+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
