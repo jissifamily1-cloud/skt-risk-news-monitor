@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mk.co.kr/article/12228115",
-  "https://news.bizwatch.co.kr/article/mobile/2026/12/07/0018",
-  "https://www.newsis.com/view/NISX20261207_0003899175",
   "https://www.news1.kr/it-science/security-hacking/6378754",
   "https://www.kukinews.com/article/view/kuk202612070183",
   "https://www.seoulfn.com/news/articleView.html?idxno=645165",
@@ -2999,12 +2996,12 @@
   "http://www.consumernews.co.kr/news/articleView.html?idxno=770368",
   "https://zdnet.co.kr/view/?no=20261211174746",
   "https://www.ddaily.co.kr/page/view/2026121118041182260",
-  "https://www.dailysecu.com/news/articleView.html?idxno=210191"
+  "https://www.dailysecu.com/news/articleView.html?idxno=210191",
+  "https://kr.aving.net/news/articleView.html?idxno=1818093",
+  "http://www.00news.co.kr/news/articleView.html?idxno=108813",
+  "https://www.ajunews.com/view/20261211154921222"
  ],
  "seen_titles": [
-  "송경희개보위원장\"티빙조사완료,내년1분기심의\"",
-  "개인정보유출신고2배급증…개보위,기업상시점검제도화추진",
-  "AI안경촬영땐주변서알수있게…이달가이드라인공개[AI인사이트...",
   "LF몰도뚫렸다…‘개인정보보물창고’유통기업유출잔혹사[비즈360]",
   "티빙개인정보유출조사마무리…개보위,내년1분기처분논의",
   "위성락안보실장곧미국행…쿠팡·핵잠등현안사전조율",
@@ -6001,7 +5998,10 @@
   "현대차그룹,2030년까지8.5조규모상생협력프로그램가동",
   "HP\"AI워크스테이션으로하이브리드AI전략강화\"",
   "신현송“해외금리오른다고한국도따라올리진않아”…통화정책독...",
-  "네슬레해킹공식확인…스위스로이전된한국네스프레소고객정보는..."
+  "네슬레해킹공식확인…스위스로이전된한국네스프레소고객정보는...",
+  "[COMEUP2026글로벌미디어어워즈]글로벌미디어의시선으로본K-스타...",
+  "['클릭'증시]AI데이터센터'돈줄'경고음...엔비디아도몸사린다",
+  "AI로취약해진청소년허위정보노출…\"지식전달아닌행동변화이끄는..."
  ],
  "recent_sigs": [
   [
@@ -6783,9 +6783,17 @@
   [
    "2026-12-11T18:06:17.359747+09:00",
    "네슬레 한국 네스프레소 고객정보는 확인 스위스로 이전된"
+  ],
+  [
+   "2026-12-11T18:08:15.752513+09:00",
+   "경고음 엔비디아도 사린다 데이터센터 돈줄"
+  ],
+  [
+   "2026-12-11T18:08:15.752513+09:00",
+   "허위정보 이끄는 청소년 지식전달 아닌 취약해진 행동 변화 노출 AI로"
   ]
  ],
- "last_run": "2026-12-11T18:06:36.348596+09:00",
+ "last_run": "2026-12-11T18:08:40.051105+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
