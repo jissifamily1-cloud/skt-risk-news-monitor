@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.voakorea.com/a/rubio-presser/8233292.html",
-  "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/10/2026121080205.html",
-  "https://www.mt.co.kr/society/2026/12/11/2026121021184112875",
-  "https://www.ppss.kr/news/articleView.html?idxno=326005",
-  "https://www.fnnews.com/news/202612100207561578",
-  "https://www.newspim.com/news/view/20261210000013",
-  "https://www.chosun.com/economy/tech_it/2026/12/10/5IWD2B3FXFAYVMAFEU7TUJQKZI/",
-  "https://www.chosun.com/economy/tech_it/2026/12/10/V2GMMB2MEZE3BMAWUGVYJ5LOKQ/",
   "https://www.donga.com/news/Economy/article/all/20261209/135172048/2",
   "https://www.newspim.com/news/view/20261209001265",
   "https://www.newspim.com/news/view/20261209001252",
@@ -2999,17 +2991,17 @@
   "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436600",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086574",
   "https://www.kpinews.kr/newsView/1065594273603390",
-  "https://www.dailian.co.kr/news/view/1726453/?sc=Naver"
+  "https://www.dailian.co.kr/news/view/1726453/?sc=Naver",
+  "https://www.cnbizm.com/news/articleView.html?idxno=324656",
+  "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89699",
+  "http://www.srtimes.kr/news/articleView.html?idxno=220127",
+  "https://news.mtn.co.kr/article/2026121116441315196",
+  "https://www.yna.co.kr/view/AKR20261211142800002?input=1195m",
+  "https://www.mt.co.kr/industry/2026/12/11/2026121115011973677",
+  "https://view.asiae.co.kr/article/2026121016144451360",
+  "https://www.widedaily.com/news/articleView.html?idxno=306281"
  ],
  "seen_titles": [
-  "딥엑스,CES2027서AI반도체상용화성과공개...‘DX-M2’조명",
-  "반도체주훈풍에코스피반등…외국인은5일째매도",
-  "나스닥선물0.9%하락…AI투자자금난우려",
-  "미국증시전망,나스닥선물약세…AI데이터센터자금난·CPI변수",
-  "뉴욕증시프리뷰,주가지수선물하락…연준긴축·AI데이터센터자금...",
-  "루비오국무장관,VOA에미국은이란국민과‘다툼없다’고밝혀…이...",
-  "페르세우스,차량용반도체하나로다중OS구동…SDV시대핵심소프트...",
-  "머니투데이오프라인헤드라인-11일",
   "엔비디아,젠슨황연봉1달러로삭감...미확정주식보상2,490억원박탈",
   "비트코인5만달러회복…\"암호하나뚫으려면양자컴13대필요\"",
   "CNBC\"AI업계의'엄청난자율규제'시대끝났다\"…정부규제요구커지...",
@@ -6001,13 +5993,17 @@
   "현대차그룹,부품협력사미래차전환돕는다…2030년까지8.5조지원",
   "[SK역할추적]②최윤정그룹R&D지원·황용민AI사업…조동연독자...",
   "\"통신사이심재발급비용없애라\"…국민청원제기된eSIM불만",
-  "산업부,AI해킹·AI안경등기술유출신종위협에민·관공동대응"
+  "산업부,AI해킹·AI안경등기술유출신종위협에민·관공동대응",
+  "KB국민은행,청년창업기업10곳육성…'KB유니콘클럽'6기성과공유회",
+  "LG에너지솔루션,글로벌공장재가동완료…남은과제는",
+  "[기자수첩]'개인정보는공공재'라는우스갯소리가웃기지않은이유",
+  "최태원대한상의회장\"메모리반도체수요견고할수밖에없어\"",
+  "최태원금리인상질문에신현송\"집무실에호미뒀다\"(종합)",
+  "최태원\"AI수요무궁무진,메모리수요견조할수밖에없다\"",
+  "\"해킹대란에보안株들썩이는데\"…국내보안ETF는왜1개뿐일까",
+  "산업부,AI해킹·스마트안경등신종기술유출위협대응민·관간담회..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-11T10:54:15.659591+09:00",
-   "순환금융 금리인상 흔들리는 엔스케일 기조에 쇼크"
-  ],
   [
    "2026-12-11T10:56:15.664504+09:00",
    "신호가 LGU 우리집 ~LGU 눈앞에 보이는 인터넷 와이파이 선보인다"
@@ -6767,9 +6763,13 @@
   [
    "2026-12-11T16:52:15.910349+09:00",
    "비용 재발급 없애라 이심 국민청원 불만 제기된 eSIM"
+  ],
+  [
+   "2026-12-11T16:54:15.703121+09:00",
+   "들썩이는데 국내 ETF는 대란에 1개뿐일까 보안"
   ]
  ],
- "last_run": "2026-12-11T16:52:37.144019+09:00",
+ "last_run": "2026-12-11T16:54:35.184623+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
