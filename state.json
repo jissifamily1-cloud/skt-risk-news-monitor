@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nocutnews.co.kr/news/6620114",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=454201",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000003077",
-  "https://www.cstimes.com/news/articleView.html?idxno=731497",
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2319963",
-  "https://hbnpress.com/news/view/1065596779967779",
-  "https://www.yna.co.kr/view/AKR20261210154300017?input=1195m",
-  "https://www.nocutnews.co.kr/news/6619665",
-  "https://www.mt.co.kr/policy/2026/12/10/2026121016040555624",
-  "http://www.bizwnews.com/news/articleView.html?idxno=154834",
-  "https://news.ifm.kr/news/articleView.html?idxno=486822",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4449017",
   "https://www.econovill.com/news/articleView.html?idxno=760351",
   "https://www.dt.co.kr/article/12100047",
@@ -2999,20 +2988,20 @@
   "https://www.joongangenews.com/news/articleView.html?idxno=570460",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722084",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190121.html",
-  "https://www.banronbodo.com/news/articleView.html?idxno=33520"
+  "https://www.banronbodo.com/news/articleView.html?idxno=33520",
+  "https://zdnet.co.kr/view/?no=20261211103227",
+  "https://biz.heraldcorp.com/article/10966534",
+  "https://www.edaily.co.kr/News/Read?newsId=02355046645677536&mediaCodeNo=257",
+  "https://www.newspim.com/news/view/20261211000303",
+  "https://biz.chosun.com/international/international_economy/2026/12/11/AEFJRTAIKFD63B6GZA43NOWPNA/",
+  "https://www.metroseoul.co.kr/article/20261211500061",
+  "https://www.newsis.com/view/NISX20261211_0003905079",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150071.html",
+  "https://www.news1.kr/world/usa-canada/6383682",
+  "https://www.news2day.co.kr/article/20261211500094",
+  "https://www.metroseoul.co.kr/article/20261210501248"
  ],
  "seen_titles": [
-  "롯데온,회원714만명개인정보유출…경찰수사의뢰",
-  "삼성화재잇따른사이버위협에높아진경각심,연임앞둔이문화보안...",
-  "[마감]코스피,美반도체훈풍에5400선회복…삼전닉스반등",
-  "코스피,美반도체강세에상승...5350선마감",
-  "코웨이,고객7만8000명개인정보유출…판매인모바일시스템해킹",
-  "산업은행해킹에17개국IP주소사용파악",
-  "방미통위,중소기업전용데이터홈쇼핑채널도입논의",
-  "[단독]'노태우비자금'관련상장사대표조사…최태원도부를까",
-  "\"AI가놓친단어에치매단서가\"…원광대,AI음성연구주목",
-  "'2027롯데월드타워더카운트다운'31일개최…롯데그룹60년·롯데월드...",
-  "[영상]통신에AI합친다...'6G비전페스트'송도컨벤시아개막",
   "[증시-마감]코스피,美금리인상에도1%대상승…5,351.09마감",
   "딥엑스,CES2027에서'DX-뉴턴'·'DX-M2'공개",
   "美반도체훈풍에코스피1.71%반등…5350선회복",
@@ -6001,7 +5990,18 @@
   "앤트로픽사장,젠슨황논란에中AI반도체수출통제필요성재강조",
   "중국행AI반도체막으려는美의회…셧다운정국에수출통제안도흔들",
   "정부,LG계열사3곳해킹조사착수…민관합동조사단출범",
-  "[이달의TV광고②]올해스초생모델은'원희'...'신의한수'된광고..."
+  "[이달의TV광고②]올해스초생모델은'원희'...'신의한수'된광고...",
+  "LGU+,스타벅스1+1·배민치킨할인쿠폰닷새간푼다",
+  "“몸값332조원목표”…딥시크,내년2월상하이증시상장추진",
+  "카카오,13억매개변수온디바이스옴니AI공개",
+  "에이치케이,美데이터센터특화장비'고출력레이저코핑기'개발착...",
+  "‘저비용AI’中딥시크도330조원대상하이상장추진…불붙은AI자...",
+  "[특징주]美반도체급락에삼성전자·하이닉스‘와르르’",
+  "이재용회장장남,UAE아크부대파병자원…재계오너3·4세'노블레스...",
+  "AI데이터센터인프라병목에자금난확대…'증설속도전'삼전·SK하닉...",
+  "앤트로픽CEO\"젠슨황·저커버그,AI위험성제대로이해못해\"",
+  "[2026KPC인문학여행]김현수명지병원교수\"자신돌보는CEO가조직안...",
+  "경상국립대,서울AI안부전화23만건분석결과공개"
  ],
  "recent_sigs": [
   [
@@ -6711,9 +6711,21 @@
   [
    "2026-12-11T10:32:15.573181+09:00",
    "막으려는 수출통제안도 반도체 중국행 흔들 정국에 의회 셧다운"
+  ],
+  [
+   "2026-12-11T10:34:16.545826+09:00",
+   "서울 공개 결과 23만건 분석 경상국립대 안부전화"
+  ],
+  [
+   "2026-12-11T10:34:16.545826+09:00",
+   "상장 330조원대 붙은 딥시크도 저비용 상하이"
+  ],
+  [
+   "2026-12-11T10:34:16.545826+09:00",
+   "명지병원 돌보는 CEO가 김현수 교수 자신"
   ]
  ],
- "last_run": "2026-12-11T10:32:37.184513+09:00",
+ "last_run": "2026-12-11T10:34:50.167930+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
