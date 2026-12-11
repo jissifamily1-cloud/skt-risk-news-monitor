@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ytn.co.kr/_ln/0104_202612111041224929",
-  "https://www.slist.kr/news/articleView.html?idxno=789055",
   "https://www.g-enews.com/view.php?ud=202612111038196640923c501012_1",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888438&plink=ORI&cooper=NAVER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888437&plink=ORI&cooper=NAVER",
@@ -2999,11 +2997,11 @@
   "https://www.lecturernews.com/news/articleView.html?idxno=215259",
   "https://www.yna.co.kr/view/AKR20261212010400071?input=1195m",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=196178",
-  "https://www.newsis.com/view/NISX20261212_0003906215"
+  "https://www.newsis.com/view/NISX20261212_0003906215",
+  "https://www.fnnews.com/news/202612120623461719",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449274"
  ],
  "seen_titles": [
-  "AI해킹위협…\"방어넘어피해최소화노력필요\"",
-  "싱가포르창이공항해킹피해…\"승객170만명여권정보유출\"",
   "NHN자회사와플랫도해킹,AI노인돌봄서비스개인정보유출",
   "한컴,노마디안공개…'AI팀'이메일·계약서검토맡는다",
   "[세계家]도널드트럼프미국대통령㉝ㅣ외교·안보·통상현안대응...",
@@ -6001,7 +5999,9 @@
   "오픈AI,'GPT-6.3아스트라'공개…AI자율작업능력강화,24시간이상...",
   "위기의러트닉,엔비디아청문회앞두고'라이벌'베선트에역공",
   "[인공지능줌인]미,AI발대졸신입채용한파로경제타격…지역상권...",
-  "유가하락힘받은뉴욕증시,하락세멈추고반등"
+  "유가하락힘받은뉴욕증시,하락세멈추고반등",
+  "[뉴욕증시]다우지수약세에도기술주반등…'속슬'10.4%급등",
+  "[뉴욕증시]유가급락속반도체株반발매수…필리4%급등마감"
  ],
  "recent_sigs": [
   [
@@ -6115,9 +6115,13 @@
   [
    "2026-12-12T06:28:21.486244+09:00",
    "반등 뉴욕 유가 하락 멈추고 증시 받은 하락세"
+  ],
+  [
+   "2026-12-12T06:30:37.637721+09:00",
+   "반도체 매수 유가 급락 급등 필리 반발 마감"
   ]
  ],
- "last_run": "2026-12-12T06:28:41.263355+09:00",
+ "last_run": "2026-12-12T06:30:54.151058+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
