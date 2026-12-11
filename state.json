@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://economist.co.kr/article/view/ecn202612100030",
-  "https://news.cpbc.co.kr/article/1177621?division=NAVER",
-  "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100085&t=NNv",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=411036",
-  "https://www.dt.co.kr/article/12100021",
-  "https://www.hankookilbo.com/news/article/A2026121009530003006?did=NA",
-  "https://view.asiae.co.kr/article/2026121014464673019",
-  "https://www.fntimes.com/html/view.php?ud=2026121014365375257492587736_18",
-  "https://mhnse.com/news/articleView.html?idxno=1732212",
   "https://www.gukjenews.com/news/articleView.html?idxno=3778228",
   "https://www.newspim.com/news/view/20261210000915",
   "https://www.ytn.co.kr/_ln/0115_202612101443387693",
@@ -2999,18 +2990,18 @@
   "http://www.joseilbo.com/news/news_read.php?uid=581581&class=42",
   "http://www.popcornnews.net/news/articleView.html?idxno=143735",
   "https://www.edaily.co.kr/News/Read?newsId=02033606645677536&mediaCodeNo=257",
-  "https://www.eroun.net/news/articleView.html?idxno=98621"
+  "https://www.eroun.net/news/articleView.html?idxno=98621",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449118",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086366",
+  "http://www.ftoday.co.kr/news/articleView.html?idxno=371789",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513233",
+  "http://www.inews24.com/view/2036324",
+  "https://www.chosun.com/economy/stock-finance/2026/12/11/AEWFPNKFG5ASRPFJGCORWBFZ5M/",
+  "https://www.ngonews.kr/news/articleView.html?idxno=245741",
+  "https://www.ajunews.com/view/20261211085610881",
+  "https://kpenews.com/View.aspx?No=4353462"
  ],
  "seen_titles": [
-  "\"실적못내면해고\"AI압박하자'60배뻥튀기충격',분식회계동원",
-  "美주교들“AI에법적인격부여해선안돼”",
-  "매파적연준에도시장은버텼다…美CPI'복병'[딥시그널]",
-  "네이버클라우드,사이버작전사령부와보안특화AI모델개발협력",
-  "한국정보인증,양자내성암호(PQC)적용한OTP인증서비스27년내출시",
-  "닷츠,피클이어...메타AI비서'뮤즈'도한국출시",
-  "한국덮친'해킹쓰나미'…李대통령\"사이버보안장성구축총력\"(종합...",
-  "KGM,‘렉스턴PHEV’에전동화승부수…완충·주유시1191㎞주행",
-  "'오일머니'앞세운사우디,외국인선수16명까지보유가능…K리그구...",
   "김제시,청년네트워킹'청담'개최…청년50여명성과공유",
   "[알림]2026뉴스핌스마트혁신금융대상,카카오뱅크·신한은행·토스뱅...",
   "\"5월제주장모씨사망,범죄혐의점없어입건전종결\"",
@@ -6001,7 +5992,16 @@
   "뉴욕증시3%급락…AI데이터센터자금난에고금리공포겹쳤다",
   "동국대예비창업패키지선정기업와이온랩,중소벤처기업부장관상수상",
   "[속보]코스피,3.95%↓5130선…美금리·엔비디아악재에투심위축",
-  "LG유플러스,12월에도'플러스위크'…스타벅스·배민등쿠폰닷새간제..."
+  "LG유플러스,12월에도'플러스위크'…스타벅스·배민등쿠폰닷새간제...",
+  "\"딜링을도와줘\"…미국서난리난AI비서뮤즈써보니",
+  "[스마일게이트리스크]통합법인첫해법정공방…2.8조AI데이터센터...",
+  "한컴'노마디안',15일부터美무료베타...AI직원12명이업무분담",
+  "양자내성암호시대열린다…정보보안주옥석가리기본격화",
+  "[특징주]AI자금난재부각⋯삼성전자4%·SK하이닉스6%급락",
+  "코스피,美‘AI투자위축·긴축공포’에3.95%급락출발",
+  "LG유플러스,'PLUSWEEK'운영···연말멤버십혜택주단위로확대",
+  "앤트로픽사장\"우린中스파이와관계하는직원없어…中에칩팔지말...",
+  "칩소유권쥐고사용권만..엔비디아,中유출차단책공개"
  ],
  "recent_sigs": [
   [
@@ -6523,9 +6523,13 @@
   [
    "2026-12-11T09:06:24.695367+09:00",
    "~LGU 배민 LG유플러스 위크 스타벅스 쿠폰 12월에도 플러스 닷새간"
+  ],
+  [
+   "2026-12-11T09:08:17.066824+09:00",
+   "차단책 사용권만 쥐고 공개 유출 소유권"
   ]
  ],
- "last_run": "2026-12-11T09:06:44.536200+09:00",
+ "last_run": "2026-12-11T09:08:38.076780+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
