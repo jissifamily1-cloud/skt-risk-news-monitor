@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261208_0003900523",
-  "https://www.news1.kr/society/court-prosecution/6379909",
-  "https://www.mt.co.kr/society/2026/12/08/2026120815220641183",
-  "https://imnews.imbc.com/news/2026/society/article/6871825_36918.html",
-  "https://www.nocutnews.co.kr/news/6618737",
   "https://www.newspim.com/news/view/20261208000849",
   "https://www.sedaily.com/article/20124161",
   "https://www.ytn.co.kr/_ln/0103_202612081456299462",
@@ -2999,14 +2994,14 @@
   "http://www.4th.kr/news/articleView.html?idxno=2123989",
   "https://www.mk.co.kr/article/12231968",
   "https://www.etnews.com/20261211000309",
-  "https://www.dailysecu.com/news/articleView.html?idxno=210186"
+  "https://www.dailysecu.com/news/articleView.html?idxno=210186",
+  "https://www.donga.com/news/Economy/article/all/20261211/135184397/1",
+  "http://www.seouleconews.com/news/articleView.html?idxno=95613",
+  "https://www.hg-times.com/news/articleView.html?idxno=307838",
+  "https://zdnet.co.kr/view/?no=20261211145916",
+  "https://econotimes.com/OpenAI-Reports-ChatGPT-and-Codex-Requests-Averaged-2-9-Watt-Hours-1785613"
  ],
  "seen_titles": [
-  "공소청,노소영SNS제시하며구인장요청…재판부거절",
-  "\"노소영,요추아픈데칡캐나\"…공소청,노태우비자금증인구인장불...",
-  "'노태우비자금은닉의혹'노소영증인신문불출석…SNS사진꺼내며공...",
-  "노소영,'노태우비자금수사'증인신문또불출석‥내년1월로연기",
-  "'노태우비자금'노소영증인신문불발…공소청,증언확보사실상실패",
   "노소영,'노태우일가비자금'증인신문두차례불출석…내년1월로연...",
   "‘노태우일가비자금의혹’노소영증인신문또공회전…내년1월로...",
   "노소영,'노태우비자금'공판전증인신문재차불출석",
@@ -6001,7 +5996,12 @@
   "카메라없이노인움직임감지..6G생활안전기술개발",
   "한밤중부터줄섰다…젠틀몬스터·삼성AI안경‘오픈런’",
   "LG유플러스,6G서비스시나리오공모전2관왕",
-  "전자금융·온투업체40곳서해킹등침해사고47건…60억원무단이체피..."
+  "전자금융·온투업체40곳서해킹등침해사고47건…60억원무단이체피...",
+  "‘미래차·AI전환’8조5000억투입…현대차그룹,정부·부품사와상생...",
+  "AI에이전트,일상서비스접점확보'3각구도'…美메타도국내시장가세",
+  "현대차그룹,미래차생태계에8.5조투입..협력사지원",
+  "[현장]국산AI키우는국민…'모두의AI'첫걸음",
+  "OpenAIReportsChatGPTandCodexRequestsAveraged2.9Watt-Hours"
  ],
  "recent_sigs": [
   [
@@ -6731,9 +6731,21 @@
   [
    "2026-12-11T15:16:15.862721+09:00",
    "연준 의장 금리정책 이튿날 급락 신경 증시 크게 트럼프"
+  ],
+  [
+   "2026-12-11T15:20:25.606565+09:00",
+   "국산 키우는 첫걸음 국민 모두의"
+  ],
+  [
+   "2026-12-11T15:20:25.606565+09:00",
+   "가세 시장 접점확보 메타도 에이전트 3각 일상서비스 구도 국내"
+  ],
+  [
+   "2026-12-11T15:20:25.606565+09:00",
+   "and Averaged Codex Watt ChatGPT Reports Requests Hours"
   ]
  ],
- "last_run": "2026-12-11T15:18:31.859028+09:00",
+ "last_run": "2026-12-11T15:20:49.738980+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
