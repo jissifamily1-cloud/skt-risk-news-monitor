@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nocutnews.co.kr/news/6620104",
-  "https://www.edaily.co.kr/News/Read?newsId=03624406645677208&mediaCodeNo=257",
-  "http://www.stoo.com/article.php?aid=110316762763",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3778233",
-  "https://kr.aving.net/news/articleView.html?idxno=1818030",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721965",
-  "https://www.smarttoday.co.kr/ko-kr/articles/114511",
-  "https://www.sentv.co.kr/article/view/sentv202612100227",
-  "https://www.autodaily.co.kr/news/articleView.html?idxno=602946",
   "https://www.greened.kr/news/articleView.html?idxno=357116",
   "http://www.popcornnews.net/news/articleView.html?idxno=143677",
   "https://www.smartbizn.com/news/articleView.html?idxno=162155",
@@ -2999,18 +2990,18 @@
   "https://www.yna.co.kr/view/AKR20261211058200104?input=1195m",
   "http://www.smedaily.co.kr/news/articleView.html?idxno=367380",
   "http://www.newslock.co.kr/news/articleView.html?idxno=142326",
-  "https://www.raonnews.com/news/article.html?no=63557"
+  "https://www.raonnews.com/news/article.html?no=63557",
+  "https://view.asiae.co.kr/article/2026121015582676038",
+  "https://biz.heraldcorp.com/article/10966523",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3779121",
+  "http://www.newsprime.co.kr/news/article.html?no=758830",
+  "https://www.ajunews.com/view/20261211101445244",
+  "https://biz.sbs.co.kr/article_hub/20000352124?division=NAVER",
+  "https://www.mt.co.kr/stock/2026/12/11/2026121110083285832",
+  "https://www.boannews.com/news/articleView.html?idxno=147921",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210164"
  ],
  "seen_titles": [
-  "코스피1.7%↑·5351마감…코스닥1.3%↑·733",
-  "“치킨시키듯신발주문”…먹거리넘어일상용품넘보는배달플랫폼",
-  "구자욱이적에SSG대구고후배들도총출동…\"함께야구할수있게돼기...",
-  "어미와떨어졌나…제주항맴도는어린참돌고래,이틀째'나홀로'",
-  "[컴업2026미디어스테이지인터뷰]슬랙(세일즈포스),대화·자료·AI를...",
-  "비트코인반등에ETF흐름반전…이틀간6억3200만달러순유입",
-  "코스피,5300선회복..네마녀의심술,삼전닉스가막아",
-  "코스피,美반도체강세에1.7%반등마감",
-  "스마트폰용메모리가격2년만에하락⋯AI반도체'슈퍼사이클'균열조...",
   "전금법개정안,업무정지갈음과징금상한없앤다…5000만원서정지기...",
   "슈나이더일렉트릭이주목한SKT…\"통신인프라운영경험이AI경쟁력으...",
   "KT이사회,6G현장서미래네트워크경쟁력점검···AI융합전략살...",
@@ -6001,7 +5992,16 @@
   "싱가포르창이공항\"승객170만명여권정보유출\"…조사착수",
   "AI자금난우려에코스피5170대로긴축부담까지…SK하이닉스7%↓",
   "LG유플러스,인기할인쿠폰뿌린다…14일시작",
-  "금리보다해킹이걱정…美연준도한은도'사이버리스크'경고"
+  "금리보다해킹이걱정…美연준도한은도'사이버리스크'경고",
+  "[신간]망중립성다시묻는다…'AI시대,인터넷패러다임의전환'",
+  "멜론·플로·지니스트리밍,빌보드로간다…K팝글로벌차트길넓어져",
+  "학생마음건강살핀다…제주교육청,전문의협력체계강화",
+  "에이치케이,美데이터센터특화장비개발착수…\"현지요청,1억달러...",
+  "엔스케일,자금난에美대형데이터센터건설중단…AI인프라투자'적...",
+  "[증시타임]美추가긴축·AI자금난겹악재…'사탄랠리'현실화되나?",
+  "미국데이터센터공사멈추자코스피매도사이드카",
+  "미국사이버사령부내부망2곳외국세력에뚫려...국방부는SW개발중...",
+  "NHN테코러스해킹피해확산…사이게임즈데이터유출·게임5종AWS이전..."
  ],
  "recent_sigs": [
   [
@@ -6691,9 +6691,13 @@
   [
    "2026-12-11T10:26:16.690180+09:00",
    "한은도 연준도 사이버 리스크 걱정 금리보다 경고 해킹이"
+  ],
+  [
+   "2026-12-11T10:28:15.868639+09:00",
+   "피해 데이터 확산 이전 AWS 게임 5종 유출 NHN테코러스 사이게임즈"
   ]
  ],
- "last_run": "2026-12-11T10:26:40.059882+09:00",
+ "last_run": "2026-12-11T10:28:36.824909+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
