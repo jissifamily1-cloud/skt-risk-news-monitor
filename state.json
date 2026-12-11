@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/local/moi/6383227",
-  "https://www.mt.co.kr/tech/2026/12/11/2026120914292833725",
   "https://www.news1.kr/industry/distribution/6383159",
   "https://biz.heraldcorp.com/article/10966211",
   "https://www.newsis.com/view/NISX20261210_0003904373",
@@ -2999,11 +2997,11 @@
   "https://www.gpkorea.com/news/articleView.html?idxno=149562",
   "https://sports.donga.com/it/article/all/20261209/135168141/1",
   "https://www.boannews.com/news/articleView.html?idxno=147844",
-  "https://www.ajunews.com/view/20261207142708723"
+  "https://www.ajunews.com/view/20261207142708723",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1734038",
+  "http://www.wemakenews.co.kr/news/view.php?no=27076"
  ],
  "seen_titles": [
-  "정부,'피클논란'에AI신원·책임기준만든다…사업자협의체가동",
-  "\"이요금제가더쌉니다\"…12월부터통신3사최적요금제안내",
   "콘서트서도안끊기는5G…SA시대'통신패스트트랙'은먼일?",
   "[암호전환의시간②]암호약점찾는美AI…韓,위험판단할모델도...",
   "AI에이전트發이커머스3세대경쟁개막…유입트래픽對구매全경험...",
@@ -6001,7 +5999,9 @@
   "현대차그룹,협력사에8조5000억원지원…\"전동화·AI전환가속\"",
   "“6G미래상공개”…이통사,AI네트워크경쟁",
   "FIDO얼라이언스,피싱취약'SMSOTP'대체할차세대전화번호인증표...",
-  "[AI상담의역설]AI와상담하는인간,인간과상담하는AI모두가불만"
+  "[AI상담의역설]AI와상담하는인간,인간과상담하는AI모두가불만",
+  "[현장]\"와,중계가한발빠르네\"…고척돔서체감한LGU+5GSA",
+  "페이코·티딜이어기아샵까지…NHN보안망줄줄이뚫렸다"
  ],
  "recent_sigs": [
   [
@@ -6735,9 +6735,13 @@
   [
    "2026-12-11T19:34:17.677544+09:00",
    "밑으로 구속 여성 다리 장난으로 남성 던지고 20대 10대"
+  ],
+  [
+   "2026-12-11T19:58:16.076980+09:00",
+   "페이코 기아샵까지 뚫렸다 보안망 줄줄이 이어 티딜 NHN"
   ]
  ],
- "last_run": "2026-12-11T19:56:36.569921+09:00",
+ "last_run": "2026-12-11T19:58:33.619106+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
