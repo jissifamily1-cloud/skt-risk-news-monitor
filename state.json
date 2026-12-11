@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.the-today.com/news/articleView.html?idxno=94911",
-  "https://www.the-today.com/news/articleView.html?idxno=94910",
-  "https://www.the-today.com/news/articleView.html?idxno=94909",
-  "https://www.the-today.com/news/articleView.html?idxno=94908",
-  "https://www.newspim.com/news/view/20261210001491",
-  "https://www.ktv.go.kr/content/view?content_id=765391",
-  "https://www.tokenpost.kr/news/cryptocurrency/453032",
-  "https://www.segye.com/newsView/20261211501091?OutUrl=naver",
-  "https://www.segye.com/newsView/20261211501113?OutUrl=naver",
-  "https://www.seoul.co.kr/news/editOpinion/opinion/contribution/2026/12/11/20261211025002?wlog_tag3=naver",
   "https://www.joongang.co.kr/article/25486626",
   "https://www.joongang.co.kr/article/25486628",
   "https://www.newsis.com/view/NISX20261210_0003904336",
@@ -2999,19 +2989,19 @@
   "http://www.smedaily.co.kr/news/articleView.html?idxno=367437",
   "http://www.srtimes.kr/news/articleView.html?idxno=220123",
   "https://www.yna.co.kr/view/PYH20261211142000013?input=1196m",
-  "https://www.newsis.com/view/NISX20261211_0003905756"
+  "https://www.newsis.com/view/NISX20261211_0003905756",
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=55841",
+  "https://www.dailian.co.kr/news/view/1726406/?sc=Naver",
+  "http://www.newsfc.co.kr/news/articleView.html?idxno=83132",
+  "https://www.dt.co.kr/article/12100181",
+  "https://www.energy-news.co.kr/news/articleView.html?idxno=230550",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=9482",
+  "https://www.m-economynews.com/news/article.html?no=74313",
+  "https://www.newspim.com/news/view/20261211000861",
+  "https://www.newspim.com/news/view/20261211000862",
+  "https://www.yna.co.kr/view/AKR20261211127100030?input=1195m"
  ],
  "seen_titles": [
-  "사우디프로축구리그,외국인선수보유팀당10명에서16명으로확대",
-  "[2027중국전망]고용소득으로내수회생,중앙경제공작회의결과분석",
-  "장동혁,'언론4법'에강력경고…언론계\"권력감시위축\"우려",
-  "예산서에는한줄,도민에게는하루하루의삶…제주새해예산안진통...",
-  "美'골든돔'내년우주요격시험…실현가능성논란",
-  "러시아,日홋카이도미사일배치에강력반발",
-  "中펑제오렌지산업1조원돌파…스마트농업가속",
-  "中전통찹쌀주'톈주'의진화…1800억원시장눈앞",
-  "中전통공예'경태람'의변신…패션·생활용품으로진화",
-  "中중앙경제공작회의폐막,내년내수확대·금리인하·증시안정총력",
   "한미,온라인스캠등인신매매범죄공동대응합의[외신에비친한국...",
   "AI·양자컴퓨터보안공포에비트코인급락…\"실제위협보다주장앞서...",
   "남들은다연봉1억이라던데?…직장인절반은월300만원도못번다",
@@ -6001,7 +5991,17 @@
   "AI자금난우려에코스피5060대로긴축부담까지…SK하이닉스8%↓",
   "예탁결제원해킹에주주63명정보유출…보안관리도마",
   "발언하는최태원회장",
-  "해킹부터AI안경까지…산업부,기술유출신종위협에민·관공동대응"
+  "해킹부터AI안경까지…산업부,기술유출신종위협에민·관공동대응",
+  "LGU+,6G시나리오공모전서대상·우수상...독거노인·치매안전제안",
+  "5%급락코스피…'팔자'외인·'사자'개미,다음주누가웃나[시황]",
+  "엔스케일발'AI자금난'공포확산...美데이터센터건설중단",
+  "코스피5.36%급락해5060선후퇴…‘삼전닉스’동반추락",
+  "AI확산에커지는기술유출위협…정부대응체계강화",
+  "[특징주]엔키화이트햇,코스닥상장첫날239%급등…AI보안플랫폼성...",
+  "한은“국내AI기업지분투자15%가순환관계...위험은제한적”",
+  "신현송한은총재와대담하는최태원대한상의회장",
+  "대담하는신현송한은총재-최태원대한상의회장",
+  "CU고객센터해킹에이름·전화번호등개인정보497건유출"
  ],
  "recent_sigs": [
   [
@@ -6789,7 +6789,7 @@
    "신종 안경까지 해킹부터 위협에 공동 기술유출 산업부 대응"
   ]
  ],
- "last_run": "2026-12-11T15:52:37.722449+09:00",
+ "last_run": "2026-12-11T15:54:34.846619+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
