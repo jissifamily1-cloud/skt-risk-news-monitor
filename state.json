@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hankyung.com/article/2026121027121",
-  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261210.99099003587",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=890313",
-  "https://news.mtn.co.kr/article/2026121016155788329",
-  "http://www.breaknews.com/1258750",
   "https://www.sisaon.co.kr/news/articleView.html?idxno=206859",
   "https://www.thepublic.kr/news/articleView.html?idxno=330936",
   "https://www.mk.co.kr/article/12231302",
@@ -2999,14 +2994,14 @@
   "https://www.gukjenews.com/news/articleView.html?idxno=3779228",
   "https://www.todaykorea.co.kr/news/articleView.html?idxno=410076",
   "https://www.news1.kr/it-science/security-hacking/6383887",
-  "http://www.newsfc.co.kr/news/articleView.html?idxno=83127"
+  "http://www.newsfc.co.kr/news/articleView.html?idxno=83127",
+  "https://www.mt.co.kr/society/2026/12/11/2026121110305568166",
+  "http://www.srtimes.kr/news/articleView.html?idxno=220083",
+  "https://www.ytn.co.kr/_ln/0134_202612111211429028",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513327",
+  "https://www.news1.kr/it-science/internet-platform/6383892"
  ],
  "seen_titles": [
-  "'불륜'젠슨황연봉1달러됐다",
-  "미연준,금리0.25%p인상…한미금리차1%p로재확대",
-  "함샤우트글로벌,'대한민국디지털광고대상'2년연속3관왕",
-  "젊어진오너·경영진…재계세대교체속도[재계지각변동②]",
-  "\"AI해킹절대불가\"코닥,마이크로필름다시생산한다",
   "'피클'맞선메타'뮤즈'국내상륙…연말AI비서대전열린다",
   "[종합]장동혁\"언론무너지면민주주의도무너져\"…김영덕\"의혹제기막...",
   "국내AI안경시장본격개막…젠틀몬스터출시첫날오픈런",
@@ -6001,7 +5996,12 @@
   "울산동구'필링',관광두레전국대회에서'한국관광공사사장상'수상",
   "AI투자경계감·美긴축우려에글로벌증시약세···달러·원화동반...",
   "빌게이츠·샘올트먼여권정보도노출…세계6개국출입국시스템뚫렸...",
-  "열흘새세번美의회불려나온젠슨황…의원들\"메스껍다\"질타"
+  "열흘새세번美의회불려나온젠슨황…의원들\"메스껍다\"질타",
+  "돌잔치2주만에떠난희귀병아빠…33세아내의고백에500만뷰",
+  "현대차그룹,미래차생태계에8.5조규모상생프로그램가동…민·관협...",
+  "사이드카\"저또왔어요...ㅎㅎ\"[자막뉴스]",
+  "반도체이익지속성의심한외국인…삼성전자·SK하이닉스매도압력커...",
+  "전국민AI대회더키운다…배경훈\"기업·전문가만의기술안돼\""
  ],
  "recent_sigs": [
   [
@@ -6783,9 +6783,13 @@
   [
    "2026-12-11T12:08:19.193907+09:00",
    "삼성전자 현금 329조 SK하이닉스 쓰나 반도체로 어디에 쌓은"
+  ],
+  [
+   "2026-12-11T12:14:16.028224+09:00",
+   "기술 전문가만의 키운다 AI대회 기업 배경훈 전국민"
   ]
  ],
- "last_run": "2026-12-11T12:12:39.376402+09:00",
+ "last_run": "2026-12-11T12:14:34.186344+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
