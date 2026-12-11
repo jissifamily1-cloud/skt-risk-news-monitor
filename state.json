@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "http://www.segyebiz.com/newsView/20261209515055?OutUrl=naver",
-  "https://www.metroseoul.co.kr/article/20261209500930",
-  "https://www.techm.kr/news/articleView.html?idxno=158208",
-  "https://www.datasom.co.kr/news/articleView.html?idxno=211213",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196033",
-  "https://www.m-i.kr/news/articleView.html?idxno=2029092",
-  "https://www.updownnews.co.kr/news/articleView.html?idxno=319965",
   "https://www.newsmap.co.kr/news/articleView.html?idxno=6557",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=305915",
   "http://journal.kobeta.com/?post_type=post&p=64734",
@@ -2999,16 +2992,16 @@
   "https://www.sisaon.co.kr/news/articleView.html?idxno=206870",
   "https://www.moneystorm.kr/news/articleView.html?idxno=9471",
   "http://www.yonhapnewstv.co.kr/news/AKR20261211144828yxd",
-  "https://www.edaily.co.kr/News/Read?newsId=02945446645677536&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=02945446645677536&mediaCodeNo=257",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3779401",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1734423",
+  "https://www.newsis.com/view/NISX20261211_0003905446",
+  "http://www.newstomato.com/ReadNews.aspx?no=1323865&inflow=N",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736514",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261211144934Htt",
+  "https://www.dailian.co.kr/news/view/1726320/?sc=Naver"
  ],
  "seen_titles": [
-  "6G미래한눈에…통신3사CEO송도에모였다",
-  "이통3사‘6G비전페스트’총출동…AI-RAN·피지컬AI선봬",
-  "[6G비전페스트]정부·업계\"6G글로벌점유율20%도전...韓6G허브로...",
-  "정재헌SKTCEO\"6G기반AI국제고속도로구축하겠다\"",
-  "[WIKI현장]공장로봇·드론·CCTV연계…SKT가보여준AI네트워크의'미...",
-  "송도에집결한통신3사CEO…6G로'AI고속도로'구축나선다",
-  "SKT,6G시대연다…AI가로봇움직이고통신망관리",
   "SK텔레콤,'6G비전페스트2026'참가…차세대AI네트워크기술공개",
   "[6G비전페스트]'통신어벤져스'SKT정재헌·KT박윤영·LGU홍범식한...",
   "배경훈“6G가피지컬AI시대주도”…“투자늘려야”",
@@ -6001,17 +5994,16 @@
   "한컴,AI팀이일하는노마디안영상공개…LG유플러스,'플러스위크'...",
   "LG유플러스,'6G서비스공모전'대상·우수상동시수상",
   "앤트로픽,AI재앙적위험수준'낮음'→'불확실'상향",
-  "\"실망스럽다\"…美의원들,청문회마친젠슨황맹비난"
+  "\"실망스럽다\"…美의원들,청문회마친젠슨황맹비난",
+  "대전정보문화산업진흥원,중앙로에'캐릭터장터'…지역기업6곳판로...",
+  "[인간없는클릭②]삼성·LG도AI에제품팔아야할까…기업경쟁력대...",
+  "강북구,공중케이블정비서울자치구1위…우수사업자표창",
+  "박윤영의'KT조직경량화'…직급보다실무전진배치",
+  "EU,‘슈퍼마켓냉장고사이버공격’이란해킹조직제재안승인",
+  "EU,'냉장고사이버공격'이란해킹조직제재방침",
+  "방미통위,박장범앵커파우치발언관련KBS뉴스9‘주의’재심기각"
  ],
  "recent_sigs": [
-  [
-   "2026-12-11T08:50:27.398621+09:00",
-   "운전리포트 연간 얼마 달렸나 티맵 공개 올해"
-  ],
-  [
-   "2026-12-11T08:50:27.398621+09:00",
-   "금융사에 보안관제 무상 공유 실시간 24시간 중소 징후"
-  ],
   [
    "2026-12-11T08:54:16.246514+09:00",
    "과기부 Vision Fest 개최 6G"
@@ -6719,9 +6711,13 @@
   [
    "2026-12-11T14:50:25.830865+09:00",
    "의원들 청문회 마친 맹비난 젠슨황 실망스럽다"
+  ],
+  [
+   "2026-12-11T14:52:16.982422+09:00",
+   "박윤영의 경량화 직급보다 실무 ~KT 전진배치"
   ]
  ],
- "last_run": "2026-12-11T14:50:44.717479+09:00",
+ "last_run": "2026-12-11T14:52:36.539872+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
