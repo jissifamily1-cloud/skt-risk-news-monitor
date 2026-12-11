@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hani.co.kr/arti/politics/bluehouse/1291399.html",
-  "https://www.hankookilbo.com/news/article/A2026121010540005605?did=NA",
-  "https://www.khan.co.kr/article/202612101500001",
-  "https://www.news1.kr/it-science/security-hacking/6382169",
-  "https://www.yna.co.kr/view/AKR20261210065100017?input=1195m",
-  "https://www.datanet.co.kr/news/articleView.html?idxno=301124",
-  "https://www.mt.co.kr/tech/2026/12/10/2026121009165946800",
-  "http://www.sisunnews.co.kr/news/articleView.html?idxno=251425",
   "https://www.mt.co.kr/living/2026/12/10/2026121014514814004",
   "https://www.joongangenews.com/news/articleView.html?idxno=570105",
   "http://www.inews24.com/view/2036052",
@@ -2999,17 +2991,17 @@
   "https://biz.chosun.com/stock/stock_general/2026/12/11/FPPIJEGRIFG4FNQCUAHM4WFBOM/",
   "https://www.industrynews.co.kr/news/articleView.html?idxno=91305",
   "https://www.newspim.com/news/view/20261211000199",
-  "https://www.ajunews.com/view/20261211085312873"
+  "https://www.ajunews.com/view/20261211085312873",
+  "https://www.bntnews.co.kr/article/view/bnt202612110137",
+  "https://biz.heraldcorp.com/article/10966360",
+  "https://news.bizwatch.co.kr/article/market/2026/12/11/0005",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722048",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612110918112290898",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513238",
+  "https://imnews.imbc.com/news/2026/econo/article/6872639_36932.html",
+  "https://www.newsis.com/view/NISX20261210_0003903525"
  ],
  "seen_titles": [
-  "이재명정부‘사이버안보전략’수립…공격전탐지·차단강화",
-  "美국무\"일부국가와직접소통안돼문제…위기시오해초래\"",
-  "KGM의승부수‘렉스턴PHEV’기술공개…‘중국차’꼬리표넘을까",
-  "KISA,화이트해커412명배출…전문교육으로누적1444명양성",
-  "KISA,화이트해커412명배출…누적수료생1천444명",
-  "구글클라우드,'제미나이에이전트'공개···기업업무환경통합",
-  "KISA,국내사이버보안책임질화이트해커412명배출",
-  "중소금융권침해사고47건·무단이체60억…보안규율강화",
   "코웨이,고객·코디개인정보유출…서장원대표\"진심으로사과\"",
   "KT그룹희망나눔재단,하반기희망나눔인상선정…AX기술·교육부문신...",
   "\"보안역량부족기업돕는다\"…개보위,중소기업·공공기관기술지원",
@@ -6001,7 +5993,15 @@
   "코스피,4%폭락출발해5100선…개장7분만에‘매도사이드카’",
   "정부,LG3개계열사해킹민관합동조사단구성…연쇄침해원인규명",
   "美사이버사령부도해킹당해...\"외국적대세력소행\"",
-  "엔비디아막히자SMIC뜬다?…웃지못하는이유는'투자효율성'"
+  "엔비디아막히자SMIC뜬다?…웃지못하는이유는'투자효율성'",
+  "'메릴스트립프로젝트'오늘IPTV·OTT공개",
+  "“서버없이사진·음성이해”…카카오,온디바이스옴니모달AI공개",
+  "'엔스케일쇼크'코스피4%대급락…장초반매도사이드카",
+  "中AI수요노린동남아데이터센터'급제동'…美규제에줄줄이멈췄다",
+  "美증시급락에장초반코스피4%↓…外人기관동반매도",
+  "코스피,美AI투자우려에장초반4%대급락...5100선으로후퇴",
+  "[속보]코스피,4%안팎급락출발‥매도사이드카발동",
+  "AI시대이용자선택권어떻게지킬까…방미통위,제도개선논의"
  ],
  "recent_sigs": [
   [
@@ -6561,7 +6561,7 @@
    "효율성 뜬다 이유는 못하는 SMIC 웃지 투자 막히자"
   ]
  ],
- "last_run": "2026-12-11T09:20:48.328673+09:00",
+ "last_run": "2026-12-11T09:22:35.564908+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
