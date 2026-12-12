@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.metroseoul.co.kr/article/20261211500091",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196167",
-  "https://www.jemin.com/news/articleView.html?idxno=851276",
-  "https://www.kukinews.com/article/view/kuk202612110071?mtm_campaign=naver",
   "https://www.itworld.co.kr/article/4259528/ai-에이전트들이-소프트웨어-가격-책정-모델을-뒤흔들.html",
   "https://zdnet.co.kr/view/?no=20261211114510",
   "https://www.hankyung.com/article/2026121142057",
@@ -2999,13 +2995,13 @@
   "https://www.yna.co.kr/view/AKR20261212025400075?input=1195m",
   "https://www.dailian.co.kr/news/view/1726543/?sc=Naver",
   "http://www.kjdaily.com/article.php?aid=1797038961695196276",
-  "https://view.asiae.co.kr/article/2026121210314976030"
+  "https://view.asiae.co.kr/article/2026121210314976030",
+  "https://www.ytn.co.kr/_ln/0101_202612091421503190",
+  "https://zdnet.co.kr/view/?no=20261212103434",
+  "https://www.epnc.co.kr/news/articleView.html?idxno=411123",
+  "https://www.hani.co.kr/arti/economy/it/1291703.html"
  ],
  "seen_titles": [
-  "스마트폰부터국방·교육까지…AI활용영역넓히는기업들",
-  "[시큐리티포커스]라온메타'동물보건가상실습'협약·아톤'AI에이전...",
-  "한눈에읽는신간",
-  "예탁결제원해킹사고로주주63명개인정보유출…금융정보는제외",
   "로베코운용“韓증시,반도체밖에도기회…아시아증시밸류매력높...",
   "코스피,美AI자금난·추가긴축우려에4.41%급락...5100선위협",
   "한국예탁결제원해킹에주주63명개인정보노출…과거데이터1만6,888...",
@@ -6001,7 +5997,11 @@
   "AI'연성국유화'노리는미국…연구진보안인가부터걸림돌",
   "빌게이츠,트럼프의엔비디아경영개입비판…\"이례적\"",
   "엔비디아·테슬라순매수…속슬(SOXL)대규모순매도",
-  "앤스로픽,러셀지수입성…3.3조자금유입기대"
+  "앤스로픽,러셀지수입성…3.3조자금유입기대",
+  "한준호청문회D-1...해명에도늘어나는의혹[뉴스퀘어2PM]",
+  "GSMA,금융사기막아낼AI기업에상금걸었다",
+  "오픈AI,'GPT-6.3아스트라'공개…코딩·설계강화하고오디오·영상직...",
+  "“마크롱·올트먼·해리왕자…세계유명인사여권정보유출”"
  ],
  "recent_sigs": [
   [
@@ -6359,9 +6359,13 @@
   [
    "2026-12-12T10:34:16.008240+09:00",
    "3조 입성 유입 자금 기대 러셀지수"
+  ],
+  [
+   "2026-12-12T10:36:15.351738+09:00",
+   "인사 여권정보 마크롱 세계 해리왕자 유출 유명"
   ]
  ],
- "last_run": "2026-12-12T10:34:37.397179+09:00",
+ "last_run": "2026-12-12T10:36:31.056747+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
