@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.widedaily.com/news/articleView.html?idxno=306240",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196175",
   "https://www.dailysecu.com/news/articleView.html?idxno=210173",
   "https://www.etnews.com/20261211000254",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=306362",
@@ -2999,11 +2997,11 @@
   "https://www.kyeonggi.com/article/20261212580109",
   "https://www.news1.kr/society/general-society/6384735",
   "https://zdnet.co.kr/view/?no=20261212155554",
-  "https://www.mediapen.com/news/view/1144374"
+  "https://www.mediapen.com/news/view/1144374",
+  "https://www.the-today.com/news/articleView.html?idxno=94905",
+  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55092"
  ],
  "seen_titles": [
-  "오픈AI·메타에판매창구연유통4사···수수료·고객정보활용범위...",
-  "단꿈아이‘한국사대모험’,‘제1회한국애니메이션어워드’3개부...",
   "프로야구10개구단,내년1·2차스프링캠프장소공개…어디로?",
   "[심층분석]반도체수출244%폭증에도삼성전자·SK하이닉스시총100조...",
   "美연준추가금리인상공포에아시아증시'검은금요일'…반도체주...",
@@ -6001,7 +5999,9 @@
   "풀무원도고객개인정보유출…공동현관비밀번호까지",
   "\"채팅방폭파,여기로들어오세요\"텔레그램피싱에경찰내부단속",
   "트럼프,사이버보안강화서명...\"연방정부민간부처전반점검\"지시",
-  "공동현관비밀번호까지…유통업계개인정보유출비상"
+  "공동현관비밀번호까지…유통업계개인정보유출비상",
+  "최태원재산분할과별개…SK300억유입의혹재부상",
+  "GPT-6.2실패인정한오픈AI,이번엔범용AI승부수"
  ],
  "recent_sigs": [
   [
@@ -6203,9 +6203,13 @@
   [
    "2026-12-12T15:50:24.968710+09:00",
    "젠슨 GPU 삼성전자 선언 영향은 임대 미칠 SK하이닉스에"
+  ],
+  [
+   "2026-12-12T16:00:37.572329+09:00",
+   "GPT 실패 인정한 이번엔 승부수 범용"
   ]
  ],
- "last_run": "2026-12-12T15:58:29.169821+09:00",
+ "last_run": "2026-12-12T16:00:56.372716+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
