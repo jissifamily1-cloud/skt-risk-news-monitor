@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.jasm.co.kr/news/view/328023/?sc=Naver",
-  "https://www.newsis.com/view/NISX20261210_0003904281",
   "https://news.jtbc.co.kr/article/NB12332423?influxDiv=NAVER",
   "https://www.etnews.com/20261211000192",
   "https://www.gukjenews.com/news/articleView.html?idxno=3779235",
@@ -2999,11 +2997,11 @@
   "https://www.dt.co.kr/article/12100232",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086655",
   "https://www.dailysecu.com/news/articleView.html?idxno=210194",
-  "http://www.kjdaily.com/article.php?aid=1797045400695186276"
+  "http://www.kjdaily.com/article.php?aid=1797045400695186276",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290024.html",
+  "https://www.newsis.com/view/NISX20261212_0003906340"
  ],
  "seen_titles": [
-  "예탁원\"해킹에주주63명이름·주소등유출\"",
-  "OpenAI’sGPT-6.2AstraMatchesorApproachesExpertsin100-TaskCryo",
   "[똑똑한소비]CJ올리브영,신세계V,LG생건오휘,무신사뷰티,믹순,GS...",
   "한컴,노마디안주요기능공개…지메일부터계약서검토까지'AI팀'이...",
   "김포애기봉서19일평화기원미디어트리점등식열린다",
@@ -6001,7 +5999,9 @@
   "“비트코인‘항복매도’우려,3만달러갈수도”…커지는공포",
   "[통제밖의AI]①시험정답훔치러담넘은AI7주간신호놓친오픈AI",
   "에어프레미아,메타엠이어믹스패널해킹으로개인정보유출…잇단공...",
-  "삼성전자·SK하이닉스주간거래대금33.2조…36%감소"
+  "삼성전자·SK하이닉스주간거래대금33.2조…36%감소",
+  "이재용회장딸이원주씨,구글입사…데이터과학자로근무",
+  "오픈AI,GPT-6.3공개…복잡한작업도하루넘게알아서해결"
  ],
  "recent_sigs": [
   [
@@ -6331,9 +6331,13 @@
   [
    "2026-12-12T12:20:32.843649+09:00",
    "2조 거래대금 주간 삼성전자 감소 SK하이닉스"
+  ],
+  [
+   "2026-12-12T12:22:19.791017+09:00",
+   "넘게 작업도 알아서 공개 GPT 하루 복잡한 해결"
   ]
  ],
- "last_run": "2026-12-12T12:20:49.094608+09:00",
+ "last_run": "2026-12-12T12:22:40.505547+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
