@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://news.mtn.co.kr/article/2026121116151968900",
-  "https://www.wolyo.co.kr/news/articleView.html?idxno=322025",
-  "https://www.hankyung.com/article/2026121151081",
-  "https://www.ajunews.com/view/20261211173542548",
-  "https://news.mtn.co.kr/article/2026121116152579781",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3779612",
-  "https://weekly.donga.com/3/all/11/6497626/1",
   "https://www.mk.co.kr/article/12232255",
   "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822",
   "https://www.seoul.co.kr/news/economy/2026/12/11/20261211500264?wlog_tag3=naver",
@@ -2999,16 +2992,16 @@
   "https://www.sidae.com/article/2026121114590319811",
   "https://www.gukjenews.com/news/articleView.html?idxno=3780089",
   "https://www.econovill.com/news/articleView.html?idxno=760614",
-  "https://www.chosun.com/international/international_general/2026/12/13/STOTLKP7QBGKLK265RR3EEAVH4/"
+  "https://www.chosun.com/international/international_general/2026/12/13/STOTLKP7QBGKLK265RR3EEAVH4/",
+  "https://www.m-i.kr/news/articleView.html?idxno=2030058",
+  "https://www.m-i.kr/news/articleView.html?idxno=2030046",
+  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55095",
+  "https://www.m-i.kr/news/articleView.html?idxno=2029946",
+  "https://www.wikitree.co.kr/articles/1181960",
+  "https://www.m-i.kr/news/articleView.html?idxno=2030224",
+  "https://www.econovill.com/news/articleView.html?idxno=760615"
  ],
  "seen_titles": [
-  "'가성비칩'에사활건빅테크…\"자체칩출하85%급증\"",
-  "보안도'체급'싸움…중소이커머스는'속수무책'[쿠팡정보유출일년...",
-  "이재용장남이지호,UAE파병자원...재계오너가병역이력재조명",
-  "\"판매에서임대로\"엔비디아,사업모델바꾼다",
-  "편의점CU고객센터해킹…이름·전화번호등497건유출",
-  "AI투자키우고군살빼고…산업계,미래생존전략가속[재계지각변동...",
-  "의령군,AI활용경진대회농업경영컨설팅아이디어로장려상",
   "AI자금조달우려,美연준긴축에또‘검은금요일’",
   "[뉴스&분석]빚더미휘청AIDC…위기서막열리나",
   "기아샵고객90만명개인정보유출…차대·차량번호까지털렸다",
@@ -6001,17 +5994,16 @@
   "돈부터낸다는빅테크…삼성·SK협상력커진다",
   "충북소상공인상생보험,보이스피싱피해액일부보전",
   "LG유플러스6년연속S등급비결…16년이어온'요술통장'",
-  "英해리왕자부부·마크롱·샘올트먼까지여권정보유출의혹…6개국..."
+  "英해리왕자부부·마크롱·샘올트먼까지여권정보유출의혹…6개국...",
+  "[기획]'AI에이전트빅뱅'…국내외ICT업계,차세대플랫폼패권경쟁",
+  "[기획]불붙은'AI비서'경쟁…개인정보침해·권한남용등부작용우...",
+  "\"쉽게돈벌던호시절끝났다\"바이브코딩의변곡점",
+  "돈부터내는AI칩큰손들…삼성·SK,협상력커진다",
+  "월드컵·삼전닉스다아니다…올해구글검색어1위는바로'이것'",
+  "[기획]피클에빗장건플랫폼…AI에이전트'접근권'갈등본격화",
+  "오픈AIGPT-6.3아스트라공개\"소리·움직임직접이해\""
  ],
  "recent_sigs": [
-  [
-   "2026-12-13T07:00:41.009205+09:00",
-   "IPTV로 밀리의서재 안방까지 독서 파고드는 확장 영토"
-  ],
-  [
-   "2026-12-13T07:00:41.009205+09:00",
-   "무산 주장 차질 기기 출시 공급망 연내 애플 방해로"
-  ],
   [
    "2026-12-13T07:02:15.812883+09:00",
    "누르고 AI가 제도의 빈틈 인간은 책임진다"
@@ -6363,9 +6355,17 @@
   [
    "2026-12-13T12:58:13.862081+09:00",
    "6개국 여권 마크롱 정보 부부 왕자 올트먼까지 의혹 유출 해리"
+  ],
+  [
+   "2026-12-13T13:00:45.104165+09:00",
+   "피클에 갈등 빗장 플랫폼 본격화 에이전트 접근권"
+  ],
+  [
+   "2026-12-13T13:00:45.104165+09:00",
+   "아니다 구글 월드컵 검색어 이것 바로 삼전닉스 1위는 올해"
   ]
  ],
- "last_run": "2026-12-13T12:58:34.743861+09:00",
+ "last_run": "2026-12-13T13:01:03.910114+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
