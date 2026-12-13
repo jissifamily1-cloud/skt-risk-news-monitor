@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.thepowernews.co.kr/view.php?ud=202612101449014516de3f0aa1be_7",
-  "https://www.newsis.com/view/NISX20261210_0003903521",
-  "https://news.bbsi.co.kr/news/articleView.html?idxno=4123958",
-  "https://zdnet.co.kr/view/?no=20261210113047",
-  "https://www.dailian.co.kr/news/view/1725683/?sc=Naver",
-  "https://www.gokorea.kr/news/articleView.html?idxno=889008",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002968",
-  "https://econotimes.com/OpenAI-Expands-GPT-6-3-Astra-Access-Across-ChatGPT-Work-and-Codex-1785825",
-  "https://www.news1.kr/world/usa-canada/6384609",
   "https://www.gukjenews.com/news/articleView.html?idxno=3779140",
   "http://www.4th.kr/news/articleView.html?idxno=2123963",
   "https://www.nocutnews.co.kr/news/6619665",
@@ -2999,18 +2990,18 @@
   "https://m.sports.naver.com/basketball/article/065/0000306160",
   "https://www.asiaa.co.kr/news/articleView.html?idxno=275768",
   "https://www.tokenpost.kr/news/cryptocurrency/454396",
-  "https://www.sedaily.com/article/20126191"
+  "https://www.sedaily.com/article/20126191",
+  "https://www.edaily.co.kr/News/Read?newsId=01377606645678520&mediaCodeNo=257",
+  "https://www.edaily.co.kr/News/Read?newsId=01374326645678520&mediaCodeNo=257",
+  "https://news.bizwatch.co.kr/article/consumer/2026/12/09/0018",
+  "https://biz.heraldcorp.com/article/10965832",
+  "https://zdnet.co.kr/view/?no=20261210142452",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=906271",
+  "https://www.news1.kr/it-science/cc-newmedia/6385349",
+  "https://daily.hankooki.com/news/articleView.html?idxno=1434972",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69448"
  ],
  "seen_titles": [
-  "\"보안역량부족기업돕는다\"…개보위,중소기업·공공기관기술지원",
-  "코웨이,고객7만8000명개인정보유출…900명은금융정보일부포함",
-  "\"긴급점검어렵다면기술지원받자\"…개보위,정보유출현장전문가...",
-  "개보위,개인정보유출긴급기술지원본격가동",
-  "개보위,기술지원도우미로...협의회개최시스템가동",
-  "콧대위로옮겨온AI전쟁…대중화가를열쇠는'보안'",
-  "[알쓸다정]18년만에다시꺼내든카드,'증안펀드'",
-  "AI시대새먹거리'냉각'…삼성·SK·LG가뛰어든이유",
-  "OpenAIExpandsGPT-6.3AstraAccessAcrossChatGPTWorkandCodex",
   "美상무,엔비디아반도체中유출책임전가…\"베선트정책따랐을뿐\"",
   "강북구,공중케이블정비4년연속'최우수'…서울자치구1위",
   "로봇두뇌가되는통신망…6G시대'피지컬AI'인프라경쟁",
@@ -6001,7 +5992,16 @@
   "이우석이바라본김승우“움직임과활동량은나를닮았다”",
   "파두·리벨리온등K-팹리스,AI데이터센터생태계본격진입",
   "G20정상회의실질성과기대낮아…미중반도체갈등은여전",
-  "삼전닉스3%상승…빅테크실적발표앞두고저가매수유입[줍줍리포..."
+  "삼전닉스3%상승…빅테크실적발표앞두고저가매수유입[줍줍리포...",
+  "오텍,AIDC냉각1000억수주…대형프로젝트확대기대-밸류파인더",
+  "'레임덕'트럼프,플로리다'G20'서반전노린다",
+  "닷츠는되고피클은?…AI에'출입증'내주는유통업계",
+  "개인정보유출신고‘1000건’상회…개보위,11일부터긴급기술지원...",
+  "\"스크래핑사업자,내년2월부터데이터보유기업과사전협의필수\"",
+  "코웨이7만8000명개인정보유출…유통업계보안사고잇따라",
+  "\"파이리너로정했다\"…SKT,키즈폰'파이리에디션'출시",
+  "이재용회장딸이원주,졸업후첫직장은구글",
+  "밴스,AI부의노동자공유론내세워…2028년대선앞두고트럼프경제..."
  ],
  "recent_sigs": [
   [
@@ -6363,9 +6363,13 @@
   [
    "2026-12-14T08:22:15.779773+09:00",
    "Mythos 미토스 아모데이"
+  ],
+  [
+   "2026-12-14T08:30:36.098324+09:00",
+   "2028년 공유론 내세워 트럼프 노동자 밴스 앞두고 경제 대선 부의"
   ]
  ],
- "last_run": "2026-12-14T08:28:31.360863+09:00",
+ "last_run": "2026-12-14T08:30:53.856567+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
