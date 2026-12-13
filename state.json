@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/sports/baseball/6384519",
-  "https://basketkorea.com/news/newsview.php?ncode=1065621527034667",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=893320",
-  "https://www.ceoscoredaily.com/page/view/2026120915594023928",
-  "https://www.aitimes.com/news/articleView.html?idxno=218338",
-  "https://www.newsis.com/view/NISX20261211_0003906047",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=306410",
-  "https://www.khan.co.kr/article/202612120700021",
-  "https://www.dailian.co.kr/news/view/1726128/?sc=Naver",
-  "https://www.news1.kr/industry/general-industry/6384122",
   "https://www.newsis.com/view/NISX20261211_0003905698",
   "https://www.dailian.co.kr/news/view/1726494/?sc=Naver",
   "https://www.ddaily.co.kr/page/view/2026121110363378804",
@@ -2999,19 +2989,19 @@
   "https://www.news1.kr/photos/8261487",
   "https://www.news1.kr/photos/8261485",
   "https://www.news1.kr/photos/8261486",
-  "https://www.news1.kr/photos/8261488"
+  "https://www.news1.kr/photos/8261488",
+  "http://www.newsprime.co.kr/news/article.html?no=758405",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080205&t=NN",
+  "https://www.hani.co.kr/arti/society/society_general/1291125.html",
+  "https://imnews.imbc.com/replay/2026/nwdesk/article/6871900_37004.html",
+  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235263",
+  "https://www.edaily.co.kr/News/Read?newsId=01453046645678520&mediaCodeNo=257",
+  "https://www.thefairnews.co.kr/news/articleView.html?idxno=97494",
+  "http://www.econonews.co.kr/news/articleView.html?idxno=448585",
+  "https://www.thepowernews.co.kr/view.php?ud=202612111418017498de3f0aa1be_7",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449370"
  ],
  "seen_titles": [
-  "[이슈5]노소영'건강이유'또불출석…공소청\"칡캐고아프리카도갔...",
-  "\"칡캐는노소영\"영상법정에띄웠지만…구인장'불발'",
-  "노소영불출석에'노태우비자금'수사시계공회전",
-  "노소영건강사유로증인신문불출석…공소청\"칡캐고아프리카방문도...",
-  "선수10명몸값이'817억'…프로야구사상첫'FA1000억시대'열리나",
-  "[BK프리뷰]연승없는LG와4연패현대모비스,이번에는누가웃을까?",
-  "100조원시장바라보는스포츠AI…인간의경쟁력도달라져야",
-  "‘배달비0원’다음은‘AI에이전트’경쟁…배달앱3사,수익성·락인...",
-  "[12월11일]\"2028년이면인간최고전문가능가\"...구체화하는초지능의...",
-  "포켓몬빈백부터먼작귀캐릭터까지…연말팝업풍성[위클리쇼핑]",
   "관세폭탄·자국우선주의까지…손놓은정부속현대차전략'대해부'",
   "흔들리는반도체,비반도체가코스피구원투수될까요[경제뭔데]",
   "정부·대기업마저‘탈탈’…매일털리는개인정보,대책은‘하세월’",
@@ -6001,7 +5991,17 @@
   "“반도체반등속항공·운송순환매…SK하이닉스자사주매입마무리...",
   "[미르의머니무브]미국에‘너무몰린’세계투자자금…유럽으로‘눈...",
   "SKT,포켓몬도감닮은키즈폰‘파이리에디션’출시",
-  "SKT,‘ZEM폰포켓몬파이리에디션’출시"
+  "SKT,‘ZEM폰포켓몬파이리에디션’출시",
+  "[숏폼]\"걷기도힘들다며산에서칡캐?\"공소청,노소영에분노왜?",
+  "\"칡캐는노소영\"영상까지꺼냈지만…구인장발부불발",
+  "노소영‘건강상불출석’에공소청“칡캐고아프리카가”…법원은...",
+  "노소영불출석에\"아프다더니여행\"‥노태우비자금수사는?",
+  "노소영치료이유로또불출석...검사는\"최근에도칡캐\"항의",
+  "휴롬,소비자중심경영6회연속지정사업자선정",
+  "AI·현장제보로불만싹부터잡았다…코웨이,'소비자중심경영'3연속...",
+  "SK텔레콤,'ZEM폰포켓몬파이리에디션'출시",
+  "[2026더파워연말결산②]해킹에멈춰선공장…산업경쟁력의새기준...",
+  "오픈AIIPO추진과리벨리온투자까지이시각주요뉴스"
  ],
  "recent_sigs": [
   [
@@ -6387,9 +6387,17 @@
   [
    "2026-12-14T08:48:21.784210+09:00",
    "상품 교육 결합 ~KT 직무 데이원컴퍼니와 독서 밀리의서재"
+  ],
+  [
+   "2026-12-14T08:52:24.179067+09:00",
+   "주요뉴스 리벨리온 투자까지 이시각 추진과 IPO"
+  ],
+  [
+   "2026-12-14T08:52:24.179067+09:00",
+   "산업 기준 공장 경쟁력의 멈춰선 해킹에"
   ]
  ],
- "last_run": "2026-12-14T08:50:40.204426+09:00",
+ "last_run": "2026-12-14T08:52:43.309233+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
