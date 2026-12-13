@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110142&t=NNv",
-  "https://news.jtbc.co.kr/article/NB12332167?influxDiv=NAVER",
-  "https://www.bntnews.co.kr/article/view/bnt202612110253",
-  "https://www.koreareport.co.kr/news/articleView.html?idxno=55762",
-  "https://www.danbinews.com/news/articleView.html?idxno=34253",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190334.html",
-  "https://www.g-enews.com/view.php?ud=2026121120514459962bd56fbc3c_1",
-  "https://www.wikitree.co.kr/articles/1182557",
-  "https://www.gametoc.co.kr/news/articleView.html?idxno=113893",
   "https://www.ajunews.com/view/20261211210611791",
   "https://zdnet.co.kr/view/?no=20261207134122",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731886",
@@ -2999,18 +2990,18 @@
   "http://www.segyebiz.com/newsView/20261213507794?OutUrl=naver",
   "https://www.thereport.co.kr/news/articleView.html?idxno=94323",
   "https://www.newsis.com/view/NISX20261213_0003906809",
-  "https://www.khan.co.kr/article/202612131534001"
+  "https://www.khan.co.kr/article/202612131534001",
+  "https://sports.khan.co.kr/article/202612131621003?pt=nv",
+  "https://www.yna.co.kr/view/AKR20261213038400007?input=1195m",
+  "https://www.yna.co.kr/view/AKR20261213038100062?input=1195m",
+  "https://imnews.imbc.com/news/2026/econo/article/10000187_36932.html",
+  "https://www.khan.co.kr/article/202612131621011",
+  "http://www.inews24.com/view/2036794",
+  "https://www.mydaily.co.kr/page/view/2026121316011848252",
+  "https://www.khan.co.kr/article/202612131621001",
+  "https://www.newsis.com/view/NISX20261213_0003906858"
  ],
  "seen_titles": [
-  "트럼프도젠슨황에등돌리나…반도체규제더세질판",
-  "반도체고점론에개미들불안한데…최태원이꺼낸숫자",
-  "[단독]'노태우일가152억'흐름기록한'김옥숙메모'찾았다",
-  "임영웅영화…영시봉상영회",
-  "삼성전자,이통사와산업현장서피지컬AI실증...순찰·용접로봇투입",
-  "뉴스통신진흥법",
-  "마크롱대통령·샘올트먼·빌게이츠\"여권정보털렸다\"…6개국유출...",
-  "현대차,체코노쇼비체공장에210억코루나투자…차세대전기차생산...",
-  "애플홈뷰,챗GPT·클로드·제미나이와음성대화가능해졌지만호출어...",
   "챗GPT,\"폭력위험대화에경고-종료-계정제한\"3단계차단",
   "블로그에뜬마크롱·샘올트먼여권정보…英정부긴급조사",
   "AI에이전트시대주도권잡는다…AWS가이끄는생태계대전환",
@@ -6001,13 +5992,18 @@
   "유통가덮친AI쇼핑혁명…대응전략제각각",
   "풀무원온라인몰57만명정보유출···피해자70%가'휴면회원'",
   "프로농구SK,정관장꺾고2연승…현대모비스는KT제압",
-  "미부통령“AI발전으로인한이익,생산직·판매직에게도제공돼야”"
+  "미부통령“AI발전으로인한이익,생산직·판매직에게도제공돼야”",
+  "‘잠실의워니’새역사썼다…SK통산최다득점신·구단800승견인",
+  "'잠실워니'SK통산최다득점자우뚝…SK,선두정관장격파",
+  "스포츠넘어배움과소통의장…춘천'즐거운스키캠프'성료",
+  "쿠팡·네이버시대의종말‥AI에이전트패권전쟁[분석이뉴스]",
+  "AI쇼핑에문연G마켓·무신사vs문턱높인쿠팡·네이버···왜?",
+  "삼성전자,리벨리온에3000억원규모투자검토",
+  "'무한도전주모'심정은,20일결혼…\"AI아님,해킹아님\"",
+  "미국덮친IT장애에사재기·여행취소···사이버공격도재난변수로",
+  "\"빅테크·컨설팅펌에NGO까지\"…재계오너4·5세폭넓어진'커리어패스..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-13T10:24:16.131899+09:00",
-   "사후 저비용 개인정보 집중 데이터 반복되나 유출 공격"
-  ],
   [
    "2026-12-13T10:26:15.521374+09:00",
    "다시 변동성 장세 5000선 지속 코스피 위협받는"
@@ -6357,7 +6353,7 @@
    "생산직 발전으로 인한 판매직에게도 이익 부통령 제공돼야"
   ]
  ],
- "last_run": "2026-12-13T16:22:40.401859+09:00",
+ "last_run": "2026-12-13T16:24:30.306394+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
