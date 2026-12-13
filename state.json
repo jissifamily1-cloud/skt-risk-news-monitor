@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261207113400530?input=1195m",
-  "https://www.dailian.co.kr/news/view/1724063/?sc=Naver",
-  "https://news.bbsi.co.kr/news/articleView.html?idxno=4123223",
-  "http://www.inews24.com/view/2034662",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=306650",
   "https://www.1conomynews.co.kr/news/articleView.html?idxno=51890",
   "https://news-s.kr/view.html?id=L261207112125b995",
   "https://www.kado.net/news/articleView.html?idxno=2089603",
@@ -2999,14 +2994,14 @@
   "https://www.sedaily.com/article/20126180",
   "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236180",
   "https://www.hankookilbo.com/news/article/A2026121407070004621?did=NA",
-  "https://biz.sbs.co.kr/article_hub/20000352465?division=NAVER"
+  "https://biz.sbs.co.kr/article_hub/20000352465?division=NAVER",
+  "https://www.bntnews.co.kr/article/view/bnt202612140033",
+  "https://biz.sbs.co.kr/article_hub/20000352476?division=NAVER",
+  "https://www.dt.co.kr/article/12100413",
+  "https://biz.sbs.co.kr/article_hub/20000352466?division=NAVER",
+  "https://www.jasm.co.kr/news/view/328139/?sc=Naver"
  ],
  "seen_titles": [
-  "송경희개보위원장\"AI에이전트·스마트안경가이드라인연내발표\"",
-  "송경희개보위원장\"티빙유출조사완료…내년1분기제재논의\"",
-  "\"'보호의부채'가정보유출원인\"…송경희개보위원장,내년사전점검...",
-  "개보위,AI해킹대응긴급체계가동…사전예방에방점",
-  "송경희개보위원장\"AI에이전트,최소한의개인정보에만접근해야\"",
   "[데스크칼럼]쿠팡유출없는'유출'1년,폐허위에남은것은정부의...",
   "경실련,LGU+봐주기수사언제까지…李정부엄중제재촉구",
   "[단독]국토부\"개인차량정보4만6천대,오류로동의없이제공\"공식...",
@@ -6001,7 +5996,12 @@
   "美무역대표“바이든정부,韓기업中반도체생산방치”",
   "시진핑마이애미도착...트럼프와내일만찬",
   "美무역대표\"바이든정부,韓기업의중국내칩생산능력확대방치\"",
-  "월가,'산타랠리'아닌기술적반등분석우세[마켓브리핑]"
+  "월가,'산타랠리'아닌기술적반등분석우세[마켓브리핑]",
+  "어벤져스·듄3·신병,연말극장가격돌",
+  "앨리스별명은'보스황'…'퇴사후에도'막후지휘''",
+  "AI거품경고에상하이서기숙청까지…中,AI산업고삐죈다",
+  "AI투자자금조달우려에급락…'산타랠리'멀어지나?[마켓프리뷰]",
+  "백악관\"트럼프,G20각종행사와회의로일정빽빽…골프는없어\""
  ],
  "recent_sigs": [
   [
@@ -6291,9 +6291,25 @@
   [
    "2026-12-14T07:32:16.050049+09:00",
    "시험대 대응체계 보안 위협 정부 기업 일상화된"
+  ],
+  [
+   "2026-12-14T07:40:25.661823+09:00",
+   "막후 별명은 지휘 보스 앨리스 퇴사후에도"
+  ],
+  [
+   "2026-12-14T07:40:25.661823+09:00",
+   "빽빽 G20 트럼프 회의로 일정 골프는 행사와 없어 각종 백악관"
+  ],
+  [
+   "2026-12-14T07:40:25.661823+09:00",
+   "자금조달 AI투자 산타 우려에 랠리 급락 멀어지나"
+  ],
+  [
+   "2026-12-14T07:40:25.661823+09:00",
+   "죈다 AI산업 상하이 AI거품 경고에 고삐 서기 숙청까지"
   ]
  ],
- "last_run": "2026-12-14T07:38:29.498864+09:00",
+ "last_run": "2026-12-14T07:40:52.915564+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
