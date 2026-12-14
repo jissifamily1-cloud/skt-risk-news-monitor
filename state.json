@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261213009000091?input=1195m",
-  "https://www.the-today.com/news/articleView.html?idxno=95005",
-  "https://www.joongang.co.kr/article/25487011",
-  "https://www.mydaily.co.kr/page/view/2026121303263440965",
-  "https://www.wikitree.co.kr/articles/1182763",
-  "https://www.lawissue.co.kr/view.php?ud=202612130807199195204ead0791_12",
   "https://www.news1.kr/it-science/security-hacking/6381396",
   "https://basketkorea.com/news/newsview.php?ncode=1065611208560259",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722134",
@@ -2999,15 +2993,15 @@
   "https://www.e-science.co.kr/news/articleView.html?idxno=142210",
   "https://www.newsis.com/view/NISX20261214_0003907798",
   "http://www.inews24.com/view/2037054",
-  "https://www.metroseoul.co.kr/article/20261214500683"
+  "https://www.metroseoul.co.kr/article/20261214500683",
+  "https://www.dt.co.kr/article/12100489",
+  "https://www.dailian.co.kr/news/view/1726955/?sc=Naver",
+  "https://www.sportsworldi.com/newsView/20261214504741",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294130&CMPT_CD=P0010",
+  "https://www.etnews.com/20261214000327",
+  "https://www.s-journal.co.kr/news/articleView.html?idxno=46299"
  ],
  "seen_titles": [
-  "무역휴전만료앞둔미·중⋯트럼프·시진핑,G20폐막후별도만찬",
-  "2억명게임만들고도빈털터리…연쇄창업CEO의'잘망하는법'",
-  "이아이옵,양자컴퓨터해킹대비차세대블록체인기술개발",
-  "AI가대신쇼핑하는시대…유통가,고객접점확보경쟁",
-  "초청받아야서는무대…JP모건콘퍼런스에韓5곳오른다",
-  "AI해킹위협에'보안투자'확대...IT·방산株'주목'",
   "오픈AI,수학난제증명논문12편공개…앤트로픽과다른해법제시",
   "오픈AI,매출부진속내년상반기상장추진…관련업계에통지",
   "[글로벌시선]삼성이재용장녀구글입사,중화권은\"승계신호\"일본...",
@@ -6001,7 +5995,13 @@
   "SK텔레콤,생활밀착형AI'에이닷올'출시…전화부터공공서비스까지",
   "앤트로픽CEO\"AI브레이크밟아야…그래도위험하면전면중단할수도...",
   "젠슨황불륜녀,메가스피드퇴사후에도中관계사통해사업지휘",
-  "다올투자증권,해킹시도에홈페이지서비스중단…“고객정보유출없..."
+  "다올투자증권,해킹시도에홈페이지서비스중단…“고객정보유출없...",
+  "‘모두의AI’베일벗었다…전화·TV·카톡으로3사3색",
+  "카카오‘톡톡박사’공개…카톡으로정부혜택확인하고KTX예매까지",
+  "‘두번째FA도KT와함께’베테랑김상수,2+1년최대18억원에잔류",
+  "전화·문자·카카오톡으로AI쓴다...'모두의AI'15일전국민서비스",
+  "[이슈플러스]취업·부동산·의료정보까지…SK텔레콤·KT·카카오'모두...",
+  "[KT인사이드]KT,TV·전화로AI이용문턱낮춘다…국산AI통합서비스..."
  ],
  "recent_sigs": [
   [
@@ -6667,9 +6667,17 @@
   [
    "2026-12-14T14:10:29.232985+09:00",
    "사업 불륜녀 관계사 젠슨황 퇴사 지휘 메가스피드 후에도"
+  ],
+  [
+   "2026-12-14T14:12:14.444224+09:00",
+   "취업 카카오 의료 부동산 정보까지 ~KT ~SKT 모두"
+  ],
+  [
+   "2026-12-14T14:12:14.444224+09:00",
+   "통합 문턱 서비스 국산 TV 이용 ~KT 낮춘다 전화로"
   ]
  ],
- "last_run": "2026-12-14T14:10:48.416878+09:00",
+ "last_run": "2026-12-14T14:12:39.492503+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
