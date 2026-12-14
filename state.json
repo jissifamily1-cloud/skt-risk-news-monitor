@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000093219",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3781260",
-  "https://www.thepublic.kr/news/articleView.html?idxno=331360",
-  "https://www.itbiznews.com/news/articleView.html?idxno=234647",
-  "https://www.ddaily.co.kr/page/view/2026121414215386993",
   "https://theviewers.co.kr/View.aspx?No=4357289",
   "http://www.kdfnews.com/news/articleView.html?idxno=192251",
   "https://www.industrynews.co.kr/news/articleView.html?idxno=91452",
@@ -2999,14 +2994,14 @@
   "http://www.yonhapnewstv.co.kr/news/MYH20261215075153M5f",
   "http://www.popcornnews.net/news/articleView.html?idxno=144099",
   "https://biz.sbs.co.kr/article_hub/20000352756?division=NAVER",
-  "https://www.newsway.co.kr/news/view?ud=2026121507475705486"
+  "https://www.newsway.co.kr/news/view?ud=2026121507475705486",
+  "https://www.bntnews.co.kr/article/view/bnt202612150044",
+  "https://zdnet.co.kr/view/?no=20261215075314",
+  "https://www.ddaily.co.kr/page/view/2026121115204587857",
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=174026",
+  "https://www.sentv.co.kr/article/view/sentv202612150008"
  ],
  "seen_titles": [
-  "KT,모두의AI이음큐브출시…\"TV·전화·모바일로이용\"",
-  "\"국가배후해킹부터AI자율침투까지\"…안랩,사이버위협대응공로표...",
-  "SKTelecom,KT,Kakaounveilgovernment-backedAIservices",
-  "카톡에서바로쓰는카카오‘모두아이’…AI가선톡하는‘톡톡박사’",
-  "이현중·최준용·송교창...세계로향하는한국농구",
   "'출루율0.378'베테랑김상수,kt와2+1년최대18억원FA계약",
   "논산양촌곶감축제13만5천명발길속대성황...참여형콘텐츠호응...",
   "김제시,2026년제2기분자동차세32억원부과…31일까지납부",
@@ -6001,7 +5996,12 @@
   "[3분증시]뉴욕증시,기술주약세에반등실패…3대지수1%대↓",
   "NH투자증권\"노타,'모두의AI'출시로수주기대감확대…목표가↑\"",
   "롤러코스터장세속마이크론·앤트로픽에월가예상은?[비즈나우]",
-  "\"미공개정보전달없다\"던MBK계열사직원유죄확정"
+  "\"미공개정보전달없다\"던MBK계열사직원유죄확정",
+  "크래시2,이민기총구대치",
+  "잇달은금융권보안사고왜?...KMDI,17일진단세미나",
+  "방미통위,허위조작정보대응책찾는다…韓·美·日·대만전문가모여",
+  "뉴욕증시다우지수'뚝'...MSFT·엔비디아·보잉·은행주'급락'",
+  "대웅이어한미약품그룹도해킹피해…제약업계보안비상"
  ],
  "recent_sigs": [
   [
@@ -6387,9 +6387,13 @@
   [
    "2026-12-15T07:50:25.266551+09:00",
    "개인정보 주주 한미약품그룹 임직원 유출 고객 파문"
+  ],
+  [
+   "2026-12-15T07:56:18.404136+09:00",
+   "한미약품그룹도 이어 피해 보안 대웅 비상 제약업계"
   ]
  ],
- "last_run": "2026-12-15T07:54:33.431511+09:00",
+ "last_run": "2026-12-15T07:56:35.223374+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
