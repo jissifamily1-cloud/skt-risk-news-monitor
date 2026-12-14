@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ytn.co.kr/_ln/0103_202612081550174597",
-  "https://biz.heraldcorp.com/article/10962803",
-  "https://www.etoday.co.kr/news/view/2658347",
-  "https://www.newsis.com/view/NISX20261208_0003900523",
-  "https://www.news1.kr/society/court-prosecution/6379909",
-  "https://www.mt.co.kr/society/2026/12/08/2026120815220641183",
-  "https://imnews.imbc.com/news/2026/society/article/6871825_36918.html",
-  "https://www.nocutnews.co.kr/news/6618737",
   "https://www.newspim.com/news/view/20261208000849",
   "https://www.sedaily.com/article/20124161",
   "https://www.ytn.co.kr/_ln/0103_202612081456299462",
@@ -2999,17 +2991,17 @@
   "https://www.asiatime.co.kr/article/20261214500361",
   "https://www.g-enews.com/view.php?ud=20261214150043257238169980b3_1",
   "http://www.paxetv.com/news/articleView.html?idxno=289390",
-  "https://www.insight.co.kr/news/586099"
+  "https://www.insight.co.kr/news/586099",
+  "https://www.hankookilbo.com/news/article/A2026121416500004208?did=NA",
+  "https://www.tokenpost.kr/news/insights/454650",
+  "https://www.asiatime.co.kr/article/20261214500352",
+  "https://www.edaily.co.kr/News/Read?newsId=03621126645678520&mediaCodeNo=257",
+  "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140138&t=NNv",
+  "https://www.ceoscoredaily.com/page/view/2026121416573460805",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=306759",
+  "https://www.insightkorea.co.kr/news/articleView.html?idxno=261307"
  ],
  "seen_titles": [
-  "'AI가바꾸는산업지형'...최태원·신현송짚은韓경제의미래는?[한...",
-  "'AI시대,韓경제의성장조건은?'...한은·대한상의공동세미나개최...",
-  "최태원,AI거품론에도반도체수요낙관…\"메모리수요견조할수밖에...",
-  "신현송\"전세계금리올라도한국반드시그렇진않아\"…선제적대응강...",
-  "[EZ현장]최태원\"에이전트시대메모리수요계속\"…신현송\"반도체호...",
-  "\"금리오르냐\"최태원돌발질문에신현송\"집무실에호미뒀다\"",
-  "최태원\"메모리반도체수요앞으로도견조할수밖에없어\"",
-  "최태원금리인상질문에신현송\"반드시그렇지않아,정책재량확보...",
   "최태원\"AI에이전트·피지컬AI…명함10장갖는멀티잡시대로\"",
   "최태원\"AI에이전트트래픽연말최대100배증가…반도체수요계속\"",
   "최태원\"해외와같은속도로한은금리인상?\"...신현송총재“호미로...",
@@ -6001,7 +5993,15 @@
   "[코인브리핑]비트코인,6300만원대약세…타이코60%대급등",
   "[코인지형도]'거대한위협'양자컴퓨터로암호깬다...비트코인옮기...",
   "KT,국민AI'이음큐브'출시…TV·전화·포털로접점확대",
-  "고객불편먼저찾는SKB...24시간AI품질관리·집밖에서도공유기원..."
+  "고객불편먼저찾는SKB...24시간AI품질관리·집밖에서도공유기원...",
+  "취업준비부터청약자격확인까지…전국민무료'모두의AI'15일출격",
+  "비트코인22.6%급락,암호화보안우려확산…크립토닷컴(Crypto.com),양...",
+  "[은행뉴스브리핑]KB금융,'오픈이노베이션성과공유회'개최",
+  "에피트리,중기부팁스선정…AI로API연동자동화",
+  "美'인공태양'10년만에깨어난다…AI전력난풀까",
+  "SKT·KT·카카오,‘모두의AI’15일출격…‘3사3색’서비스맞대결",
+  "[모두의AI]정재헌SKT대표\"모두가쓰는것넘어함께만드는AI로\"",
+  "최재원SK부회장,6.2조실탄들고내년CES서숨은보석찾는다"
  ],
  "recent_sigs": [
   [
@@ -7027,9 +7027,17 @@
   [
    "2026-12-14T17:32:16.547859+09:00",
    "관리 공유기 SKB 먼저 품질 밖에서도 찾는 불편 고객 24시간"
+  ],
+  [
+   "2026-12-14T17:34:16.207037+09:00",
+   "모두가 함께 넘어 대표 AI로 쓰는 만드는 ~SKT"
+  ],
+  [
+   "2026-12-14T17:34:16.207037+09:00",
+   "SK 보석 부회장 찾는다 실탄 CES서 숨은 내년 들고 최재원 2조"
   ]
  ],
- "last_run": "2026-12-14T17:32:36.645672+09:00",
+ "last_run": "2026-12-14T17:34:39.616098+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
