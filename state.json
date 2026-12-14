@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.donga.com/news/Economy/article/all/20261214/135192392/2",
-  "https://www.mt.co.kr/tech/2026/12/14/2026121015104610820",
-  "https://www.khgames.co.kr/news/articleView.html?idxno=311351",
-  "https://www.g-enews.com/view.php?ud=2026121321072118199a1f309431_1",
   "https://www.topstarnews.net/news/articleView.html?idxno=16300138",
   "https://news-s.kr/view.html?id=L2612140035515780",
   "https://www.wikitree.co.kr/articles/1182909",
@@ -2999,13 +2995,13 @@
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=893935",
   "https://www.gukjenews.com/news/articleView.html?idxno=3781647",
   "http://coinreaders.com/278560",
-  "https://www.geconomy.co.kr/news/article.html?no=326911"
+  "https://www.geconomy.co.kr/news/article.html?no=326911",
+  "http://www.finomy.com/news/articleView.html?idxno=269887",
+  "https://news.bbsi.co.kr/news/articleView.html?idxno=4124507",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=306771",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738134"
  ],
  "seen_titles": [
-  "시진핑,G20참석차美마이애미도착…15일트럼프와만찬",
-  "코스피,美기술주반등업고낙폭만회나설까…AI실적·물가'주목'",
-  "시진핑,G20참석차미마이애미도착…트럼프와15일만찬",
-  "美무역대표\"바이든정부,중국서韓기업의칩생산확충방치\"",
   "미무역대표\"바이든정부,중국서한국기업의칩생산확충방치\"",
   "GPU에ASIC까지가세…반도체핵심기판공급난2028년까지간다",
   "시진핑,G20정상회의참석차마이애미도착…트럼프와15일만찬",
@@ -6001,7 +5997,11 @@
   "코스피지배구조공시확대…경영진견제장치는미흡",
   "권오상서구청장,서구지역초등학교총동창연합회성금기탁받아...저소...",
   "비탈릭의파격선언…\"이더리움무너지면재산90%증발,그래도팔지않...",
-  "한미약품그룹도해킹에뚫렸다…의사면허번호·주민번호·의료정보까지..."
+  "한미약품그룹도해킹에뚫렸다…의사면허번호·주민번호·의료정보까지...",
+  "[현장]대신걸고,먼저알리고,바로결제···'모두의AI'3사첫시연",
+  "[외통수다]트럼프호화리조트서열리는G20...한미정상'깜짝'골프회동...",
+  "[모두의AI]이재명대통령\"세계적역량결집한담대한도전…국민의...",
+  "산업장관·미국상무장관,미국서15일부터대미투자등통상협의"
  ],
  "recent_sigs": [
   [
@@ -7121,7 +7121,7 @@
    "뚫렸다 의사면허번호 해킹에 한미약품그룹도 의료정보까지 주민번호"
   ]
  ],
- "last_run": "2026-12-14T18:30:56.519391+09:00",
+ "last_run": "2026-12-14T18:32:32.437715+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
