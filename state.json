@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.techm.kr/news/articleView.html?idxno=158208",
-  "https://www.metroseoul.co.kr/article/20261209500930",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196033",
-  "https://www.datasom.co.kr/news/articleView.html?idxno=211213",
-  "https://www.updownnews.co.kr/news/articleView.html?idxno=319965",
-  "https://www.m-i.kr/news/articleView.html?idxno=2029092",
-  "https://www.newsmap.co.kr/news/articleView.html?idxno=6557",
-  "http://journal.kobeta.com/?post_type=post&p=64734",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=305915",
   "https://www.epnc.co.kr/news/articleView.html?idxno=410981",
   "http://www.ftoday.co.kr/news/articleView.html?idxno=371635",
@@ -2999,17 +2991,17 @@
   "https://www.dailysecu.com/news/articleView.html?idxno=210237",
   "https://www.thelec.kr/news/articleView.html?idxno=66815",
   "https://www.sidae.com/article/2026121416322449371",
-  "https://www.goodnews1.com/news/articleView.html?idxno=467426"
+  "https://www.goodnews1.com/news/articleView.html?idxno=467426",
+  "https://zdnet.co.kr/view/?no=20261214170851",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3781589",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3781520",
+  "https://news.tf.co.kr/read/photomovie/2400919.htm",
+  "https://www.ajunews.com/view/20261214170509834",
+  "https://www.dongascience.com/news/view/81398",
+  "https://www.dailian.co.kr/news/view/1727186/?sc=Naver",
+  "https://www.hankyung.com/article/202612149116g"
  ],
  "seen_titles": [
-  "정부,AI에이전트연동사업자간자율우선...공정경쟁이슈도검토",
-  "과기정통부,AI에이전트'접근권한·책임'가이드라인논의",
-  "韓통신시장틈새노리는스타링크…가정용반값할인·해상용은인상",
-  "[WIKI현장]SK브로드밴드,AI·양자기술로네트워크안정성높인다",
-  "정부,모두의AI출시앞두고AI에이전트협의체구축…“규제보다협력...",
-  "SK에코플랜트,AI데이터센터사업단재편…'설계·시공'강화",
-  "[재계포커스]통신·AI다시묶은SK텔레콤···AI수익화시험대오른...",
-  "SKICT계열사인사키워드\"AX신설·젊은임원·핵심사업분리\"(종합)",
   "[분석]SK의달라진성장방정식…반도체·통신·에너지,실행체계다시...",
   "신규임원30%80년대생…AI시대대응‘세대교체’",
   "최태원장녀최윤정,SK수펙스합류…신규임원30%1980년대생",
@@ -6001,13 +5993,17 @@
   "개인정보유출사고10건중7건에'이름'포함…엘세븐시큐리티,이름...",
   "K-보안주질주...안랩시총첫3조원,엔키화이트햇공모가4배돌파",
   "'모두의AI'출격한SKT·KT·카카오,전화·TV·카톡으로경쟁",
-  "'모두의AI'첫공개…\"전국민넘어글로벌플랫폼으로\""
+  "'모두의AI'첫공개…\"전국민넘어글로벌플랫폼으로\"",
+  "[김혁준의침해대응]인터넷경로탈취위협,국가는준비돼있나",
+  "김해시,체육시설정비국·도비24억5700만원확보…사업비61%",
+  "경남도,국도60호선칠북~북면2.3km구간개통식…왕복4차로",
+  "'모두의AI'비전발표하는배경훈부총리[TF사진관]",
+  "카자흐스탄,아마존과하이브리드클라우드구축추진…오픈AI엔데이터...",
+  "차세대양자내성암호취약점발견…\"보안기술이해킹도와\"",
+  "카디프생명도해킹피해…GA협력사고객정보약80건유출",
+  "1년만에공식석상참석한쿠팡로저스대표…정부와'관계개선'시그널"
  ],
  "recent_sigs": [
-  [
-   "2026-12-14T11:10:26.055053+09:00",
-   "넘어 요즘 위협 검증까지 자산 시작되는 에서 식별 IT 섀도우"
-  ],
   [
    "2026-12-14T11:12:22.450795+09:00",
    "보안 키워드 투자 공포에 내년 급부상"
@@ -7023,9 +7019,13 @@
   [
    "2026-12-14T17:06:16.567380+09:00",
    "개인정보 1400만명 털린 엿새간 매출 대형마트 1500억 호주 날렸다"
+  ],
+  [
+   "2026-12-14T17:10:27.373894+09:00",
+   "하이브리드 오픈AI엔 카자흐스탄 구축 클라우드 데이터 아마존과"
   ]
  ],
- "last_run": "2026-12-14T17:08:33.720554+09:00",
+ "last_run": "2026-12-14T17:10:48.840004+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
