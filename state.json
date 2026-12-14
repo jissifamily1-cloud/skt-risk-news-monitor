@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.joongangenews.com/news/articleView.html?idxno=570970",
-  "https://www.mk.co.kr/article/12233603",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722411",
-  "https://www.eroun.net/news/articleView.html?idxno=98922",
-  "https://www.nbntv.co.kr/news/articleView.html?idxno=4028960",
   "https://www.nocutnews.co.kr/news/6621317",
   "https://www.news1.kr/sports/basketball/6386085",
   "https://www.newspim.com/news/view/20261214000902",
@@ -2999,14 +2994,14 @@
   "https://www.khan.co.kr/article/202612150805001",
   "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236398",
   "http://www.yonhapnewstv.co.kr/news/AKR20261215080637vM8",
-  "https://www.wikitree.co.kr/articles/1183262"
+  "https://www.wikitree.co.kr/articles/1183262",
+  "http://www.smedaily.co.kr/news/articleView.html?idxno=367412",
+  "http://www.smedaily.co.kr/news/articleView.html?idxno=367510",
+  "https://www.hankyung.com/article/2026121598166",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69525",
+  "http://www.kjdaily.com/article.php?aid=1797289529695456276"
  ],
  "seen_titles": [
-  "정상계정이상행위도탐지..AI기반데이터보안강화",
-  "캠버“차량데이터로사고·효율예측”…‘플릿AIOS’로모빌리티...",
-  "SOC레이더디렉터\"한국특화위협정보구축...정부와적극협력할것...",
-  "中리오토,美수출규제에자체자율주행칩개발속도",
-  "[포토뉴스]LG전자,피지컬AI기술글로벌안전인증획득",
   "코닥,AI사이버공격대비해100년된'마이크로필름'부활",
   "특정통신사계약해입주민선택권막는건물주처벌받는다",
   "계좌번호유출,신정법·개보법'제각각'⋯금융권'중첩규제'혼선",
@@ -6001,7 +5996,12 @@
   "닛케이,“SK하이닉스,일본에반도체후공정공장신설”",
   "[투데이라인업]'내란혐의'한덕수전총리파기환송심시작/'여고생...",
   "트럼프\"대중첨단반도체수출통제,매우어려워\"",
-  "메타페이스북·인스타3시간반장애,해킹아닌내부시스템문제…광..."
+  "메타페이스북·인스타3시간반장애,해킹아닌내부시스템문제…광...",
+  "베일벗는모두의AI,핵심은차별화",
+  "'AI투자우려지속'뉴욕증시하락…나스닥1%↓",
+  "\"노타,'모두의AI'이후수주기대감전망…목표가↑\"-NH",
+  "트럼프\"中에반도체안팔면,곧스스로더잘만들것\"",
+  "뉴욕증시3대지수1%대하락…엔비디아3.07%·SK하이닉스ADR3.66%↓"
  ],
  "recent_sigs": [
   [
@@ -6427,9 +6427,17 @@
   [
    "2026-12-15T08:08:19.242223+09:00",
    "내부 시스템 아닌 메타 페이스북 3시간 장애 문제 인스타"
+  ],
+  [
+   "2026-12-15T08:10:30.719883+09:00",
+   "수주 목표가 모두의 기대감 NH 전망 이후 노타"
+  ],
+  [
+   "2026-12-15T08:10:30.719883+09:00",
+   "3대 SK하이닉스 뉴욕증시 ADR 지수 하락"
   ]
  ],
- "last_run": "2026-12-15T08:08:41.139596+09:00",
+ "last_run": "2026-12-15T08:10:52.993595+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
