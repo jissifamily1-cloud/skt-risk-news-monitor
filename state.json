@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/it-science/internet-platform/6385861",
-  "https://www.newsis.com/view/NISX20261214_0003907817",
-  "https://www.hankyung.com/article/202612147874g",
-  "https://www.mydaily.co.kr/page/view/2026121410030060063",
-  "https://www.newsis.com/view/NISX20261214_0003907839",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=893715",
-  "https://www.etnews.com/20261214000290",
-  "https://www.yna.co.kr/view/AKR20261214099400063?input=1195m",
   "http://www.weeklytoday.com/news/articleView.html?idxno=805325",
   "https://www.techm.kr/news/articleView.html?idxno=158281",
   "https://www.catchnews.kr/news/articleView.html?idxno=131661",
@@ -2999,17 +2991,17 @@
   "http://www.beyondpost.co.kr/view.php?ud=2026121506293648872aaae0046f_30",
   "http://www.yonhapnewstv.co.kr/news/AKR202612150637459cn",
   "https://www.newsinside.kr/news/articleView.html?idxno=5071591",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261215063757223"
+  "http://www.yonhapnewstv.co.kr/news/MYH20261215063757223",
+  "https://sports.donga.com/sports/article/all/20261215/135200406/1",
+  "https://www.ddaily.co.kr/page/view/2026121506370821452",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150007&t=NN",
+  "https://www.dt.co.kr/article/12100629",
+  "https://www.etoday.co.kr/news/view/2660526",
+  "https://www.fnnews.com/news/202612150612318271",
+  "https://www.news1.kr/it-science/security-hacking/6384212",
+  "https://www.viva100.com/article/20261214500733"
  ],
  "seen_titles": [
-  "KB금융,스타트업협업성과공유…신규사업기회모색",
-  "SKT·KT·LG유플러스,상품경쟁력강화'잰걸음'",
-  "[미국특징주]오픈AI,4분기기업용제품판매목표42%밑돌아",
-  "'국민AI'시대개막…전화·카톡·TV로예약부터민원까지",
-  "\"전화대신걸고카톡먼저보내고\"…베일벗은'모두의AI'",
-  "\"5000만카톡이용자AI로\"...카카오컨소시엄,모두의AI'톡톡박사'출...",
-  "별도앱설치없이카카오톡에서바로쓰는토종AI에이전트…카카오...",
-  "광화문을세계적인첨단미디어아트명소로...서울시-5개민간매체사M...",
   "\"오늘명함한통다비우고갑니다\"판교스타트업60개사한자리에....",
   "하나증권,기업간테니스대항전'라이벌스컵'개최…24개팀열띤경...",
   "경남도,전국최초산불대응다기능담수보설치",
@@ -6001,7 +5993,15 @@
   "엔비디아,3%급락하며시총3조달러도붕괴...반도체주,일제히약세마...",
   "뉴욕증시,기술주·은행주약세에1%대↓…엔비디아19개월만에최저",
   "한미약품그룹해킹…주민번호·계좌번호·의료정보까지유출우려",
-  "나사부터핵시설까지…미정부AI해킹비상"
+  "나사부터핵시설까지…미정부AI해킹비상",
+  "FA광풍속에서눈에띄는KT의18억원계약…김상수가3년계약완성하...",
+  "뉴욕증시,AI투자·반도체수출규제우려에하락…오라클은실적호조...",
+  "[속보]시총3조달러도무너졌다…다시커진AI투자불안에나스닥1.1...",
+  "[속보]뉴욕증시3대지수1%대동반하락…기술주·대형은행주약세에장...",
+  "쿠팡,정보보호투자50%확대⋯로저스“정부와긴밀히협력”",
+  "AI투자불안에금융주까지휘청…뉴욕증시1%대급락",
+  "관리망까지뚫렸나…NHN클라우드,해킹후4개리전인증서교체",
+  "“해킹막아야팔린다”⋯삼성‘녹스’vsLG‘쉴드’,가전보안경..."
  ],
  "recent_sigs": [
   [
@@ -6251,9 +6251,21 @@
   [
    "2026-12-15T06:40:26.106675+09:00",
    "정부 비상 나사부터 핵시설까지"
+  ],
+  [
+   "2026-12-15T06:42:17.466228+09:00",
+   "금융주까지 뉴욕증시 급락 불안에 휘청 투자"
+  ],
+  [
+   "2026-12-15T06:42:17.466228+09:00",
+   "리전 4개 NHN클라우드 인증서 교체 관리망까지 뚫렸나"
+  ],
+  [
+   "2026-12-15T06:42:17.466228+09:00",
+   "막아야 vs 녹스 삼성 쉴드 LG 팔린다 가전 보안"
   ]
  ],
- "last_run": "2026-12-15T06:40:44.849494+09:00",
+ "last_run": "2026-12-15T06:42:39.259019+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
