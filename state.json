@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.radiokorea.com/news/article.php?uid=512434",
-  "https://www.mk.co.kr/article/12232009",
-  "https://www.dailian.co.kr/news/view/1726575/?sc=Naver",
-  "https://news.appstory.co.kr/daily19766",
-  "http://www.popcornnews.net/news/articleView.html?idxno=143862",
-  "https://ditoday.com/%eb%b8%94%ed%94%84-%ec%87%bc%ed%95%91%eb%8f%84-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8%ea%b0%80-%ea%b2%b0%ec%a0%9c%ec%b0%bd-%ed%8a%b8%eb%9e%98%ed%94%bd-77-%ea%b8%89%ec%a6%9d/",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3779952",
-  "https://www.mt.co.kr/world/2026/12/12/2026121211571555681",
-  "https://www.segye.com/newsView/20261212503717?OutUrl=naver",
   "https://www.etnews.com/20261212000031",
   "http://coinreaders.com/278200",
   "http://coinreaders.com/278197",
@@ -2999,18 +2990,18 @@
   "http://www.biztribune.co.kr/news/articleView.html?idxno=364292",
   "https://www.ekn.kr/web/view.php?key=20261211022261917",
   "https://www.epnc.co.kr/news/articleView.html?idxno=411142",
-  "https://www.nocutnews.co.kr/news/6621116"
+  "https://www.nocutnews.co.kr/news/6621116",
+  "https://www.inthenews.co.kr/news/article.html?no=95884",
+  "http://www.popcornnews.net/news/articleView.html?idxno=143991",
+  "https://imnews.imbc.com/news/2026/sports/article/10000325_36946.html",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3780966",
+  "http://www.techholic.co.kr/news/articleView.html?idxno=224052",
+  "https://www.christiantoday.co.kr/news/379288",
+  "https://www.dizzotv.com/site/data/html_dir/2026/12/14/2026121480055.html",
+  "https://www.investchosun.com/site/data/html_dir/2026/12/14/2026121480056.html",
+  "https://www.etnews.com/20261214000164"
  ],
  "seen_titles": [
-  "“AI할아버지가와도이건못뚫잖아”…해킹위협속실물金관심급...",
-  "‘가족계획’시즌2배두나,쫓기던엄마에서추격자찾는해결사로…스...",
-  "“아버지회사대신여기로”…이재용장녀이원주,22세에택한첫직...",
-  "[스타트UP]센서부터AI까지…‘로봇의눈’만드는모디전스비전",
-  "NHN,그룹차원보안강화나선다…전계열사점검·정보보호체계개선",
-  "12월11일이브닝뉴스헤드라인",
-  "AI에쓸돈,해킹막는데쓴다…커지는‘보안청구서’",
-  "스카라무치“비트코인3만달러대추락가능”…고점대비반토막",
-  "오픈AI,GPT-6.3아스트라공개…영상·음성직접분석",
   "\"AI로복지사각지대메운다\"…현대차정몽구재단,청년사회복지사들...",
   "블프쇼핑도AI에이전트가...결제창트래픽77%급증",
   "[칼럼]AI알고리즘으로기울어진운동장,'LP(증권사등)공매도예외...",
@@ -6001,7 +5992,16 @@
   "삼성19조원베팅에LG사업가치도주목…판커지는AI냉각시장",
   "[똑똑한소비]CJ올리브영,신세계V,LG생건오휘,무신사뷰티,믹순,GS...",
   "AI해킹시대,AI가수사한다…유락,온디바이스AI포렌식솔루션'디파...",
-  "앤트로픽CEO,젠슨황·마크저커버그비판…\"AI에안일\""
+  "앤트로픽CEO,젠슨황·마크저커버그비판…\"AI에안일\"",
+  "하나증권,기업대항테니스대회‘2026라이벌스컵’예선개최",
+  "하나증권,기업대항테니스24팀열전…'라이벌스컵'예선개최",
+  "프로야구kt,내야수김상수와최대3년18억원에FA계약",
+  "대구교통공사,열차시각'출발시각기준'으로정비...94개역안내",
+  "엔씨,회복한수익성에사업구조개편과화려한신작에기대감폭증",
+  "[자유통일당대변인논평]기업에는엄중한책임,정부는관망중?이재...",
+  "SKT,'ZEM폰파이리에디션'출시...학용품패키지추가구성",
+  "[Invest]삼성전자3000억까지...돈급하지않은리벨리온,IPO'미적'",
+  "림피드,반려동물행동인식AI'세메이아'공개…“오픈AI·앤트로픽보..."
  ],
  "recent_sigs": [
   [
@@ -6631,9 +6631,13 @@
   [
    "2026-12-14T10:40:26.925070+09:00",
    "플랫폼 CEO와 5개사 체계로 위기 간담회 사전예방 돌파"
+  ],
+  [
+   "2026-12-14T10:44:15.648220+09:00",
+   "림피드 반려동물 앤트로픽보 공개 세메이아 인식 행동"
   ]
  ],
- "last_run": "2026-12-14T10:42:30.302178+09:00",
+ "last_run": "2026-12-14T10:44:32.401797+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
