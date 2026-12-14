@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101222536720103040",
-  "https://www.aitimes.com/news/articleView.html?idxno=218381",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=890630",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141043236650146",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141046005740147",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=306707",
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094265",
   "https://www.fnnews.com/news/202612141421591654",
   "https://www.edaily.co.kr/News/Read?newsId=02660086645678520&mediaCodeNo=257",
@@ -2999,15 +2993,15 @@
   "http://www.popcornnews.net/news/articleView.html?idxno=144096",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892837&plink=ORI&cooper=NAVER",
   "http://www.opinionnews.co.kr/news/articleView.html?idxno=148353",
-  "https://www.etnews.com/20261215000020"
+  "https://www.etnews.com/20261215000020",
+  "https://www.smartbizn.com/news/articleView.html?idxno=162451",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16300996",
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=603004",
+  "https://www.hankyung.com/article/202612159801i",
+  "https://www.m-economynews.com/news/article.html?no=74404",
+  "https://www.medipana.com/news/articleView.html?idxno=424126"
  ],
  "seen_titles": [
-  "[기획]K-자율주행상용화성큼…도심실증에양산차개발박차",
-  "[기획]자율주행'안방싸움'다가온다…韓업계도개발속도",
-  "부산시설공단개인정보유출수사…피해우려대상4000명늘어",
-  "산타랠리멀어지는월가…반등의마지막퍼즐은",
-  "국민AI비서시대열린다...전화·TV·카톡으로'모두AI'이용",
-  "초대박!류현진도아꼈던한화6주알바생,드디어해냈다!5이닝5K감격...",
   "언리얼엔진5.9,텍스트프롬프트로콘셉트아트·3D메시생성",
   "경복대학생팀,n8n·Gemini활용한AI홍보자동화로경진대회특별상",
   "마사회,국민5106명과함께‘우수혁신사례’선정",
@@ -6001,7 +5995,13 @@
   "하나증권\"삼성SDS,AI발보안우려수혜…목표가↑\"",
   "[글로벌마켓시황]3대지수일제히하락…AI반도체수요둔화우려지...",
   "[오늘의글로벌마켓]뉴욕증시,AI관련부담여전...3대지수1%대하락...",
-  "오픈AI,실시간컴퓨터제어'스카이다이브'공개…자연어중심지원"
+  "오픈AI,실시간컴퓨터제어'스카이다이브'공개…자연어중심지원",
+  "AI투자불안에고금리까지···뉴욕증시3대지수일제히1%대하락",
+  "12월15일오늘의뉴스아침브리핑-G20관세충돌에서기업자금난까지",
+  "'알짜는지주사로,부채는존속법인에'⋯현대홈쇼핑,자산64%신설투자...",
+  "최태원의‘한일반도체동맹’현실로…日미야기에반도체공장추진",
+  "AI투자·고금리우려에뉴욕증시일제히하락...엔비디아시총3조달러...",
+  "한미약품그룹해킹파문…고객·주주·임직원개인정보유출"
  ],
  "recent_sigs": [
   [
@@ -6383,9 +6383,13 @@
   [
    "2026-12-15T07:46:17.614257+09:00",
    "로봇 테마주 급등 지주 자리 보안 떠난 반도체"
+  ],
+  [
+   "2026-12-15T07:50:25.266551+09:00",
+   "개인정보 주주 한미약품그룹 임직원 유출 고객 파문"
   ]
  ],
- "last_run": "2026-12-15T07:48:32.537517+09:00",
+ "last_run": "2026-12-15T07:50:46.847423+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
