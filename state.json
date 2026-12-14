@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etnews.com/20261214000146",
-  "http://www.queen.co.kr/news/articleView.html?idxno=467901",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=364319",
-  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262294",
-  "http://www.osen.co.kr/article/G1112923253",
-  "https://www.ytn.co.kr/_ln/0107_202612141459552050",
-  "https://www.aitimes.com/news/articleView.html?idxno=218418",
-  "https://www.etoday.co.kr/news/view/2660508",
-  "https://www.newspim.com/news/view/20261214000360",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=283666",
-  "https://news.dealsitetv.com/articles/180006",
   "http://coinreaders.com/278517",
   "https://www.sisaon.co.kr/news/articleView.html?idxno=206918",
   "https://www.newsis.com/view/NISX20261214_0003907897",
@@ -2999,20 +2988,20 @@
   "https://zdnet.co.kr/view/?no=20261215082605",
   "https://www.wolyo.co.kr/news/articleView.html?idxno=322131",
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5236422",
-  "https://www.ytn.co.kr/_ln/0104_202612150837315056"
+  "https://www.ytn.co.kr/_ln/0104_202612150837315056",
+  "https://www.epnc.co.kr/news/articleView.html?idxno=411190",
+  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55118",
+  "https://www.tokenpost.kr/news/cryptocurrency/455194",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590049.html",
+  "https://www.sedaily.com/article/20126666",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=306796",
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=603022",
+  "https://www.news1.kr/it-science/internet-platform/6386770",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69532",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590051.html",
+  "https://www.ytn.co.kr/_ln/0102_202612150733590260"
  ],
  "seen_titles": [
-  "[마켓H]나스닥23시간거래에…서학개미,일주일새1조원쓸어담아",
-  "'본죽'본그룹랜섬웨어공격···가맹점주문·결제까지차질",
-  "[모두의AI]전화·문자로쓰는AI에이전트,SKT'에이닷올'",
-  "[포토]SKTAI'에이닷'살펴보는배경훈부총리",
-  "[포토]모두의AI,3사시연",
-  "배경훈\"'모두의AI'공공서비스확대…글로벌진출도추진\"",
-  "KT,대국민AI'이음큐브'15일출시…TV·전화·포털서국산AI쓴다",
-  "해킹표적된유통가,정부는제재만···진짜보호대책은?",
-  "호주난임치료업체모나시IVF,해킹으로탈취된환자정보온라인공개",
-  "AI해킹부터AI안경까지…기술유출신종위협에민·관공동대응",
-  "카톡에서AI로KTX예매부터전자증명서발급까지…'톡톡박사'출시",
   "[TOP'sPick][전자·IT]카카오컨소시엄,‘톡톡박사’출시外",
   "KT,'출루율0.378'김상수붙잡았다...2+1년최대18억원",
   "“힐리어드에게도움못준것같아미안했다,내년에는…”美로떠나...",
@@ -6001,7 +5990,18 @@
   "제미나이AI에이전트출시…결제주도권전쟁막올랐다",
   "AI투자우려지속…뉴욕증시3대지수1%대하락",
   "젠슨황,트럼프가초대한G20만찬에불참",
-  "젠슨황,트럼프주재G20만찬불참...스캔들·청문회여파"
+  "젠슨황,트럼프주재G20만찬불참...스캔들·청문회여파",
+  "솔트룩스·사이오닉에이아이,글로벌AI네트워크합류…기업용AI사업...",
+  "\"램프속지니가나와버렸다\"글로벌보안기업CEO의토로",
+  "허깅페이스CEO\"비공개AI가더안전한것아냐\"…공개모델필요성강...",
+  "[아이온의AI:온]테트리스에덜미잡힌AI해커",
+  "AI투자우려에美기술주약세…삼전닉스도1%대하락[마켓시그널]",
+  "삼성전자2106조·SK하이닉스1100조국내베팅vsTSMC해외다변화",
+  "MS사장\"AI퍼펙트스톰⋯60일내식량·물·전기마비가능성\"",
+  "음성·텍스트로컴퓨터조작…오픈AI,'스카이다이브'공개",
+  "한미약품·한미사이언스·온라인팜동시해킹…주주·고객·임직원정보...",
+  "[아침에한장]젠슨황을찾아라",
+  "오라클에안도·앤트로픽에열광...월가의AI투자공식'이렇게'바뀌었..."
  ],
  "recent_sigs": [
   [
@@ -6543,9 +6543,17 @@
   [
    "2026-12-15T08:38:17.657202+09:00",
    "애플워치 연기 기능 청취 출시 무기한 애플"
+  ],
+  [
+   "2026-12-15T08:42:14.562067+09:00",
+   "젠슨황을 찾아라"
+  ],
+  [
+   "2026-12-15T08:42:14.562067+09:00",
+   "오라클에 바뀌었 열광 투자 앤트로픽에 월가의 안도 이렇게"
   ]
  ],
- "last_run": "2026-12-15T08:40:40.930705+09:00",
+ "last_run": "2026-12-15T08:42:35.843826+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
