@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890926&plink=ORI&cooper=NAVER",
-  "https://biz.sbs.co.kr/article_hub/20000352438?division=NAVER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890923&plink=ORI&cooper=NAVER",
-  "https://www.mt.co.kr/industry/2026/12/14/2026121316252368347",
-  "https://biz.chosun.com/international/international_general/2026/12/14/SU2HU2KB5RD7DANT4LGJOVNNBE/",
-  "https://biz.chosun.com/international/international_general/2026/12/14/Y5MSMGOIQZCQLJ2EFXZ2WMPUVY/",
   "https://www.yna.co.kr/view/AKR20261214001851071?input=1195m",
   "https://www.ytn.co.kr/_ln/0104_202612140237336720",
   "http://www.yonhapnewstv.co.kr/news/AKR20261214023253Ztk",
@@ -2999,15 +2993,15 @@
   "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005501",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722455",
   "https://platum.kr/archives/300793",
-  "https://www.ppss.kr/news/articleView.html?idxno=326584"
+  "https://www.ppss.kr/news/articleView.html?idxno=326584",
+  "https://www.dt.co.kr/article/12100573",
+  "https://www.tfmedia.co.kr/news/article.html?no=209753",
+  "https://www.hankyung.com/article/2026121492861",
+  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262256",
+  "https://sports.donga.com/economy/article/all/20261214/135198873/1",
+  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196299"
  ],
  "seen_titles": [
-  "비트코인암호뚫리는날…2030년vs2065년갈렸다",
-  "[서학개미레이더]마이크로소프트주가,100주배당은연392달러뿐",
-  "클로드,지캐시오차드에숨은4년묵은위조버그찾았다…위조ZEC무...",
-  "티오리‘진트(Xint)’팀,글로벌클라우드해킹대회‘제로데이클라...",
-  "정영욱광운대학교산학협력단장,“광운대학교산학협력단은대학의기...",
-  "애덤백“패닉말라”…SHRINCS·P-521병용은RSA키늘리던때와같은...",
   "[수원대학교창업지원단모두의창업]“직원들이원하는워케이션을기...",
   "U.S.CivilianFederalAgenciesFaceDec.11,2027,ReplacementDeadli",
   "MeettheNewMovieSupervillain.HisPowerIsMoney,andHisLairIsSili",
@@ -6001,7 +5995,13 @@
   "해킹과징금'매출3%'상향움직임…은행권\"영업·자금중개위축\"우려",
   "전화·TV·카톡으로만나는'모두의AI'…전국민AI시대개막",
   "[이달의TIPS]더스윙,메디맵바이오,에피트리",
-  "언론중재위마저해킹…언론피해구제신청자신분증·가족관계증명서..."
+  "언론중재위마저해킹…언론피해구제신청자신분증·가족관계증명서...",
+  "[기고]AI데이터패권시대의역설과인간존엄",
+  "[이슈체크]국내외증권가,삼전-하닉목표가일제히하향한이유는?",
+  "[단독]K잠수함용'어뢰발사관'대만에넘어갔나",
+  "[분석]풀무원57만명개인정보유출···공동현관비밀번호까지뚫린...",
+  "MBK,고려아연지배구조개선요구했는데…관계사전직원‘미공개정보...",
+  "KT,'이음큐브'로TV부터포털까지AI생태계넓힌다"
  ],
  "recent_sigs": [
   [
@@ -7083,9 +7083,13 @@
   [
    "2026-12-14T18:10:25.232796+09:00",
    "신청자 신분증 언론 언론중재위마저 가족관계증명서 피해구제"
+  ],
+  [
+   "2026-12-14T18:12:16.951584+09:00",
+   "포털까지 넓힌다 이음큐브 TV부터 ~KT 생태계"
   ]
  ],
- "last_run": "2026-12-14T18:10:46.847225+09:00",
+ "last_run": "2026-12-14T18:12:33.069208+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
