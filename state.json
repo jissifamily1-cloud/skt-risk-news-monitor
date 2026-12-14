@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "http://www.osen.co.kr/article/G1112923134",
-  "https://www.newspim.com/news/view/20261214000031",
   "http://www.rookie.co.kr/news/articleView.html?idxno=132333",
   "https://www.newscj.com/news/articleView.html?idxno=3457184",
   "https://www.fnnews.com/news/202612140705575477",
@@ -2999,11 +2997,11 @@
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722462",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=306408",
   "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262343",
-  "https://www.idaegu.co.kr/news/articleView.html?idxno=568340"
+  "https://www.idaegu.co.kr/news/articleView.html?idxno=568340",
+  "https://www.lcnews.co.kr/news/articleView.html?idxno=213074",
+  "https://www.ikbc.co.kr/article/view/kbc202612140075"
  ],
  "seen_titles": [
-  "美·中AI안전협상‘교착’…美수출통제·엔비디아스캔들에동력...",
-  "[뉴욕증시주간전망]'산타랠리'대신공포덮치나…마이크론·러트닉...",
   "美무역대표\"바이든,韓반도체기업의중국생산확대방치\"…삼전닉...",
   "연말가족파티가성비로몰린다…성탄절패밀리레스토랑'풀북'",
   "LGU+,6년연속지역사회공헌인정기관선정...최고S등급받아",
@@ -6001,7 +5999,9 @@
   "법무부전자여행허가홈페이지해킹...외국인1만2000명정보유출추정",
   "\"돈줄죄고관세덮친다\"…재계,2027년'초격차·AI·수익성'총력전략",
   "[분석]인류종말론으로AI장사하는디지털무당세계···앤트로픽의...",
-  "대구창조경제혁신센터,지역中企AI전환지원속도"
+  "대구창조경제혁신센터,지역中企AI전환지원속도",
+  "AI에이전트시대,100만명홀린'피클'에이어'모두의AI'출격...명암...",
+  "반도체클러스터잰걸음...군공항이전엇박자우려"
  ],
  "recent_sigs": [
   [
@@ -6751,9 +6751,13 @@
   [
    "2026-12-14T21:26:16.639343+09:00",
    "무당 세계 앤트로픽의 장사하는 인류 종말론으로 디지털"
+  ],
+  [
+   "2026-12-14T21:28:15.537771+09:00",
+   "클러스터 이전 엇박자 반도체 공항 잰걸음 우려"
   ]
  ],
- "last_run": "2026-12-14T21:26:37.548521+09:00",
+ "last_run": "2026-12-14T21:28:34.434864+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
