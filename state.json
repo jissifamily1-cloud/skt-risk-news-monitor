@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450155.html",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=307051",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=906594",
-  "https://www.econovill.com/news/articleView.html?idxno=760714",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450179.html",
   "http://www.econonews.co.kr/news/articleView.html?idxno=448593",
   "https://www.datanet.co.kr/news/articleView.html?idxno=301184",
   "https://www.cstimes.com/news/articleView.html?idxno=731768",
@@ -2999,14 +2994,14 @@
   "https://it.chosun.com/news/articleView.html?idxno=3000000003300",
   "https://www.ddaily.co.kr/page/view/2026121506270255285",
   "https://biz.sbs.co.kr/article_hub/20000352741?division=NAVER",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514062"
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514062",
+  "https://www.news1.kr/sports/baseball/6386515",
+  "https://www.news1.kr/world/international-economy/6386686",
+  "https://www.yna.co.kr/view/AKR20261214121800017?input=1195m",
+  "https://www.newsis.com/view/NISX20261215_0003908747",
+  "https://view.asiae.co.kr/article/2026121506285773012"
  ],
  "seen_titles": [
-  "AI에맞춰쇼핑하는시대…유통업체들'차단·제휴·자체'다양한전략",
-  "'광속'AI데이터센터시대성큼…1.6TbE표준승인",
-  "다올투자증권,해킹시도에홈페이지서비스중단⋯“정보유출없어”",
-  "베티에스,공식브랜드쇼룸웹사이트오픈",
-  "금융권AX가속…'금융·AI융합형'청년인재양성경쟁",
   "SKT키즈폰도40만원대진입…'ZEM폰포켓몬파이리에디션'출격",
   "\"우리아이첫스마트폰\"…SKT,크리스마스앞두고'파이리'키즈폰출...",
   "[특징주]SV인베스트먼트,삼성전자'리벨리온'투자검토…21%대폭등",
@@ -6001,7 +5996,12 @@
   "해킹막는다며해외거래차단나선증권사…보안실효성'글쎄'",
   "미NASA·에너지부등300곳해킹…MS웹서버취약점'네메시스'악용",
   "\"마이크론,엔비디아넘어이익성장기여도1위전망\"[외신헤드라인]",
-  "시총3조달러도무너졌다…엔비디아급락에삼성전자·SK하이닉스주가..."
+  "시총3조달러도무너졌다…엔비디아급락에삼성전자·SK하이닉스주가...",
+  "미니캠프꾸리는원태인·구창모…'고액연봉자'의선한영향력",
+  "[뉴욕마감]나스닥1.2%하락…AI투자불안에기술주·은행주동반하락",
+  "[써보니]코딩몰라도게임제작…'유니티스파크'로아이디어실현",
+  "[마이애미G20]마러라고만찬에IT거물들대거참석예정…젠슨황참...",
+  "\"부자들만의'그림자증시'\"…전세계유니콘기업가치9800兆"
  ],
  "recent_sigs": [
   [
@@ -6227,9 +6227,13 @@
   [
    "2026-12-15T06:30:44.335323+09:00",
    "무너졌다 시총 삼성전자 3조달러도 SK하이닉스 급락에 주가"
+  ],
+  [
+   "2026-12-15T06:32:17.975309+09:00",
+   "유니콘 기업가치 증시 부자들만의 전세계 그림자"
   ]
  ],
- "last_run": "2026-12-15T06:31:11.272448+09:00",
+ "last_run": "2026-12-15T06:32:37.993664+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
