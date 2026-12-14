@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449457",
-  "https://www.newsis.com/view/NISX20261214_0003907952",
-  "https://www.koreaherald.com/article/10968849",
-  "https://www.inthenews.co.kr/news/article.html?no=95896",
-  "https://www.newsq.co.kr/news/articleView.html?idxno=501315",
-  "https://www.maniareport.com/view.php?ud=202612141354282490dad9f33a29_19",
   "https://www.gukjenews.com/news/articleView.html?idxno=3781249",
   "https://www.gukjenews.com/news/articleView.html?idxno=3781256",
   "https://www.cstimes.com/news/articleView.html?idxno=731785",
@@ -2999,15 +2993,15 @@
   "https://www.kyeonggi.com/article/20261215580008",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005752",
   "https://slownews.kr/171103",
-  "http://kor.theasian.asia/archives/425704"
+  "http://kor.theasian.asia/archives/425704",
+  "https://www.globale.co.kr/news/articleView.html?idxno=42258",
+  "https://www.edaily.co.kr/News/Read?newsId=01689206645678848&mediaCodeNo=257",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514091",
+  "https://www.busan.com/view/busan/view.php?code=2026121507204953258",
+  "https://news.bizwatch.co.kr/article/mobile/2026/12/14/0022",
+  "https://www.edaily.co.kr/News/Read?newsId=01679366645678848&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "정부·민간AI서비스'모두아이'출범…SKT·KT·카카오3종",
-  "모두의AI'모두아이'출범…내일(15일)부터전국민무료AI서비스",
-  "SK텔레콤,생활밀착형AI'에이닷올'출시…전화부터공공서비스까지",
-  "앤트로픽CEO\"AI브레이크밟아야…그래도위험하면전면중단할수도...",
-  "젠슨황불륜녀,메가스피드퇴사후에도中관계사통해사업지휘",
-  "다올투자증권,해킹시도에홈페이지서비스중단…“고객정보유출없...",
   "‘모두의AI’베일벗었다…전화·TV·카톡으로3사3색",
   "카카오‘톡톡박사’공개…카톡으로정부혜택확인하고KTX예매까지",
   "‘두번째FA도KT와함께’베테랑김상수,2+1년최대18억원에잔류",
@@ -6001,7 +5995,13 @@
   "MS사장“60일내AI퍼펙트스톰...국가인프라마비가능”",
   "SK하이닉스,일본미야기현에반도체후공정공장추진…한국기업첫...",
   "“여기서더밀리면레임덕”,한준호임명에민주당도멘붕:슬로우레...",
-  "[오늘의신문]대법원장탄핵법조계반발확산·영남대오늘거리집회..."
+  "[오늘의신문]대법원장탄핵법조계반발확산·영남대오늘거리집회...",
+  "뉴욕증시,AI규제논의·옵션매물에S&P5007,000선붕괴",
+  "삼성에스디에스,AI발보안투자확대수혜기대-하나",
+  "SK하이닉스,韓·日정부와미야기현투자협의…K-반도체소부장'해외...",
+  "[속보]\"SK하이닉스,日미야기현에반도체후공정공장신설계획\"<닛케...",
+  "AI안경열풍에도통신사들시큰둥한이유는?",
+  "\"말하면PC가알아서\"…오픈AI,애플텃밭겨눴다"
  ],
  "recent_sigs": [
   [
@@ -6371,9 +6371,17 @@
   [
    "2026-12-15T07:40:28.976025+09:00",
    "법조계 대법원장 반발 거리집회 탄핵 확산 영남대"
+  ],
+  [
+   "2026-12-15T07:42:16.494931+09:00",
+   "이유는 AI안경 통신사들 시큰둥한 열풍에도"
+  ],
+  [
+   "2026-12-15T07:42:16.494931+09:00",
+   "말하면 텃밭 애플 PC가 알아서 겨눴다"
   ]
  ],
- "last_run": "2026-12-15T07:40:48.673215+09:00",
+ "last_run": "2026-12-15T07:42:40.513077+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
