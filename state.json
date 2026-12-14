@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://daily.hankooki.com/news/articleView.html?idxno=1435173",
-  "https://www.news1.kr/photos/8262161",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579520443423",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=890593",
-  "https://www.dailian.co.kr/news/view/1726836/?sc=Naver",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1734509",
   "https://www.mt.co.kr/tech/2026/12/14/2026121409184475930",
   "https://www.econovill.com/news/articleView.html?idxno=760715",
   "https://www.dailian.co.kr/news/view/1726873/?sc=Naver",
@@ -2999,15 +2993,15 @@
   "https://www.edaily.co.kr/News/Read?newsId=01525206645678848&mediaCodeNo=257",
   "https://www.ziksir.com/news/articleView.html?idxno=156879",
   "https://www.jibs.co.kr/news/articles/articlesDetail/68658?feed=na",
-  "https://view.asiae.co.kr/article/2026121506515784507"
+  "https://view.asiae.co.kr/article/2026121506515784507",
+  "https://www.sedaily.com/article/20126646",
+  "https://www.itdaily.kr/news/articleView.html?idxno=243650",
+  "https://www.ajunews.com/view/20261215064507606",
+  "https://www.edaily.co.kr/News/Read?newsId=01548166645678848&mediaCodeNo=257",
+  "https://hbnpress.com/news/view/1065563381130377",
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=603020"
  ],
  "seen_titles": [
-  "국민누구나AI쓰는시대…모두의AI'모두아이'출범",
-  "메신저·전화·TV로만나는AI…생활플랫폼기반AI대중화시대...",
-  "'모두의AI'드디어내일첫선…정부\"국민과함께키우자\"",
-  "내일부터'모두의AI'무료로…공공서비스부터KTX까지",
-  "앱설치·가입없이전화·문자로묻고이용자승인하에일상업무대행...",
-  "SK텔레콤,내번호로대신전화하는AI…‘에이닷올’15일출시",
   "\"카카오톡에서다된다\"…국민메신저'모두의비서'로변신",
   "카톡AI에말하면KTX예매·한글문서수정...카카오컨소시엄‘톡톡박...",
   "\"카톡으로쉽게쓰는AI\"…카카오'톡톡박사'로5000만국민편의도모",
@@ -6001,7 +5995,13 @@
   "나스닥1.2%↓…AI·은행불안에뒷심잃었다[월스트리트in]",
   "[유통직썰]\"편의점변신은무죄\"…통신·퀵서비스까지품은CU의노림...",
   "전화로기차표예매·카톡으로복지혜택안내..오늘부터'모두의AI'시...",
-  "[뉴욕증시]AI투자불안에기술주약세…3대지수1%대↓"
+  "[뉴욕증시]AI투자불안에기술주약세…3대지수1%대↓",
+  "AI정점론일축한오라클...클라우드매출80%성장전망[마켓무버]",
+  "AI창작물,독창성뛰어나나사람보다다양성부족…비슷한전개도문제",
+  "오라클,클라우드매출80%급증에…시간외서3%대상승",
+  "[MUSTKNOW5]앤트로픽,목표가리포트발간제한기간해제…월가40%상...",
+  "SK텔레콤,일상업무대신처리하는AI에이전트출시...공공증명서발...",
+  "SK하이닉스,日에첫반도체공장건설⋯미야기현에후공정거점구축"
  ],
  "recent_sigs": [
   [
@@ -6271,9 +6271,17 @@
   [
    "2026-12-15T06:52:16.233929+09:00",
    "시총 경고등 2조8000억달러 증발 투자 켜졌다 열풍에"
+  ],
+  [
+   "2026-12-15T06:58:15.437645+09:00",
+   "대신 ~SKT 공공 처리하는 업무 에이전트 출시 증명서 일상"
+  ],
+  [
+   "2026-12-15T06:58:15.437645+09:00",
+   "반도체 후공정 거점 건설 구축 미야기현에 공장 SK하이닉스"
   ]
  ],
- "last_run": "2026-12-15T06:56:33.746188+09:00",
+ "last_run": "2026-12-15T06:58:39.174240+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
