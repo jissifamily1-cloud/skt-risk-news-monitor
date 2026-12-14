@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ekn.kr/web/view.php?key=20261214024322915",
-  "http://www.newstomato.com/ReadNews.aspx?no=1324074&inflow=N",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16300564",
-  "https://www.kbmaeil.com/article/20261214500371",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=245076",
-  "https://www.imaeil.com/page/view/2026121410124932528",
-  "https://www.seoulfn.com/news/articleView.html?idxno=645735",
-  "http://www.e2news.com/news/articleView.html?idxno=337095",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=148310",
-  "http://www.breaknews.com/1259727",
-  "http://www.breaknews.com/1259728",
   "https://www.joongang.co.kr/article/25487339",
   "https://www.ntoday.co.kr/news/articleView.html?idxno=131654",
   "https://www.dizzotv.com/site/data/html_dir/2026/12/14/2026121480119.html",
@@ -2999,20 +2988,20 @@
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504063",
   "https://www.nbntv.co.kr/news/articleView.html?idxno=4029006",
   "https://view.asiae.co.kr/article/2026121508010235487",
-  "https://view.asiae.co.kr/article/2026121415532512512"
+  "https://view.asiae.co.kr/article/2026121415532512512",
+  "https://www.newspim.com/news/view/20261215000025",
+  "https://www.newspim.com/news/view/20261214000726",
+  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101222536720103040",
+  "https://www.aitimes.com/news/articleView.html?idxno=218381",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=306793",
+  "http://coinreaders.com/278684",
+  "https://news.dealsitetv.com/articles/179867",
+  "https://www.nocutnews.co.kr/news/6621646",
+  "https://www.newspim.com/news/view/20261214000728",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210239",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550023.html"
  ],
  "seen_titles": [
-  "[모두의AI]②전화냐TV냐카톡이냐…‘모두의AI’3사3색",
-  "래블업,엔비디아·AMD·리벨리온AI반도체통합운영…100MW데이터센터...",
-  "강북구,공중케이블정비4년연속최고등급…우수사업자표창",
-  "하나증권,테니스로기업간교류확대…'라이벌스컵'예선개최",
-  "\"G20이트레이드쇼같다\"…억만장자·장관몰린마이애미",
-  "KB금융,스타트업기술협업성과공유...누적기술실증31건",
-  "\"모토로라,애플보다먼저카메라달린이어폰내놓는다\"",
-  "영남이공대소프트웨어융합과,한달새6개경진대회수상",
-  "전국민에무료,'모두의AI'출시",
-  "베일벗은'모두의AI'",
-  "전화·카톡으로AI쓰고공공서비스신청까지…‘모두아이’15일출범",
   "[IT큐레이션]톡톡박사꽤괜찮은이유",
   "카카오,먼저'선톡'하는AI…5000만일상챙기는'톡톡박사'",
   "허훈,6시즌만에KBL라운드MVP…개인통산네번째수상",
@@ -6001,7 +5990,18 @@
   "[단독]\"레버리지ETF,종가수익률만으로판단어려워\"",
   "[이슈분석]'모두의AI'시대개막…대국민AI실험,관건은'완결성과...",
   "한국반도체첫日공장들어서나…\"SK하이닉스,미야기현에후공정공...",
-  "삼전닉스가쏘아올린자사주매입열풍…상장사매입액역대최대[1분..."
+  "삼전닉스가쏘아올린자사주매입열풍…상장사매입액역대최대[1분...",
+  "'좌파시위경계령'마오쩌둥탄생133주년앞두고中당국속앓이",
+  "[GAM]'클로드효과'입증한인튜이트①'SaaS종말론'공포뚫고반전",
+  "[더벨]SBK파트너스,체시스그룹자동차부품사AMS인수추진",
+  "오픈AI,기업용제품매출목표42%미달…내년상반기IPO추진",
+  "[뉴욕증시]장초반반등물거품…AI수익성·긴축우려3대지수하락",
+  "美경제두기둥'소비·AI',연준금리폭탄에무너지나...경기침체경...",
+  "[삼성vsLG로봇전쟁]가정·산업·상업3각축전략…휴머노이드승부처",
+  "닛케이\"SK하이닉스,日미야기현에후공정공장추진\"",
+  "[GAM]'클로드효과'입증한인튜이트②앤스로픽과손잡고AI승부수",
+  "한미약품해킹으로개인정보유출…주민등록번호·계좌번호·건강및의...",
+  "[속보]삼전닉스프리장1%↓…엔비디아수출통제논란에美반도체3%..."
  ],
  "recent_sigs": [
   [
@@ -6407,9 +6407,17 @@
   [
    "2026-12-15T08:02:16.894697+09:00",
    "쏘아 올린 자사주 역대 매입 삼전닉스가 1분 상장사 열풍 매입액"
+  ],
+  [
+   "2026-12-15T08:04:15.162254+09:00",
+   "앤스로픽과 인튜이트 손잡고 클로드 효과 입증한 승부수"
+  ],
+  [
+   "2026-12-15T08:04:15.162254+09:00",
+   "프리장 삼전닉스 수출통제 반도체 논란에"
   ]
  ],
- "last_run": "2026-12-15T08:02:34.132226+09:00",
+ "last_run": "2026-12-15T08:04:39.213209+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
