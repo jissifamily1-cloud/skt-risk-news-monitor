@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738641",
-  "https://www.newspim.com/news/view/20261214001320",
-  "https://www.yna.co.kr/view/AKR20261214177100083?input=1195m",
-  "https://www.thefairnews.co.kr/news/articleView.html?idxno=97626",
-  "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291969",
-  "https://view.asiae.co.kr/article/2026121406575303311",
-  "https://www.g-enews.com/view.php?ud=202612140641002377e250e8e188_1",
-  "https://www.g-enews.com/view.php?ud=2026121322525859100c8c1c064d_1",
-  "https://www.fnnews.com/news/202612140630250827",
-  "https://www.edaily.co.kr/News/Read?newsId=01210326645678520&mediaCodeNo=257",
   "https://www.newspim.com/news/view/20261211000802",
   "https://www.g-enews.com/view.php?ud=2026121316503943380c8c1c064d_1",
   "https://www.edaily.co.kr/News/Read?newsId=01128326645678520&mediaCodeNo=257",
@@ -2999,19 +2989,19 @@
   "https://www.imaeil.com/page/view/2026121514504050646",
   "https://www.straightnews.co.kr/news/articleView.html?idxno=317723",
   "https://www.news1.kr/society/court-prosecution/6387536",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893983&plink=ORI&cooper=NAVER"
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893983&plink=ORI&cooper=NAVER",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3782616",
+  "https://www.aitimes.com/news/articleView.html?idxno=218453",
+  "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63462",
+  "https://www.womentimes.co.kr/news/articleView.html?idxno=108839",
+  "https://www.m-i.kr/news/articleView.html?idxno=2031265",
+  "https://www.hankookilbo.com/news/article/A2026121514480002588?did=NA",
+  "https://www.khan.co.kr/article/202612151456001",
+  "https://www.etoday.co.kr/news/view/2661151",
+  "https://www.news1.kr/world/usa-canada/6387521",
+  "https://www.ajunews.com/view/20261215143454260"
  ],
  "seen_titles": [
-  "G20도럴정상회의앞두고지정학갈등에경제현안진전난망",
-  "뉴욕증시,기술주강세속상승출발",
-  "[증시프리즘]美반도체급반등·저가매수세유입에韓증시동반회복...",
-  "미국증시,테슬라·마이크론5%대급등…나스닥1.23%상승",
-  "뉴욕증시,자금조달우려발AI관련주등락에도소폭상승출발",
-  "[시세]테슬라5.8%오른369달러",
-  "미중정상회담앞두고…중,미국반도체기술수출통제반발",
-  "미중정상회담앞두고기술갈등재점화...中,美첨단기술수출통제에...",
-  "중국,미중정상회담앞두고미국양자컴퓨팅수출통제반발",
-  "뉴욕증시프리뷰,AI주투매딛고반등시도…오라클·마이크론실적촉...",
   "미중정상회담코앞…中,美양자컴퓨팅수출통제등에반발",
   "뉴욕증시선물일제히상승…오라클실적·美생산자물가주목",
   "′부산소프트웨어마이스터고′취업률100%도전",
@@ -6001,13 +5991,19 @@
   "실종자구조골든타임확보하려면…권영진,긴급구조위치측위체계개...",
   "LG전자,차량용스마트안테나세계최초실주행검증…데이터전송속...",
   "대법원,최태원·노소영'재산분할'재상고심24일선고",
-  "NC,이재준신임대표이사선임"
+  "NC,이재준신임대표이사선임",
+  "추경호대구광역시장,삼성원태인아너소사이어티293호가입...1억원...",
+  "딥시크,컴퓨터조작능력강화한'V4.1플래시'공개...화웨이칩활용",
+  "“라이다·HD맵의존낮췄다”..오토노머스에이투지,레벨4E2E모델‘A...",
+  "피지컬AI·자율주행현장실증본격화...'데이터플라이휠'경쟁달아올...",
+  "자사몰키우던식품업계…정보보호비용'부메랑'",
+  "[속보]최태원·노소영'9,440억재산분할'재상고심24일선고",
+  "[속보]대법,최태원·노소영재산분할재상고심24일선고",
+  "최화정,KT‘모두의AI이음큐브’공식모델발탁",
+  "솔직한트럼프…G20정상만찬서\"몇명은전혀존경할수없어\"",
+  "\"엔비디아,美수출규제맞춰성능낮춘AI칩도中공급중단\""
  ],
  "recent_sigs": [
-  [
-   "2026-12-15T08:56:16.760879+09:00",
-   "금융 주목 양자내성암호 내재화 SW 자체 공공 비상에 이노테나"
-  ],
   [
    "2026-12-15T08:58:22.550975+09:00",
    "챌린지 우승 카카오모빌리티 자율주행"
@@ -6987,9 +6983,13 @@
   [
    "2026-12-15T14:56:15.483711+09:00",
    "대표이사 신임 이재준 선임 NC"
+  ],
+  [
+   "2026-12-15T14:58:15.803807+09:00",
+   "성능 낮춘 수출규제 맞춰 중단 칩도 공급"
   ]
  ],
- "last_run": "2026-12-15T14:56:32.121978+09:00",
+ "last_run": "2026-12-15T14:58:32.446377+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
