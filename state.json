@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etnews.com/20261214000496",
-  "https://www.news1.kr/industry/general-industry/6387160",
-  "https://www.news1.kr/politics/president/6387541",
-  "https://www.ekn.kr/web/view.php?key=20261215025333293",
-  "https://www.etnews.com/20261214000495",
-  "https://www.wikitree.co.kr/articles/1183435",
-  "https://www.newsis.com/view/NISX20261215_0003909124",
-  "http://www.newslock.co.kr/news/articleView.html?idxno=142579",
   "https://www.pressian.com/pages/articles/2026121514184224351",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151107107640333",
   "https://www.newsway.co.kr/news/view?ud=2026121512483974210",
@@ -2999,17 +2991,17 @@
   "https://www.g-enews.com/view.php?ud=20261216062907659fbbec65dfb_1",
   "https://www.edaily.co.kr/News/Read?newsId=01505526645679176&mediaCodeNo=257",
   "https://www.jasm.co.kr/news/view/328330/?sc=Naver",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000003453"
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003453",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16301841",
+  "https://slownews.kr/171200",
+  "https://www.edaily.co.kr/News/Read?newsId=01521926645679176&mediaCodeNo=257",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/10000888_37012.html",
+  "https://www.womennews.co.kr/news/articleView.html?idxno=285747",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261216065645Lhi",
+  "https://www.mediapen.com/news/view/1144987",
+  "https://www.etoday.co.kr/news/view/2661350"
  ],
  "seen_titles": [
-  "[WACON2026]부산정보산업진흥원,중소기업사이버보안안전망강화로동...",
-  "[WACON2026]K-사이버보안공로상에학계이상진교수·문화예술계가수...",
-  "해킹도방어도AI…삼성·SK·LG'자율형보안관제'시험대",
-  "李대통령부부,트럼프주재만찬참석…G20정상들과친교(종합)",
-  "송영길,800조호남반도체‘속도전’재점화…이재용·최태원투자결...",
-  "[WACON2026]“AI활용한해킹등사이버위협에선제대응환경필수”",
-  "‘크래시2’뺑소니는목격자살해였나…저수지SUV권총세발,대전사...",
-  "[교육소식]우송대동물의료관리학과'동물보건사평가인증'등",
   "수자원공사,AI기후테크로중기부장관표창",
   "K-water,중기부장관표창…스타트업과AI기후테크협력확대",
   "커지는‘주식토큰’시장…주주권갖춘토큰화준비해야",
@@ -6001,7 +5993,15 @@
   "슬로바키아총리실이띄운한화에어로스페이스투자…‘티소베츠고용...",
   "다우5일째하락…'금리공포'에올해상승분다토해냈다[월스트리트i...",
   "[뉴욕증시]엔비디아중국공급중단에일제히하락마감…다우1.62%↓",
-  "엔비디아,아마존에AI칩대금지급1년유예…주가3.6%하락"
+  "엔비디아,아마존에AI칩대금지급1년유예…주가3.6%하락",
+  "미국증시,오라클호실적에도하락…다우786포인트↓·AI수익성불안",
+  "세계의분열,‘봉숭아학당’같았던G20정상회의:슬로우레터12월16일...",
+  "\"현VASP규제론원화스테이블코인활성화못해…별도유통법필요\"[인터...",
+  "\"독도는우리땅\"맞았지만‥AI답못한질문은?",
+  "뉴욕증시,연준긴축·AI우려에하락...앤비디아연중최저",
+  "[글로벌증시]뉴욕증시하락마감…엔비디아연중최저",
+  "[美증시]추가금리인상·엔비디아우려에3대지수동반조정…오라클...",
+  "엔비디아,52주신저가⋯젠슨황복귀후상승분반납[마켓핫]"
  ],
  "recent_sigs": [
   [
@@ -6319,9 +6319,17 @@
   [
    "2026-12-16T06:56:24.625638+09:00",
    "대금 유예 지급 아마존에 1년 AI칩 하락 주가"
+  ],
+  [
+   "2026-12-16T06:58:14.769081+09:00",
+   "분열 슬로우레터 세계의 12월16일 G20 정상회의 봉숭아학당 같았던"
+  ],
+  [
+   "2026-12-16T06:58:14.769081+09:00",
+   "신저가 상승분 젠슨황 반납 52주 복귀"
   ]
  ],
- "last_run": "2026-12-16T06:56:41.167550+09:00",
+ "last_run": "2026-12-16T06:58:38.536161+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
