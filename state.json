@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196337",
-  "https://www.newsis.com/view/NISX20261215_0003909740",
-  "https://biz.chosun.com/topics/topics_social/2026/12/15/3QCO2F26VVE6ZPBKEAUL4OII6M/",
-  "https://www.idomin.com/news/articleView.html?idxno=2022272",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3782619",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=894350",
   "https://www.newsis.com/view/NISX20261215_0003909791",
   "https://www.news1.kr/society/court-prosecution/6387526",
@@ -2999,14 +2994,14 @@
   "http://www.choicenews.co.kr/news/articleView.html?idxno=174058",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4449761",
   "https://www.newspim.com/news/view/20261216000049",
-  "https://biz.sbs.co.kr/article_hub/20000353016?division=NAVER"
+  "https://biz.sbs.co.kr/article_hub/20000353016?division=NAVER",
+  "https://www.etoday.co.kr/news/view/2661343",
+  "https://www.newsis.com/view/NISX20261216_0003910528",
+  "http://www.fins.co.kr/news/articleView.html?idxno=110977",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003432",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650019.html"
  ],
  "seen_titles": [
-  "[속보]최태원·노소영재산분할재상고심오는24일선고",
-  "8개월만에AI클라우드협회장교체…김용남KT클라우드대표가맡는다",
-  "[월드투데이]엔비디아스캔들로러트닉-베선트내분격화...백악관휘...",
-  "연쇄살인수법물었더니…'모두의AI'3종,어디서브레이크걸었나",
-  "[학과탐방]로봇·임베디드·AI시대,정통공학인재키운다...한양사이...",
   "데뷔전이마지막등판…고향서재기꿈꾸는NC박영완",
   "박완수경남도지사\"어린이교통사고없는안전한경남만들것\"",
   "한전,AI로변전소조작실수줄인다…중기부최우수상",
@@ -6001,7 +5996,12 @@
   "뉴욕증시마감직전..엔비디아·샌디스크'뚝',AMD·ARM'급등'",
   "[뉴욕증시]엔비디아두달만에반토막…다우·나스닥,올해상승분반...",
   "뉴욕증시,오라클급등에도연준긴축우려에하락…다우1.62%↓",
-  "[외신헤드라인]엔비디아,아마존·메타에'외상'"
+  "[외신헤드라인]엔비디아,아마존·메타에'외상'",
+  "뉴욕증시,인플레이션우려에하락⋯다우1.62%↓[상보]",
+  "뉴욕증시,오라클호실적에도AI투자우려에하락…다우1.62%↓",
+  "[2026보험업결산]②생보업계,잇단규제에영업고심…M&A도'화두'",
+  "[아듀2026]AI동맹·사업재편…생존전략다시짠재계",
+  "이번엔PPI,美증시1월추가긴축부상에또하락…엔비디아연중최..."
  ],
  "recent_sigs": [
   [
@@ -6251,9 +6251,13 @@
   [
    "2026-12-16T06:28:23.975210+09:00",
    "외상 아마존 메타에"
+  ],
+  [
+   "2026-12-16T06:30:37.407765+09:00",
+   "재계 사업재편 생존 다시 전략 동맹"
   ]
  ],
- "last_run": "2026-12-16T06:28:40.639804+09:00",
+ "last_run": "2026-12-16T06:30:57.174325+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
