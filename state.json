@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.businesspost.co.kr/BP?command=article_view&num=454516",
-  "https://www.sedaily.com/article/20126967",
-  "https://www.edaily.co.kr/News/Read?newsId=03801526645678848&mediaCodeNo=257",
-  "https://www.etnews.com/20261215000231",
-  "https://biz.heraldcorp.com/article/10970046",
   "https://www.mk.co.kr/article/12234605",
   "https://www.etnews.com/20261215000353",
   "http://www.newslock.co.kr/news/articleView.html?idxno=142630",
@@ -2999,14 +2994,14 @@
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=894627",
   "http://www.segyebiz.com/newsView/20261216503665?OutUrl=naver",
   "https://www.wikitree.co.kr/articles/1183601",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514605"
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514605",
+  "https://www.news1.kr/industry/sb-founded/6388231",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690059.html",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690074.html",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449786",
+  "https://www.ddaily.co.kr/page/view/2026121608395485829"
  ],
  "seen_titles": [
-  "모로코,이스라엘에초대대사임명···‘트럼프구상’아브라함협...",
-  "SKT정재헌KT박윤영'AI사업화'격돌,각각가입자·접근성무기로'A...",
-  "말로앱열고메일쓴다…오픈AI‘스카이다이브’공개",
-  "HPE-엔비디아,AI에이전트협력…기업비용통제강화",
-  "대구PPP3전산실민간에추가개방…네이버등5개사이상경쟁구도",
   "삼전닉스와엮인오라클,7분기연속현금흐름‘빨간불’…AI거품론또...",
   "AI에이전트돌풍‘피클’...내년에구독모델출시",
   "박채근피클대표“내편인AI비서가차별점…보안도철저히”",
@@ -6001,7 +5996,12 @@
   "AI규제놓고엇갈린트럼프·올트먼…美기술패권의딜레마",
   "[뉴욕증시]엔비디아52주최저...3대지수하락마감",
   "미국증시3대지수동반하락…엔비디아약세속강세보이는'이곳'",
-  "\"엔비디아지금이바닥vs더빠진다\"…월가엇갈린시선에SK하이닉스..."
+  "\"엔비디아지금이바닥vs더빠진다\"…월가엇갈린시선에SK하이닉스...",
+  "\"실증에서계약으로\"…창진원,'초격차이노웨이브리그'개최",
+  "[아이온의AI:온]클릭대신말한마디…'AI조종'시대",
+  "'中스파이불륜'젠슨황,1월CES무대에…대외활동재개",
+  "KT스카이라이프,HCN합병에복병…반대지분20%모일까",
+  "'선공급후결제'꺼낸엔비디아…빅테크자체칩견제에외상기간대..."
  ],
  "recent_sigs": [
   [
@@ -6631,9 +6631,17 @@
   [
    "2026-12-16T08:40:26.062787+09:00",
    "SK하이닉스 시선에 vs 엇갈린 월가 지금이 빠진다 바닥"
+  ],
+  [
+   "2026-12-16T08:42:15.299089+09:00",
+   "KT스카이라이프 지분 모일까 합병에 ~KT 반대 HCN 복병"
+  ],
+  [
+   "2026-12-16T08:42:15.299089+09:00",
+   "공급 견제에 외상 결제 꺼낸 자체 기간 빅테크"
   ]
  ],
- "last_run": "2026-12-16T08:40:49.787641+09:00",
+ "last_run": "2026-12-16T08:42:37.702412+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
