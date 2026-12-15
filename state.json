@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=715929",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=715921",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=715910",
-  "https://www.tokenpost.kr/news/ai/439462",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=715895",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=504791",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=887386",
-  "http://www.4th.kr/news/articleView.html?idxno=2124163",
-  "https://www.g-enews.com/view.php?ud=2026121417362069030c8c1c064d_1",
-  "https://biz.heraldcorp.com/article/10969287",
-  "https://www.ajunews.com/view/20261214150719272",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065555068262330",
   "https://www.mediapen.com/news/view/1144720",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738708",
@@ -2999,18 +2988,20 @@
   "https://www.thepowernews.co.kr/view.php?ud=202612151443259693de3f0aa1be_7",
   "https://www.thepublic.kr/news/articleView.html?idxno=331584",
   "https://www.yna.co.kr/view/AKR20261215110900009?input=1195m",
-  "https://www.asiatime.co.kr/article/20261215500283"
+  "https://www.asiatime.co.kr/article/20261215500283",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=306945",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550210.html",
+  "https://www.kukinews.com/article/view/kuk202612150126?mtm_campaign=naver",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722657",
+  "https://www.ezyeconomy.com/news/articleView.html?idxno=242884",
+  "https://news.cpbc.co.kr/article/1177697?division=NAVER",
+  "https://www.chosun.com/national/court_law/2026/12/15/MHECQUSZSFFQJLBCZEO6SQFRJM/",
+  "https://www.viva100.com/article/20261215500937",
+  "https://www.joongang.co.kr/article/25487701",
+  "https://www.hankyung.com/article/2026121512357",
+  "https://www.newscj.com/news/articleView.html?idxno=3457667"
  ],
  "seen_titles": [
-  "샘알트먼\"AI칩수요에중복계산있다\"…상장은'언젠가'",
-  "알트먼\"젠슨황없이도AI산업괜찮을것\"...복귀지지는유보",
-  "트럼프,\"중국스파이와불륜불구,젠슨황복직지지\"",
-  "[AI고속도로]\"엔비디아의존도낮춘다\"…오픈AI,AMD기반AI인프라4...",
-  "\"젠슨황없어도AI산업은괜찮다\"…샘알트먼,엔비디아사임파장일...",
-  "샘알트먼,PC램논란재해명…\"PC에램많이갖춰야\"",
-  "스파이의혹에도젠슨황복귀밀어붙인트럼프…대체왜두둔하나",
-  "불륜보다더큰문제였나…엔비디아이사회가젠슨황복귀꺼리는이유",
-  "알트먼“AI업계는괜찮을것”…수요·매출성장근거",
   "상장임박한앤트로픽…샘알트먼,오픈AIIPO'자신감'",
   "샘알트먼의챗GPT가점찍은코인…'에이다(ADA)'미친가격전망치공...",
   "뉴욕증시,AIㆍ반도체중심기술주약세에하락...엔비디아,'젠슨황...",
@@ -6001,7 +5992,16 @@
   "LG유플러스,일본로밍품질평가1위…오픈시그널데이터활용",
   "금융권잇단해킹에감독체계손본다...금감원,'보안전담국'신설추진",
   "\"엔비디아해외AI칩공급개편,대만반도체업계영향제한적\"",
-  "잇따른해킹사고…제약바이오업계정보보안'비상'"
+  "잇따른해킹사고…제약바이오업계정보보안'비상'",
+  "[현장]박성현리벨리온대표\"국산NPU대규모상용화까지단한발자국...",
+  "국민AI시대개막…3사서비스경쟁력일장일단살펴보니[체험기]",
+  "문경새재공공와이파이33개소로확대…연말까지시범운영",
+  "월가,비싼주식도싼주식도외면…'골디락스투자'확산",
+  "'모두의AI'출시첫날전화발신요청에\"직접보내\"오류…SKT·KT\"이용...",
+  "'모두의AI'공식출시…이대통령\"세계유례없는첫도전\"",
+  "[속보]대법,최태원·노소영‘이혼재산분할’재상고심24일선고",
+  "[속보]최태원·노소영재산분할재상고심24일선고",
+  "NASA·핵연구시설등美정부기관80여곳덮친AI해킹"
  ],
  "recent_sigs": [
   [
@@ -6973,7 +6973,7 @@
    "정보보안 사고 비상 제약바이오업계 잇따른"
   ]
  ],
- "last_run": "2026-12-15T14:46:40.549359+09:00",
+ "last_run": "2026-12-15T14:48:31.190116+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
