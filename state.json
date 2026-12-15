@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newspim.com/news/view/20261214001046",
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=261285",
-  "https://www.newspim.com/news/view/20261214001059",
-  "https://www.newspim.com/news/view/20261214001049",
-  "http://www.newsprime.co.kr/news/article.html?no=759127",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738035",
-  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5236277",
-  "https://www.kukinews.com/article/view/kuk202612140158?mtm_campaign=naver",
-  "https://www.segye.com/newsView/20261214512980?OutUrl=naver",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3781345",
   "https://news-s.kr/view.html?id=L2612141541128691",
   "https://www.ngonews.kr/news/articleView.html?idxno=246002",
   "https://www.news1.kr/it-science/cc-newmedia/6386172",
@@ -2999,19 +2989,19 @@
   "http://www.paxetv.com/news/articleView.html?idxno=289445",
   "https://www.newsis.com/view/NISX20261215_0003908908",
   "https://www.slist.kr/news/articleView.html?idxno=789865",
-  "https://www.aptn.co.kr/news/articleView.html?idxno=113503"
+  "https://www.aptn.co.kr/news/articleView.html?idxno=113503",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=894081",
+  "https://www.aitimes.kr/news/articleView.html?idxno=43224",
+  "https://www.hani.co.kr/arti/science/technology/1292022.html",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449579",
+  "https://www.theguru.co.kr/news/article.html?no=111044",
+  "https://www.koit.co.kr/news/articleView.html?idxno=210433",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065573048478415",
+  "https://www.thedailypost.kr/news/articleView.html?idxno=117963",
+  "https://www.goodnews1.com/news/articleView.html?idxno=467466",
+  "https://www.mt.co.kr/tech/2026/12/15/2026121509112963359"
  ],
  "seen_titles": [
-  "KT의AI서비스이음큐브살펴보는내빈들",
-  "[포토]SKTAI에이전트서비스‘에이닷올’",
-  "정부·통신·플랫폼3사손잡고'모두아이'출범…국민AI시대연다",
-  "삼성전자리벨리온투자검토에…SV인베21%·미래에셋벤처9%↑",
-  "잇단해킹사고후폭풍…이통3사보안인증만료'비상'",
-  "李대통령\"독자개발한모두의AI,국민의똑똑한비서될것\"",
-  "톡톡박사직접체험해보는송기헌과학기술정보방송통신위원회위원장",
-  "톡톡박사를활용한KTX예매법듣는내빈들",
-  "AI로푸는수학문제지켜보는내빈들",
-  "[월드이슈]시키지도않은해킹까지?…‘AI위기론’확산",
   "앱밖에서결제해도수수료?구글·애플인앱결제제재의빈틈[IT+]",
   "증명서발급부터KTX예매까지···4개월만에모습드러낸'모두의AI'",
   "[프로농구주간전망]선두정관장,KCC·한국가스공사잡고2위와격차...",
@@ -6001,7 +5991,17 @@
   "오토노머스에이투지,독자E2E모델'A2ZAI'개발...\"레벨4무인자율주...",
   "日언론\"SK하닉,日첫반도체공장추진…미야기현에후공정시설\"(종합...",
   "LG유플러스,일본로밍품질관리강화…연결성지수98.6%",
-  "입주민통신사선택권침해에제재근거마련"
+  "입주민통신사선택권침해에제재근거마련",
+  "클리카,뉴욕나스닥타워소개…퀄컴데모데이참가",
+  "의사·환자대화듣고진료기록자동작성…미소정보기술,의료특화LL...",
+  "복화술하듯입속으로‘속닥’…어금니에끼우는AI통신기개발",
+  "오라클호실적에도AI과잉투자우려여전…코스피약보합출발",
+  "SK하이닉스,日미야기현에반도체후공정공장신설추진…한·일정부...",
+  "통신품질미달땐시정명령…불이행시주파수제한",
+  "LG유플러스,일본로밍품질경쟁력입증…연결성지수98.6%기록",
+  "티오리,팀네이버에AI모의해킹'진트'공급이어전방위보안MOU맺어",
+  "[정재우칼럼]역설의빈공간",
+  "팀네이버,AI보안기업'티오리'와손잡았다…모의해킹·보안기술협력..."
  ],
  "recent_sigs": [
   [
@@ -6719,9 +6719,17 @@
   [
    "2026-12-15T09:32:25.421677+09:00",
    "제재 침해에 근거 선택권 입주민 마련"
+  ],
+  [
+   "2026-12-15T09:34:16.037828+09:00",
+   "시정명령 불이행 품질 미달 제한 주파수 통신"
+  ],
+  [
+   "2026-12-15T09:34:16.037828+09:00",
+   "역설의 빈공간"
   ]
  ],
- "last_run": "2026-12-15T09:32:47.672921+09:00",
+ "last_run": "2026-12-15T09:34:37.776521+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
