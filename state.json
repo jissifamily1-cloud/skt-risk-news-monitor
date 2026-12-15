@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.press9.kr/news/articleView.html?idxno=90102",
-  "https://biz.heraldcorp.com/article/10969385",
-  "https://www.yna.co.kr/view/AKR20261215029000003?input=1195m",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=890712",
   "http://www.worktoday.co.kr/news/articleView.html?idxno=93797",
   "https://biz.sbs.co.kr/article_hub/20000352789?division=NAVER",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086970",
@@ -2999,13 +2995,13 @@
   "http://www.osen.co.kr/article/G1112923798",
   "http://www.osen.co.kr/article/G1112923799",
   "https://www.wikitree.co.kr/articles/1182557",
-  "https://www.news1.kr/photos/8265313"
+  "https://www.news1.kr/photos/8265313",
+  "https://www.mydaily.co.kr/page/view/2026121518013621710",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003441",
+  "https://www.khan.co.kr/article/202612152028005",
+  "https://www.etoday.co.kr/news/view/2661325"
  ],
  "seen_titles": [
-  "LG전자,美T모바일과세계첫'차량용무선통신솔루션'실주행성공",
-  "LG전자,美T모바일과차량용통신기술실증…데이터전송속도20%↑",
-  "LG전자,美T모바일과‘소프트웨어안테나’차량통신실주행성공",
-  "LG전자,T모바일과차량용안테나세계첫실주행검증…전송속도20%↑",
   "LG전자,미국'T모바일'과세계최초차세대차량용무선통신실주행성...",
   "LG전자,美T모바일과차량용무선통신기술실주행…전송속도20%↑",
   "LG전자,세계최초차세대차량용무선통신솔루션실주행성공",
@@ -6001,7 +5997,11 @@
   "[사진]워니,날안아도",
   "[사진]문경은감독,'아쉽네'",
   "애플홈뷰,챗GPT·클로드·제미나이와음성대화가능해졌지만호출어...",
-  "KT에끌려가는SK…워니가나섰다"
+  "KT에끌려가는SK…워니가나섰다",
+  "\"한와우승하면우승반지만들어줄게\"류현진도'감격'...'한화에서단...",
+  "로그프레소\"공격·방어AI결합한'에이전틱XDR'2027년완성\"",
+  "SK하이닉스일본에반도체공장짓나…“확정된사항없어”",
+  "부산디자인진흥원온라인플랫폼해킹…회원1만5117명개인정보유출"
  ],
  "recent_sigs": [
   [
@@ -6867,9 +6867,17 @@
   [
    "2026-12-15T20:32:17.608110+09:00",
    "나섰다 워니가 ~KT SK 끌려가는 KT에"
+  ],
+  [
+   "2026-12-15T20:34:14.713650+09:00",
+   "확정된 없어 사항 SK하이닉스 반도체 짓나 공장 일본에"
+  ],
+  [
+   "2026-12-15T20:34:14.713650+09:00",
+   "플랫폼 1만5117명 유출 개인정보 부산디자인진흥원 회원 온라인"
   ]
  ],
- "last_run": "2026-12-15T20:32:33.734642+09:00",
+ "last_run": "2026-12-15T20:34:39.259735+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
