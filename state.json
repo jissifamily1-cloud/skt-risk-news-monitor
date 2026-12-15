@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/it-science/cc-newmedia/6386462",
-  "https://www.insnews.co.kr/news/articleView.html?idxno=94403",
-  "https://www.kgnews.co.kr/news/article.html?no=923659",
-  "https://www.aitimes.com/news/articleView.html?idxno=218422",
-  "https://www.hankyung.com/article/2026121492731",
-  "https://www.g-enews.com/view.php?ud=20261214143331886027fa31d75c_1",
-  "https://www.catchnews.kr/news/articleView.html?idxno=131676",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=411185",
-  "https://www.kfenews.co.kr/news/articleView.html?idxno=669956",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450345.html",
   "https://www.ajunews.com/view/20261214145649190",
   "https://kr.aving.net/news/articleView.html?idxno=1818190",
@@ -2999,18 +2990,18 @@
   "https://www.dailian.co.kr/news/view/1727442/?sc=Naver",
   "https://kpenews.com/View.aspx?No=4358729",
   "https://view.asiae.co.kr/article/2026121510044205318",
-  "https://www.newspim.com/news/view/20261215000505"
+  "https://www.newspim.com/news/view/20261215000505",
+  "https://www.thelec.kr/news/articleView.html?idxno=66822",
+  "https://www.chosun.com/economy/tech_it/2026/12/15/Z5445KGI5ZDMVGSUAYN3KFJBPU/",
+  "https://www.livebiz.today/news/articleView.html?idxno=207628",
+  "https://news.jtbc.co.kr/article/NB12333050?influxDiv=NAVER",
+  "https://www.ytn.co.kr/_ln/0104_202612151105051911",
+  "https://news.dealsitetv.com/articles/180041",
+  "https://www.goodmorningcc.com/news/articleView.html?idxno=457756",
+  "http://www.smedaily.co.kr/news/articleView.html?idxno=367515",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150069&t=NN"
  ],
  "seen_titles": [
-  "108만원매출에가입자유치비만90만원…미디어산업위협하는출혈경...",
-  "'모두의AI'챗봇무료유지…정보유출·보안사고땐감점[일문일답]",
-  "KB금융,스타트업기술금융현장에접목…31건실증진행",
-  "경복대‘최강뽀기’팀,AI기반산업체워크플로우자동화경진대회...",
-  "GPT-6.3아스트라,로봇제어능력급상승...20분만에조작법습득",
-  "반도체담보대출2000억弗…AI붐꺼지면디폴트도미노",
-  "두산,반도체소재'풀라인업'속도…CCL넘어필름·유리기판까지",
-  "\"AI확산·양자내성암호전환수요증가\"미래에셋'TIGER글로벌AI사이버...",
-  "[모두의AI③]대국민AI시대개막,SKT·KT·카카오에이전트경쟁본격...",
   "[모두의AI]KT컨소시엄,이음큐브15일출시",
   "정부,‘모두의AI’최소2030년까지지원…이후자생력확보관건",
   "[韓AI에이전트시대개막]일단막고보자는대기업들...MZ세대는\"이걸...",
@@ -6001,7 +5992,16 @@
   "최태원의경고\"AI안하면경제모델부서질것\"…6년간던진35개질문",
   "삼성SDS,AI해킹위협이새로운먹거리로..내년영업이익1조원회복전...",
   "美NASA·에너지부등정부기관80여곳'AI해킹'피해",
-  "오픈AI\"뉴스검색·답변저작권침해아냐\"…언론사수익기반위협"
+  "오픈AI\"뉴스검색·답변저작권침해아냐\"…언론사수익기반위협",
+  "카카오-LG그룹'AI동맹'...통신·가전·공공까지전영역",
+  "‘모두의AI’010번호활용논란…“수신자혼란,현장불편가중우려...",
+  "올해美IPO사상최대342조...SK하이닉스·스페이스X·앤트로픽이80%...",
+  "햄버거패티속이분홍빛…임신부\"이미반먹었는데\"",
+  "올해미국기업공개'역대최대'342조원...SK하이닉스등3곳이80%",
+  "[뉴욕브리핑]AI투자불안·고금리우려…3대지수1%대하락",
+  "전국민무료'모두의AI'출시…李대통령\"AI강국중요이정표\"",
+  "하이닉스'日반도체공장'만드나",
+  "\"생애한번올기회\"…월가가엔트로픽에베팅한이유[주식R]"
  ],
  "recent_sigs": [
   [
@@ -7007,9 +7007,17 @@
   [
    "2026-12-15T11:06:17.098764+09:00",
    "언론사 검색 저작권 수익 아냐 위협 답변 기반 침해"
+  ],
+  [
+   "2026-12-15T11:08:24.733109+09:00",
+   "활용 현장 번호 모두의 우려 논란 혼란 가중 불편 수신자"
+  ],
+  [
+   "2026-12-15T11:08:24.733109+09:00",
+   "생애 이유 기회 월가가 베팅한 엔트로픽에"
   ]
  ],
- "last_run": "2026-12-15T11:06:49.563326+09:00",
+ "last_run": "2026-12-15T11:08:43.990636+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
