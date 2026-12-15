@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kmib.co.kr/article/20261215500742",
-  "https://www.newspost.kr/news/articleView.html?idxno=228501",
-  "https://www.hankyung.com/article/2026121512707",
-  "https://www.edaily.co.kr/News/Read?newsId=03414486645678848&mediaCodeNo=257",
   "https://www.yna.co.kr/view/AKR20261215127900004?input=1195m",
   "https://www.etnews.com/20261215000292",
   "https://www.edaily.co.kr/News/Read?newsId=03417766645678848&mediaCodeNo=257",
@@ -2999,13 +2995,13 @@
   "https://www.goodkyung.com/news/articleView.html?idxno=294504",
   "https://www.news1.kr/world/international-economy/6388123",
   "https://www.joongang.co.kr/article/25487957",
-  "https://www.newsis.com/view/NISX20261216_0003910542"
+  "https://www.newsis.com/view/NISX20261216_0003910542",
+  "https://www.labortoday.co.kr/news/articleView.html?idxno=238274",
+  "https://www.newsis.com/view/NISX20261216_0003910519",
+  "https://www.news1.kr/world/international-economy/6388124",
+  "http://coinreaders.com/278974"
  ],
  "seen_titles": [
-  "AI로변전소조작실수줄인다…한전,오픈이노베이션최우수상",
-  "‘최태원이혼’입력하니“언급하지않도록학습됐다”…SKT‘모두의...",
-  "한화운용,PLUS200커버드콜액티브52원분배…6개월비과세",
-  "[속보]최태원·노소영재산분할재상고심24일선고…파기환송5개월만",
   "[속보]최태원·노소영재산분할,24일대법결론나온다",
   "[2보]최태원·노소영재산분할재상고심24일선고…파기환송5개월만",
   "AI해킹에美정부무더기피격…韓도국가핵심인프라보안시급",
@@ -6001,7 +5997,11 @@
   "베일벗은모두의AI,3色특징은?",
   "다우1.62%급락·나스닥올해상승분반납…엔비디아고점대비반토막...",
   "해킹에우유·고기까지동났다…호주최대마트에무슨일",
-  "북한암호화폐도둑질전년4배이상,전세계83%차지"
+  "북한암호화폐도둑질전년4배이상,전세계83%차지",
+  "AI데이터센터증설속도전,환경관리대책은뒷전",
+  "러-우,전쟁후78번째이자최대규모포로교환…이틀간각각1000명",
+  "엔비디아고점대비반토막…필라델피아반도체지수0.52%하락",
+  "[시세]엔비디아3.6%하락…테슬라·AMD상승"
  ],
  "recent_sigs": [
   [
@@ -6267,9 +6267,17 @@
   [
    "2026-12-16T06:32:18.057543+09:00",
    "고기까지 해킹에 우유 무슨 마트에 호주 동났다"
+  ],
+  [
+   "2026-12-16T06:36:16.136933+09:00",
+   "대책은 데이터센터 환경관리 증설 속도전 뒷전"
+  ],
+  [
+   "2026-12-16T06:36:16.136933+09:00",
+   "AMD 상승 테슬라 하락"
   ]
  ],
- "last_run": "2026-12-16T06:34:31.611067+09:00",
+ "last_run": "2026-12-16T06:36:37.306847+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
