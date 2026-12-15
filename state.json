@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.itworld.co.kr/article/4260678/패치-몇-시간-만에-서버-1600대-노린-iis-네메시스-공격.html",
-  "https://www.newsis.com/view/NISX20261215_0003908859",
-  "https://www.thepublic.kr/news/articleView.html?idxno=331481",
-  "https://www.kbmaeil.com/article/20261215500041",
-  "https://www.bntnews.co.kr/article/view/bnt202612150085",
-  "https://www.thepublic.kr/news/articleView.html?idxno=331479",
   "https://www.thepublic.kr/news/articleView.html?idxno=331477",
   "https://www.mk.co.kr/article/12234304",
   "https://www.bloter.net/news/articleView.html?idxno=681255",
@@ -2999,15 +2993,15 @@
   "https://www.itdaily.kr/news/articleView.html?idxno=243692",
   "https://www.tenasia.co.kr/article/2026121512534",
   "https://www.yna.co.kr/view/AKR20261215166000011?input=1195m",
-  "https://www.hankyung.com/article/2026121518871"
+  "https://www.hankyung.com/article/2026121518871",
+  "https://zdnet.co.kr/view/?no=20261215173804",
+  "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526505",
+  "https://www.hankyung.com/article/2026121518841",
+  "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500216?wlog_tag3=naver",
+  "https://www.yna.co.kr/view/AKR20261215171900017?input=1195m",
+  "https://www.hankyung.com/article/2026121519091"
  ],
  "seen_titles": [
-  "SK하이닉스,日미야기현반도체후공정팹추진설에\"확정된바없다\"",
-  "SK하이닉스,일본미야기현에반도체후공정공장추진",
-  "모두의AI,K-스타트업엔앞길막는장벽",
-  "금감원'디지털금융보안국'신설추진…잇단해킹정면대응",
-  "노타,엔비디아·삼성전자·Arm협력에4.7조국가AI사업까지…국산A...",
-  "중국희토류통제...엔비디아도위협",
   "\"통신사이심재발급비용없애라\"…국민청원제기된eSIM불만",
   "패치몇시간만에서버1,600대노린IIS네메시스공격",
   "하나證\"삼성SDS,AI발보안우려확대수혜주…목표가↑\"",
@@ -6001,7 +5995,13 @@
   "망분리빗장풀렸지만…\"영역분리·컨트롤플레인숙제남았다\"",
   "'코난'성우강수진,선배에게끌려가에로비디오더빙했다…\"끔찍한...",
   "[연합뉴스이시각헤드라인]-18:00",
-  "필름으로AI해킹대비…코닥주가다시달리나"
+  "필름으로AI해킹대비…코닥주가다시달리나",
+  "'에이닷올'에약속장소묻고,'이음큐브'로주차장찾아보니",
+  "[신년특별인터뷰]이재준수원특례시장,'일꾼된참된지도자'...\"빛나는...",
+  "앤트로픽주가들썩…\"AI수익창출기회커질것\"",
+  "‘국회의원재산1위’안철수,올해재산4000억넘게늘었다…‘이것...",
+  "\"AI해킹엔수천원,방어엔수억원\"…보안팬데믹경고",
+  "MS약점파고들었다…美정부기관80곳,무더기해킹피해"
  ],
  "recent_sigs": [
   [
@@ -6987,9 +6987,13 @@
   [
    "2026-12-15T18:02:15.992537+09:00",
    "필름으로 대비 다시 달리나 코닥 AI해킹 주가"
+  ],
+  [
+   "2026-12-15T18:04:18.642461+09:00",
+   "보안 해킹엔 팬데믹 방어엔 수억원 수천원 경고"
   ]
  ],
- "last_run": "2026-12-15T18:02:40.199824+09:00",
+ "last_run": "2026-12-15T18:04:35.038636+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
