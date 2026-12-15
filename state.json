@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etnews.com/20261214000507",
   "https://www.etnews.com/20261214000496",
   "https://www.news1.kr/industry/general-industry/6387160",
   "https://www.news1.kr/politics/president/6387541",
@@ -2999,10 +2998,10 @@
   "https://www.news1.kr/finance/general-stock/6388011",
   "https://www.g-enews.com/view.php?ud=20261216062907659fbbec65dfb_1",
   "https://www.edaily.co.kr/News/Read?newsId=01505526645679176&mediaCodeNo=257",
-  "https://www.jasm.co.kr/news/view/328330/?sc=Naver"
+  "https://www.jasm.co.kr/news/view/328330/?sc=Naver",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003453"
  ],
  "seen_titles": [
-  "[WACON2026]김종민의원“사이버위협대응피해자보호종합점검체...",
   "[WACON2026]부산정보산업진흥원,중소기업사이버보안안전망강화로동...",
   "[WACON2026]K-사이버보안공로상에학계이상진교수·문화예술계가수...",
   "해킹도방어도AI…삼성·SK·LG'자율형보안관제'시험대",
@@ -6001,7 +6000,8 @@
   "널뛰는코스피,전세계증시변동성'최고'…연말까지살얼음판",
   "슬로바키아총리실이띄운한화에어로스페이스투자…‘티소베츠고용...",
   "다우5일째하락…'금리공포'에올해상승분다토해냈다[월스트리트i...",
-  "[뉴욕증시]엔비디아중국공급중단에일제히하락마감…다우1.62%↓"
+  "[뉴욕증시]엔비디아중국공급중단에일제히하락마감…다우1.62%↓",
+  "엔비디아,아마존에AI칩대금지급1년유예…주가3.6%하락"
  ],
  "recent_sigs": [
   [
@@ -6315,9 +6315,13 @@
   [
    "2026-12-16T06:52:15.902597+09:00",
    "연말까지 널뛰는 변동성 최고 코스피 전세계 증시 살얼음판"
+  ],
+  [
+   "2026-12-16T06:56:24.625638+09:00",
+   "대금 유예 지급 아마존에 1년 AI칩 하락 주가"
   ]
  ],
- "last_run": "2026-12-16T06:54:32.132152+09:00",
+ "last_run": "2026-12-16T06:56:41.167550+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
