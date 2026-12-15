@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://econotimes.com/OpenAI-Head-of-Alignment-Kai-Chen-Calls-for-Human-Control-as-AI-Systems-Advance-1786542",
-  "https://www.catchnews.kr/news/articleView.html?idxno=131695",
-  "https://biz.sbs.co.kr/article_hub/20000352765?division=NAVER",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140100&t=NN",
-  "https://www.cstimes.com/news/articleView.html?idxno=731946",
-  "https://www.newspim.com/news/view/20261215000133",
-  "https://www.ngonews.kr/news/articleView.html?idxno=246063",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000093420",
   "https://www.smartbizn.com/news/articleView.html?idxno=162431",
   "https://www.the-today.com/news/articleView.html?idxno=95105",
   "https://zdnet.co.kr/view/?no=20261215082605",
@@ -2999,17 +2991,17 @@
   "https://dealsite.co.kr/articles/174563",
   "https://www.news1.kr/it-science/internet-platform/6387906",
   "https://www.betanews.net/article/view/beta202612150026",
-  "https://www.etnews.com/20261215000442"
+  "https://www.etnews.com/20261215000442",
+  "https://www.news1.kr/it-science/cc-newmedia/6387861",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3783003",
+  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262287",
+  "https://www.aitimes.com/news/articleView.html?idxno=218383",
+  "https://www.dt.co.kr/article/12100812",
+  "https://www.edaily.co.kr/News/Read?newsId=04496886645678848&mediaCodeNo=257",
+  "https://www.dt.co.kr/article/12100813",
+  "https://www.news1.kr/it-science/security-hacking/6387928"
  ],
  "seen_titles": [
-  "금감원,금융보안전담국신설추진…금융보안원30명증원",
-  "[뉴스뷰]한번털렸다고끝?…두번털리면'3배위험'할수도",
-  "닛케이\"SK하이닉스,日미야기현에반도체후공정공장계획\"",
-  "\"SK하이닉스,日미야기현에반도체후공정공장건설추진\"",
-  "KT알파쇼핑,AI셰프·쇼호스트방송확대…콘텐츠제작효율화",
-  "[마이애미G20]젠슨황은정상만찬에불참",
-  "호남투자앞둔하이닉스,왜일본에눈돌리나",
-  "OpenAIHeadofAlignmentKaiChenCallsforHumanControlasAISystemsA",
   "12월14일주식시장주요공시",
   "뉴욕증시,은행주·기술주약세에하락마감[굿모닝마켓]",
   "소하에이아이,‘소하AI’에AI비서브랜드추천분석기능탑재",
@@ -6001,7 +5993,15 @@
   "쿠팡·SKT도보험한도고작10억…사이버보험,기업자율에맡겨도될까",
   "전화·KTX예매는척척,검색·답변은삐걱…'모두의AI'첫날(종합)",
   "LG유플러스,고객체감중심으로일본로밍품질고도화",
-  "한국딥러닝,AI에이전트하반기신규수주액4.6배증가"
+  "한국딥러닝,AI에이전트하반기신규수주액4.6배증가",
+  "고령층도쉽게쓰는AI'이음큐브'…검색정확도는숙제",
+  "김용판달서구청장,국민권익위위원장상수상...기관5곳포상",
+  "멀티에이전트가천적만났다···MCP도입기업초비상,방어AI라는글...",
+  "오픈AI,첫AI기기공개내년으로연기...\"디자인은이미확정\"",
+  "\"영업맨대신AI·보안맨\"카드팔던시대저문다…달라진카드사인력...",
+  "LG유플러스日로밍연결성98.6%…\"통신3사중최고\"",
+  "NASA·핵시설도당했다…美정부기관80여곳AI해킹",
+  "AI가예약·결제하는시대…“AI기본법,위험도따라차등집행해야”"
  ],
  "recent_sigs": [
   [
@@ -6991,9 +6991,13 @@
   [
    "2026-12-15T18:20:33.084041+09:00",
    "하반기 수주액 6배 한국딥러닝 신규 증가 에이전트"
+  ],
+  [
+   "2026-12-15T18:22:17.183599+09:00",
+   "이음큐브 검색 쉽게 고령층도 숙제 정확도는 쓰는"
   ]
  ],
- "last_run": "2026-12-15T18:20:52.413537+09:00",
+ "last_run": "2026-12-15T18:22:37.851761+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
