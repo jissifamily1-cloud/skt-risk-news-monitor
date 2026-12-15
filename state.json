@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://weekly.chosun.com/news/articleView.html?idxno=60763",
-  "https://zdnet.co.kr/view/?no=20261215115714",
   "https://www.thepowernews.co.kr/view.php?ud=202612151442112687de3f0aa1be_7",
   "https://www.todayeconomic.com/news/article.html?no=33267",
   "https://www.thepublic.kr/news/articleView.html?idxno=331594",
@@ -2999,11 +2997,11 @@
   "https://www.jnilbo.com/news/articleView.html?idxno=90000093863",
   "https://www.edaily.co.kr/News/Read?newsId=01308726645679176&mediaCodeNo=257",
   "https://view.asiae.co.kr/article/2026121606093542112",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=894359"
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=894359",
+  "https://www.news1.kr/world/international-economy/6388119",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449759"
  ],
  "seen_titles": [
-  "[더벨][신규ETF리뷰|SKY미국코어반도체액티브]인덱스강자유리운...",
-  "SK텔레콤키즈폰출시일,주가7만1600원으로1.65%하락",
   "'모두의AI'3종공식출시…접속폭주로일시오류",
   "[현장]\"좋아하면움직인다\"…취향이팬덤되고소비시장바꾼다",
   "전국민무료'모두의AI'첫날부터삐걱…접속오류·답변지연속출",
@@ -6001,7 +5999,9 @@
   "엔비디아,중국행저성능AI칩4종까지공급중단통보",
   "[속보]다우1.6%↓…오라클급등에도역부족,엔비디아연중최저",
   "[속보]뉴욕증시,일제히하락마감…엔비디아연중최저치경신",
-  "[차가운강남언니②]유출터지자해킹상담창구셧다운…강남언니의..."
+  "[차가운강남언니②]유출터지자해킹상담창구셧다운…강남언니의...",
+  "[속보]필라델피아반도체지수0.5%하락…엔비디아3.6%급락,마이크...",
+  "[뉴욕증시-1보]엔비디아두달만에반토막…다우·나스닥,올해상승분..."
  ],
  "recent_sigs": [
   [
@@ -6219,9 +6219,17 @@
   [
    "2026-12-16T06:12:17.215996+09:00",
    "셧다운 터지자 유출 상담 강남언니의 창구"
+  ],
+  [
+   "2026-12-16T06:14:17.452839+09:00",
+   "필라델피아 마이크 급락 하락 반도체 지수"
+  ],
+  [
+   "2026-12-16T06:14:17.452839+09:00",
+   "올해 상승분 나스닥 반토막 만에 다우"
   ]
  ],
- "last_run": "2026-12-16T06:12:46.734862+09:00",
+ "last_run": "2026-12-16T06:14:35.944749+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
