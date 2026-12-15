@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://zdnet.co.kr/view/?no=20261215155346",
-  "https://news.cpbc.co.kr/article/1177715?division=NAVER",
-  "https://www.donga.com/news/Sports/article/all/20261215/135204874/1",
-  "https://www.ajunews.com/view/20261215155141696",
-  "https://www.mk.co.kr/article/12234711",
-  "https://economist.co.kr/article/view/ecn202612150040",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000093753",
-  "http://www.newstomato.com/ReadNews.aspx?no=1324255&inflow=N",
-  "https://m.skyedaily.com/news_view.html?ID=316270",
-  "https://www.khan.co.kr/article/202612151558001",
   "https://www.businesspost.co.kr/BP?command=article_view&num=454516",
   "https://www.sedaily.com/article/20126967",
   "https://www.edaily.co.kr/News/Read?newsId=03801526645678848&mediaCodeNo=257",
@@ -2999,19 +2989,19 @@
   "http://www.newsprime.co.kr/news/article.html?no=759394",
   "https://www.etoday.co.kr/news/view/2661401",
   "https://biz.sbs.co.kr/article_hub/20000353045?division=NAVER",
-  "https://www.newstopkorea.com/ko-kr/articles/49743"
+  "https://www.newstopkorea.com/ko-kr/articles/49743",
+  "https://biz.sbs.co.kr/article_hub/20000353046?division=NAVER",
+  "https://www.wikitree.co.kr/articles/1183607",
+  "https://www.dt.co.kr/article/12100746",
+  "https://www.mk.co.kr/article/12235269",
+  "https://www.donga.com/news/Politics/article/all/20261216/135208501/1",
+  "https://www.businessplus.kr/news/articleView.html?idxno=121520",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=894627",
+  "http://www.segyebiz.com/newsView/20261216503665?OutUrl=naver",
+  "https://www.wikitree.co.kr/articles/1183601",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514605"
  ],
  "seen_titles": [
-  "경기대SW상상기업참여학생들,'2026AI루키대회''대상'수상…721개...",
-  "위험감지하면로봇출동…인텔리빅스,피지컬AI실증",
-  "국방과학연구소,국내최초'10km급무선양자암호통신'야외실증성공",
-  "NC다이노스새대표에이재준본사부사장",
-  "이민근안산시장\"AI기반스마트교통행정추진…화물차불법주차단...",
-  "요미우리에서뛴우완마타,KBO무대노크한다",
-  "액션파워,‘모두의AI’프로젝트에음성인식공급…어르신도말로AI...",
-  "프로농구코트에부는신인돌풍…이주영·김승우맹활약",
-  "LG전자,차량용SW안테나세계최초실주행…미5G망검증",
-  "2500억투입‘모두의AI’출격…토종AI,빅테크대항마될까",
   "모로코,이스라엘에초대대사임명···‘트럼프구상’아브라함협...",
   "SKT정재헌KT박윤영'AI사업화'격돌,각각가입자·접근성무기로'A...",
   "말로앱열고메일쓴다…오픈AI‘스카이다이브’공개",
@@ -6001,7 +5991,17 @@
   "[해외시황]뉴욕증시,물가압박·추가긴축우려에'하락'…나스닥0.8...",
   "머큐리,LG유플러스에126억원규모와이파이6공유기공급",
   "엔비디아,中수출가능저사양AI칩中출하중단[굿모닝마켓]",
-  "엔비디아두달새반토막…다우·나스닥올해상승분반납"
+  "엔비디아두달새반토막…다우·나스닥올해상승분반납",
+  "'모두의AI'공개앞두고…AI에이전트주급등[기업이슈]",
+  "요미우리출신마타,팔꿈치우려에도KBO입성눈앞…신체검사위해한...",
+  "[오늘의DT인]“AI로기존사업모델흔들려…현금흐름확실한기업찾...",
+  "[단독]본죽서임직원이름·연락처·주소등개인정보유출",
+  "안철수재산1년새4000억늘었다…안랩5개월새5배폭등",
+  "[이슈+]'심부름은되는데믿고다맡기기엔아직좀'…SKT·KT·카카오'모...",
+  "AI규제놓고엇갈린트럼프·올트먼…美기술패권의딜레마",
+  "[뉴욕증시]엔비디아52주최저...3대지수하락마감",
+  "미국증시3대지수동반하락…엔비디아약세속강세보이는'이곳'",
+  "\"엔비디아지금이바닥vs더빠진다\"…월가엇갈린시선에SK하이닉스..."
  ],
  "recent_sigs": [
   [
@@ -6619,9 +6619,21 @@
   [
    "2026-12-16T08:36:22.872553+09:00",
    "아스테라랩스 분석 의견 토요타 개시 로빈후드 재확인"
+  ],
+  [
+   "2026-12-16T08:40:26.062787+09:00",
+   "~SKT 맡기기엔 믿고 카카오 되는데 아직 심부름은 ~KT"
+  ],
+  [
+   "2026-12-16T08:40:26.062787+09:00",
+   "딜레마 트럼프 엇갈린 기술 규제 놓고 패권의"
+  ],
+  [
+   "2026-12-16T08:40:26.062787+09:00",
+   "SK하이닉스 시선에 vs 엇갈린 월가 지금이 빠진다 바닥"
   ]
  ],
- "last_run": "2026-12-16T08:38:32.204362+09:00",
+ "last_run": "2026-12-16T08:40:49.787641+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
