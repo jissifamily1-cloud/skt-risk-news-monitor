@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=03916326645678520&mediaCodeNo=257",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1734538",
-  "https://www.knnews.co.kr/news/articleView.php?idxno=1557466",
-  "https://www.fnnews.com/news/202612141915256164",
-  "https://www.kmib.co.kr/article/20261214501766",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738211",
-  "https://www.mk.co.kr/article/12233971",
-  "https://sateconomy.co.kr/news/view/1065599465671193",
-  "https://platum.kr/archives/301101",
   "https://www.starnewskorea.com/sports/2026/12/14/2026121416552151479",
   "http://www.newslock.co.kr/news/articleView.html?idxno=142528",
   "https://www.kmib.co.kr/article/20261214501768",
@@ -2999,18 +2990,18 @@
   "https://www.mt.co.kr/stock/2026/12/15/2026121511090676318",
   "https://www.joongang.co.kr/article/25487642",
   "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121501207.html",
-  "https://www.yna.co.kr/view/AKR20261215087200002?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261215087200002?input=1195m",
+  "https://kr.aving.net/news/articleView.html?idxno=1818211",
+  "https://www.discoverynews.kr/news/articleView.html?idxno=1109743",
+  "https://www.businessplus.kr/news/articleView.html?idxno=121480",
+  "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html?partner=naver",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003381",
+  "https://www.dailian.co.kr/news/view/1727481/?sc=Naver",
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=248589",
+  "https://www.khan.co.kr/article/202612151127001",
+  "https://platum.kr/archives/301122"
  ],
  "seen_titles": [
-  "최수연\"세제혜택\"·정신아\"AI규제정비\"…개보위원장만난플랫폼대...",
-  "빚투AI·국채찍는美정부·카드빚가계…연준발‘이자청구서’닥쳤...",
-  "[모두의AI]\"AI가안부묻고증명서발급\"…SKT·KT·카카오,생활밀착...",
-  "수액도맞춤시대",
-  "[사설]국민AI비서첫선,민간앱능가할경쟁력이관건",
-  "전화·문자·카톡으로…AI가KTX예약부터등본까지떼준다",
-  "[시사플랫폼]“연말증시에‘산타랠리’부정적…이번주마이크론...",
-  "해킹막으려다되레뚫린다…“양자내성암호,속도만큼‘안전’중요...",
-  "개보위,플랫폼CEO5인과회동…개인정보보호투자확대논의",
   "전화·카톡·TV로쓰는무료국산AI'모두의AI'…세서비스무엇이다...",
   "'36세내야수에2+1년계약'내부FA최다KT,왜6명중김상수부터잡...",
   "[뉴스락&피플]하준호예진인공지능연구소장,\"경량AI시대,내부망격...",
@@ -6001,7 +5992,16 @@
   "AI규제·美물가경계속외국인1.3조'팔자'…코스피5000밑으로",
   "이번엔나사·美에너지부등80여곳무더기AI해킹…월초엔FBI·CIA도당...",
   "'단독주택공시가1위',이재용-최태원아니다..한남동327억자택소유...",
-  "테더\"올해북한해킹자금등불법자산약5조원동결\""
+  "테더\"올해북한해킹자금등불법자산약5조원동결\"",
+  "말로묻고AI가답한다…액션파워,'모두의AI'서비스'이음큐브'에음...",
+  "안산시,AI화물차밤샘주차단속플랫폼'카고Click'구축",
+  "[잘먹잘살+]CJ제일제당·현대百·정관장·풀무원·상미당홀딩스·한국맥...",
+  "TheVastShadowStockMarketThatMostPeopleCan’tPartakeIn",
+  "금감원장\"인터넷은행,금융권AI전환선도해달라\"",
+  "SK하이닉스,일본에첫반도체공장짓나…\"확정된사항없다“",
+  "'엉뚱한답'SKT·KTAI서비스…직접써보니'오류투성이'",
+  "40년키보드·마우스체제바뀔까…오픈AI,말로PC조작‘스카이다이...",
+  "테크거부들은왜바이오로가나,신약개발경쟁을가르는데이터와메..."
  ],
  "recent_sigs": [
   [
@@ -7063,9 +7063,17 @@
   [
    "2026-12-15T11:26:16.318360+09:00",
    "북한 불법 테더 5조원 동결 자금 자산 올해"
+  ],
+  [
+   "2026-12-15T11:28:24.678686+09:00",
+   "써보니 투성이 엉뚱한 ~SKT 직접 오류 ~KT 서비스"
+  ],
+  [
+   "2026-12-15T11:28:24.678686+09:00",
+   "가르는 거부들은 데이터와 경쟁을 테크 가나 신약 바이오로 개발"
   ]
  ],
- "last_run": "2026-12-15T11:26:40.362532+09:00",
+ "last_run": "2026-12-15T11:28:46.689287+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
