@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/PYH20261214165200013?input=1196m",
-  "https://www.yna.co.kr/view/PYH20261214165300013?input=1196m",
-  "https://www.yna.co.kr/view/PYH20261214165400013?input=1196m",
-  "https://www.yna.co.kr/view/PYH20261214164700013?input=1196m",
-  "https://www.ytn.co.kr/_ln/0102_202612141646001120",
-  "https://www.mk.co.kr/article/12233777",
-  "http://www.thevaluenews.co.kr/news/view.php?idx=204362",
-  "https://www.ajunews.com/view/20261214092403540",
   "http://www.thevaluenews.co.kr/news/view.php?idx=204353",
   "https://www.gukjenews.com/news/articleView.html?idxno=3781571",
   "https://zdnet.co.kr/view/?no=20261214163738",
@@ -2999,17 +2991,17 @@
   "https://www.donga.com/news/It/article/all/20261215/135201724/2",
   "https://www.etoday.co.kr/news/view/2660917",
   "https://www.seoulfn.com/news/articleView.html?idxno=645820",
-  "https://www.newspim.com/news/view/20261214001375"
+  "https://www.newspim.com/news/view/20261214001375",
+  "http://www.4th.kr/news/articleView.html?idxno=2124178",
+  "https://www.businesskorea.co.kr/news/articleView.html?idxno=283736",
+  "https://www.imaeil.com/page/view/2026121416465278506",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=890729",
+  "https://www.smartbizn.com/news/articleView.html?idxno=162487",
+  "https://www.jemin.com/news/articleView.html?idxno=851955",
+  "https://byline.network/?p=9004111222632044",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722547"
  ],
  "seen_titles": [
-  "LG전자AI데이터센터냉각사업가치'5~6조원'평가…삼성전자'모덱서...",
-  "게임을종료해도사건은끝나지않는다!경계를허무는ARG신작'더블랙...",
-  "SKT·카카오·KT,모두의AI출격…국산모델앞세워AI생태계확장",
-  "'모두의AI'SKT'에이닷올'발표",
-  "국민'모두의AI'첫공개…민관서비스공식출범",
-  "'모두의AI'KT'이음큐브'발표",
-  "'모두의AI'KT서비스발표",
-  "산업장관-미상무장관,내일부터대미투자후속협의",
   "TV·게임동시접속해도끊김없이…가정용공유기도세대교체",
   "[전자·IT레이더]쿠콘·카카오,AI서비스확대…창립20주년성장축·...",
   "서울시,광화문일대'미디어아트'명소조성…민간5개사와협력",
@@ -6001,7 +5993,15 @@
   "말이끝나기도전에컴퓨터가움직인다…오픈AI,‘스카이다이브’출시",
   "SKAX,앤스로픽파트너리셀러프로그램참여...클로드B2B공급",
   "오픈AI,GPT-6.3초반호평···전작부진뒤집을까",
-  "한달새평균96%뛴코스닥보안株…증권가가우려하는이유"
+  "한달새평균96%뛴코스닥보안株…증권가가우려하는이유",
+  "앤트로픽,한·일기업용AI시장공략본격",
+  "아이엠마케터,기업보안점검플랫폼'아이엠보안'출시",
+  "쿠팡로저스,유출사태1년만에정부공식석상…\"책임있는파트너로...",
+  "LG유플러스,일본로밍품질경쟁력높인다",
+  "SK하이닉스,日반도체공장신설보도에\"확정된사항없어\"",
+  "엔비디아AI칩수출두고미상원서한2건…허가서류와신규심사동시...",
+  "美정부기관덮친AI해킹,13시간만에서버81대침해",
+  "\"비트코인제외한모든시스템해킹위험…거래소보관도주의\""
  ],
  "recent_sigs": [
   [
@@ -6839,9 +6839,17 @@
   [
    "2026-12-15T10:14:16.431394+09:00",
    "보안 코스닥 우려하는 이유 평균 증권가가"
+  ],
+  [
+   "2026-12-15T10:16:15.775532+09:00",
+   "AI칩 수출 동시 서류와 2건 신규 두고 서한 상원 심사 허가"
+  ],
+  [
+   "2026-12-15T10:16:15.775532+09:00",
+   "모든 제외한 시스템 보관도 주의 비트코인 위험 거래소"
   ]
  ],
- "last_run": "2026-12-15T10:14:42.506816+09:00",
+ "last_run": "2026-12-15T10:16:38.681790+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
