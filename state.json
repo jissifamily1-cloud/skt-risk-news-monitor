@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://news.jtbc.co.kr/article/NB12332187?influxDiv=NAVER",
-  "https://imnews.imbc.com/replay/2026/nw1400/article/6872115_36974.html",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990082.html",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990024.html",
-  "https://imnews.imbc.com/replay/2026/nwtoday/article/6872004_37012.html",
-  "https://www.wikitree.co.kr/articles/1183073",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3781482",
   "https://www.etnews.com/20261214000144",
   "https://www.etnews.com/20261214000040",
   "https://www.newsworker.co.kr/news/articleView.html?idxno=519568",
@@ -2999,16 +2992,16 @@
   "https://byline.network/?p=9004111222632012",
   "https://www.dailian.co.kr/news/view/1727052/?sc=Naver",
   "https://www.the-today.com/news/articleView.html?idxno=95108",
-  "https://www.seoultimes.news/news/article.html?no=2000103521"
+  "https://www.seoultimes.news/news/article.html?no=2000103521",
+  "https://www.mydaily.co.kr/page/view/2026121508140191770",
+  "https://www.newsis.com/view/NISX20261215_0003908935",
+  "https://www.g-enews.com/view.php?ud=20261215092838407744093b5d4e_1",
+  "https://www.newspim.com/news/view/20261215000236",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=306815",
+  "https://www.joongang.co.kr/article/25487605",
+  "https://imnews.imbc.com/replay/2026/nw930/article/10000606_36996.html"
  ],
  "seen_titles": [
-  "정신아\"일상의기본\"…카톡으로쓰는AI'톡톡박사'(종합)",
-  "영진전문대학교,태권도진흥재단과협력...태권도·어학·문화체험운영",
-  "DGIST김영식교수연구팀,HQC복호화전력분석으로비밀키복구취약...",
-  "“해외한인기술기업국내진출돕는다”…NIPA,협약23건성사",
-  "누가먼저'보안시험대'에오를까…개인정보거머쥔AI비서",
-  "메타뮤즈,출시나흘째이용자46만명…피클은120만명",
-  "대구워터파크·화학업체에AI스타트업기술실증,창업도시오픈이노...",
   "엑스페릭스,지문인식솔루션'바이오미니'에양자내성암호(PQC)탑재추...",
   "코스피,유가급락·저가매수에하루만에5100선회복",
   "[AI이슈]인공지능(AI)시스템들,인간이이해하지못하는비밀언어로...",
@@ -6001,7 +5994,14 @@
   "티오리,네이버·네이버페이와AI보안기술공동연구",
   "정부에협력의지내비친쿠팡…정보유출사태갈등봉합나서나",
   "[투데이온]SK하이닉스日후공정공장설…이틀뒤17일재공시에답달...",
-  "LG유플러스,일본로밍품질관리강화…3사중연결성1위"
+  "LG유플러스,일본로밍품질관리강화…3사중연결성1위",
+  "SK하이닉스,日미야기후공정공장신설추진…소부장협력,생산으로...",
+  "월가\"내년美증시20%오른다\"…AI투자둔화·고금리우려에도낙관",
+  "[특징주]노타,국산AI에이전트수주기대..14%대급등",
+  "[특징주]'모두의AI'출시앞두고AI株강세…네오사피엔스25%↑",
+  "[통신픽]LG유플러스,일본로밍연결성지수98.6%…국내1위",
+  "美여야,상무부에“엔비디아의중국·동남아AI칩판매즉각중단해야...",
+  "NASA·에너지부등美80여곳'AI해킹'피해"
  ],
  "recent_sigs": [
   [
@@ -6737,7 +6737,7 @@
    "변동성 커진 증시 기업 스테이트스트리트 저부채 주목"
   ]
  ],
- "last_run": "2026-12-15T09:42:31.862398+09:00",
+ "last_run": "2026-12-15T09:44:29.573936+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
