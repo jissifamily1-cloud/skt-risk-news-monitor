@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.khan.co.kr/article/202612152039015",
-  "https://zdnet.co.kr/view/?no=20261215204442",
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2321046",
-  "http://www.stoo.com/article.php?aid=110387076822",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731886",
-  "https://www.sportschosun.com/basketball/2026-12-15/202612150100091750007116",
-  "https://m.sports.naver.com/basketball/article/065/0000306263",
-  "http://www.stoo.com/article.php?aid=110387150278",
-  "https://www.sportschosun.com/basketball/2026-12-15/202612150100091730007114",
-  "https://www.obsnews.co.kr/news/articleView.html?idxno=1547251",
   "https://basketkorea.com/news/newsview.php?ncode=1065613159382404",
   "https://www.sportschosun.com/basketball/2026-12-15/202612150100091790007120",
   "https://www.sportschosun.com/basketball/2026-12-15/202612150100091800007121",
@@ -2999,19 +2989,19 @@
   "https://weekly.hankooki.com/news/articleView.html?idxno=7199125",
   "https://www.fntimes.com/html/view.php?ud=202612161054417777fd637f543_18",
   "https://www.news1.kr/it-science/security-hacking/6388538",
-  "https://www.yna.co.kr/view/AKR20261216058400530?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261216058400530?input=1195m",
+  "https://www.viva100.com/article/20261216500598",
+  "https://www.smarttoday.co.kr/ko-kr/articles/114666",
+  "https://www.wikitree.co.kr/articles/1183702",
+  "https://www.econovill.com/news/articleView.html?idxno=761060",
+  "https://www.techm.kr/news/articleView.html?idxno=158397",
+  "https://www.gokorea.kr/news/articleView.html?idxno=889437",
+  "http://www.srtimes.kr/news/articleView.html?idxno=220515",
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=407579",
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=407575",
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=407577"
  ],
  "seen_titles": [
-  "딥시크,미중회담앞두고새AI공개…'화웨이·엔비디아'칩활용",
-  "중,미‘수출통제규정’비판…양국모두정상회담기대치낮춰",
-  "[포토]2026년CIO의밤...대상에KB국민은행오상원부행장",
-  "KBO리그,프로야구연봉킹구단은어디?",
-  "[ST포토]치어리더박기량,돋보이는미모",
-  "[성공예감]같은주식인데4배차이?대주주만웃는한국증시–홍춘욱...",
-  "[포토]KT김선형,이걸로끝!",
-  "‘배스개인최다46점폭격’KT,SK원정서995일만에승리",
-  "[ST포토]김선형,득점을노리는눈빛",
-  "[포토]KT김선형,완벽한마무리",
   "[월드e브리핑]호주중앙은행,30년만에금매각…보유량45%↓",
   "[BK리뷰]‘잠실에뜬플래시썬,배스도46P폭발’KT,SK원정7연패...",
   "[포토]KT,SK원정연패드디어끊었다",
@@ -6001,7 +5991,17 @@
   "5대은행정보보호예산·집행액격차4년새2.4배로",
   "거버넌스내홍·해킹겹친한미약품…차기수장‘신약·신뢰’과제",
   "잇따르는대학가해킹사고…개인정보위,대학만나정보보호당부",
-  "개보위\"대학개인정보유출급증…총장중심보호체계구축해야\""
+  "개보위\"대학개인정보유출급증…총장중심보호체계구축해야\"",
+  "“국산NPU성능잣대만든다”⋯TTA,‘K-Perf’인증서비스출범",
+  "[유통가열전]구자욱에308억베팅한정용진…야구로유통판키운다",
+  "“앞으로60일안에식량·물·전기다끊길수도”…섬뜩한경고,급속...",
+  "세일즈포스\"AI하나로는기업혁신의반만가능하다\"",
+  "네이버'버드'출격…무신사·올리브영,패션·뷰티업계'AI합종연횡'본...",
+  "미상원,한국등10개국AI칩수출허가예외내역요구…\"중국우회유...",
+  "최태원,\"韓경제성장동력확보5년남아…AI중심새로운설계필요\"",
+  "핀란드대통령\"6개월안에AI재앙발생할수도\"…G20서위험성경고",
+  "오픈AI\"완전한재귀적자기개선추진하지않아\"…앤스로픽에는'이중잣...",
+  "앤스로픽·오픈AI·메타,러시아군의외국인위장모집적발해차단"
  ],
  "recent_sigs": [
   [
@@ -7083,9 +7083,21 @@
   [
    "2026-12-16T12:06:16.270099+09:00",
    "대학 중심 유출급증 총장 개인정보 보호체계 구축해야"
+  ],
+  [
+   "2026-12-16T12:08:16.056128+09:00",
+   "러시아군의 위장 적발해 외국인 모집 차단 메타"
+  ],
+  [
+   "2026-12-16T12:08:16.056128+09:00",
+   "않아 재귀적 자기개선 앤스로픽에는 완전한 추진하지 이중잣"
+  ],
+  [
+   "2026-12-16T12:08:16.056128+09:00",
+   "6개월 G20서 핀란드 대통령 위험성 안에 재앙 수도 발생할 경고"
   ]
  ],
- "last_run": "2026-12-16T12:06:37.742452+09:00",
+ "last_run": "2026-12-16T12:08:40.748396+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
