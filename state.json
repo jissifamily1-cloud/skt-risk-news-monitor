@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.epnc.co.kr/news/articleView.html?idxno=411269",
-  "https://www.yna.co.kr/view/AKR20261216019300011?input=1195m",
-  "https://www.yna.co.kr/view/AKR20261216019400011?input=1195m",
-  "https://www.withinnews.co.kr/news/view.html?no=41293",
-  "https://www.press9.kr/news/articleView.html?idxno=90164",
-  "https://www.datasom.co.kr/news/articleView.html?idxno=211306",
-  "https://www.etnews.com/20261216000018",
-  "https://view.asiae.co.kr/article/2026121515533451009",
-  "https://dealsite.co.kr/articles/174715",
-  "https://www.ytn.co.kr/_ln/0134_202612160737306776",
-  "https://www.it-b.co.kr/news/articleView.html?idxno=91143",
   "https://www.upkoreanews.kr/news/articleView.html?idxno=101744",
   "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564704",
   "https://www.newspim.com/news/view/20261216000072",
@@ -2999,20 +2988,20 @@
   "https://www.hani.co.kr/arti/economy/it/1292323.html",
   "http://www.yonhapnewstv.co.kr/news/AKR20261216175415UyV",
   "https://daily.hankooki.com/news/articleView.html?idxno=1436227",
-  "https://www.dailian.co.kr/news/view/1728274/?sc=Naver"
+  "https://www.dailian.co.kr/news/view/1728274/?sc=Naver",
+  "https://www.newsis.com/view/NISX20261216_0003912098",
+  "https://www.sedaily.com/article/20127583",
+  "https://www.donga.com/news/Society/article/all/20261216/135213606/2",
+  "https://www.kpinews.kr/newsView/1065601232711746",
+  "https://www.sedaily.com/article/20127584",
+  "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/16/2026121680172.html",
+  "https://sateconomy.co.kr/news/view/1065597874596698",
+  "https://www.ajunews.com/view/20261216173819242",
+  "https://www.newsis.com/view/NISX20261216_0003911965",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895097&plink=ORI&cooper=NAVER",
+  "https://sateconomy.co.kr/news/view/1065602913455098"
  ],
  "seen_titles": [
-  "정부,국산AI모델보안생태계구축에1200억투입…성능입증'관건'",
-  "[전국주요신문톱뉴스](16일조간)",
-  "[전국주요신문사설](16일조간)",
-  "[리뷰]가족이된이들의서늘하고도따뜻한이야기.쿠팡플레이'가족...",
-  "[김창원의필드]'초연결'의역설…LG엔솔셧다운이던진경고",
-  "[분석]리벨리온을둘러싼삼성·SKT·KT·엔비디아의셈법",
-  "오픈AI·앤트로픽·메타,러시아군병력모집에AI악용적발…관련계...",
-  "반도체다음주자는?…AI해킹우려에몸값뛴'이종목'[1분브리프]",
-  "'농슬라'이끈원유현부회장사직서…대동,신사업확장실패'책임론...",
-  "시국선언이성매매알선으로...고등학생제재받은황당한이유[자막뉴...",
-  "사랑행복IT솔루션,DGXSpark기반AI슈퍼컴퓨터공급…기업AI인프라...",
   "[오늘증시전망]코스피5,000선위태…외국인8거래일연속매도에환...",
   "안철수,1년새재산4천억늘었다…안랩지분5300억돌파",
   "트럼프\"시진핑과만찬서AI가드레일가장중요한의제…함께마련할...",
@@ -6001,7 +5990,18 @@
   "딸깍,딸깍…기자님,이거좀취재해주세요~[두런두런AI㉝]",
   "'AI검열논란'그후…'최태원이혼'물었더니술술",
   "李\"언제까지무료일까요?\"…2500억투입'모두아이'자생력관건",
-  "금융보안원,전자금융업자20여곳24시간해킹감시…내년확대"
+  "금융보안원,전자금융업자20여곳24시간해킹감시…내년확대",
+  "'2만석'수원돔구장'1차평가통과…이달말최종선정",
+  "네이버,AI에이전트‘버드’출시",
+  "변호사선임없이챗GPT만으로…대형보험사상대승소",
+  "\"늦더라도산타는온다…기름값내리면썰매도속도낸다\"",
+  "사이버보안ETF돈몰리는데…토종상품화는쉽지않네",
+  "제약·바이오업계,개인정보잇따라유출'적신호'…연구개발·건강·의...",
+  "네이버‘버드’·SK텔레콤‘에이닷올’…AI비서에KTX예매맡겨봤더...",
+  "\"젠슨황,외국인여성과추가성관계인정…美의회조사\"",
+  "'트럼프저격수'뉴욕주법무장관,젠슨황스캔들조사착수",
+  "\"정상들한테돈청구하셨죠?\"G20직후트럼프쏘아붙인'앙숙기자'…\"...",
+  "[단독]SK텔레콤,AI비서오류피해보험검토…네이버는사안별대응"
  ],
  "recent_sigs": [
   [
@@ -7007,9 +7007,21 @@
   [
    "2026-12-16T17:56:17.632431+09:00",
    "자생력 무료일까요 관건 투입 모두아이 2500억 언제까지"
+  ],
+  [
+   "2026-12-16T17:58:16.777551+09:00",
+   "피해 사안별 보험 비서 검토 ~SKT 네이버는 대응 오류"
+  ],
+  [
+   "2026-12-16T17:58:16.777551+09:00",
+   "트럼프 스캔들 젠슨 조사 뉴욕주 법무장관 저격수 착수"
+  ],
+  [
+   "2026-12-16T17:58:16.777551+09:00",
+   "트럼프 앙숙 쏘아붙인 정상들한테 G20 청구하셨죠 직후"
   ]
  ],
- "last_run": "2026-12-16T17:56:41.083689+09:00",
+ "last_run": "2026-12-16T17:58:39.435370+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
