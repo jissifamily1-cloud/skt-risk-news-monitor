@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "http://www.iminju.net/news/articleView.html?idxno=174193",
-  "http://www.newsdream.kr/news/articleView.html?idxno=124556",
-  "https://www.newsis.com/view/NISX20261216_0003911165",
   "https://www.yna.co.kr/view/AKR20261216117800009?input=1195m",
   "https://www.jemin.com/news/articleView.html?idxno=852242",
   "https://dhnews.co.kr/news/view/1065587317932405",
@@ -2999,12 +2996,12 @@
   "https://biz.sbs.co.kr/article_hub/20000353338?division=NAVER",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000094402",
   "https://view.asiae.co.kr/article/2026121707435568150",
-  "https://www.slist.kr/news/articleView.html?idxno=790414"
+  "https://www.slist.kr/news/articleView.html?idxno=790414",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/10001208_37012.html",
+  "http://www.the-biz.co.kr/news/articleView.html?idxno=733541",
+  "https://news.knn.co.kr/news/article/195928"
  ],
  "seen_titles": [
-  "[금융계동향]하나금융그룹·업비트·DB손해보험",
-  "넥슨,'메이플스토리월드'2027비전공개…3D·AI'휙'도입",
-  "글로벌반도체매출절반은메모리…성장세속AI거품론우려잠재울까",
   "오라클,美정부수출통제로선불금18조원반환예정",
   "온통대전카드정보1만2,259건유출가능성…328명재발급권고",
   "장광수안양대총장,‘AI시대경영전략과CEO의역할’특강",
@@ -6001,7 +5998,10 @@
   "로이터\"스페이스X,브로드컴손잡고자체AI칩개발…TSMC에제조위탁\"",
   "美서2700억규모엔비디아칩트럭째도난…고속도로추적끝회수",
   "러트닉,젠슨황스캔들로궁지…삼성지분15%요구설엔\"가짜뉴스\"(종...",
-  "스페이스X,브로드컴과자체AI칩개발추진…엔비디아의존도낮춘다"
+  "스페이스X,브로드컴과자체AI칩개발추진…엔비디아의존도낮춘다",
+  "뉴욕증시,AI반도체주강세에일제히상승",
+  "스마트폰AI수익화경쟁…'차별화과제'떠안은제조사",
+  "조선통신사학회,일본외무대신표창수상"
  ],
  "recent_sigs": [
   [
@@ -6423,9 +6423,13 @@
   [
    "2026-12-17T07:46:19.680043+09:00",
    "러트닉 삼성 가짜뉴스 스캔들로 젠슨 요구설엔 궁지 지분"
+  ],
+  [
+   "2026-12-17T07:48:23.288382+09:00",
+   "수상 조선통신사학회 외무대신 표창 일본"
   ]
  ],
- "last_run": "2026-12-17T07:46:44.503893+09:00",
+ "last_run": "2026-12-17T07:48:39.319994+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
