@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.naeil.com/news/read/612566",
-  "https://www.naeil.com/news/read/612642",
-  "https://economist.co.kr/article/view/ecn202612160028",
-  "https://www.starnewskorea.com/sports/2026/12/16/2026121521123849999",
   "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261214.22016004231",
   "https://www.gukjenews.com/news/articleView.html?idxno=3783772",
   "https://www.gukjenews.com/news/articleView.html?idxno=3783731",
@@ -2999,13 +2995,13 @@
   "https://www.yna.co.kr/view/AKR20261217009900071?input=1195m",
   "https://www.tokenpost.kr/news/cryptocurrency/456720",
   "https://www.naeil.com/news/read/612592",
-  "https://www.mk.co.kr/article/12236205"
+  "https://www.mk.co.kr/article/12236205",
+  "https://www.g-enews.com/view.php?ud=2026121706065671622bd56fbc3c_1",
+  "http://www.beyondpost.co.kr/view.php?ud=2026121706082972452aaae0046f_30",
+  "https://www.naeil.com/news/read/612625",
+  "https://www.newspim.com/news/view/20261217000043"
  ],
  "seen_titles": [
-  "[인공지능비서‘모두아이’써보니]전화걸어대화디지털취약계층에...",
-  "중·러껴안고동맹은외면하고빈손으로막내린G20회담",
-  "[속보]\"비트코인해킹279조3500억년걸릴것\"보고서나와",
-  "길거리농구→AG금메달→드래프1순위...'괴물재능'드디어예열끝낸...",
   "통신망이AI로봇두뇌로…이통3사‘6G’핵심기술성과공개",
   "대구공업대학교,'학습노하우공모전'시상...재학생7명선정",
   "박대출국회의원,가좌새싹공원분수조성등행안부특교13억확보",
@@ -6001,7 +5997,11 @@
   "美매카시·설리번\"中과경쟁하려면한국·일본과조선협력해야\"",
   "\"반도체·기술주평가가치,코로나저점근접…AI투자비관과도\"",
   "AI투자에미증시20년질서흔들",
-  "“비트코인85만개인데평단1억입니다”…평가손실,시총넘어선이회..."
+  "“비트코인85만개인데평단1억입니다”…평가손실,시총넘어선이회...",
+  "아우디,미국조지아첫공장최종승인…40억달러투자확정",
+  "삼성전자,텍사스반도체공장투자규모대폭확대...최대1330억달러투...",
+  "대학개인정보유출3년만에6.6배증가",
+  "뉴욕증시,반도체주반등에일제히상승…나스닥1.48%↑"
  ],
  "recent_sigs": [
   [
@@ -6163,9 +6163,13 @@
   [
    "2026-12-17T06:12:25.833849+09:00",
    "중국 판다고 반도체 트럼프 시진핑에 올인한"
+  ],
+  [
+   "2026-12-17T06:16:23.902971+09:00",
+   "반도체주 반등에 뉴욕증시 상승 일제히 나스닥"
   ]
  ],
- "last_run": "2026-12-17T06:14:39.188361+09:00",
+ "last_run": "2026-12-17T06:16:40.223577+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
