@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://enews.imbc.com/News/RetrieveNewsInfo/528304",
-  "https://kpenews.com/View.aspx?No=4361127",
-  "https://www.goodnews1.com/news/articleView.html?idxno=467526",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=894814",
-  "https://www.ezyeconomy.com/news/articleView.html?idxno=242933",
-  "http://www.srtimes.kr/news/articleView.html?idxno=220528",
-  "https://www.kmaeil.com/news/articleView.html?idxno=662430",
-  "https://www.etnews.com/20261216000280",
   "https://economist.co.kr/article/view/ecn202612160034",
   "https://biz.chosun.com/stock/stock_general/2026/12/16/UZL7MFRRKRGVHJBOZNPUBGMP7A/",
   "https://news.tf.co.kr/read/national/2401788.htm",
@@ -2999,17 +2991,17 @@
   "https://www.ikbc.co.kr/article/view/kbc202612170003",
   "https://www.newsway.co.kr/news/view?ud=2026121616101839488",
   "https://www.yna.co.kr/view/AKR20261217015200071?input=1195m",
-  "https://www.sidae.com/article/2026121707032190284"
+  "https://www.sidae.com/article/2026121707032190284",
+  "https://www.jemin.com/news/articleView.html?idxno=852438",
+  "https://www.yna.co.kr/view/AKR20261216095400005?input=1195m",
+  "https://news.tf.co.kr/read/world/2402083.htm",
+  "https://www.jemin.com/news/articleView.html?idxno=852431",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896890&plink=ORI&cooper=NAVER",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=307273",
+  "https://www.hankyung.com/article/2026121751086",
+  "https://www.jemin.com/news/articleView.html?idxno=852437"
  ],
  "seen_titles": [
-  "황재균,체지방률24%→3.9%찍고부작용…\"기립성저혈압왔다\"(라스)",
-  "SK인텔릭스,웰니스로보틱스시장선도..‘대한민국AI·SW기업경쟁력...",
-  "[이영우칼럼]이념투쟁과노조리스크에갇힌한국,TSMC의냉혹한'손...",
-  "[2026금융결산서①]실적은역대급,보안은비상…은행권격변",
-  "신한금융,화이트해커와손잡고금융보안강화…우수인재채용까지연...",
-  "아트박스도해킹피해…회원4만6000명개인정보유출",
-  "[말말말]이재준수원시장,KT위즈와'사랑의산타'출정…\"소외없는...",
-  "비큐AI,RDPLINE·RDPGROUP전면개편…AI데이터공급부터도입까지연...",
   "AI데이터탐색부터권리검증·수익화까지원스톱연결…비큐AI,양대...",
   "AI모델부터인프라까지담은ETF…한국투신운용‘ACE미국AITOP6Plus’...",
   "'온통대전'카드정보1만2259건유출가능성…대전시,긴급대응나서",
@@ -6001,7 +5993,15 @@
   "2,700억원상당엔비디아칩훔쳤다가…고속도로서덜미",
   "포켓몬부터산리오까지…통신3사,키즈폰경쟁'본격화'",
   "베선트\"美기업,中에저사양반도체팔아재투자하면좋은일\"",
-  "뉴욕증시,AI반도체주반등에일제히상승…나스닥1.48%↑"
+  "뉴욕증시,AI반도체주반등에일제히상승…나스닥1.48%↑",
+  "앱러빈,크리테오에15억달러인수제안…주당27.50달러현금",
+  "[2026결산]연합뉴스선정10대국내뉴스",
+  "뉴욕증시,반도체주강세에일제히반등…나스닥1.48%↑",
+  "뉴욕증시,AI·반도체랠리에반등…나스닥1.5%↑·연간수익률플러스...",
+  "뉴욕증시,AI반도체주강세에일제히상승…나스닥1.5%↑",
+  "삼성전자,美텍사스투자181조원으로확대…2나노공장3곳추가",
+  "\"NAVER,AI에이전트'버드'트래픽주목해야…목표가↓\"-하나",
+  "브로드컴,스페이스X전용AI칩설계맡는다…엔비디아대안부상"
  ],
  "recent_sigs": [
   [
@@ -6315,9 +6315,17 @@
   [
    "2026-12-17T07:08:20.827202+09:00",
    "의원 농촌유학 강경숙 정책토론회 활성화"
+  ],
+  [
+   "2026-12-17T07:12:16.608202+09:00",
+   "목표가 에이전트 NAVER 하나 주목해야 버드 트래픽"
+  ],
+  [
+   "2026-12-17T07:12:16.608202+09:00",
+   "대안 AI칩 설계 스페이스X 부상 전용 맡는다 브로드컴"
   ]
  ],
- "last_run": "2026-12-17T07:10:48.700181+09:00",
+ "last_run": "2026-12-17T07:12:41.116455+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
