@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2320665",
-  "https://www.aitimes.com/news/articleView.html?idxno=218444",
-  "https://econotimes.com/GPT-6-3-Astra-Leads-Investment-Banking-AI-Benchmark-With-29-3-Pass-Rate-1786461",
-  "https://econotimes.com/Macron-Backs-Paris-Call-for-Reporting-Serious-AI-Incidents-1786455",
-  "https://econotimes.com/Burnham-Puts-AI-Guardrails-at-Center-of-UK-s-2027-G20-Presidency-1786452",
-  "https://econotimes.com/OpenAI-Scheduled-Dec-14-Broadcast-Without-Program-Details-1786407",
-  "https://econotimes.com/Bloomberg-strategist-says-AI-trade-faces-questions-over-growth-1786369",
-  "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html?partner=naver",
   "https://www.wikitree.co.kr/articles/1183200",
   "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html?partner=naver",
   "https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html?partner=naver",
@@ -2999,17 +2991,17 @@
   "https://www.newsis.com/view/NISX20261216_0003911500",
   "https://www.newsis.com/view/NISX20261216_0003911434",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=307138",
-  "https://biz.chosun.com/topics/law_firm/2026/12/16/ARE4GQPGZBCUTP7SRGYCH3VV44/"
+  "https://biz.chosun.com/topics/law_firm/2026/12/16/ARE4GQPGZBCUTP7SRGYCH3VV44/",
+  "https://www.dongponews.net/news/articleView.html?idxno=62325",
+  "https://econotimes.com/Coinbase-s-Head-of-Cryptography-Warns-of-Wider-Risk-From-a-Potential-ECC-Attack-1786970",
+  "https://econotimes.com/Andreessen-Horowitz-partner-backs-US-technology-ties-with-China-1786930",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1734666",
+  "https://www.namdonews.com/news/articleView.html?idxno=932490",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261216144344ISC",
+  "https://www.kukinews.com/article/view/kuk202612160134?mtm_campaign=naver",
+  "https://news.jtbc.co.kr/article/NB12333283?influxDiv=NAVER"
  ],
  "seen_titles": [
-  "[화요광장]AI시대를맞이하는법",
-  "오픈AI,'스카이다이브'공개...컴퓨터제어속도최대26배높여",
-  "GPT-6.3AstraLeadsInvestment-BankingAIBenchmarkWith29.3%PassR",
-  "MacronBacksParisCallforReportingSeriousAIIncidents",
-  "BurnhamPutsAIGuardrailsatCenterofUK’s2027G20Presidency",
-  "OpenAIScheduledDec.14BroadcastWithoutProgramDetails",
-  "BloombergstrategistsaysAItradefacesquestionsovergrowth",
-  "TheDeepeningChallengesFacingA.I.DataCenterCompanies",
   "GPT-6.3아스트라,사용량3배늘렸지만ChatGPT에듀·엔터프라이즈는...",
   "WhattoExpectFromtheNextTrump-XiMeeting",
   "CarneyWon’tGetaTradeDealattheG20,butHeWillWanttoGetClose",
@@ -6001,7 +5993,15 @@
   "\"죽을때까지다못쓰는돈\"…노소영'1조3800억기부설'일파만파",
   "엔비디아,오라클에21조원장비금융지원…'순환금융'지속",
   "엔비디아주가,두달만에고점대비반토막…시총2조달러넘게증발",
-  "[단독]최태원동거인김희영측,부친의SK하이닉스中중개의혹보도..."
+  "[단독]최태원동거인김희영측,부친의SK하이닉스中중개의혹보도...",
+  "우간다,모바일머니통합망추진…동아프리카ICT연결은세금장벽에...",
+  "Coinbase’sHeadofCryptographyWarnsofWiderRiskFromaPotentialEC",
+  "AndreessenHorowitzpartnerbacksUStechnologytieswithChina",
+  "금감원,금융보안전담국신설…부서장22명발탁",
+  "[사설]모두의AI,전시민의비서로활용을",
+  "금감원,66→69개부서로확대…해킹·민생범죄대응조직강화",
+  "전남광주특별시의원14명‘우수의정대상’수상",
+  "크리스마스앞두고텅빈호주슈퍼마켓…\"AI가해킹증가시켜\""
  ],
  "recent_sigs": [
   [
@@ -6951,9 +6951,17 @@
   [
    "2026-12-16T14:44:21.561089+09:00",
    "부친의 의혹 보도 중개 김희영 SK하이닉스 동거인"
+  ],
+  [
+   "2026-12-16T14:46:15.640276+09:00",
+   "전남광주특별시의원 우수의정대상 수상 14명"
+  ],
+  [
+   "2026-12-16T14:46:15.640276+09:00",
+   "크리스마스 슈퍼마켓 증가시켜 AI가 앞두고 호주"
   ]
  ],
- "last_run": "2026-12-16T14:44:38.240023+09:00",
+ "last_run": "2026-12-16T14:46:37.282823+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
