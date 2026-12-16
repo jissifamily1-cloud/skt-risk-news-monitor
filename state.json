@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mt.co.kr/finance/2026/12/16/2026121613555789389",
-  "https://www.insnews.co.kr/news/articleView.html?idxno=94453",
-  "https://www.kmib.co.kr/article/20261216500968",
-  "https://www.news1.kr/world/usa-canada/6388841",
-  "http://www.bizwnews.com/news/articleView.html?idxno=155367",
-  "http://journal.kobeta.com/?post_type=post&p=64789",
   "https://www.newspim.com/news/view/20261216000803",
   "http://www.the-biz.co.kr/news/articleView.html?idxno=733541",
   "https://www.pressian.com/pages/articles/2026121613341684839",
@@ -2999,15 +2993,15 @@
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294238&CMPT_CD=P0010",
   "https://slownews.kr/171288",
   "http://www.newsroad.co.kr/news/articleView.html?idxno=69689",
-  "https://www.dt.co.kr/article/12101080"
+  "https://www.dt.co.kr/article/12101080",
+  "https://www.etnews.com/20261217000019",
+  "https://www.globale.co.kr/news/articleView.html?idxno=42306",
+  "https://www.m-economynews.com/news/article.html?no=74501",
+  "https://www.news1.kr/world/usa-canada/6389542",
+  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612131250256400105344",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741076"
  ],
  "seen_titles": [
-  "보안사각지대없앤다…금융보안원,중소PG사대상24시간관제",
-  "금융보안원,중소금융사380곳보안지원…24시간관제시작",
-  "젠슨황,美의회서불륜추가실토했다“외국여성들포함”",
-  "AI해킹악몽우려…캐나다,'3일치비상용품·현금'대국민지침",
-  "잇단해킹에금융권'보안강화'…고객신뢰회복나선다",
-  "EBS차기사장후보,12월16일결정…신삼수·추덕담결선",
   "美캘리포니아도난대형트럭2대서2억달러어치엔비디아칩회수",
   "스마트폰AI수익화경쟁…'차별화과제'떠안은제조사",
   "문경새재공공와이파이기존대비2배이상33곳확충,시범운영",
@@ -6001,7 +5995,13 @@
   "\"한소녀가세상떠나\"...정세아씨는사람을찾고있다",
   "트럼프가삼성전자지분15%를달라고했다,사실일까:슬로우레어12월...",
   "AI반도체주훈풍에뉴욕증시급반등…나스닥1.5%가까이↑",
-  "“스페이스X,브로드컴와AI칩개발…생산은TSMC”"
+  "“스페이스X,브로드컴와AI칩개발…생산은TSMC”",
+  "삼성전자,텍사스공장3곳추가건설…투자181조원으로확대",
+  "뉴욕증시,AI실수요·규제안도감에반도체5.99%급등",
+  "뉴욕증시,AI반도체주반등에일제히상승...필라델피아반도체지수6%...",
+  "트럭째도난당한엔비디아칩2700억치美고속도로단속하다잡았다",
+  "[더벨][thebellnote]SK의하라하치부(腹八分)",
+  "[잇슈SNS]호주,최대마트해킹에후폭풍장기화…뉴질랜드도비상"
  ],
  "recent_sigs": [
   [
@@ -6407,9 +6407,17 @@
   [
    "2026-12-17T07:42:16.996872+09:00",
    "슬로우레어 지분 사실일까 12월 트럼프가 했다 달라고 삼성전자"
+  ],
+  [
+   "2026-12-17T07:44:15.944407+09:00",
+   "하라하치부 SK의"
+  ],
+  [
+   "2026-12-17T07:44:15.944407+09:00",
+   "장기화 마트 해킹에 후폭풍 비상 뉴질랜드도 호주"
   ]
  ],
- "last_run": "2026-12-17T07:42:34.392588+09:00",
+ "last_run": "2026-12-17T07:44:34.869409+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
