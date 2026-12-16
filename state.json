@@ -1,17 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etoday.co.kr/news/view/2661256",
-  "https://www.metroseoul.co.kr/article/20261215500164",
-  "https://www.dt.co.kr/article/12100773",
-  "https://www.hankookilbo.com/news/article/A2026121509410005131?did=NA",
-  "https://www.ziksir.com/news/articleView.html?idxno=156879",
-  "http://www.ttlnews.com/news/articleView.html?idxno=3172339",
-  "https://www.ajunews.com/view/20261215162500997",
-  "https://www.thepowernews.co.kr/view.php?ud=2026121516423864546d16d784a7_7",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3782891",
-  "http://www.jndn.com/article.php?aid=1797321076444991093",
-  "https://www.etoday.co.kr/news/view/2661025",
-  "https://www.donga.com/news/Economy/article/all/20261215/135205015/1",
   "http://www.jndn.com/article.php?aid=1797321041444990103",
   "https://www.ekn.kr/web/view.php?key=20261215027013565",
   "https://www.aitimes.com/news/articleView.html?idxno=218484",
@@ -2999,21 +2987,21 @@
   "https://www.slist.kr/news/articleView.html?idxno=790181",
   "http://www.econonews.co.kr/news/articleView.html?idxno=448725",
   "https://www.newspim.com/news/view/20261216000236",
-  "https://www.hankyung.com/article/2026121628417"
+  "https://www.hankyung.com/article/2026121628417",
+  "http://www.newslock.co.kr/news/articleView.html?idxno=142669",
+  "https://www.straightnews.co.kr/news/articleView.html?idxno=317825",
+  "https://www.newsis.com/view/NISX20261216_0003910688",
+  "https://www.joongang.co.kr/article/25487986",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=890878",
+  "https://isplus.com/article/view/isp202612150018",
+  "https://www.straightnews.co.kr/news/articleView.html?idxno=317823",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=894685",
+  "https://www.news1.kr/finance/general-stock/6388197",
+  "https://www.fnnews.com/news/202612160901066051",
+  "https://www.mk.co.kr/article/12235319",
+  "http://www.apparelnews.co.kr/news/news_view/?idx=229673"
  ],
  "seen_titles": [
-  "EU데이터센터규제강화…삼성·LG냉각사업청신호",
-  "반도체주매도세에아시아증시약세⋯日닛케이0.8%↓",
-  "‘예고된악재는악재아냐’…금리보다‘AI’",
-  "AI불확실성대안이라더니…국내은행주‘와르르’",
-  "대중반도체수출허용시사?미중회담앞둔트럼프\"칩통제어려운일...",
-  "[유통직썰]\"편의점변신은무죄\"…통신·퀵서비스까지품은CU의노림...",
-  "'자전거타는펠리컨'그려달랬더니...LG엑사원,37분작업에도결과물...",
-  "\"내취향추천해주는대신구현해줘야\"…콘텐츠·AI플랫폼의진화",
-  "화순지역자활센터,참전유공자60가구에김장김치전달…9개기업후원",
-  "논산시,드리스콜스와논산딸기200톤수출...해외유통망기반으로딸...",
-  "조인철,광주서구생활밀착형특교세20억확보",
-  "韓·美이어日까지…SK하이닉스,반도체후공정영토넓히나",
   "외국인8거래일연속‘팔자’…코스피장중5000선붕괴",
   "새책나왔어요",
   "“시진핑은옆자리,다카이치는뒷줄”…노골적인‘트럼프외교’,동...",
@@ -6001,7 +5989,19 @@
   "LG유플러스,IPTV·초고속인터넷고객추천2년연속1위",
   "KT,기업고객대상'AX인사이트'세미나개최",
   "[미국특징주]\"엔비디아,오라클에157억달러규모데이터센터장비금...",
-  "엔비디아發규제불똥튀나…\"삼성전자·SK하이닉스도사정권\""
+  "엔비디아發규제불똥튀나…\"삼성전자·SK하이닉스도사정권\"",
+  "한화건설부문\"데이터센터건설사업확대\"",
+  "한화건설부문,데이터센터수주경쟁력강화",
+  "'160㎞'투수마타,한국서뛰나…\"KBO구단과계약할듯\"",
+  "美기술주‘데드크로스’에‘매수파업’조짐도…코스피4800대로추...",
+  "OK저축은행,개인정보유출2차피해막는다…명의보호서비스1년무상...",
+  "‘가족계획2’속배두나를주목하라…맛있어진계란말이만큼이나커...",
+  "OK저축은행,개인정보보호위해'불골쇄신'",
+  "OK저축은행,개인정보유출고객에금융명의보호서비스1년제공",
+  "현대차證\"SK텔레콤,본업대비과도한주가조정…목표가상향\"",
+  "KT,기업AI운영비절감전략제시…'토큰팩토리'앞세워",
+  "젠슨황중국行가능성제시한트럼프…“그래서복귀시켰다”",
+  "인피니스,현대미술작가김지희와라이선싱계약"
  ],
  "recent_sigs": [
   [
@@ -6799,9 +6799,13 @@
   [
    "2026-12-16T09:38:15.810362+09:00",
    "157억 오라클에 데이터센터 규모 장비 달러"
+  ],
+  [
+   "2026-12-16T09:40:25.967112+09:00",
+   "계약 현대미술 작가 김지희와 인피니스 라이선싱"
   ]
  ],
- "last_run": "2026-12-16T09:38:35.388313+09:00",
+ "last_run": "2026-12-16T09:40:55.266699+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
