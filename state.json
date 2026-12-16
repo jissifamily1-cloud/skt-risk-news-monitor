@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "http://www.lkp.news/news/articleView.html?idxno=86719",
-  "https://www.ddaily.co.kr/page/view/2026120210461970698",
-  "https://www.naeil.com/news/read/610880",
-  "https://www.etnews.com/20261202000097",
-  "http://www.iminju.net/news/articleView.html?idxno=173440",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612010185&t=NN",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=905206",
-  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261202.22010000153",
-  "https://www.thereport.co.kr/news/articleView.html?idxno=93925",
-  "https://biz.sbs.co.kr/article_hub/20000352930?division=NAVER",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514377",
   "https://www.joongang.co.kr/article/25487738",
   "https://www.mt.co.kr/tech/2026/12/15/2026121516080062828",
@@ -2999,19 +2989,19 @@
   "https://www.cstimes.com/news/articleView.html?idxno=732133",
   "https://www.newsis.com/view/NISX20261216_0003910783",
   "https://www.yna.co.kr/view/AKR20261216036200017?input=1195m",
-  "https://view.asiae.co.kr/article/2026121608581095049"
+  "https://view.asiae.co.kr/article/2026121608581095049",
+  "https://www.news1.kr/it-science/mobile/6377584",
+  "https://economist.co.kr/article/view/ecn202611300049",
+  "https://www.kizmom.com/news/articleView.html?idxno=114669",
+  "https://www.newsis.com/view/NISX20261216_0003910787",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261216091003v2A",
+  "https://www.newsway.co.kr/news/view?ud=2026121608590622286",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003468",
+  "https://www.joongangenews.com/news/articleView.html?idxno=571399",
+  "https://zdnet.co.kr/view/?no=20261216090027",
+  "https://www.etnews.com/20261216000041"
  ],
  "seen_titles": [
-  "‘최적요금제’고지시행…통신비인하물꼬틀까",
-  "글로벌통신비도미노인상속SK텔레콤도합류하나...5GSA발요금제재...",
-  "단통법이후‘불공정판매’살핀다…17일민관협의체킥오프",
-  "통신사최적요금제안내의무화",
-  "[데이터뉴스]전세계5GSA가입자올해20억명돌파",
-  "이통3사,이달부터최적요금제추천…통신비선택지넓어진다",
-  "매달18만원이따박따박…\"이것만아껴도돈이얼마야\"",
-  "과기정통부,보이스피싱방지복합인증시행…최적요금제도정기안내",
-  "이통3사,이달부터‘지금보다싼요금제’알려준다",
-  "통신비줄이고대포폰막는다",
   "JP모건글로벌M&A총괄\"AI자본지출,내년정점찍고3∼4년정체\"",
   "코스피,2%대급락에5000선턱걸이...삼성전자장중시총1000조붕괴",
   "AI비서가사람인척‘010’전화걸어도되나?…모두의AI첫날부터논...",
@@ -6001,7 +5991,17 @@
   "KT,'AX인사이트'세미나성료…AI모델자동선택및토큰비용절감...",
   "예약·구매·길찾기까지…네이버개인AI비서'버드'나왔다",
   "KT,AX인사이트세미나…기업AI비용최적화전략제시",
-  "트럼프,시진핑과AI안전장치마련가능성시사…\"中에달려\"(종합)"
+  "트럼프,시진핑과AI안전장치마련가능성시사…\"中에달려\"(종합)",
+  "삼성·젠틀몬스터AI안경10일출격…메타와맞대결",
+  "데이터용량대신‘잘터지는자리’산다…5G요금제어떻게바뀔까...",
+  "네이버,AI에이전트'버드'출시…쇼핑·예약부터자녀준비물까지챙...",
+  "美AI수익성우려에장초반삼전2%↓·닉스3%↓[핫스탁]",
+  "[사건사고]8중추돌사고로1명사망…학교안전·보안'비상'外",
+  "네이버,AI에이전트'버드'출시…자체생태계앞세워시장공략",
+  "최태원·노소영재산분할,24일대법원서최종결론",
+  "젠슨황,CES2027서대외활동재개전망…엔비디아미래전략공개",
+  "캐나다,AI해킹대비'현금보관'권고",
+  "홈앤쇼핑,전통시장판로지원성과공유…올해2억3600만원판매"
  ],
  "recent_sigs": [
   [
@@ -6711,9 +6711,21 @@
   [
    "2026-12-16T09:10:28.433870+09:00",
    "네이버 길찾기까지 버드 나왔다 개인 비서 예약 구매"
+  ],
+  [
+   "2026-12-16T09:12:24.539668+09:00",
+   "재산분할 결론 대법원서 최종 24일"
+  ],
+  [
+   "2026-12-16T09:12:24.539668+09:00",
+   "현금 캐나다 권고 보관 대비"
+  ],
+  [
+   "2026-12-16T09:12:24.539668+09:00",
+   "2억3600만원 지원 홈앤쇼핑 전통시장 판로 공유 올해 성과 판매"
   ]
  ],
- "last_run": "2026-12-16T09:10:47.089271+09:00",
+ "last_run": "2026-12-16T09:12:46.491539+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
