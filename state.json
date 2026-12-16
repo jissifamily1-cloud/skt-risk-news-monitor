@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.g-enews.com/view.php?ud=202612161443052741906806b77b_1",
-  "https://www.khan.co.kr/article/202612161447021",
-  "https://biz.sbs.co.kr/article_hub/20000353188?division=NAVER",
-  "https://www.ddaily.co.kr/page/view/2026121614414722869",
-  "https://www.etoday.co.kr/news/view/2661716",
-  "http://www.ftoday.co.kr/news/articleView.html?idxno=372199",
-  "https://www.widedaily.com/news/articleView.html?idxno=306518",
   "http://www.inews24.com/view/2038077",
   "https://www.jasm.co.kr/news/view/328396/?sc=Naver",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4449907",
@@ -2999,16 +2992,16 @@
   "https://www.newspim.com/news/view/20261217000111",
   "https://www.news1.kr/world/usa-canada/6389565",
   "https://biz.heraldcorp.com/article/10972057",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790068.html"
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790068.html",
+  "https://www.newspim.com/news/view/20261217000117",
+  "https://www.insight.co.kr/news/586460",
+  "https://www.newspim.com/news/view/20261217000116",
+  "https://www.yna.co.kr/view/AKR20261217027600091?input=1195m",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741161",
+  "https://www.g-enews.com/view.php?ud=2026121708241355299a1f309431_1",
+  "https://www.newspim.com/news/view/20261217000114"
  ],
  "seen_titles": [
-  "[김대호인물]불륜녀2명또추가...젠슨황엔비디아CEO",
-  "“젠슨황,또다른외국인과혼외관계”의회청문회에서시인",
-  "금감원,해킹대응전담국신설…여성부서장역대최대승진",
-  "티오리\"AI해킹시대,'최저가·방치형'SI관행탈피해야\"",
-  "티오리“AI가끌어내린해킹비용…11년묵은‘보안부채’터진다”",
-  "업비트,비트코인암호안전성보고서…\"양자컴퓨터위협,현재기술론...",
-  "배경훈부총리,'모두의AI'출시첫날접속장애공식사과…\"안정성보...",
   "트럼프-시진핑,반도체협력논의⋯美대중국수출확대시사(종합)",
   "배경훈\"모두의AI에피클연동검토…보안특화AI모델개발\"",
   "AI투자둔화공포…엔비디아주가100달러추락경고도",
@@ -6001,7 +5994,14 @@
   "구글,자사최강사이버보안AI'티타늄'공개…해킹악용우려에제한...",
   "트럼프\"시진핑과北문제간략히논의…AI안전장치의향\"(종합)",
   "뉴욕검찰,젠슨황·백악관접촉기록요청",
-  "2700억어치엔비디아칩털렸다…경찰이되찾은'뜻밖의장소'"
+  "2700억어치엔비디아칩털렸다…경찰이되찾은'뜻밖의장소'",
+  "[미국특징주]\"스페이스X,브로드컴과AI칩개발...생산은TSMC\"",
+  "2조원넘게벌었는데...'50전50승'복싱전설메이웨더,파산위기",
+  "[미국특징주]美4개주,AI기업'무더기'제소…모델출시중단가처분...",
+  "IPO로도부족했나…앤트로픽,엔비디아칩사려고23조원조달",
+  "뉴욕검찰,젠슨황·백악관접촉기록요구…트럼프겨냥?",
+  "엔비디아,앤스로픽170억달러칩구매에금융지원추진",
+  "[미국특징주]\"오픈AI,이르면2월IPO서류공개검토\""
  ],
  "recent_sigs": [
   [
@@ -6511,9 +6511,17 @@
   [
    "2026-12-17T08:28:17.275683+09:00",
    "되찾은 털렸다 장소 뜻밖의 2700억어치 경찰이"
+  ],
+  [
+   "2026-12-17T08:30:34.082169+09:00",
+   "2월 공개 이르면 IPO 검토 서류"
+  ],
+  [
+   "2026-12-17T08:30:34.082169+09:00",
+   "170억달러 금융지원 구매에"
   ]
  ],
- "last_run": "2026-12-17T08:28:35.568778+09:00",
+ "last_run": "2026-12-17T08:30:52.172093+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
