@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.topstarnews.net/news/articleView.html?idxno=16302175",
-  "https://kpenews.com/View.aspx?No=4361134",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3783898",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514773",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=636726",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=174085",
-  "https://www.ziksir.com/news/articleView.html?idxno=157222",
-  "https://www.boannews.com/news/articleView.html?idxno=148041",
   "https://www.boannews.com/news/articleView.html?idxno=148040",
   "https://zdnet.co.kr/view/?no=20261216141047",
   "https://www.newsis.com/view/NISX20261216_0003911383",
@@ -2999,17 +2991,17 @@
   "https://www.getnews.co.kr/news/articleView.html?idxno=891010",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723103",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=670162",
-  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55147"
+  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55147",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722602",
+  "https://www.inven.co.kr/webzine/news/?news=324660",
+  "https://www.ziksir.com/news/articleView.html?idxno=157301",
+  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005985787",
+  "http://www.newskr.kr/news/articleView.html?idxno=108943",
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=248679",
+  "https://www.ytn.co.kr/_ln/0104_202612170729249485",
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=174094"
  ],
  "seen_titles": [
-  "젠슨황,외국여성2명과추가혼외관계시인…앨리스황·킴벌리파월...",
-  "최태원대한상공회의소회장,성장모델전환촉구..'최태원의질문'출...",
-  "[칼럼]정치는국민의반면교사가되어야하는가?",
-  "삼성전자·SK하이닉스발훈풍탄시스템반도체주…상승탄력결정할핵...",
-  "트럼프미중정상의견교환\"중국에더많은반도체수출용의\"…엔비...",
-  "나스닥선물'급반등'...장중일본증시'낙폭축소',코스피는'상승'",
-  "OK저축은행,개인정보유출고객보호강화…최대1000만원피해보상",
-  "[카드뉴스]\"등기우편반송·주소지불명확인하세요\"…이름·주소털린...",
   "금융보안원,중소금융사380곳에보안서비스지원한다",
   "티오리\"패치공개7일전부터공격시작\"…AI해킹대비책제안",
   "\"클라우드자산,이미뚫렸다고가정하고방어해야\"…AI자율해킹도온...",
@@ -6001,7 +5993,15 @@
   "뉴욕증시,AI반도체주등기술주반등에상승마감…나스닥1.5%↑",
   "[크립토핫이슈]산타랠리실종…디지털자산법위헌논란확산",
   "[2026년결산-카드]수익성부담↑…지급결제시장변화대응",
-  "해킹이일상인시대,기업에신분증맡겨도될까"
+  "해킹이일상인시대,기업에신분증맡겨도될까",
+  "가격경쟁에보안까지…알뜰폰업계이중고",
+  "AI한테\"해줘\"했더니승리?현실판'입롤'에라이엇\"정지\"",
+  "[산업직썰]\"美텍사스에130조더붓는다\"···삼성전자,TSMC독주정...",
+  "[굿모닝오늘의증시]애플·마이크론빅딜,미·중리스크완화…활기...",
+  "[오늘의이슈]반도체지수6%↑뉴욕반등,환율은1350원",
+  "미국오리건주,베트남과반도체협력확대…전문인력양성추진",
+  "중국군비기밀입찰살펴보니...곳곳에'엔비디아칩'확보시도",
+  "미국증시다우지수'반등'..엔비디아·캐터필러·골드만삭스'활짝'"
  ],
  "recent_sigs": [
   [
@@ -6371,9 +6371,13 @@
   [
    "2026-12-17T07:30:35.337048+09:00",
    "시대 해킹이 맡겨도 일상인 기업에 신분증 될까"
+  ],
+  [
+   "2026-12-17T07:32:17.392889+09:00",
+   "골드만삭스 활짝 반등 캐터필러 미국증시 다우지수"
   ]
  ],
- "last_run": "2026-12-17T07:30:56.016541+09:00",
+ "last_run": "2026-12-17T07:32:39.146359+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
