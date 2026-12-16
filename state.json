@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.topdaily.kr/articles/113497",
-  "https://www.seoulfn.com/news/articleView.html?idxno=645967",
-  "https://biz.chosun.com/international/international_general/2026/12/16/OMIO2GJA3VGOPJIVG7ZFTS25ZU/",
-  "https://www.etnews.com/20261216000294",
-  "https://www.mk.co.kr/article/12235543",
   "https://www.mt.co.kr/finance/2026/12/16/2026121613555789389",
   "https://www.insnews.co.kr/news/articleView.html?idxno=94453",
   "https://www.kmib.co.kr/article/20261216500968",
@@ -2999,14 +2994,14 @@
   "https://www.gukjenews.com/news/articleView.html?idxno=3784586",
   "https://www.sedaily.com/article/20127684",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=307275",
-  "https://www.greened.kr/news/articleView.html?idxno=357735"
+  "https://www.greened.kr/news/articleView.html?idxno=357735",
+  "http://www.newskr.kr/news/articleView.html?idxno=108922",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294238&CMPT_CD=P0010",
+  "https://slownews.kr/171288",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69689",
+  "https://www.dt.co.kr/article/12101080"
  ],
  "seen_titles": [
-  "[이나인페이IPO]업계피해2.5배해킹에도…정정신고서'충실성'지켜...",
-  "모두의AI불참한네이버,독자AI에이전트'버드'로승부",
-  "“인도인·중국인비하한인물이장관됐다”…아시아언론,한준호임...",
-  "네이버AI에이전트'버드'출격…친구와약속잡고결제·예약까지",
-  "스틸리언,신한금융과금융보안전문인재키운다",
   "보안사각지대없앤다…금융보안원,중소PG사대상24시간관제",
   "금융보안원,중소금융사380곳보안지원…24시간관제시작",
   "젠슨황,美의회서불륜추가실토했다“외국여성들포함”",
@@ -6001,7 +5996,12 @@
   "애플·마이크론11.5조원빅딜에뉴욕증시5일만에반등",
   "삼성전자,美텍사스에181조원투자…첨단반도체공장3곳신설",
   "[뉴욕증시]AI반도체반등에상승기지개…나스닥1.48%↑",
-  "[신간]최태원\"대한민국에남은시간은5년…AI·한일경제공동체로..."
+  "[신간]최태원\"대한민국에남은시간은5년…AI·한일경제공동체로...",
+  "[통신맥락읽기]해킹엔고개숙이고과징금엔맞서고…통신3사의두얼...",
+  "\"한소녀가세상떠나\"...정세아씨는사람을찾고있다",
+  "트럼프가삼성전자지분15%를달라고했다,사실일까:슬로우레어12월...",
+  "AI반도체주훈풍에뉴욕증시급반등…나스닥1.5%가까이↑",
+  "“스페이스X,브로드컴와AI칩개발…생산은TSMC”"
  ],
  "recent_sigs": [
   [
@@ -6403,9 +6403,13 @@
   [
    "2026-12-17T07:40:32.859008+09:00",
    "남은 시간은 5년 대한민국에 경제공동체로 한일"
+  ],
+  [
+   "2026-12-17T07:42:16.996872+09:00",
+   "슬로우레어 지분 사실일까 12월 트럼프가 했다 달라고 삼성전자"
   ]
  ],
- "last_run": "2026-12-17T07:40:52.282554+09:00",
+ "last_run": "2026-12-17T07:42:34.392588+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
