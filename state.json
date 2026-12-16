@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etoday.co.kr/news/view/2661350",
-  "http://www.the-biz.co.kr/news/articleView.html?idxno=733346",
-  "https://www.cstimes.com/news/articleView.html?idxno=732086",
-  "https://biz.sbs.co.kr/article_hub/20000353017?division=NAVER",
-  "https://www.newdaily.co.kr/site/data/html/2026/12/16/2026121650026.html",
-  "https://www.munhwa.com/article/11638971",
-  "https://www.jemin.com/news/articleView.html?idxno=852182",
-  "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378402",
-  "https://www.dt.co.kr/article/12100829",
-  "https://www.aitimes.com/news/articleView.html?idxno=218456",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=448607",
   "https://www.thefairnews.co.kr/news/articleView.html?idxno=97753",
   "https://www.hankyung.com/article/202612148477i",
   "https://www.news1.kr/photos/8265411",
@@ -2999,20 +2988,20 @@
   "https://zdnet.co.kr/view/?no=20261216170831",
   "https://www.sisaweek.com/news/articleView.html?idxno=239579",
   "https://www.seoulfn.com/news/articleView.html?idxno=646026",
-  "https://www.hankyung.com/article/202612164296i"
+  "https://www.hankyung.com/article/202612164296i",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723075",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=890987",
+  "https://www.korea.kr/news/reporterView.do?newsId=148977572&call_from=naver_news",
+  "https://sateconomy.co.kr/news/view/1065599304574934",
+  "https://www.hankookilbo.com/news/article/A2026121613440000562?did=NA",
+  "https://www.news1.kr/it-science/cc-newmedia/6389130",
+  "https://www.news1.kr/it-science/cc-newmedia/6389008",
+  "https://www.namdonews.com/news/articleView.html?idxno=932521",
+  "https://www.news1.kr/it-science/cc-newmedia/6389054",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740478",
+  "https://www.news1.kr/it-science/cc-newmedia/6389257"
  ],
  "seen_titles": [
-  "엔비디아,52주신저가⋯젠슨황복귀후상승분반납[마켓핫]",
-  "[바디프랜드신성장①]팔다리움직이고대화로맞춘다…로봇·AI로진...",
-  "한국수자원공사,스타트업AI기후테크협업으로2년연속최우수수요...",
-  "오라클클라우드매출폭발에폭등…자금조달우려도불식[증시전략]",
-  "美의회,한국行엔비디아AI칩도들여다본다…中우회수출차단압박",
-  "[속보]美증시하락마감…엔비디아두달만반토막",
-  "뉴욕증시,다우786포인트급락…엔비디아반토막,오라클9.9%상승에도...",
-  "NC다이노스,신임이재준대표이사선임...CPIO겸직",
-  "최태원·노소영재산분할재상고심24일선고…파기환송5개월만",
-  "[12월15일]누가AI개발을멈출것인가...보험회사라는새로운대안",
-  "[WhoIs?]허희수상미당홀딩스사장겸최고비전책임자",
   "코어위브,21일나스닥100퇴출…편입6개월만에주가65%급락",
   "AI·양자컴퓨팅시대,금융보안패러다임'대격변'[태평양의미래금융...",
   "[포토]백악관비서실장과대화하는올트먼",
@@ -6001,7 +5990,18 @@
   "삼성전자,IEEE석학회원2명배출…최광표마스터·이석준랩장선정",
   "서비스재개준비나선고팍스…연내정상화이룰까",
   "[은행브리핑]신한금융,화이트해커와금융보안강화외",
-  "25시간걸리던해킹13분만에…AI때문에취약점뚫린다"
+  "25시간걸리던해킹13분만에…AI때문에취약점뚫린다",
+  "\"IPTV무기는유·무선데이터…AI시대새먹거리모색해야\"",
+  "카카오,모든사업자위한AI에이전트플랫폼출범",
+  "스마트도시인증김해,시민의일상속'스마트돋움랩'을가다",
+  "[단독]OK저축은행,명의보호서비스등록전금융사기피해도구제가...",
+  "AI가대신한예약·결제잘못되면?…‘모두의AI’3사이용약관살펴...",
+  "SKB분할에8700억추가투자조건…방미통위방송사업변경허가",
+  "'가입의사미확인'SK텔링크,과징금14억4000만원",
+  "[아듀2026지역경제결산]'코스피9000'시대열었지만…롤러코스터...",
+  "SK스토아인수지분100%→80%낮춘라포랩스…방미통위재심사",
+  "EBS이사회,차기사장으로추덕담후보임명제청",
+  "20년된지상파DMB,내년부터단계적폐업…KBS유지"
  ],
  "recent_sigs": [
   [
@@ -6955,9 +6955,33 @@
   [
    "2026-12-16T17:20:29.964605+09:00",
    "13분 취약점 25시간 만에 뚫린다 걸리던 때문에"
+  ],
+  [
+   "2026-12-16T17:22:24.502195+09:00",
+   "추가 방송사업 분할에 투자 조건 허가 변경 8700억 SKB"
+  ],
+  [
+   "2026-12-16T17:22:24.502195+09:00",
+   "SK스토아 지분 낮춘 인수 재심사 라포랩스"
+  ],
+  [
+   "2026-12-16T17:22:24.502195+09:00",
+   "SK텔링크 의사 14억4000만원 미확인 가입 과징금"
+  ],
+  [
+   "2026-12-16T17:22:24.502195+09:00",
+   "코스피 열었지만 롤러코스터 시대"
+  ],
+  [
+   "2026-12-16T17:22:24.502195+09:00",
+   "후보 EBS이사회 사장으로 임명제청 추덕담 차기"
+  ],
+  [
+   "2026-12-16T17:22:24.502195+09:00",
+   "유지 KBS DMB 폐업 내년부터 단계적 지상파 20년"
   ]
  ],
- "last_run": "2026-12-16T17:20:46.090524+09:00",
+ "last_run": "2026-12-16T17:22:54.812259+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
