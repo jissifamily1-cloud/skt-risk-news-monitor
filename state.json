@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISI20261215_0021569535",
-  "https://www.mk.co.kr/article/12233043",
-  "http://www.stoo.com/article.php?aid=110387425313",
-  "https://sports.hankooki.com/news/articleView.html?idxno=6945383",
-  "https://www.cnet.co.kr/view/?no=20261215204906",
-  "http://www.kwangju.co.kr/article.php?aid=1797335100806388004",
-  "https://www.mydaily.co.kr/page/view/2026121519564168431",
-  "https://www.news1.kr/photos/8265331",
-  "https://www.news1.kr/photos/8265327",
   "https://www.news1.kr/photos/8265329",
   "https://sports.donga.com/sports/article/all/20261215/135207206/1",
   "https://www.seoul.co.kr/news/international/topic-global/2026/12/15/20261215500209?wlog_tag3=naver",
@@ -2999,18 +2990,18 @@
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4449881",
   "https://view.asiae.co.kr/article/2026121505133129657",
   "https://www.todayeconomic.com/news/article.html?no=33288",
-  "https://www.fnnews.com/news/202612161206560455"
+  "https://www.fnnews.com/news/202612161206560455",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=454555",
+  "https://www.abcn.kr/news/articleView.html?idxno=95704",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449882",
+  "https://www.metroseoul.co.kr/article/20261216500383",
+  "http://www.dailysmart.co.kr/news/articleView.html?idxno=134225",
+  "http://www.4th.kr/news/articleView.html?idxno=2124251",
+  "https://www.jemin.com/news/articleView.html?idxno=852228",
+  "https://www.aitimes.com/news/articleView.html?idxno=218502",
+  "http://www.00news.co.kr/news/articleView.html?idxno=108889"
  ],
  "seen_titles": [
-  "[프로농구서울전적]kt92-75SK",
-  "KT'오늘잘풀리네'",
-  "\"성장은커녕버티기급급\"…투자용회사채발행10년來최저",
-  "[ST포토]수원KT,서울SK에92-75승",
-  "김선형앞에서고개숙였다…'슈퍼루키'고찬유의혹독한성장통[스한...",
-  "오픈AI,말로맥제어하는'스카이다이브'공개…작업속도10배빨라진...",
-  "[호남반도체산단438만평으로]팹+소부장·에너지집적…‘반도체생...",
-  "물만난,아니김선형만난배스46점폭격!KT패패탈출→7위점프…승...",
-  "'보물'배스맞이하는문경은감독",
   "승리에취하다",
   "대승거둔KT",
   "배스46득점괴력발휘…KT,SK92-75로대파하고원정7연패탈출",
@@ -6001,25 +5992,18 @@
   "리벨리온·퓨리오사AI성능검증…국산AI반도체인증'K-Perf'출범",
   "[예잇수다]AI시대,지역관광의두번째활주로",
   "신한금융그룹,화이트해커와손잡고‘공격자의눈’으로보안강화",
-  "트럼프\"시주석과엔비디아CEO의혹논의했다\"[G20폐막]"
+  "트럼프\"시주석과엔비디아CEO의혹논의했다\"[G20폐막]",
+  "[12월16일자]비즈니스포스트아침의주요기사",
+  "무료AI에맡긴내개인정보,어디까지보호받나",
+  "월가내년증시낙관론에도'AI투자둔화'최대복병",
+  "상승분토해낸美증시…토스증권이꼽은내년유망주는",
+  "\"공격자관점으로선제점검·보안인재육성\"…신한금융그룹,스틸리...",
+  "[유통소식]신세계백화점,공진원과전통공예일상용품공동기획",
+  "호남반도체국가산단438만평으로확대…삼성·SK팹4기속도",
+  "뉴욕타임스,구글과AI콘텐츠라이선스계약체결",
+  "골목상품에전국구날개...홈앤쇼핑상생승부수"
  ],
  "recent_sigs": [
-  [
-   "2026-12-16T06:18:17.244632+09:00",
-   "생활 문제 못풀어 접근성 수능 연계는 모두의"
-  ],
-  [
-   "2026-12-16T06:18:17.244632+09:00",
-   "부담은 수익성은 불투명 사업 투자 커졌다"
-  ],
-  [
-   "2026-12-16T06:18:17.244632+09:00",
-   "우회 수출 자료 의원 한국행 AI칩 제출 요구 워런"
-  ],
-  [
-   "2026-12-16T06:18:17.244632+09:00",
-   "뉴욕증시 52주 우려에 긴축 최저 추가 약세"
-  ],
   [
    "2026-12-16T06:24:17.762728+09:00",
    "중국 의회가 논란 가지 다섯 따져야 유입"
@@ -7083,9 +7067,17 @@
   [
    "2026-12-16T12:18:15.263696+09:00",
    "AI반도체 Perf 국산 출범 인증 성능 리벨리온 검증 퓨리오사AI"
+  ],
+  [
+   "2026-12-16T12:20:26.953954+09:00",
+   "콘텐츠 뉴욕타임스 구글과 계약 라이선스 체결"
+  ],
+  [
+   "2026-12-16T12:20:26.953954+09:00",
+   "전국구 골목상품에 상생 홈앤쇼핑 날개 승부수"
   ]
  ],
- "last_run": "2026-12-16T12:18:30.958206+09:00",
+ "last_run": "2026-12-16T12:20:50.918269+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
