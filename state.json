@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "http://www.rookie.co.kr/news/articleView.html?idxno=132482",
-  "https://www.hankookilbo.com/news/article/A2026121520270005723?did=NA",
-  "https://www.kukinews.com/article/view/kuk202612150219?mtm_campaign=naver",
-  "https://www.yna.co.kr/view/AKR20261215184300007?input=1195m",
   "https://www.newsis.com/view/NISI20261215_0021569535",
   "https://www.mk.co.kr/article/12233043",
   "http://www.stoo.com/article.php?aid=110387425313",
@@ -2999,13 +2995,13 @@
   "https://www.tvreport.co.kr/entertainment/article/1099061/",
   "https://www.etnews.com/20261216000196",
   "https://www.mediafine.co.kr/news/articleView.html?idxno=97030",
-  "https://www.eroun.net/news/articleView.html?idxno=99161"
+  "https://www.eroun.net/news/articleView.html?idxno=99161",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449881",
+  "https://view.asiae.co.kr/article/2026121505133129657",
+  "https://www.todayeconomic.com/news/article.html?no=33288",
+  "https://www.fnnews.com/news/202612161206560455"
  ],
  "seen_titles": [
-  "[12월16일자]비즈니스포스트아침의주요기사",
-  "배스46점폭발한KT,SK꺾고연패탈출성공",
-  "프로농구KT,SK대파하고연패탈출",
-  "‘배스46점’…수원KT의‘잠실침공’SK안방서92-75승리[쿠키현...",
   "[프로농구서울전적]kt92-75SK",
   "KT'오늘잘풀리네'",
   "\"성장은커녕버티기급급\"…투자용회사채발행10년來최저",
@@ -6001,7 +5997,11 @@
   "허성태,살인정황포착→10년자책과분노…\"여기서죽어도좋습니다\"...",
   "홍영준서울대교수팀,연산효율획기적으로개선한AI기상예측모델...",
   "신한금융,스틸리언과업무협약…사이버보안강화·화이트해커육성",
-  "AI앞세운초고속해킹'네메스IIS',NASA·미에너지부등정부기관80곳..."
+  "AI앞세운초고속해킹'네메스IIS',NASA·미에너지부등정부기관80곳...",
+  "리벨리온·퓨리오사AI성능검증…국산AI반도체인증'K-Perf'출범",
+  "[예잇수다]AI시대,지역관광의두번째활주로",
+  "신한금융그룹,화이트해커와손잡고‘공격자의눈’으로보안강화",
+  "트럼프\"시주석과엔비디아CEO의혹논의했다\"[G20폐막]"
  ],
  "recent_sigs": [
   [
@@ -7079,9 +7079,13 @@
   [
    "2026-12-16T12:16:15.157756+09:00",
    "NASA 초고속 80곳 에너지부 앞세운 네메스IIS 정부기관"
+  ],
+  [
+   "2026-12-16T12:18:15.263696+09:00",
+   "AI반도체 Perf 국산 출범 인증 성능 리벨리온 검증 퓨리오사AI"
   ]
  ],
- "last_run": "2026-12-16T12:16:34.220644+09:00",
+ "last_run": "2026-12-16T12:18:30.958206+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
