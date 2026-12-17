@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449985",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3784582",
-  "https://www.ngonews.kr/news/articleView.html?idxno=246296",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=174091",
-  "https://www.yna.co.kr/view/AKR20261217018200075?input=1195m",
   "https://www.fnnews.com/news/202612170713099846",
   "http://coinreaders.com/279290",
   "http://coinreaders.com/279294",
@@ -2999,14 +2994,14 @@
   "https://www.donga.com/news/Economy/article/all/20261217/135221272/1",
   "https://www.econovill.com/news/articleView.html?idxno=761289",
   "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170078&t=NNv",
-  "https://www.yna.co.kr/view/AKR20261217172100002?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261217172100002?input=1195m",
+  "https://www.koreaherald.com/article/10973166",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3785489",
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=248717",
+  "https://www.hankyung.com/article/2026121771541",
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5236952"
  ],
  "seen_titles": [
-  "AI한테\"해줘\"했더니승리?현실판'입롤'에라이엇\"정지\"",
-  "[산업직썰]\"美텍사스에130조더붓는다\"···삼성전자,TSMC독주정...",
-  "[굿모닝오늘의증시]애플·마이크론빅딜,미·중리스크완화…활기...",
-  "[오늘의이슈]반도체지수6%↑뉴욕반등,환율은1350원",
-  "미국오리건주,베트남과반도체협력확대…전문인력양성추진",
   "중국군비기밀입찰살펴보니...곳곳에'엔비디아칩'확보시도",
   "미국증시다우지수'반등'..엔비디아·캐터필러·골드만삭스'활짝'",
   "美증시,반도체훈풍에일제히반등…마이크론7.87%·SK하이닉스ADR9...",
@@ -6001,7 +5996,12 @@
   "AI서비스마다최적HBM메모리다르다…SK하이닉스,성능검증플랫폼...",
   "SC제일은행인터넷뱅킹부가서비스해킹…고객236명정보유출",
   "달리는스마트폰의역습…해킹한번에'남의차'된다",
-  "우리은행장\"AI악용해킹,2차인증까지우회…원점서재점검\""
+  "우리은행장\"AI악용해킹,2차인증까지우회…원점서재점검\"",
+  "HanwhaexpandsdatacenterbusinesswithAI,urbanprojects",
+  "내년예산76억여원대폭삭감에시의회·진주시'갑론을박'",
+  "도난당한2700억원엔비디아칩미고속도로서'회수'",
+  "앤트로픽,엔비디아칩구매자금조달추진",
+  "4대은행다털렸다…AI해킹진화에금융권비상"
  ],
  "recent_sigs": [
   [
@@ -6975,9 +6975,13 @@
   [
    "2026-12-17T17:50:29.103238+09:00",
    "악용 재점검 우회 우리은행장 2차 인증까지 원점서"
+  ],
+  [
+   "2026-12-17T17:52:18.128891+09:00",
+   "자금조달 앤트로픽 구매"
   ]
  ],
- "last_run": "2026-12-17T17:50:51.873384+09:00",
+ "last_run": "2026-12-17T17:52:38.610040+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
