@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ytn.co.kr/_ln/0104_202612171336268949",
-  "https://biz.sbs.co.kr/article_hub/20000353440?division=NAVER",
-  "https://www.edaily.co.kr/News/Read?newsId=02952006645679504&mediaCodeNo=257",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000003618",
-  "http://www.rightknow.co.kr/news/articleView.html?idxno=35584",
-  "https://www.ppss.kr/news/articleView.html?idxno=327129",
-  "https://www.segye.com/newsView/20261217505439?OutUrl=naver",
-  "https://www.joongang.co.kr/article/25488324",
-  "https://www.joongang.co.kr/article/25488264",
-  "https://www.kyeonggi.com/article/20261217580225",
   "https://www.gukjenews.com/news/articleView.html?idxno=3785060",
   "http://www.e2news.com/news/articleView.html?idxno=337230",
   "https://www.press9.kr/news/articleView.html?idxno=90404",
@@ -2999,19 +2989,19 @@
   "https://www.fnnews.com/news/202612090902537609",
   "http://www.joseilbo.com/news/news_read.php?uid=582103&class=42",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898749&plink=ORI&cooper=NAVER",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=637320"
+  "https://www.cbci.co.kr/news/articleView.html?idxno=637320",
+  "https://biz.sbs.co.kr/article_hub/20000353587?division=NAVER",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003662",
+  "https://www.womennews.co.kr/news/articleView.html?idxno=285844",
+  "https://www.g-enews.com/view.php?ud=202612071446033590923c501012_1",
+  "https://www.jasm.co.kr/news/view/326968/?sc=Naver",
+  "https://www.g-enews.com/view.php?ud=202612010638125584e250e8e188_1",
+  "https://www.fnnews.com/news/202611300846464901",
+  "https://www.chosun.com/economy/weeklybiz/2026/11/20/QB6GAGMGVRC3ZFDSZPZDBEW5HU/",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4450212",
+  "https://www.yna.co.kr/view/AKR20261218013500009?input=1195m"
  ],
  "seen_titles": [
-  "우리은행도AI해킹에뚫려…직원등개인정보1만4000여건유출",
-  "SC제일은행인터넷뱅킹서해킹사고...고객236명개인정보유출",
-  "최태원\"기업이펀드운용해야…대기업도밖에선새끼붕어\"",
-  "[현장]“빅테크는2년만본다”…AIDC투자골든타임,지역상생도시험...",
-  "이노그리드,일주일새'3관왕'…클라우드산업발전·공공전환공로",
-  "롯데이노베이트,산업맞춤형AI통번역출시…사업영역확대",
-  "[Focus]TSMC's$22.6BTexasBetSetsUp2nmShowdownNextDoortoSamsun",
-  "수학계최고(最古)난제‘리만가설’AI로풀었다고?",
-  "앤스로픽,813억달러역대최대상장…스페이스X넘어섰다",
-  "막내가임원보다더번다…직원수천명'돈벼락'맞은회사",
   "코스피한달간12%급락,AI·美FOMC·엔비디아실적⋯‘운명의한주...",
   "美의원“젠슨황,성욕강하고형편없는남편…해임은신중해야”",
   "WP\"중국군비밀기지에엔비디아칩배치시도정황\"",
@@ -6001,7 +5991,17 @@
   "美보안·가상자산업계,AI암호해킹에'비상'...AI사용금지령",
   "러트닉\"앨리스황조만간기소…젠슨황,국가안보위협안해\"",
   "\"젠슨황기소안돼…트럼프주주몰랐다\"",
-  "[속보]엔비디아·마이크론·브로드컴주가시간외약세…반도체지수급..."
+  "[속보]엔비디아·마이크론·브로드컴주가시간외약세…반도체지수급...",
+  "마이크론,美첫HBM첨단패키징거점구축[외신헤드라인]",
+  "[아듀2026]K-자율주행빗장풀린2026년,과제는여전히산더미",
+  "뉴욕증시,반도체주강세에이틀째급등…나스닥4.1%↑",
+  "[2027증시기상도①]상저하고vs상고하저…코스피반등기대속향방...",
+  "[뉴욕증시]엔스로픽15%폭등에AI반도체주'훨훨'…나스닥1.45%↑",
+  "[뉴욕증시]엔스로픽15%폭등에반도체주'훨훨'…나스닥1.45%↑",
+  "구글AI수장\"최근성능개선은AI스스로이룬것\"",
+  "금융위기예언자라구람라잔…“AI말고AI에몰린빚보라”",
+  "美상원,베선트·엔비디아소환예고…러트닉청문회에도남은의문들",
+  "엔비디아11.9%급등…시총MS제치고3위탈환"
  ],
  "recent_sigs": [
   [
@@ -6203,9 +6203,13 @@
   [
    "2026-12-18T06:28:20.127977+09:00",
    "반도체지수 약세 시간외 주가 브로드컴 마이크론"
+  ],
+  [
+   "2026-12-18T06:30:36.960116+09:00",
+   "제치고 3위 급등 시총 탈환 MS"
   ]
  ],
- "last_run": "2026-12-18T06:28:40.750530+09:00",
+ "last_run": "2026-12-18T06:30:52.891317+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
