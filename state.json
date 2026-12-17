@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=01210326645679176&mediaCodeNo=257",
-  "https://www.sisain.co.kr/news/articleView.html?idxno=58937",
-  "https://www.news1.kr/world/usa-canada/6389523",
-  "https://www.ddaily.co.kr/page/view/2026121706361599880",
-  "https://www.mediapen.com/news/view/1145283",
-  "https://www.cstimes.com/news/articleView.html?idxno=732260",
-  "https://biz.sbs.co.kr/article_hub/20000353324?division=NAVER",
-  "https://www.g-enews.com/view.php?ud=202612170633199315e250e8e188_1",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514992",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=196405",
   "https://www.thebigdata.co.kr/view.php?ud=202612161058078466d0a8833aad_23",
@@ -2999,17 +2991,17 @@
   "https://www.sedaily.com/article/20128087",
   "https://www.hani.co.kr/arti/international/america/1292485.html",
   "https://www.ekn.kr/web/view.php?key=20261217021074908",
-  "https://www.sidae.com/article/2026121716153791837"
+  "https://www.sidae.com/article/2026121716153791837",
+  "https://www.naeil.com/news/read/612632",
+  "https://www.thebigdata.co.kr/view.php?ud=2026121716530166160a47484cf8_23",
+  "https://www.ytn.co.kr/_ln/0103_202612171706420746",
+  "https://www.sidae.com/article/2026121716440424607",
+  "https://www.namdonews.com/news/articleView.html?idxno=932645",
+  "https://www.irobotnews.com/news/articleView.html?idxno=50169",
+  "https://www.kmib.co.kr/article/20261217501648",
+  "https://www.tjb.co.kr/news05/bodo/view/id/107383"
  ],
  "seen_titles": [
-  "KBS감사에김태선임명…EBS사장후보에추덕담",
-  "김호령은KIA로돌아올운명인가…키움은제안없고관망,KIA외부FA추...",
-  "“몸값195억원에외모1위”…삼성원태인의2027년목표는?[29면]",
-  "식약처\"AI학습용데이터제공중단\"",
-  "[아듀2026]반도체'분기영업익100조'시대…HBM기술패권전",
-  "뉴욕증시,美·中반도체훈풍에상승마감",
-  "美증시,반도체주반등에나스닥1.5%↑…마이크론·애플85억달러메모...",
-  "[뉴욕마감]반도체랠리에일제히반등…나스닥1.48%↑",
   "AI반도체투자심리살아났다…HBM장비·PCB관련주도요동치나",
   "삼성전자,텍사스투자1330억달러로확대…첨단반도체공장3곳추가",
   "美기술주,마이크론-애플계약·中협력설에급등",
@@ -6001,7 +5993,15 @@
   "경남도재난CCTV4503대AI전환…18일광역관제가동",
   "“최첨단반도체빼고중국에팔겠다”…트럼프·베선트가꺼낸반도체...",
   "가장빠른메모리가최고?…SK하이닉스가찾은AI서비스별‘정답’",
-  "티머니모빌리티해킹,결제내역8.6만건유출"
+  "티머니모빌리티해킹,결제내역8.6만건유출",
+  "최태원·노소영‘재산분할’재상고24일선고",
+  "네이버,AI에이전트로쿠팡추격...오픈마켓강점살리나",
+  "\"파쇄기소용없나\"...소름돋는'AI복원능력'[앵커리포트]",
+  "SK하이닉스,고객맞춤형HBM개발역량강화",
+  "[AI가이드]AI가연판도라의상자,누가닫을것인가",
+  "오픈AI'스카이다이브',로봇제어에활용한다",
+  "8면/중국군,비밀기지에엔비디아칩배치시도…“동남아대신한국·유...",
+  "'온통대전'에이어'공주페이'도해킹추정공격당해"
  ],
  "recent_sigs": [
   [
@@ -6927,9 +6927,17 @@
   [
    "2026-12-17T17:06:35.296621+09:00",
    "30대 태풍에 법조계 보험사에 없이 변호사 부부 승소한 챗GPT로"
+  ],
+  [
+   "2026-12-17T17:10:26.003840+09:00",
+   "로봇 활용한다 제어에 스카이다이브"
+  ],
+  [
+   "2026-12-17T17:10:26.003840+09:00",
+   "해킹추정 이어 공주페이 공격 온통대전 당해"
   ]
  ],
- "last_run": "2026-12-17T17:08:33.536692+09:00",
+ "last_run": "2026-12-17T17:10:49.337874+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
