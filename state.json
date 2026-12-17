@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2321132",
-  "http://www.dailypop.kr/news/articleView.html?idxno=105846",
-  "https://www.thelec.kr/news/articleView.html?idxno=66932",
-  "https://platum.kr/archives/300126",
-  "https://www.dizzotv.com/site/data/html_dir/2026/12/16/2026121680143.html",
-  "https://www.dizzotv.com/site/data/html_dir/2026/12/16/2026121680133.html",
-  "https://www.edaily.co.kr/News/Read?newsId=03939286645679176&mediaCodeNo=257",
-  "https://www.seoul.co.kr/news/economy/IT/2026/12/16/20261216500228?wlog_tag3=naver",
-  "https://platum.kr/archives/300343",
   "https://biz.heraldcorp.com/article/10971588",
   "https://news.tf.co.kr/read/economy/2401907.htm",
   "http://www.fins.co.kr/news/articleView.html?idxno=110999",
@@ -2999,18 +2990,18 @@
   "https://www.ilovepc.co.kr/news/articleView.html?idxno=61702",
   "https://www.joongang.co.kr/article/25488368",
   "https://www.peoplewatch.co.kr/article/view/ppw202612170007",
-  "https://www.yna.co.kr/view/AKR20261217043100017?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261217043100017?input=1195m",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3784770",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096199",
+  "https://idsn.co.kr/news/view/1065573406139302",
+  "https://www.betanews.net/article/view/beta202612170038",
+  "https://www.youthdaily.co.kr/news/article.html?no=231290",
+  "https://www.cstimes.com/news/articleView.html?idxno=732315",
+  "https://www.ezyeconomy.com/news/articleView.html?idxno=242962",
+  "https://www.dt.co.kr/article/12101101",
+  "https://news.jtbc.co.kr/article/NB12333417?influxDiv=NAVER"
  ],
  "seen_titles": [
-  "대전서구10대뉴스…민선9기출범·현장행정주목",
-  "[현장POP]단청키보드에왕실어보까지…박물관마다다른'굿즈의변신...",
-  "세미파이브\"ASIC설계플랫폼으로K-반도체밸류체인연결\"",
-  "AWS,팀이함께쓰는AI코딩에이전트작업공간'공유키로크루'공개",
-  "카카오,에이전틱커머스시동...GS25·아디다스등14개사와첫발",
-  "두나무,'AI기반암호분석과비트코인안전성'보고서발간",
-  "AI비서도'젠지'공략…오픈AI,성수동에첫팝업스토어",
-  "“카톡프사바꿨네?”괜히민망했다면…이제‘조용히’바꾸세요",
-  "데이터밖으로못내보내는기업도클로드쓴다,AWS·앤트로픽온프레...",
   "코스피,장초반4900선붕괴딛고5030선마감…삼전·하이닉스반등[...",
   "급락딛고5000선되찾은코스피…코스닥은로봇주에발목",
   "금감원,보험모집감독반신설…보험부문주요보직교체",
@@ -6001,7 +5992,16 @@
   "[디지털포스트모닝픽]'해킹'도미노...10월까지신고1021건,유출703...",
   "엔비디아칩2700억어치트레일러째털렸다…美경찰,고속도로서추격",
   "프라다·구찌까지해킹표적…명품업계덮친사이버리스크",
-  "올해주요해킹사건유형1위는'공급망침해'"
+  "올해주요해킹사건유형1위는'공급망침해'",
+  "대구시서구청,서구자원봉사자대회개최...자원봉사유공자49명표창",
+  "수원시,중규모돔구장건립후보지공모1차평가통과",
+  "문체부·관광공사,우수관광벤처시상…2011년부터관광기업2000여곳...",
+  "아르고,챗GPT-클로드등생성형AI서비스연동",
+  "\"AI에이전트와함께하는새해결심\"…성수동에'닷츠'팝업'닷생본부...",
+  "삼전닉스,美반도체주급등에동반강세",
+  "KT,AI위험요소592개로분류…안전성평가체계강화",
+  "트럼프“첨단반도체외중국과협력할의향”…시진핑과북한문제도...",
+  "'2700억원'엔비디아칩트럭째털렸다…고속도로한복판서회수"
  ],
  "recent_sigs": [
   [
@@ -6709,7 +6709,7 @@
    "유형 1위는 주요 올해 침해 해킹사건 공급망"
   ]
  ],
- "last_run": "2026-12-17T09:40:51.130659+09:00",
+ "last_run": "2026-12-17T09:42:35.300428+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
