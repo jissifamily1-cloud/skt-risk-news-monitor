@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mediatoday.co.kr/news/articleView.html?idxno=339182",
-  "https://www.e-science.co.kr/news/articleView.html?idxno=142521",
-  "http://www.iminju.net/news/articleView.html?idxno=174271",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=246049",
-  "https://www.ekn.kr/web/view.php?key=20261217029494513",
-  "http://www.efnews.co.kr/news/articleView.html?idxno=134869",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3785087",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=246050",
   "https://www.segye.com/newsView/20261217510747?OutUrl=naver",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007292",
   "https://www.joongangenews.com/news/articleView.html?idxno=571791",
@@ -2999,17 +2991,17 @@
   "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890080.html",
   "http://coinreaders.com/279585",
   "https://dealsite.co.kr/articles/174876",
-  "https://www.safetimes.co.kr/news/articleView.html?idxno=248680"
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=248680",
+  "https://www.etnews.com/20261217000296",
+  "https://www.techm.kr/news/articleView.html?idxno=158375",
+  "https://en.yna.co.kr/view/AEN20261218001000315?input=2106m",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210305",
+  "https://www.dailian.co.kr/news/view/1728892/?sc=Naver",
+  "https://www.sedaily.com/article/20128053",
+  "http://www.beyondpost.co.kr/view.php?ud=2026121807013547762aaae0046f_30",
+  "https://biz.sbs.co.kr/article_hub/20000353601?division=NAVER"
  ],
  "seen_titles": [
-  "우리은행해킹사고…개인정보1만4,175건노출,직원정보가94.8%",
-  "[속보]우리은행해킹,개인정보1만4175건유출…대부분직원정보",
-  "KT스튜디오지니,구글과영화·드라마제작에생성형AI도입",
-  "쿤텍·과기정통부·IITP,해킹당한로봇도다시회복시켜임무투입시킨...",
-  "AI·전장수요맞물린시스템반도체…파운드리·설계주상승탄력받나",
-  "삼성전기6.8조·LG이노텍3조…AI반도체기판'공급난'에증설본격화",
-  "암호체계무력화위협…\"양자내성암호전환,생체·금융·의료정보세분...",
-  "충남공주시,'공주페이'운영대행사시스템이상접근에긴급대응",
   "우리·SC제일은행도개인정보유출…은행권보안망또뚫렸다",
   "사업자대출용도외유용사후점검확대,오피스텔담보시설자금대출로...",
   "최종현학술원,한국우주산업경쟁력강화방안제시",
@@ -6001,7 +5993,15 @@
   "美러트닉한마디에…11.8%뛴엔비디아,‘시총톱3’복귀",
   "[시세]엔비디아11.8%급등",
   "산은,해킹직후맞는정기인사…보안수장위상달라질까",
-  "[오늘의주요일정·18일]서울북부지법,'호별방문'혐의김동욱도봉구..."
+  "[오늘의주요일정·18일]서울북부지법,'호별방문'혐의김동욱도봉구...",
+  "SK텔링크,사업본부묶은'운영총괄'신설…SKT자회사경영효율화속도",
+  "[2026수첩을덮으며]통신사,AI인프라기업으로도약...6G도시동",
+  "(EDITORIALfromKoreaHeraldonDec.18)",
+  "[오픈AI패널토론]AI해킹시대생존전략…선제적취약점점검부터사...",
+  "AI거품론에짓눌렸던반도체주급등…나스닥4.14%↑",
+  "“1GWAIDC건설에36조생산유발·2.5조세수유발효과”",
+  "엔비디아11.74%,필라델피아반도체지수8.24%↑...반도체주,일제히급...",
+  "은행권해킹또'비상'…금융위,22일5대지주·은행소집"
  ],
  "recent_sigs": [
   [
@@ -6319,9 +6319,21 @@
   [
    "2026-12-18T07:06:15.844577+09:00",
    "혐의 방문 호별 도봉구 김동욱 서울북부지법"
+  ],
+  [
+   "2026-12-18T07:08:15.793277+09:00",
+   "1GW AIDC 5조 세수유발 생산유발 효과 36조 건설에"
+  ],
+  [
+   "2026-12-18T07:08:15.793277+09:00",
+   "반도체주 일제히 필라델피아반도체지수"
+  ],
+  [
+   "2026-12-18T07:08:15.793277+09:00",
+   "22일 지주 은행권 은행 비상 금융위 소집 5대"
   ]
  ],
- "last_run": "2026-12-18T07:06:51.819035+09:00",
+ "last_run": "2026-12-18T07:08:42.304685+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
