@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hani.co.kr/arti/international/china/1292315.html",
-  "https://www.edaily.co.kr/News/Read?newsId=03358726645678848&mediaCodeNo=257",
-  "https://www.industrynews.co.kr/news/articleView.html?idxno=91636",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3784158",
-  "https://www.joongangenews.com/news/articleView.html?idxno=571401",
-  "https://www.kukinews.com/article/view/kuk202612160162?mtm_campaign=naver",
-  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5236743",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599711355961",
-  "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89755",
-  "https://www.sedaily.com/article/20127514",
-  "http://www.yonhapnewstv.co.kr/news/MYH202612161658279Jt",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723137",
   "https://www.segye.com/newsView/20261215516022?OutUrl=naver",
   "https://www.starnewskorea.com/sports/2026/12/16/2026121614242190341",
@@ -2999,20 +2988,20 @@
   "https://www.sedaily.com/article/20127823",
   "https://www.sedaily.com/article/20127821",
   "https://www.sedaily.com/article/20127822",
-  "https://www.newspim.com/news/view/20261217000437"
+  "https://www.newspim.com/news/view/20261217000437",
+  "https://www.mk.co.kr/article/12236478",
+  "https://www.etnews.com/20261217000180",
+  "https://www.bloter.net/news/articleView.html?idxno=681633",
+  "https://www.mediafine.co.kr/news/articleView.html?idxno=97063",
+  "https://www.yna.co.kr/view/AKR20261217070600009?input=1195m",
+  "https://www.fnnews.com/news/202612171030419296",
+  "https://zdnet.co.kr/view/?no=20261217102555",
+  "https://www.redian.org/news/articleView.html?idxno=257855",
+  "https://www.chosun.com/international/us/2026/12/17/MCP2QQAZXRBSTGJUX53SKPA6AI/",
+  "https://www.betanews.net/article/view/beta202612170070",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=454685"
  ],
  "seen_titles": [
-  "“엔비디아,중국판매허용된AI반도체도공급중단”",
-  "류제명차관\"모두의AI,토큰비용해외유출막고데이터선순환\"",
-  "K-에듀파인사업공정성논란속,계약재개…경찰수사는이제막'시작...",
-  "대전직업계고학생70명,지역기업취업…'희망인재'로첫발",
-  "카카오톡,사진·동영상검색부터프로필까지개편…AI서비스도강화",
-  "충동구매줄고광고효과‘뚝’?…AI대리쇼핑에복잡해진이커머스셈...",
-  "'모두의AI'오류잇따라…이대통령\"국민과국가입장에서봐달라\"",
-  "최태원동거인김희영측,'SK하이닉스반도체중국중개의혹'보도매...",
-  "AI고민깊어진2026년...'올해의단어'로들여다본AI이슈",
-  "성수한복판에뜬챗GPT‘닷츠’…오픈AI,일상속AI경험확대",
-  "미중정상한반도논의…반도체협력·휴전연장",
   "홈쇼핑연계편성15.1%감소…방미통위,자율규제강화",
   "데이터센터기업5곳탄소배출,1년새25%‘껑충’",
   "'구장입장수익3%를이웃에게'KT남다른수원사랑,취약계층·독립야...",
@@ -6001,7 +5990,18 @@
   "트럼프“中에반도체수출의향”…무역휴전연장은불발",
   "대기업36%뛸때중소는7%…영업이익률격차‘역대최대’",
   "韓스타트업AGL,어떻게구글·애플·트립닷컴을뚫었나",
-  "[특징주]안랩,전날낙폭하루만에만회…15%대급등"
+  "[특징주]안랩,전날낙폭하루만에만회…15%대급등",
+  "나태주,베트남냐짱서갈라디너쇼…K-트로트알리고기부까지",
+  "SDT-한양대,GPU·QPU결합양자컴퓨팅실습교육",
+  "'피지컬AI정조준'삼성·LG전자…낙수효과노리는K-로봇소부장",
+  "뉴욕증시,AI반도체주급반등에일제히상승…나스닥1.48%↑",
+  "미중AI패권다툼에중국기업\"총알받이되란말이냐\"우려",
+  "구글,보안특화AI'제미나이티타늄'공개…취약점100건발견",
+  "중앙은행들은왜현금챙기라고할까…AI에물었더니",
+  "KT,'2026책임감있는AI리포트'발간...AI리스크관리체계정비",
+  "트럭째도난당한2700억엔비디아칩…美경찰,추격끝에회수",
+  "최종현학술원,'한국의우주잠재력과미래전략'공개콘퍼런스개최",
+  "안랩주가장중11%대올라,잇단해킹에보안주강세"
  ],
  "recent_sigs": [
   [
@@ -6867,9 +6867,17 @@
   [
    "2026-12-17T10:40:32.125955+09:00",
    "대기업 영업이익률 격차 중소는 역대"
+  ],
+  [
+   "2026-12-17T10:42:21.879003+09:00",
+   "잠재력과 미래전략 공개 한국의 개최 콘퍼런스 최종현학술원 우주"
+  ],
+  [
+   "2026-12-17T10:42:21.879003+09:00",
+   "잇단 강세 해킹에 주가 안랩 올라 보안주 장중"
   ]
  ],
- "last_run": "2026-12-17T10:40:54.138840+09:00",
+ "last_run": "2026-12-17T10:42:45.039737+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
