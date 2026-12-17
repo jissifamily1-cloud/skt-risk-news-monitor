@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261216_0003912095",
-  "https://www.hankyung.com/article/2026121646471",
-  "https://www.aitimes.com/news/articleView.html?idxno=218505",
-  "https://www.aitimes.kr/news/articleView.html?idxno=43265",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065602851003417",
-  "https://imnews.imbc.com/replay/2026/nwtoday/article/10000910_37012.html",
-  "https://www.hellot.net/news/article.html?no=117237",
-  "https://www.newsis.com/view/NISX20261216_0003911828",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=907045",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000094344",
   "https://www.thebigdata.co.kr/view.php?ud=2026121617362775229aeda69934_23",
   "https://www.edaily.co.kr/News/Read?newsId=04519846645679176&mediaCodeNo=257",
   "http://www.newslock.co.kr/news/articleView.html?idxno=142760",
@@ -2999,19 +2989,19 @@
   "http://coinreaders.com/279354",
   "https://www.techm.kr/news/articleView.html?idxno=158435",
   "https://www.womentimes.co.kr/news/articleView.html?idxno=108917",
-  "https://www.peoplewatch.co.kr/article/view/ppw202612170013"
+  "https://www.peoplewatch.co.kr/article/view/ppw202612170013",
+  "http://www.dailypop.kr/news/articleView.html?idxno=105913",
+  "https://www.slist.kr/news/articleView.html?idxno=790536",
+  "https://sports.khan.co.kr/article/202612171135003?pt=nv",
+  "https://www.sportsseoul.com/news/read/1657195",
+  "https://www.joongang.co.kr/article/25488419",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3784945",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4450096",
+  "https://biz.chosun.com/stock/stock_general/2026/12/17/7DOKJAPAOJDLVP7WOVKIA4OB4A/",
+  "https://biz.sbs.co.kr/article_hub/20000353417?division=NAVER",
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564928"
  ],
  "seen_titles": [
-  "방미통위,SK브로드밴드법인분할조건부허가…8700억원추가투자...",
-  "최태원\"대한민국경제에남은시간은5년,AI생산하는나라로바뀌어...",
-  "방미통위출범후첫종편재승인…MBN5년연장",
-  "최태원\"이젠AI네이티브…기업존재방식싹바뀔것\"",
-  "구글,맥용제미나이'컴퓨터유즈'무료제공...한국도포함",
-  "더적은에너지로더뛰어난코딩성능구현…깃허브'코파일럿퓨전',...",
-  "SK인텔릭스,웰니스로봇에AI경쟁력입증…나무엑스기술력인정받았...",
-  "또진화한AI비서‥말만해도메일·코딩'척척'",
-  "[AW2027프리뷰]에이딘로보틱스,힘·촉각센싱기반휴머노이드자동...",
-  "손준기의원,원주미래산업진흥원운영비지적…\"당초두배\"",
   "방미통위,SK브로드밴드법인분할조건부허가…8700억원추가투자이...",
   "최태원\"한국경제에남은시간5년\"경고…AI중심성장모델전환제안",
   "스토어링크‘GEO링크’공식출시...AI답변언급률측정·개선",
@@ -6001,7 +5991,17 @@
   "[보안·소비자]추수감사절올스테이트전산마비,범인은‘AI공격’이...",
   "LG유플러스,IPTV·로밍경쟁력강화...'유플러스TV스탠드'선봬",
   "LG유플러스,집안곳곳에서즐기는IPTV'U+tv스탠드'출시",
-  "엔비디아·구글·삼성출신이경영진으로…정의선'인재영입'공식달라..."
+  "엔비디아·구글·삼성출신이경영진으로…정의선'인재영입'공식달라...",
+  "\"앱없어도된다\"…모두의AI3종,첫날과부하딛고'시장선점'경쟁...",
+  "삼성,후라도170만달러·디아즈140만달러재계약…우승주역잡았다",
+  "나태주,안성훈이어‘아시아밋더케이스타2027’두번째주자…...",
+  "[공식]후라도170만‘동결’-디아즈140만‘삭감’…삼성,핵심외인...",
+  "우승주역후라도-디아즈,프로야구삼성과재계약완료",
+  "대전교통공사,첫도전서'지역사회공헌인정기관'…나눔성과인정",
+  "크레이머\"앤트로픽장기성장성낙관…매수는주가조정이후에\"",
+  "코스피,상승폭줄여5130선등락…외국인‘팔자’전환",
+  "\"아직빙산의일각\"美민주,엔비디아조사확대시사",
+  "트럭째도난당한2700억원어치엔비디아칩美고속도로서찾아"
  ],
  "recent_sigs": [
   [
@@ -7003,9 +7003,13 @@
   [
    "2026-12-17T11:36:17.035468+09:00",
    "영입 정의선 인재 달라 구글 삼성 출신이 경영진으로"
+  ],
+  [
+   "2026-12-17T11:38:15.197164+09:00",
+   "된다 시장 없어도 딛고 경쟁 모두의 선점 과부하 3종 첫날"
   ]
  ],
- "last_run": "2026-12-17T11:36:33.456745+09:00",
+ "last_run": "2026-12-17T11:38:35.625610+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
