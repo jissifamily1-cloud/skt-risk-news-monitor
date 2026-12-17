@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sidae.com/article/2026121713283855519",
-  "https://www.huffingtonpost.kr/article/263013",
-  "https://www.tokenpost.kr/news/economy/456922",
-  "https://www.kado.net/news/articleView.html?idxno=2092168",
-  "http://www.srtimes.kr/news/articleView.html?idxno=220663",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=895589",
-  "https://www.fnnews.com/news/202612171351132837",
-  "https://www.the-today.com/news/articleView.html?idxno=95281",
-  "https://www.ibabynews.com/news/articleView.html?idxno=158443",
-  "https://www.pointe.co.kr/news/articleView.html?idxno=89485",
   "https://www.sidae.com/article/2026121714492467166",
   "https://www.kbanker.co.kr/news/articleView.html?idxno=226701",
   "https://www.econovill.com/news/articleView.html?idxno=761295",
@@ -2999,19 +2989,19 @@
   "https://www.wikitree.co.kr/articles/1184275",
   "https://www.mt.co.kr/industry/2026/12/18/2026121808332471067",
   "https://it.chosun.com/news/articleView.html?idxno=3000000003683",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515551"
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515551",
+  "https://www.eroun.net/news/articleView.html?idxno=99516",
+  "https://www.ngonews.kr/news/articleView.html?idxno=246459",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723634",
+  "https://www.ajunews.com/view/20261218084918981",
+  "http://www.newsprime.co.kr/news/article.html?no=759760",
+  "https://news.bbsi.co.kr/news/articleView.html?idxno=4125538",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=454792",
+  "https://www.etoday.co.kr/news/view/2662501",
+  "https://www.yna.co.kr/view/AKR20261218026100072?input=1195m",
+  "https://www.jasm.co.kr/news/view/328547/?sc=Naver"
  ],
  "seen_titles": [
-  "에코프로,미래먹거리'5대중점기술'사업화속도",
-  "카카오,톡톡박사·비즈니스커넥트이어'하츠'공개추진",
-  "데이터브릭스,기업가치2360억달러…40억달러투자유치",
-  "AI가바꾼보안지형,\"공격자수준방어도구갖춰야\"",
-  "우리은행도,SC제일은행도뚫렸다:이번엔고객입출금계좌번호까지...",
-  "뇌질환치료제·뇌-컴퓨터연결기술본격화...a16z빅아이디어2027③",
-  "\"1GWAI데이터센터건설시35조생산유발\"…동해에짓기만해도강원...",
-  "SC제일은행,해킹에고객236명정보유출",
-  "봉이랩스,메타주도AI에이전트생태계합류…통신거래자동화",
-  "[단독]'PASS신분증'존폐결정내년으로…안면인증도입도검토",
   "금속노조,HD현대重에외국인근로자특별교섭요구",
   "[보험트렌드]DB손해보험,경산시와지역창업생태계활성화업무협약...",
   "양극재넘어전고체·반도체·환경까지…에코프로,R&D성과실적연결...",
@@ -6001,7 +5991,17 @@
   "가상화폐도둑질도역대급…북한해커소행으로의심되는금액이무려",
   "삼성전자,엔비디아'지포스나우'에HDR10+첫적용",
   "악재딛고엔비디아12%급등…한달만에최대상승폭",
-  "해킹막는양자암호통신시대…통신장비주부활의날갯짓"
+  "해킹막는양자암호통신시대…통신장비주부활의날갯짓",
+  "윤준병의원,'여론조사가상번호중복발급차단법'대표발의",
+  "앤트로픽다니엘라아모데이,미국최고자수성가여성부호등극",
+  "비트코인8%뛰었는데공포지수는5…시장은왜여전히얼어붙었나",
+  "[마켓프리뷰]美마이크론실적발표영향권…코스피,5100대사수할까",
+  "한국첨단소재,양자내성보안'퀀텀세이프'에지갑권한감시기능추가",
+  "AI·양자컴퓨팅시대개인정보보호기술개발강화",
+  "하나증권\"미국엔비디아주가급등,삼성전자SK하이닉스훈풍기대\"",
+  "美상무장관러트닉,엔비디아청문회서시종일관'남탓'[종합]",
+  "로비비8배늘리고관료퇴출압박…엔비디아의수출통제허물기",
+  "올해가상화폐해킹사상최대13조원...\"북한86%차지\""
  ],
  "recent_sigs": [
   [
@@ -6583,9 +6583,13 @@
   [
    "2026-12-18T08:54:29.781212+09:00",
    "급등 만에 상승폭 악재 딛고"
+  ],
+  [
+   "2026-12-18T08:56:15.806574+09:00",
+   "관료 퇴출 엔비디아의 허물기 로비비 늘리고 압박 수출통제 8배"
   ]
  ],
- "last_run": "2026-12-18T08:54:51.741333+09:00",
+ "last_run": "2026-12-18T08:56:37.524663+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
