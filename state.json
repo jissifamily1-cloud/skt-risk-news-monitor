@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.segye.com/newsView/20261217510747?OutUrl=naver",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007292",
-  "https://www.joongangenews.com/news/articleView.html?idxno=571791",
-  "https://www.asiaa.co.kr/news/articleView.html?idxno=276578",
-  "https://www.bloter.net/news/articleView.html?idxno=681665",
-  "https://www.kfenews.co.kr/news/articleView.html?idxno=670213",
   "https://www.wolyo.co.kr/news/articleView.html?idxno=322297",
   "https://www.nocutnews.co.kr/news/6623370",
   "https://www.ggilbo.com/news/articleView.html?idxno=1200285",
@@ -2999,15 +2993,15 @@
   "https://www.dailian.co.kr/news/view/1728892/?sc=Naver",
   "https://www.sedaily.com/article/20128053",
   "http://www.beyondpost.co.kr/view.php?ud=2026121807013547762aaae0046f_30",
-  "https://biz.sbs.co.kr/article_hub/20000353601?division=NAVER"
+  "https://biz.sbs.co.kr/article_hub/20000353601?division=NAVER",
+  "https://www.slist.kr/news/articleView.html?idxno=790693",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/10001481_37012.html",
+  "https://www.ytn.co.kr/_ln/0104_202612180705084749",
+  "https://biz.sbs.co.kr/article_hub/20000353602?division=NAVER",
+  "https://www.dailian.co.kr/news/view/1728797/?sc=Naver",
+  "https://www.dailian.co.kr/news/view/1728722/?sc=Naver"
  ],
  "seen_titles": [
-  "우리·SC제일은행도개인정보유출…은행권보안망또뚫렸다",
-  "사업자대출용도외유용사후점검확대,오피스텔담보시설자금대출로...",
-  "최종현학술원,한국우주산업경쟁력강화방안제시",
-  "KT,AI위험592개로세분화…에이전틱·피지컬AI까지안전성검증",
-  "[속보]우리은행도AI해킹당해…직원등개인정보1만4175건유출",
-  "KISA·현대해상,중소기업해킹피해줄인다…보안기술에보험결합",
   "우리은행·SC제일은행도해킹피해…은행권정보유출잇따라",
   "SK텔레콤7만1,700원…전화·문자AI서비스출시,주가는소폭하락",
   "[똑똑한쇼핑]스타필드빌리지청주,롯데백화점,이마트,NS홈쇼핑,KT알...",
@@ -6001,7 +5995,13 @@
   "AI거품론에짓눌렸던반도체주급등…나스닥4.14%↑",
   "“1GWAIDC건설에36조생산유발·2.5조세수유발효과”",
   "엔비디아11.74%,필라델피아반도체지수8.24%↑...반도체주,일제히급...",
-  "은행권해킹또'비상'…금융위,22일5대지주·은행소집"
+  "은행권해킹또'비상'…금융위,22일5대지주·은행소집",
+  "코스피,美반도체주급등훈풍부나…日금리결정변수",
+  "3부오늘의주요뉴스",
+  "미상무\"수출통제부실은베선트책임\"...공화·민주초당적'질타'",
+  "정진완우리은행장\"AI악용해킹,2차인증까지우회…원점서재점검\"",
+  "해킹피해전액보상약속,그이후는[기자수첩-금융]",
+  "해킹공포에보안ETF‘들썩’…TIGER4년독점깨지나"
  ],
  "recent_sigs": [
   [
@@ -6331,9 +6331,21 @@
   [
    "2026-12-18T07:08:15.793277+09:00",
    "22일 지주 은행권 은행 비상 금융위 소집 5대"
+  ],
+  [
+   "2026-12-18T07:10:54.101968+09:00",
+   "정진완 악용 2차 인증까지 우리은행장 원점서 재점검 우회"
+  ],
+  [
+   "2026-12-18T07:10:54.101968+09:00",
+   "이후는 보상 피해 약속 전액"
+  ],
+  [
+   "2026-12-18T07:10:54.101968+09:00",
+   "들썩 4년 독점 깨지나 공포에 ETF TIGER 보안"
   ]
  ],
- "last_run": "2026-12-18T07:08:42.304685+09:00",
+ "last_run": "2026-12-18T07:11:18.568523+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
