@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.topstarnews.net/news/articleView.html?idxno=16302714",
-  "https://www.e-science.co.kr/news/articleView.html?idxno=142466",
-  "https://www.dailian.co.kr/news/view/1728262/?sc=Naver",
-  "https://www.newspim.com/news/view/20261216000314",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453781",
-  "https://www.aitimes.com/news/articleView.html?idxno=218500",
-  "https://www.mk.co.kr/article/12235896",
-  "https://www.yna.co.kr/view/AKR20261217010151072?input=1195m",
-  "https://www.yna.co.kr/view/AKR20261216167000008?input=1195m",
-  "http://www.yonhapnewstv.co.kr/news/AKR20261217065910hki",
   "https://www.news1.kr/it-science/internet-platform/6389430",
   "https://www.yna.co.kr/view/AKR20261216174100005?input=1195m",
   "https://www.kyeonggi.com/article/20261217580003",
@@ -2999,19 +2989,19 @@
   "https://imnews.imbc.com/replay/2026/nw1700/article/10001366_36981.html",
   "https://www.ppss.kr/news/articleView.html?idxno=327209",
   "http://www.newsmaker.or.kr/news/articleView.html?idxno=187826",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515400"
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515400",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=637157",
+  "https://www.sisajournal-e.com/news/articleView.html?idxno=425841",
+  "https://www.news1.kr/industry/sb-founded/6390627",
+  "https://www.edaily.co.kr/News/Read?newsId=04132806645679504&mediaCodeNo=257",
+  "http://www.joseilbo.com/news/news_read.php?uid=582084&class=10",
+  "https://www.mstoday.co.kr/news/articleView.html?idxno=200831",
+  "https://ilyo.co.kr/?ac=article_view&entry_id=514125",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=454763",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741651",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210315"
  ],
  "seen_titles": [
-  "美전직의회·안보수장들\"中과조선경쟁하려면한국·일본과손잡아...",
-  "애플이마이크론에장기물량맡겼다…국내메모리주에미칠파장은?",
-  "뉴욕증시,美·中반도체훈풍에상승마감-[글로벌마감시황]",
-  "미국서트럭째도난당한2천7백억원어치엔비디아칩회수",
-  "트럼프\"시진핑과AI안전장치논의…비첨단반도체中과협력의향\"",
-  "앵그리버드?트럼프,시진핑에퍼준다?|그래도호재다!미·중AI반도...",
-  "파이벌스(PIEVERSE),언락3개월연기에업비트7%대반등…그래비티·센...",
-  "\"코파일럿,워크OS로진화...ERP·CRM에직접들어갈필요없다\"",
-  "반도체수출확대기대에관련주반등…주택건설주는심리위축에약세...",
-  "\"중국도탐내는두뇌\"트럼프가젠슨황감싸는이유",
   "하이퍼리퀴드'엔비디아무기한선물',주간거래량42억달러신기록…...",
   "'무역휴전'발표없는미중회담…반도체협력만강조?[증시전략]",
   "\"2027년시장최대위험요소는사이버공격\"...연일보안사고속출-[굿...",
@@ -6001,7 +5991,17 @@
   "우리은행·SC제일은행도해킹피해‥개인정보유출",
   "은행부터금융보안원까지줄줄이해킹…금융사130곳'보안관리미흡'",
   "전남테크노파크,AI솔루션33개사구축…지역기업AX전환성과공유",
-  "금융권보안투자확대불가피…지니언스·안랩등관련주주목을"
+  "금융권보안투자확대불가피…지니언스·안랩등관련주주목을",
+  "2026연말정산달라진혜택5가지…맞벌이·다자녀가구무엇을챙겨야...",
+  "스토어링크,SEO넘어GEO로···구독형솔루션에흑자승부수",
+  "지역中企육성거점에TP주목…\"기업키울역할·재정뒷받침필요\"(종...",
+  "SDT,한양대서GPU·QPU하이브리드양자컴퓨팅실습교육",
+  "세무사회,'모두의AI'통해세금상담부터신고까지연계추진",
+  "우리은행마저뚫렸다…4대시중은행모두AI해킹피해",
+  "냉장고까지파고든해킹…전기끊기고물류멈추는초연결사회의역설",
+  "우리은행·SC제일은행도개인정보유출,은행권해킹피해확산",
+  "우리·SC제일은행도해킹…개인정보유출",
+  "티머니모빌리티도해킹…결제내역8만6,734건·가맹점·임직원정보유..."
  ],
  "recent_sigs": [
   [
@@ -6951,9 +6951,21 @@
   [
    "2026-12-17T17:18:14.857250+09:00",
    "금융사 130곳 관리 은행부터 보안 금융보안원까지 줄줄이 미흡"
+  ],
+  [
+   "2026-12-17T17:22:14.738841+09:00",
+   "연계 세금 신고까지 상담부터 세무사회 모두의"
+  ],
+  [
+   "2026-12-17T17:22:14.738841+09:00",
+   "물류 초연결 냉장고까지 역설 전기 끊기고 파고든 멈추는 사회의"
+  ],
+  [
+   "2026-12-17T17:22:14.738841+09:00",
+   "티머니모빌리티도 정보 가맹점 8만6 임직원 결제내역 734건"
   ]
  ],
- "last_run": "2026-12-17T17:20:44.523348+09:00",
+ "last_run": "2026-12-17T17:22:38.950955+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
