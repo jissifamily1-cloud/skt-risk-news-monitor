@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790051.html",
-  "https://www.jemin.com/news/articleView.html?idxno=852459",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161459222590628",
-  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724875",
   "https://view.asiae.co.kr/article/2026121607043687561",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723276",
   "http://kor.theasian.asia/archives/426041",
@@ -2999,13 +2995,13 @@
   "http://www.yonhapnewstv.co.kr/news/MYH20261217193947m9e",
   "https://news.jtbc.co.kr/article/NB12333532?influxDiv=NAVER",
   "https://www.gukjenews.com/news/articleView.html?idxno=3785631",
-  "https://www.press9.kr/news/articleView.html?idxno=90433"
+  "https://www.press9.kr/news/articleView.html?idxno=90433",
+  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236964",
+  "https://zdnet.co.kr/view/?no=20261217194518",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261217194643k61",
+  "https://www.news1.kr/industry/general-industry/6390847"
  ],
  "seen_titles": [
-  "[뉴욕증시]AI반도체주강세…나스닥1.5%↑",
-  "삼성전자,美텍사스투자181조원으로확대…공장3곳추가건설",
-  "AI붐이부른‘가격역전’…기존범용DRAM가격이첨단HBM추월",
-  "오픈AI스카이다이브호평…소프트웨어경쟁구도흔드나",
   "수원시'스포츠·공연복합형중규모돔구장건립후보지공모'1차서류...",
   "[속보]삼성전자,美반도체공장에최대130조원추가투자",
   "삼성전자,美반도체투자181조승부수…메모리·파운드리총공세",
@@ -6001,7 +5997,11 @@
   "[이슈5]수능'AI커닝'6명,10년간응시제한…국내대학입학도불허...",
   "'이대통령에전화?'러트닉펄쩍…김정관메시지까지공개",
   "조성칠대전시의장,대전경찰청수사동준공축하…\"시민안전뒷받침\"",
-  "금융위,은행권연쇄해킹에5대지주·은행소집"
+  "금융위,은행권연쇄해킹에5대지주·은행소집",
+  "러트닉\"삼성지분요구,가짜뉴스\"…미여야,청문회서러트닉정조준",
+  "AIDC생산유발효과87%가지역에...연간6.8조원",
+  "금융위,'은행권해킹비상'에5대지주·은행소집",
+  "\"AI에게동물병원물었더니10곳중6곳이름안나와\"…이유는"
  ],
  "recent_sigs": [
   [
@@ -6875,9 +6875,13 @@
   [
    "2026-12-17T19:26:24.023299+09:00",
    "신속 다른 지연 수출허가 기업은 상무부 특혜 처리 심사"
+  ],
+  [
+   "2026-12-17T19:48:18.489761+09:00",
+   "동물병원 10곳 AI에게 물었더니 6곳 나와 이름 이유는"
   ]
  ],
- "last_run": "2026-12-17T19:46:35.364089+09:00",
+ "last_run": "2026-12-17T19:48:34.150335+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
