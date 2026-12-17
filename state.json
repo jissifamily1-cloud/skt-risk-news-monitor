@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087187",
-  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005985408",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000003531",
-  "https://www.newspim.com/news/view/20261216001054",
-  "https://www.consumernews.co.kr/news/articleView.html?idxno=770650",
-  "https://news.bbsi.co.kr/news/articleView.html?idxno=4125296",
-  "https://www.etoday.co.kr/news/view/2661730",
-  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005985407",
-  "https://www.sedaily.com/article/20127499",
-  "https://www.mt.co.kr/estate/2026/12/16/2026121615463971342",
   "https://www.gukjenews.com/news/articleView.html?idxno=3784120",
   "https://www.ajunews.com/view/20261216155051762",
   "https://www.etoday.co.kr/news/view/2661823",
@@ -2999,19 +2989,19 @@
   "https://view.asiae.co.kr/article/2026121614182889494",
   "https://www.welfarenews.net/news/articleView.html?idxno=213608",
   "https://www.ddaily.co.kr/page/view/2026121709565892141",
-  "https://www.ddaily.co.kr/page/view/2026121709542872611"
+  "https://www.ddaily.co.kr/page/view/2026121709542872611",
+  "https://www.fnnews.com/news/202612170931380756",
+  "https://www.sedaily.com/article/20127768",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3784802",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3784804",
+  "https://daily.hankooki.com/news/articleView.html?idxno=1436278",
+  "https://zdnet.co.kr/view/?no=20261217093818",
+  "https://www.newsis.com/view/NISX20261217_0003912529",
+  "https://www.joongang.co.kr/article/25488129",
+  "http://www.econonews.co.kr/news/articleView.html?idxno=448780",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=301345"
  ],
  "seen_titles": [
-  "[파수AI리스크]조규곤,암호체계전환·AI확장…데이터보호부담",
-  "[집중취재]안팎으로위기맞은K-자동차…정부·기업돌파구마련총력",
-  "[마감]코스피0.6%반등,5000선사수…반도체저가매수",
-  "[일본증시]닛케이,0.28%하락...장중1300엔급락후낙폭축소",
-  "금감원,부서장22명승진...회계감리20년만에3개국으로확대",
-  "신한금융,스틸리언과금융보안경쟁력강화협력",
-  "금감원,금융권보안전담국신설⋯부서69개로확대",
-  "매일경제TV뉴스M주요뉴스(12월16일수요일)",
-  "AI에해킹비용급락…외주개발시스템이새보안뇌관",
-  "한화건설부문,데이터센터시장공략강화…전력·냉각기술개발",
   "의령군,군정사상최초여성국장2명동시발탁",
   "AI에이전트에엇갈린배달플랫폼...요기요는'열고'쿠팡이츠·배민은...",
   "카카오,사업자용AI연동플랫폼출시…GS25·요기요14개사협업",
@@ -6001,7 +5991,17 @@
   "최태원\"韓,남은시간5년…제조업국가서벗어나지능수출로진화하...",
   "[현장+]AI는누구를위해발전하는가...장애인없는기술혁신은또다...",
   "KT,2027년AI5대과제제시…에이전트권한·피지컬AI안전",
-  "대교에듀베이션,학원문자발송안전성높인다"
+  "대교에듀베이션,학원문자발송안전성높인다",
+  "“보물찾기부터불꽃쇼까지”…서울랜드,크리스마스맞이특별행사...",
+  "“AI에이전트권한관리·피지컬AI시스템안전성확보중요”",
+  "세종시사회서비스원,'집집마다!가치같이!'돌봄서비스82건지원",
+  "김대권수성구청장,지역사회보장협의체성과공유·기부자감사행사개...",
+  "도로공사,고속도로휴게소운영정책'대수술'…서비스혁신가속",
+  "에코프로,5대중점기술내년사업화…양극재·전고체등",
+  "AI가장보고결제까지…산업연\"플랫폼광고수익기반흔들릴수도\"",
+  "앤트로픽창업자“AI특이점,올여름이미시작”…전문가들은“아직...",
+  "KT스튜디오지니,구글과손잡고영화·드라마제작에생성형AI활용확...",
+  "[기술기고]바이낸스해킹으로본DNS보안의역할"
  ],
  "recent_sigs": [
   [
@@ -6763,9 +6763,13 @@
   [
    "2026-12-17T10:00:42.732114+09:00",
    "대교에듀베이션 높인다 문자 안전성 학원 발송"
+  ],
+  [
+   "2026-12-17T10:02:18.303802+09:00",
+   "보안의 역할 바이낸스 DNS 해킹으로"
   ]
  ],
- "last_run": "2026-12-17T10:01:04.460607+09:00",
+ "last_run": "2026-12-17T10:02:39.118621+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
