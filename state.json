@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "http://www.joseilbo.com/news/news_read.php?uid=581959&class=17",
-  "https://www.ggilbo.com/news/articleView.html?idxno=1200011",
-  "https://www.straightnews.co.kr/news/articleView.html?idxno=317868",
-  "https://biz.sbs.co.kr/article_hub/20000353213?division=NAVER",
-  "https://www.kgnews.co.kr/news/article.html?no=924104",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514823",
-  "http://www.thevaluenews.co.kr/news/view.php?idx=204451",
-  "https://www.ajunews.com/view/20261216140723200",
-  "https://www.boannews.com/news/articleView.html?idxno=148042",
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7199189",
   "http://www.thevaluenews.co.kr/news/view.php?idx=204447",
   "https://www.insnews.co.kr/news/articleView.html?idxno=94461",
   "https://www.fnnews.com/news/202612161411510515",
@@ -2999,19 +2989,19 @@
   "https://www.ekn.kr/web/view.php?key=20261217024564492",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000094425",
   "https://www.news1.kr/industry/general-industry/6389649",
-  "http://www.journalist.or.kr/news/article.html?no=62322"
+  "http://www.journalist.or.kr/news/article.html?no=62322",
+  "https://www.segye.com/newsView/20261217503935?OutUrl=naver",
+  "https://www.hankyung.com/article/2026121754046",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=895173",
+  "https://www.g-enews.com/view.php?ud=20261217090621361044093b5d4e_1",
+  "https://www.insight.co.kr/news/586471",
+  "https://biz.chosun.com/international/international_economy/2026/12/17/HSI742CDE5B5NKNQSDV2FL5WKM/",
+  "https://biz.chosun.com/stock/stock_general/2026/12/17/LYCE3OXRKBBLPBTU73M5XE6OCY/",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210291",
+  "http://www.worktoday.co.kr/news/articleView.html?idxno=93935",
+  "https://www.slist.kr/news/articleView.html?idxno=790488"
  ],
  "seen_titles": [
-  "애리조나로는부족했나…TSMC,삼성전자있는텍사스까지진출",
-  "온통대전AI로공격당해…정보1만2천여건유출가능성발생",
-  "[현장]AI가들춰낸수십년의'보안부채'…티오리\"기업보안투자달라...",
-  "\"AI,생산성높였지만고용·임금변화아직\"엔트로픽보고서",
-  "그라운드밖에서도따뜻한ktwiz,수원취약계층에사랑의온기전해",
-  "반도체·금융주로매수세…밸류업테마옥석가리기본격화",
-  "[유통레이더]CJ온스타일·놀유니버스·동원F&B,새가치창출…청년...",
-  "11년간몰랐던취약점도AI가찾아…티오리\"공식패치없다면임시대...",
-  "\"최저가집착하다보안망한다\"...소탐대실막는솔루션도입방법은?",
-  "SK인텔릭스,'나무엑스AI플랫폼'AI·SW기업경쟁력대상최우수상",
   "[제약레이더]큐리언트·동아제약·한독,성과잇따라…ADC병용임상·...",
   "금감원,금융시장변화맞춰조직개편…감독기능재정비",
   "\"토요일저녁강남서가족식사\"…네이버'버드'에맡겨봤다",
@@ -6001,7 +5991,17 @@
   "최종현학술원“한국우주개발,기술확보넘어국가전략으로전환해야",
   "트럼프\"첨단칩아니면중국과협력의향\"…시진핑과AI·북한논의",
   "\"정부,우주산업첫고객돼야…민간투자·해외진출마중물역할\"",
-  "방미통위첫종편재승인…MBN'역대최고점'5년연장"
+  "방미통위첫종편재승인…MBN'역대최고점'5년연장",
+  "'역대최대IPO'한달도안됐는데...앤트로픽,23조자금수혈…신용...",
+  "코스피,2%대상승해5100선…SK하이닉스4%↑",
+  "유럽도뚫은테슬라FSD…중국산상륙초읽기에韓완성차비상",
+  "[특징주]삼성전자·SK하이닉스,美반도체훈풍..'강세'",
+  "테슬라잡은삼성전자,美텍사스반도체투자최대180조원으로늘린다",
+  "美재무장관“수출금지한AI반도체,언젠가中에판매”",
+  "코스피,美반도체훈풍에3%상승출발",
+  "구글,사이버보안AI'제미나이티타늄'공개…48시간만에제로데이10...",
+  "LG유플러스,이동형IPTV'U+tv스탠드'출시…집안어디서나실시간방...",
+  "KT스튜디오지니,구글과손잡고AI영상제작확대…\"창작자의상상력..."
  ],
  "recent_sigs": [
   [
@@ -6639,9 +6639,13 @@
   [
    "2026-12-17T09:12:18.102998+09:00",
    "역대 연장 MBN 재승인 5년 최고점 종편"
+  ],
+  [
+   "2026-12-17T09:14:15.109253+09:00",
+   "창작자의 영상 제작 손잡고 구글과 KT스튜디오지니 확대 상상력 ~KT"
   ]
  ],
- "last_run": "2026-12-17T09:12:41.768759+09:00",
+ "last_run": "2026-12-17T09:14:34.024118+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
