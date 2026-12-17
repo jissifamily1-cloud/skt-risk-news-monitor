@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.thevaluenews.co.kr/news/view.php?idx=204447",
-  "https://www.insnews.co.kr/news/articleView.html?idxno=94461",
-  "https://www.fnnews.com/news/202612161411510515",
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2321242",
-  "https://daily.hankooki.com/news/articleView.html?idxno=1436141",
-  "https://www.seoul.co.kr/news/economy/2026/12/16/20261216500211?wlog_tag3=naver",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3783974",
-  "https://news.tf.co.kr/read/economy/2401855.htm",
   "https://www.econovill.com/news/articleView.html?idxno=761095",
   "https://www.nbntv.kr/news/articleView.html?idxno=341296",
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505001",
@@ -2999,17 +2991,17 @@
   "https://biz.chosun.com/stock/stock_general/2026/12/17/LYCE3OXRKBBLPBTU73M5XE6OCY/",
   "https://www.dailysecu.com/news/articleView.html?idxno=210291",
   "http://www.worktoday.co.kr/news/articleView.html?idxno=93935",
-  "https://www.slist.kr/news/articleView.html?idxno=790488"
+  "https://www.slist.kr/news/articleView.html?idxno=790488",
+  "https://www.news1.kr/industry/hotel-tourism/6389716",
+  "https://www.ppss.kr/news/articleView.html?idxno=327036",
+  "http://www.worktoday.co.kr/news/articleView.html?idxno=93936",
+  "https://biz.sbs.co.kr/article_hub/20000353213?division=NAVER",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741207",
+  "https://www.it-b.co.kr/news/articleView.html?idxno=91162",
+  "https://www.news1.kr/industry/general-industry/6389650",
+  "https://www.newdaily.co.kr/site/data/html/2026/12/17/2026121750050.html"
  ],
  "seen_titles": [
-  "[제약레이더]큐리언트·동아제약·한독,성과잇따라…ADC병용임상·...",
-  "금감원,금융시장변화맞춰조직개편…감독기능재정비",
-  "\"토요일저녁강남서가족식사\"…네이버'버드'에맡겨봤다",
-  "젠슨황불륜상대또…美의회서최소4명과혼외관계인정",
-  "업비트\"현기술로비트코인해킹사실상불가능\"…양자위협선제대응",
-  "하이퍼스케일부터엣지까지…한화건설부문,데이터센터사업확대",
-  "백성현논산시장,충남지방정부회의서한국국방연구원논산유치지지·...",
-  "두나무\"비트코인암호뚫기사실상불가능…GPU100만대동원해도279조...",
   "넥슨메이플스토리월드,3D·AI로창작의문턱낮춘다",
   "SK인텔릭스,'나무엑스'에이전틱AI플랫폼으로'대한민국AI·SW기업경...",
   "가톨릭관동대,2026학년도교양교육워크숍개최···AI융합교육성과...",
@@ -6001,7 +5993,15 @@
   "코스피,美반도체훈풍에3%상승출발",
   "구글,사이버보안AI'제미나이티타늄'공개…48시간만에제로데이10...",
   "LG유플러스,이동형IPTV'U+tv스탠드'출시…집안어디서나실시간방...",
-  "KT스튜디오지니,구글과손잡고AI영상제작확대…\"창작자의상상력..."
+  "KT스튜디오지니,구글과손잡고AI영상제작확대…\"창작자의상상력...",
+  "AI숙박·항공자동화부터K팝성지지도까지…올해빛낸관광벤처37곳",
+  "파주시,AI활용해재난취약계층대피안전망구축한다",
+  "SDT,한양대와양자컴퓨팅실습교육성료…산업형양자-AI인재양성확...",
+  "\"AI,생산성높였지만고용·임금변화아직\"엔트로픽보고서",
+  "“프라다등이탈리아고급패션브랜드에무더기사이버공격”",
+  "KT,AI윤리원칙지킨다…'2026책임감있는AI리포트'발간",
+  "SK구성원5%재능기부…SK프로보노,올해680개기업자문",
+  "오픈AIIPO'제동'…일부은행들'마통확대'에난색"
  ],
  "recent_sigs": [
   [
@@ -6643,9 +6643,17 @@
   [
    "2026-12-17T09:14:15.109253+09:00",
    "창작자의 영상 제작 손잡고 구글과 KT스튜디오지니 확대 상상력 ~KT"
+  ],
+  [
+   "2026-12-17T09:16:24.779312+09:00",
+   "SK 구성원 재능기부 기업 SK프로보노 680개 자문 올해"
+  ],
+  [
+   "2026-12-17T09:16:24.779312+09:00",
+   "난색 확대 마통 제동 은행들 IPO 일부"
   ]
  ],
- "last_run": "2026-12-17T09:14:34.024118+09:00",
+ "last_run": "2026-12-17T09:16:43.891993+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
