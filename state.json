@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://kr.aving.net/news/articleView.html?idxno=1818268",
-  "https://www.etnews.com/20261217000397",
-  "https://www.news1.kr/industry/general-industry/6390258",
-  "https://www.widedaily.com/news/articleView.html?idxno=306613",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3785219",
-  "https://www.widedaily.com/news/articleView.html?idxno=306614",
-  "https://www.theguru.co.kr/news/article.html?no=111210",
-  "https://www.newsis.com/view/NISX20261217_0003913055",
-  "https://kr.aving.net/news/articleView.html?idxno=1818295",
   "https://www.newsquest.co.kr/news/articleView.html?idxno=307353",
   "http://www.kdfnews.com/news/articleView.html?idxno=192427",
   "http://www.smedaily.co.kr/news/articleView.html?idxno=367684",
@@ -2999,18 +2990,18 @@
   "http://www.econonews.co.kr/news/articleView.html?idxno=448866",
   "https://www.news1.kr/it-science/cc-newmedia/6391093",
   "https://www.g-enews.com/view.php?ud=202612180906399917906806b77b_1",
-  "https://www.edaily.co.kr/News/Read?newsId=02168086645679832&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=02168086645679832&mediaCodeNo=257",
+  "https://www.mediapen.com/news/view/1145661",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3785917",
+  "http://www.beyondpost.co.kr/view.php?ud=20261218090726148846a9e4dd7f_30",
+  "https://www.cstimes.com/news/articleView.html?idxno=732502",
+  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284086",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=307563",
+  "https://www.news1.kr/it-science/cc-newmedia/6391096",
+  "https://www.ntoday.co.kr/news/articleView.html?idxno=131770",
+  "https://www.pointdaily.co.kr/news/articleView.html?idxno=330517"
  ],
  "seen_titles": [
-  "우리은행도AI해킹에개인정보유출…1만4175건피해",
-  "은행권해킹또터졌다…우리·SC제일은행개인정보유출",
-  "AIDC운영효과87%입지지역에남는다…\"2년안에공급가능한시설에...",
-  "[COMEUP2026BoothTour]NHN클라우드,\"서버값3~4배올라…스타트업은...",
-  "KT스튜디오지니,구글과AI영상제작협력",
-  "엔비디아이어아마존도수십억달러베팅…HBM이어레이저칩확보전",
-  "[특징주]래블업,AI에이전트토큰수요폭증속신제품모멘텀에장중...",
-  "대구광역시,UNIDO한국투자진흥사무소와협력...지자체첫양자사례",
-  "[특징주]세미파이브,美반도체훈풍·ASIC수주기대감에4거래일연속...",
   "애플,비전프로판매축소…헤드셋전망불투명",
   "\"중국,AI안전장치논의에미온적…정책방향미확정한듯\"",
   "[COMEUP2026BoothTour]中스튜디오폴딘,AI로게임CG부터드라마·영...",
@@ -6001,7 +5992,16 @@
   "KT,국가유공자어르신대상보이스피싱예방·AI활용실습교육",
   "\"AI통역부터환전까지\"…KTis,외국인특화KT플라자운영",
   "[김대호인물]여성최고의부자...엔트로픽\"다니엘라아모데이\"",
-  "삼성전자,엔비디아클라우드게임에'HDR10+'첫적용"
+  "삼성전자,엔비디아클라우드게임에'HDR10+'첫적용",
+  "출격앞둔‘신병더무비’신병즈,‘개콘’서웃음사냥",
+  "해남·장성·영암·화순군수,기본소득국비80%요구…지방비부담완화...",
+  "SKAI,제조피지컬AI도입위한데이터기반협력체계구축추진",
+  "앤트로픽다니엘라아모데이,美자수성가여성최고부호",
+  "[단독]미국의메모리반격…한국반도체패권시험대에",
+  "'지포스나우'에들어간삼성전자'초격차기술'…어떤게있나",
+  "KT,국가유공자에'모두의AI'이음큐브활용교육실시",
+  "'1조클럽'복귀앞둔LG유플러스…홍범식號,AI로성장판넓힌다",
+  "삼성전자,엔비디아'지포스나우'에HDR10+적용…클라우드게임으로생..."
  ],
  "recent_sigs": [
   [
@@ -6643,9 +6643,13 @@
   [
    "2026-12-18T09:12:14.822034+09:00",
    "다니엘라 아모데이 여성 최고의 부자"
+  ],
+  [
+   "2026-12-18T09:14:24.252598+09:00",
+   "~LGU 복귀 클럽 AI로 1조 앞둔 홍범식 성장판 LG유플러스 넓힌다"
   ]
  ],
- "last_run": "2026-12-18T09:12:33.849191+09:00",
+ "last_run": "2026-12-18T09:14:44.243059+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
