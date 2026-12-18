@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.chosun.com/economy/tech_it/2026/09/28/P5I6M6UXTFAJBG7QEUVW7LTVFM/",
-  "https://www.edaily.co.kr/News/Read?newsId=02023766645583728&mediaCodeNo=257",
-  "https://www.imaeil.com/page/view/2026092217452577697",
-  "https://www.hankyung.com/article/202609229388i",
-  "https://www.etoday.co.kr/news/view/2628239",
-  "https://www.chosun.com/economy/tech_it/2026/09/17/PPS7LRQ3N5EH5PVOUKUY74BMMU/",
   "https://www.donga.com/news/Economy/article/all/20260916/134676459/2",
   "https://www.newspim.com/news/view/20260915000598",
   "https://www.mk.co.kr/article/12152947",
@@ -2999,15 +2993,15 @@
   "https://www.mk.co.kr/article/12237925",
   "https://www.businesspost.co.kr/BP?command=article_view&num=454845",
   "https://news.tf.co.kr/read/economy/2403086.htm",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=364714"
+  "http://www.biztribune.co.kr/news/articleView.html?idxno=364714",
+  "https://www.ajunews.com/view/20261218145814120",
+  "https://www.etoday.co.kr/news/view/2662857",
+  "https://www.kfenews.co.kr/news/articleView.html?idxno=670335",
+  "https://www.hani.co.kr/arti/economy/finance/1292675.html",
+  "https://www.dongponews.net/news/articleView.html?idxno=62391",
+  "https://www.mk.co.kr/article/12237936"
  ],
  "seen_titles": [
-  "AI거물20여명불러모은트럼프⋯규제대신‘자율통제’",
-  "국빈만찬빠진아모데이백악관독대…트럼프,AI가드레일풀까",
-  "국가도기업도‘AI감속’딜레마…“통제필요하지만뒤처지면끝장...",
-  "\"63만원간다\"VS\"27만원하락\"…삼성전자목표주가온도차",
-  "[야고부-석민]AI(인공지능)의반란",
-  "MS부회장의경고\"AI가무섭다면기업세금부터줄여야\"",
   "트럼프“AI통제수단이미있어⋯안전성논의는사기극”",
   "AI끼리살게했더니...인간이해독할수없는비밀언어를만들어냈다",
   "[단독]“AI개발감속”외쳤지만,새모델공개주기1년새210→47일‘가...",
@@ -6001,7 +5995,13 @@
   "[김정석의집중선]마침표",
   "[오늘Who]4대은행유일한연임행장우리은행정진완,새임기앞두고...",
   "상상인플러스저축은행,해킹에통장비밀번호까지노출",
-  "상상인플러스저축銀,해킹피해…통장비밀번호까지유출우려"
+  "상상인플러스저축銀,해킹피해…통장비밀번호까지유출우려",
+  "12조원대GPU금융시장열렸지만…여전히대기업신용에의존",
+  "아시아증시,日금리인상에도상승⋯닛케이1.2%↑",
+  "KT,국가유공자보이스피싱예방교육",
+  "미국엔반도체훈풍,한국만‘마이크론’역풍…“투자자기대너무높...",
+  "북한해커에털린가상자산80억달러…세계해킹피해의86%",
+  "AI안경몰래촬영·녹음막는다지만…"
  ],
  "recent_sigs": [
   [
@@ -6735,9 +6735,13 @@
   [
    "2026-12-18T17:08:15.710888+09:00",
    "알리며 저커버그 유명 젠슨 스캔들 머스크 황과 근황 정반대 마크"
+  ],
+  [
+   "2026-12-18T17:12:28.471807+09:00",
+   "역풍 반도체 미국엔 투자자 한국만 너무 훈풍 기대 마이크론"
   ]
  ],
- "last_run": "2026-12-18T17:10:46.886871+09:00",
+ "last_run": "2026-12-18T17:12:45.087386+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
