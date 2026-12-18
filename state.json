@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.businesspost.co.kr/BP?command=article_view&num=454555",
-  "https://www.koreareport.co.kr/news/articleView.html?idxno=55762",
-  "https://www.fntoday.co.kr/news/articleView.html?idxno=407575",
-  "https://www.fntoday.co.kr/news/articleView.html?idxno=407579",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294824&CMPT_CD=P0010",
-  "https://www.aitimes.com/news/articleView.html?idxno=218499",
   "https://www.gametoc.co.kr/news/articleView.html?idxno=113893",
   "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604049",
   "https://www.news1.kr/local/moi/6390594",
@@ -2999,15 +2993,15 @@
   "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890134.html",
   "https://www.dt.co.kr/article/12101314",
   "https://www.pressian.com/pages/articles/2026121810483198653",
-  "https://www.yna.co.kr/view/PYH20261218068700013?input=1196m"
+  "https://www.yna.co.kr/view/PYH20261218068700013?input=1196m",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=301432",
+  "https://www.boannews.com/news/articleView.html?idxno=148088",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1734779",
+  "https://www.chosun.com/economy/tech_it/2026/12/17/Q4ZKCAFS3FERHORR6S7YEMCY2E/",
+  "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172588",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742531"
  ],
  "seen_titles": [
-  "우리은행·SC제일은행도뚫렸다…은행권잇단해킹",
-  "삼성휴머노이드,엔비디아아닌독자플랫폼채택…2030년상용화목표",
-  "[12월16일자]비즈니스포스트아침의주요기사",
-  "삼성전자,이통사와산업현장서피지컬AI실증...순찰·용접로봇투입",
-  "오픈AI\"완전한재귀적자기개선추진하지않아\"…앤스로픽에는'이중잣...",
-  "핀란드대통령\"6개월안에AI재앙발생할수도\"…G20서위험성경고",
   "핵시설까지AI해킹뚫렸는데...G20'도럴선언'은외면",
   "오픈AI,100만달러수학난제증명주장...외부형식검증도통과",
   "챗GPT,\"폭력위험대화에경고-종료-계정제한\"3단계차단",
@@ -6001,7 +5995,13 @@
   "젠슨황조사벼르는미국의원들,엔비디아주식대거보유…\"830억원...",
   "“올해가상화폐해킹피해만13조원…86%는北소행”",
   "\"여러통신사가입해도가상번호는1개만\"…윤준병,중복확인의무화...",
-  "YTN매각승인취소관련방미통위항의방문한범여권과방위원들"
+  "YTN매각승인취소관련방미통위항의방문한범여권과방위원들",
+  "원,원스토어100%완전자회사편입···장현국대표'책임경영'",
+  "패스워드리스얼라이언스,무료패스워드리스소프트웨어에양자내성암...",
+  "증권가해외주식담보대출재편…서학개미만기연장'빨간불'",
+  "쫓겨나고쫓아내는‘땅따먹기’AI에이전트전쟁",
+  "AI추천선택을받아라특명…외국인환자유치'새변수'",
+  "“중국,‘한국경유’엔비디아칩밀반입”"
  ],
  "recent_sigs": [
   [
@@ -6865,7 +6865,7 @@
    "과방위원들 승인 방문한 취소 항의 매각 YTN 범여권"
   ]
  ],
- "last_run": "2026-12-18T10:52:38.273388+09:00",
+ "last_run": "2026-12-18T10:54:33.542365+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
