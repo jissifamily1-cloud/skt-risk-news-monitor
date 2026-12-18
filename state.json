@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.khan.co.kr/article/202612171540001",
-  "https://www.news1.kr/world/usa-canada/6390394",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=307423",
-  "https://www.gamechosun.co.kr/webzine/article/view.php?no=229173",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515309",
-  "https://biz.sbs.co.kr/article_hub/20000353486?division=NAVER",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=637133",
-  "https://www.news1.kr/world/international-economy/6390427",
-  "https://www.industrynews.co.kr/news/articleView.html?idxno=91730",
-  "https://imnews.imbc.com/replay/2026/nw1400/article/10001316_36974.html",
   "https://www.metroseoul.co.kr/article/20261217500727",
   "https://biz.chosun.com/it-science/ict/2026/12/17/VMPDNM3NA5GRJLAUQKX5CPBVS4/",
   "http://www.newstomato.com/ReadNews.aspx?no=1324619&inflow=N",
@@ -2999,19 +2989,19 @@
   "http://www.iminju.net/news/articleView.html?idxno=174306",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742378",
   "https://www.wsobi.com/news/articleView.html?idxno=400620",
-  "https://www.edaily.co.kr/News/Read?newsId=02263206645679832&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=02263206645679832&mediaCodeNo=257",
+  "https://www.fetv.co.kr/news/articleView.html?idxno=315594",
+  "https://www.rapportian.com/news/articleView.html?idxno=243817",
+  "https://www.smartbizn.com/news/articleView.html?idxno=162840",
+  "https://www.ddaily.co.kr/page/view/2026121809232015780",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=907240",
+  "https://www.kbsm.net/news/view.php?idx=546534",
+  "http://journal.kobeta.com/?post_type=post&p=64805",
+  "http://www.finomy.com/news/articleView.html?idxno=270379",
+  "https://www.cstimes.com/news/articleView.html?idxno=732509",
+  "http://www.babytimes.co.kr/news/articleView.html?idxno=75094"
  ],
  "seen_titles": [
-  "오픈AI\"'방어자의시간'줄어\"…AI패권경쟁사이버보안으로",
-  "오픈AI,韓보안인재1000명키운다…“방어가공격앞서야”[팩플]",
-  "“지금까진빙산의일각”…미국민주당엔비디아조사확대예고",
-  "\"엔비디아만30일→하루심사\"…러트닉의상무부,특혜제공논란",
-  "이상균HD현대중공업부회장\"필리핀조선소,글로벌생산거점·양국협...",
-  "2026년LCK의주인공은'쵸비'!정지훈,데뷔첫올해의선수상포함5관...",
-  "삼성화재·티씨케이폭주…반도체·금융주맞물린밸류업몸값재평가",
-  "북유럽국가들,러시아공작에뭉쳤다…'비밀사이버부대'결성",
-  "LG유플러스,집안어디서나IPTV보는이동형TV'U+tv스탠드'출시",
-  "머스크,스페이스X·브로드컴AI칩공동개발설에\"사실아니다\"",
   "로이터\"스페이스X,브로드컴과자체AI칩개발…이르면2028년중반생...",
   "[포커스]트럼프,시진핑에특급예우‥두나라만친하면문제해결?",
   "“미래고객잡아라”…통신3사연말부터키즈폰경쟁",
@@ -6001,7 +5991,17 @@
   "금융위,22일5대금융소집…은행권해킹대응재점검",
   "“AI해킹,AI로대응”…정부,사이버보안범정부대책발표",
   "삼성전자,갤럭시워치'수면무호흡기능'유효성확인·엔비디아'지포...",
-  "AI해킹,AI로막는다…정부‘침해전제’개인정보보호체계전환"
+  "AI해킹,AI로막는다…정부‘침해전제’개인정보보호체계전환",
+  "LS일렉트릭,반도체변압기美특허확보…북미직류배전공략",
+  "인바디,오픈이노베이션'인바디라이크'성과공유…\"사업화성과공개...",
+  "코스피,美반도체주급등에도상승폭제한···5160선보합권",
+  "“美증시폭등에도힘못쓰는코스피”…외국인11일째순매도",
+  "정부,사이버보안상시예방·능동방어체계로전환…AI시대대책발표",
+  "우리·SC제일은행도뚫렸다…개인정보1만4천건유출",
+  "[송년특집]2026년방송계와한국방송기술인연합회②",
+  "[종목뷰]SK텔레콤,희망퇴직에4Q적자···내년이익반등기대",
+  "정진완우리은행장\"AI해킹에2차인증뚫려…보안체계원점재점검\"",
+  "애널리스트\"AI해킹우려커지는데,SW도좋지만HW기반보안기업도주..."
  ],
  "recent_sigs": [
   [
@@ -6699,9 +6699,13 @@
   [
    "2026-12-18T09:34:19.345603+09:00",
    "정부 막는다 보호 개인정보 침해 체계 전제 AI로"
+  ],
+  [
+   "2026-12-18T09:36:17.528967+09:00",
+   "애널리스트 우려 보안기업도 기반 SW도 커지는데 좋지만 HW"
   ]
  ],
- "last_run": "2026-12-18T09:34:43.102936+09:00",
+ "last_run": "2026-12-18T09:36:39.226251+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
