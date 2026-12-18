@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.4th.kr/news/articleView.html?idxno=2124444",
-  "https://www.tokenpost.kr/news/cryptocurrency/457151",
-  "https://www.sedaily.com/article/20128197",
-  "https://www.yna.co.kr/view/AKR20261218001851071?input=1195m",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515471",
-  "https://www.edaily.co.kr/News/Read?newsId=01292326645679832&mediaCodeNo=257",
-  "https://www.seoul.co.kr/news/economy/industry/2026/12/18/20261218001006?wlog_tag3=naver",
-  "https://www.joongang.co.kr/article/25488694",
   "https://www.edaily.co.kr/News/Read?newsId=01249686645679832&mediaCodeNo=257",
   "https://www.donga.com/news/Economy/article/all/20261218/135222613/2",
   "https://www.yna.co.kr/view/AKR20261218006700071?input=1195m",
@@ -2999,17 +2991,17 @@
   "https://www.thelec.kr/news/articleView.html?idxno=67048",
   "https://www.sedaily.com/article/20128548",
   "https://www.edaily.co.kr/News/Read?newsId=03466966645679832&mediaCodeNo=257",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000095066"
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000095066",
+  "https://www.bloter.net/news/articleView.html?idxno=681846",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003733",
+  "https://www.joongang.co.kr/article/25488856",
+  "https://byline.network/?p=9004111222632515",
+  "https://www.dailian.co.kr/news/view/1729237/?sc=Naver",
+  "https://news.tf.co.kr/read/economy/2403042.htm",
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=248753",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210353"
  ],
  "seen_titles": [
-  "트럼프,수출통제논란에도러트닉엄호…\"사면할필요없다\"",
-  "美상무\"앨리스황곧기소\"…수출통제실패책임회피일관(종합)",
-  "관세압박에제조시설까지…美반도체패권의역습",
-  "미상무장관,대중반도체수출통제책임추궁에\"나는조정·집행자\"",
-  "싸우다정든애플·마이크론…K메모리엔경고등[글로벌모닝브리핑]",
-  "청문회선러트닉…공화\"단세포냐\"질타,민주는사퇴요구(종합)",
-  "세레브라스에돈몰렸다…국내HBM·후공정장비주영향은?",
-  "백악관\"러트닉전적신뢰\"…법무장관은\"기소발언승인안해\"",
   "李·트럼프회담앞두고…삼성,美에181조원푼다",
   "“AI주,내년하반기에나반등”상반기엔이종목에눈돌려라",
   "공화당,트럼프에반기…'엡스타인파일법'거부권뒤집었다",
@@ -6001,7 +5993,15 @@
   "졸업전부터모셔간다…보안전공생,취업난에도'행복한비명'",
   "美증시훈풍에도힘못쓴코스피…5150선약보합마감[코주부]",
   "삼성180조美투자승부수…SK하이닉스도고객곁으로가나",
-  "'모두의AI'하루203만명접속…실제명령어입력63만명"
+  "'모두의AI'하루203만명접속…실제명령어입력63만명",
+  "LS일렉트릭,직류신제품TF가동…반도체변압기상용화채비",
+  "한곳뚫리면줄줄이피해…클라우드보안비상",
+  "2027프로야구,역대가장빠른3월20일개막",
+  "나뿐아니라내친구까지아는AI…해시드‘부이’의도전",
+  "[현장]카카오,'모두의AI'생태계잇는다…에이전트마켓플레이스확...",
+  "美반도체8%뛰었는데…코스피는5200선내주고약보합",
+  "[개미검증]중대재해'악재'일까…사고기업주가분석했더니",
+  "[단독]랜섬웨어조직킬린,국내코스닥상장사반도체장비기업해킹..."
  ],
  "recent_sigs": [
   [
@@ -6771,9 +6771,13 @@
   [
    "2026-12-18T16:16:20.115094+09:00",
    "고객 곁으로 SK하이닉스도 가나 승부수 삼성 180조 투자"
+  ],
+  [
+   "2026-12-18T16:18:19.945694+09:00",
+   "코스닥 반도체 랜섬웨어 상장사 킬린 국내 장비기업"
   ]
  ],
- "last_run": "2026-12-18T16:16:43.653358+09:00",
+ "last_run": "2026-12-18T16:18:37.987231+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
