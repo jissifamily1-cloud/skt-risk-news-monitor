@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://zdnet.co.kr/view/?no=20261217155614",
-  "https://platum.kr/archives/301543",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3785319",
-  "https://www.joongangenews.com/news/articleView.html?idxno=571875",
-  "https://www.koit.co.kr/news/articleView.html?idxno=210517",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723423",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=907174",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=411389",
-  "https://www.venturesquare.net/1138210/",
-  "https://www.idaegu.com/news/articleView.html?idxno=667801",
-  "https://www.econovill.com/news/articleView.html?idxno=761316",
   "https://www.newspim.com/news/view/20261217001107",
   "https://www.etoday.co.kr/news/view/2662284",
   "https://www.bbc.com/korean/articles/c6wy44gpzp2po?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
@@ -2999,20 +2988,20 @@
   "https://www.etoday.co.kr/news/view/2662562",
   "https://www.widedaily.com/news/articleView.html?idxno=306642",
   "https://www.segye.com/newsView/20261218504914?OutUrl=naver",
-  "https://www.newsis.com/view/NISI20261218_0021572813"
+  "https://www.newsis.com/view/NISI20261218_0021572813",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3786000",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=637365",
+  "https://www.ytn.co.kr/_ln/0134_202612180956496833",
+  "https://www.ggilbo.com/news/articleView.html?idxno=1200390",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4450277",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=907172",
+  "https://www.econovill.com/news/articleView.html?idxno=761438",
+  "https://kpenews.com/View.aspx?No=4364698",
+  "https://www.newsis.com/view/NISI20261218_0021572809",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=637361",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003697"
  ],
  "seen_titles": [
-  "중국군,美기술의존가능성낮다?…中드론기지,엔비디아칩구매시...",
-  "퍼플렉시티,기업가치350억달러인정...엔비디아도투자참여",
-  "AI비서'피클',예약·주문연동기반넓힌다…개방형표준도입",
-  "여행사마다제각각인패키지상품,AI에이전트가같은기준으로비교…...",
-  "목요언론인클럽,45년언론정신잇다…충청투데이'지방소멸대응기금'...",
-  "하나은행자회사GLN,베트남·몽골모바일앱국내QR결제서비스개시",
-  "한국IBM,AI투자비용늘고보안위협커진다",
-  "AI쇼핑에이전트의현주소…추천은성장,자율결제는걸음마",
-  "왕중식한국IBM컨설팅대표\"2027년은AI성과검증의해…업무·조직...",
-  "이노그리드,일주일새'3관왕'…클라우드산업발전·공공전환공로인...",
-  "마드라스체크,클라우드협업11년의성과인정…AI업무운영체제로기...",
   "옛동부소방서가'AI창업거점'으로재탄생…동대구AI창업허브개관",
   "AI서비스별최적HBM따로…SK하이닉스,차세대플랫폼공개",
   "[마감시황]삼전닉스가끌고기관이밀었다…코스피5100선탈환",
@@ -6001,7 +5990,18 @@
   "엔비디아,AI서버임대사업까지⋯中밀반입차단·수익확보‘두토끼...",
   "정부,해킹범죄법정형2배상향…예방노력기업엔과징금최대40%감...",
   "금융위,5대금융지주·은행소집…잇단해킹사고점검",
-  "사이버보안·개인정보보호종합대책발표하는양청삼개보위사무처장"
+  "사이버보안·개인정보보호종합대책발표하는양청삼개보위사무처장",
+  "세종충남대병원,한화에너지로부터취약계층의료비1,000만원기탁받아",
+  "[기업家]에코프로⑤ㅣ내년사업화5대중점기술선정…양극재·전고...",
+  "'삼성'자랑스럽게꺼내더니...러트닉\"그건거짓이다\"반발[자막뉴스...",
+  "벨로크주가,급등세...왜?",
+  "정부\"AI공격에AI로대응…기업보호책임강화\"",
+  "[시큐리티포커스]SK쉴더스'5대보안인사이트'·윈스테크넷'앤트로픽...",
+  "KT,국가유공자어르신보이스피싱예방앞장",
+  "해킹막고공격자까지쫓는다..정부,사이버보안'선제방어'전환",
+  "개보위-과기부,선제적·회복력중심사이버보안·개인정보보호종합대...",
+  "[테크家]HBM⑤ㅣ마이크론1분기매출636억달러사상최대…HBM완판·...",
+  "美국무부,또해킹의심정황…일부시스템가동중단"
  ],
  "recent_sigs": [
   [
@@ -6751,9 +6751,17 @@
   [
    "2026-12-18T10:02:35.691560+09:00",
    "발표하는 보안 종합대책 사이버 개인정보보호 양청삼 사무처장"
+  ],
+  [
+   "2026-12-18T10:04:37.628017+09:00",
+   "마이크론 매출 완판 636억달러 사상 HBM 1분기"
+  ],
+  [
+   "2026-12-18T10:04:37.628017+09:00",
+   "시스템 중단 가동 일부 의심 정황 국무부"
   ]
  ],
- "last_run": "2026-12-18T10:02:52.195307+09:00",
+ "last_run": "2026-12-18T10:04:56.965017+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
