@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=307353",
-  "http://www.kdfnews.com/news/articleView.html?idxno=192427",
-  "http://www.smedaily.co.kr/news/articleView.html?idxno=367684",
-  "https://www.joongangenews.com/news/articleView.html?idxno=571842",
-  "https://en.yna.co.kr/view/AEN20261217007300315?input=2106m",
-  "https://platum.kr/archives/301504",
   "http://www.dailypop.kr/news/articleView.html?idxno=105919",
   "https://www.newsworker.co.kr/news/articleView.html?idxno=520350",
   "https://it.chosun.com/news/articleView.html?idxno=3000000003636",
@@ -2999,15 +2993,15 @@
   "https://www.financialpost.co.kr/news/articleView.html?idxno=307563",
   "https://www.news1.kr/it-science/cc-newmedia/6391096",
   "https://www.ntoday.co.kr/news/articleView.html?idxno=131770",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=330517"
+  "https://www.pointdaily.co.kr/news/articleView.html?idxno=330517",
+  "https://www.esgeconomy.com/news/articleView.html?idxno=17820",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3785950",
+  "https://www.pointe.co.kr/news/articleView.html?idxno=89509",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087560",
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=248728",
+  "https://www.news1.kr/industry/sb-founded/6391079"
  ],
  "seen_titles": [
-  "애플,비전프로판매축소…헤드셋전망불투명",
-  "\"중국,AI안전장치논의에미온적…정책방향미확정한듯\"",
-  "[COMEUP2026BoothTour]中스튜디오폴딘,AI로게임CG부터드라마·영...",
-  "SK하이닉스,AI서비스별HBM최적화연구…차세대메모리플랫폼공개",
-  "우리은행·SC제일은행,개인정보유출…\"이번엔은행직원정보까지\"",
-  "HD현대삼호스마트조선소로…오픈AI와기술세미나",
   "복잡한통신해지·과도한위약금손본다…방미통위,이통3사·삼성·애...",
   "KoreanSerieschampionsLionsre-sign2foreignplayers",
   "보유GPU로AI토큰을만들어팔거나사내에서쓴다…래블업'토큰팩토...",
@@ -6001,7 +5995,13 @@
   "'지포스나우'에들어간삼성전자'초격차기술'…어떤게있나",
   "KT,국가유공자에'모두의AI'이음큐브활용교육실시",
   "'1조클럽'복귀앞둔LG유플러스…홍범식號,AI로성장판넓힌다",
-  "삼성전자,엔비디아'지포스나우'에HDR10+적용…클라우드게임으로생..."
+  "삼성전자,엔비디아'지포스나우'에HDR10+적용…클라우드게임으로생...",
+  "[해외브리핑]中​​​​​​​탄소배출량,10년만에감소전망…'28년...",
+  "나스닥4.14%급등에도코스피는하락출발",
+  "[오늘일본은]日안보3문서오늘개정…핵추진잠수함검토,한반도안...",
+  "삼성전자엔비디아지포스나우HDR10+기술적용",
+  "4대시중은행해킹에금융위5대지주소집",
+  "'최태원·정용진보다높은성과급'달바반성연…실적뒤'한도'규정..."
  ],
  "recent_sigs": [
   [
@@ -6647,9 +6647,13 @@
   [
    "2026-12-18T09:14:24.252598+09:00",
    "~LGU 복귀 클럽 AI로 1조 앞둔 홍범식 성장판 LG유플러스 넓힌다"
+  ],
+  [
+   "2026-12-18T09:16:19.553445+09:00",
+   "정용진 실적 성과급 달바 한도 반성연 높은 규정 보다"
   ]
  ],
- "last_run": "2026-12-18T09:14:44.243059+09:00",
+ "last_run": "2026-12-18T09:16:38.940077+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
