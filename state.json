@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170009&t=NN",
-  "https://www.goodkyung.com/news/articleView.html?idxno=294605",
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=632263",
-  "http://www.breaknews.com/1261295",
-  "http://www.thevaluenews.co.kr/news/view.php?idx=204530",
-  "https://www.mk.co.kr/article/12236896",
-  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269851",
-  "https://www.sedaily.com/article/20128105",
-  "http://www.popcornnews.net/news/articleView.html?idxno=144600",
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=632357",
-  "http://www.breaknews.com/1261297",
   "http://www.thefirstmedia.net/news/articleView.html?idxno=216776",
   "https://it.chosun.com/news/articleView.html?idxno=3000000003656",
   "https://www.aitimes.com/news/articleView.html?idxno=218500",
@@ -2999,20 +2988,20 @@
   "https://www.boannews.com/news/articleView.html?idxno=148089",
   "https://www.sedaily.com/article/20128375",
   "https://idsn.co.kr/news/view/1065579180259735",
-  "https://www.sedaily.com/article/20128376"
+  "https://www.sedaily.com/article/20128376",
+  "https://www.nocutnews.co.kr/news/6623955",
+  "https://www.munhwa.com/article/11639696",
+  "https://news.mtn.co.kr/article/2026121810021970099",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3784802",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3786103",
+  "https://www.woodkorea.co.kr/news/articleView.html?idxno=93282",
+  "https://news.unn.net/news/articleView.html?idxno=602859",
+  "http://www.foodnews.co.kr/news/articleView.html?idxno=121478",
+  "https://www.industrynews.co.kr/news/articleView.html?idxno=91798",
+  "https://dhnews.co.kr/news/view/1065578796150839",
+  "https://www.newsis.com/view/NISX20261217_0003913910"
  ],
  "seen_titles": [
-  "에코프로,내년5대중점기술사업화속도…R&D성과수주로연결",
-  "[금융이모저모]하나금융,ESG스타트업11개사에14억원투자",
-  "앵그리버드?트럼프,시진핑에퍼준다?|그래도호재다!미·중AI반도...",
-  "코스피,기관9640억순매수에5153.66마감…이틀째상승",
-  "LG,4개계열사임직원포털ID유출…개보위신고",
-  "서울랜드,크리스마스보물찾기·DJ파티·불꽃쇼..31일'미리카운트다...",
-  "[더밸류브리핑]오늘의디지털금융소식...NHNKCP·티머니모빌리티",
-  "오텍,올해데이터센터냉각264MW수주",
-  "SK하이닉스,AI서비스특성별HBM설계플랫폼공개",
-  "‘철도전국2위’동대구역코앞에서AI창업허브개관",
-  "KT,AI안전성검증범위넓힌다…에이전틱·피지컬AI까지",
   "우리은행마저뚫렸다…4대시중은행해킹에금융권보안비상",
   "티머니모빌리티,PG관리자웹해킹..결제내역6만여건등유출",
   "우리은행,제휴시스템해킹에긴급대응...\"금융정보유출·2차피해없...",
@@ -6001,7 +5990,18 @@
   "KT,국가유공자대상보이스피싱예방및'모두의AI'활용꿀팁전수",
   "“앨리스곧기소”꼬리자르는러트닉의반격[트럼프스톡커]",
   "AI·디지털미디어교육성과공유회18일개최…우수콘텐츠시상",
-  "어두운동굴속까지선명하게…삼성TV,엔비디아게임화질높인다"
+  "어두운동굴속까지선명하게…삼성TV,엔비디아게임화질높인다",
+  "주식회사원,원스토어100%완전자회사편입",
+  "후라도·디아즈다잡은삼성“왕조재건”",
+  "제조피지컬AI전문가68%\"데이터가우선\"…SKAI,5단협력체계시동",
+  "세종시사회서비스원,'집집마다!가치같이!'돌봄서비스82건지원",
+  "[조간신문뉴스라인]대전∙충남∙세종19일(금)",
+  "이찬일의글로벌경제브리프241",
+  "숭실대,AI대학학생들주요소프트웨어보안취약점약70건발굴",
+  "\"줄여서쓰고,미식엔아낌없이…KREI식품소비트렌드모니터선정'7대...",
+  "로이터\"중국행첨단AI칩밀수에韓거치는새경로등장\"",
+  "숭실대AI대학학생들,글로벌소프트웨어보안취약점70건발굴성과",
+  "엔비디아·애플에삼성까지…현대차그룹,'순혈주의탈피'속도"
  ],
  "recent_sigs": [
   [
@@ -6935,9 +6935,13 @@
   [
    "2026-12-18T11:18:20.239965+09:00",
    "속까지 선명하게 화질 삼성 높인다 TV 동굴 어두운 게임"
+  ],
+  [
+   "2026-12-18T11:20:26.409105+09:00",
+   "속도 탈피 현대차그룹 애플에 삼성까지 순혈주의"
   ]
  ],
- "last_run": "2026-12-18T11:18:39.513859+09:00",
+ "last_run": "2026-12-18T11:20:48.587514+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
