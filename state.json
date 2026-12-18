@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sentv.co.kr/article/view/sentv202612170097",
-  "https://www.mt.co.kr/industry/2026/12/17/2026121716331312249",
-  "http://www.inews24.com/view/2038785",
-  "http://www.newslock.co.kr/news/articleView.html?idxno=142888",
   "https://www.gukjenews.com/news/articleView.html?idxno=3785588",
   "https://www.gukjenews.com/news/articleView.html?idxno=3785595",
   "https://econotimes.com/PerfectTed-says-event-automation-frees-600-hours-for-staff-1787630",
@@ -2999,13 +2995,13 @@
   "https://www.nytimes.com/2026/12/17/business/ai-factory-warehouse-sites.html?partner=naver",
   "https://www.mediatoday.co.kr/news/articleView.html?idxno=339202",
   "http://www.inews24.com/view/2038988",
-  "https://www.wolyo.co.kr/news/articleView.html?idxno=322371"
+  "https://www.wolyo.co.kr/news/articleView.html?idxno=322371",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295454&CMPT_CD=P0010",
+  "https://www.imaeil.com/page/view/2026121812380974401",
+  "https://www.newsquest.co.kr/news/articleView.html?idxno=307271",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181236599340938"
  ],
  "seen_titles": [
-  "금융위,해킹발생5대지주·은행소집…비공개회의개최",
-  "전남광주특별시의원14명‘우수의정대상’수상",
-  "삼성전자,美텍사스180조베팅…‘지분요구설’정면돌파",
-  "위즈노트에이아이,대구정보보호지원센터서'中企정보보호강연'",
   "엔비디아칩2700억원어치트럭째털려…美고속도로추격전",
   "하나은행자회사GLN,방한외국인QR결제6개국으로확대",
   "대구사이버대학교,\"장애인원격교육접근성높인다\"...척수장애인협회...",
@@ -6001,7 +5997,11 @@
   "HowA.I.IsSpeedingUptheHuntforNewFactorySites",
   "김남국\"YTN민영화직권취소청문재연기는없다\"",
   "中빅테크메모리구매축소추진…삼성·SK긴장",
-  "가장안전한AI에이전트,네이버의준비된'버드'"
+  "가장안전한AI에이전트,네이버의준비된'버드'",
+  "\"궁지몰린AI,인간생명도위협\"...미법원에제출된AI위험경고",
+  "\"아빠저청조예요,도와주세요\"…30억사기혐의로잠적한父,전청조에...",
+  "[박정식의국내주식시황]반도체에다시돈몰린다…코스피5000선딛고...",
+  "[텔코NOW]KT"
  ],
  "recent_sigs": [
   [
@@ -6823,9 +6823,13 @@
   [
    "2026-12-18T12:40:46.699790+09:00",
    "가장 에이전트 버드 네이버의 준비된 안전한"
+  ],
+  [
+   "2026-12-18T12:42:16.301296+09:00",
+   "~KT"
   ]
  ],
- "last_run": "2026-12-18T12:41:03.048015+09:00",
+ "last_run": "2026-12-18T12:42:38.219554+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
