@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.g-enews.com/view.php?ud=2026121721042024699a1f309431_1",
-  "https://www.news1.kr/world/usa-canada/6390926",
-  "https://www.newsis.com/view/NISX20261217_0003913342",
   "https://www.yna.co.kr/view/AKR20261218001000071?input=1195m",
   "https://www.chosun.com/international/us/2026/12/18/C3Q72N2MLBGTXLGK2NJ5PV465Q/",
   "https://www.fnnews.com/news/202612180011067630",
@@ -2999,12 +2996,12 @@
   "https://zdnet.co.kr/view/?no=20261218191749",
   "https://www.ajunews.com/view/20261218192250755",
   "https://www.newsis.com/view/NISX20261218_0003915677",
-  "https://www.globale.co.kr/news/articleView.html?idxno=42347"
+  "https://www.globale.co.kr/news/articleView.html?idxno=42347",
+  "https://enter.etoday.co.kr/news/view/306890",
+  "https://www.smartbizn.com/news/articleView.html?idxno=162966",
+  "http://www.inews24.com/view/2039221"
  ],
  "seen_titles": [
-  "미중\"반도체협력\"...미의회문턱넘을까",
-  "美하원민주당,젠슨황비호의혹조사착수",
-  "앤디김,러트닉면전서\"사임하라\"…백악관은\"전적으로신뢰\"(종합)",
   "\"엔비디아반토막에손절고민이네\"…과거50%급락뒤주가보니",
   "美상무“앨리스황,조만간기소”…안보불감증지적도반박",
   "러트닉美상무장관\"젠슨황불륜상대앨리스황곧기소\"",
@@ -6001,7 +5998,10 @@
   "AI힘싣고오너3·5세키우고…올해재계인사뜯어보니",
   "저축은행중앙회광고심의시스템해킹…회원사직원개인정보유출",
   "저축은행중앙회광고심의시스템도해킹피해…개인정보유출",
-  "소노스테이션'아임레디몰'해킹사고···협력사임직원계정정보유..."
+  "소노스테이션'아임레디몰'해킹사고···협력사임직원계정정보유...",
+  "'가족계획'시즌2공개일D-day배두나가족컴백",
+  "저축은행중앙회,개인정보유출···\"피해규모조사중\"",
+  "선박도사이버보험시대…KR·현대해상·비즐리,해킹위험대응"
  ],
  "recent_sigs": [
   [
@@ -6719,9 +6719,13 @@
   [
    "2026-12-18T19:30:39.410366+09:00",
    "소노스테이션 협력사 아임레디몰 정보 임직원 계정 사고"
+  ],
+  [
+   "2026-12-18T19:32:20.237597+09:00",
+   "비즐리 사이버보험 시대 선박도 대응 현대해상 KR 위험"
   ]
  ],
- "last_run": "2026-12-18T19:30:57.687254+09:00",
+ "last_run": "2026-12-18T19:32:40.095407+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
