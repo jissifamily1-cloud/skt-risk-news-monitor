@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.g-enews.com/view.php?ud=2026121720314238420c8c1c064d_1",
-  "https://www.donga.com/news/Economy/article/all/20261218/135226029/1",
-  "https://www.itdaily.kr/news/articleView.html?idxno=243794",
-  "https://www.todayeconomic.com/news/article.html?no=33339",
   "https://www.newsverse.kr/news/articleView.html?idxno=12276",
   "https://www.lecturernews.com/news/articleView.html?idxno=215584",
   "https://www.hankyung.com/article/2026121889557",
@@ -2999,13 +2995,13 @@
   "https://www.wikitree.co.kr/articles/1184715",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=196556",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=196482",
-  "https://www.jasm.co.kr/news/view/328694/?sc=Naver"
+  "https://www.jasm.co.kr/news/view/328694/?sc=Naver",
+  "https://www.hitnews.co.kr/news/articleView.html?idxno=81810",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003725",
+  "https://www.yna.co.kr/view/AKR20261219030200008?input=1195m",
+  "https://www.yna.co.kr/view/AKR20261219041200030?input=1195m"
  ],
  "seen_titles": [
-  "연내500만씩확보하라…'모두의AI'3사,정부지원금놓고경쟁",
-  "배경훈\"에이전틱AI골든타임\"…내년서비스1000개유통추진",
-  "'북중러배후'AI사이버공격에美대형은행들살얼음판",
-  "2026아시아테크‘AI롤러코스터’…거품경계·수출규제속2027년...",
   "KT,국가유공자어르신대상‘보이스피싱예방·AI활용’교육",
   "해킹위험미리포착한다…정부,보안특파모내년1월현장투입",
   "삼성전자,엔비디아와클라우드게임협력강화…‘지포스나우’에HD...",
@@ -6001,7 +5997,11 @@
   "벨기에세무당국두달새또뚫렸다…이번엔국민60만명개인정보실...",
   "[AI프리즘]과잉투자·수익성악화덫에걸린중국AI…경제논리삼킨...",
   "[인공지능줌인]\"불륜사실과집주소를몇시간만에\"…흥신소보다빠...",
-  "중앙신문이본12월20일주요아침뉴스...정년연장세대갈등·엔트로픽..."
+  "중앙신문이본12월20일주요아침뉴스...정년연장세대갈등·엔트로픽...",
+  "비만약'진화',항암제'세대교체'…2027년K바이오승부처는?",
+  "[주간증시전망]코스피5천선지킬까…AI불안속반등모색",
+  "외국인언제돌아올까…\"내년에도수급측면최대변수\"",
+  "\"해킹한번에식탁안전위협\"…식품업계,사이버보안비상등"
  ],
  "recent_sigs": [
   [
@@ -6087,9 +6087,13 @@
   [
    "2026-12-20T06:10:27.661963+09:00",
    "주요 중앙신문이 정년연장 12월 갈등 세대 아침뉴스 20일"
+  ],
+  [
+   "2026-12-20T06:12:19.299916+09:00",
+   "보안 식품업계 번에 비상등 식탁 위협 안전 사이버"
   ]
  ],
- "last_run": "2026-12-20T06:10:46.749559+09:00",
+ "last_run": "2026-12-20T06:12:38.098624+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
