@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsway.co.kr/news/view?ud=2026121716035868402",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000003379",
-  "https://www.newsis.com/view/NISX20261218_0003914299",
-  "https://www.techm.kr/news/articleView.html?idxno=158375",
-  "https://www.mk.co.kr/article/12235295",
-  "http://www.newsroad.co.kr/news/articleView.html?idxno=69756",
-  "https://realty.chosun.com/site/data/html_dir/2026/12/17/2026121702402.html",
-  "http://www.mbn.co.kr/pages/vod/programContents.php?progCode=683&menuCode=4385&bcastSeqNo=1436320",
   "http://www.legaltimes.co.kr/news/articleView.html?idxno=97525",
   "https://www.newspost.kr/news/articleView.html?idxno=228590",
   "https://www.segye.com/newsView/20261217504512?OutUrl=naver",
@@ -2999,17 +2991,17 @@
   "https://www.edaily.co.kr/News/Read?newsId=01193926645680160&mediaCodeNo=257",
   "https://biz.sbs.co.kr/article_hub/20000353967?division=NAVER",
   "https://www.kyeonggi.com/article/20261221580010",
-  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988156"
+  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988156",
+  "https://economist.co.kr/article/view/ecn202612160018",
+  "http://www.the-biz.co.kr/news/articleView.html?idxno=733676",
+  "http://www.finomy.com/news/articleView.html?idxno=270379",
+  "http://coinreaders.com/280110",
+  "http://coinreaders.com/280114",
+  "https://www.newsis.com/view/NISX20261221_0003916697",
+  "https://www.newspim.com/news/view/20261221000017",
+  "https://www.jemin.com/news/articleView.html?idxno=853812"
  ],
  "seen_titles": [
-  "IBK투자證\"SK텔레콤,희망퇴직비용털고내년큰폭이익개선\"",
-  "SK텔레콤,대규모희망퇴직에4분기적자…내년이익반등기대-IBK",
-  "법인신설과합병,수장교체…유료방송3사엇갈린행보",
-  "[아듀2026]통신분쟁급증·통신비부담가중…격변의통신업계",
-  "\"외산AI끊기면어쩌나\"…‘모두의AI’3총사,한국형생활·공공비서...",
-  "[2026수첩을덮으며]통신사,AI인프라기업으로도약...6G도시동",
-  "“선배따라갔다가19금비디오녹음”…강수진,신인시절트라우마고...",
-  "[2026재계결산]SK,반도체로놀라운실적…최태원지분매각,지배구...",
   "최태원-노소영10년이혼공방의반전…2탄은'이것'수사",
   "\"죽을때까지못쓰니\"…노소영'1조원대기부설',알고보니[포크뉴스...",
   "[Special]2026송무분야리그테이블",
@@ -6001,7 +5993,15 @@
   "362조원빚만기에고금리까지…美SW'사스포칼립스'재연우려",
   "AI우려완화…뉴욕증시,연말까지단기반등기대감[마켓브리핑]",
   "중고팰리세이드타던이재용,이번엔GV90샀다…재계총수‘1호고객...",
-  "[굿모닝오늘의증시]뉴욕증시훈풍속반도체혼조…마이크론급락·..."
+  "[굿모닝오늘의증시]뉴욕증시훈풍속반도체혼조…마이크론급락·...",
+  "첫날부터오류·검열논란…‘모두의AI’안착조건은[전국민AI는'모...",
+  "네이버광고도안방TV로…IPTV광고시장재편",
+  "[종목뷰]SK텔레콤,희망퇴직에4Q적자···내년이익반등기대",
+  "[서학개미레이더]스페이스X주가154달러…챗GPT‘앤트로픽보다낫다...",
+  "비트코인울고이더리움웃었다…현물ETF시장에나타난극명한온도차",
+  "코미디언심정은군인과결혼…'무한도전'주모로주목",
+  "[미국특징주]앤스로픽,클로드의AI모델사전학습지원차단…'안전'...",
+  "엔비디아,이스라엘셰바와스데롯에AI건강연구소…주민1만명추적"
  ],
  "recent_sigs": [
   [
@@ -6287,9 +6287,17 @@
   [
    "2026-12-21T07:34:35.136996+09:00",
    "훈풍 뉴욕증시 반도체 마이크론 급락 혼조"
+  ],
+  [
+   "2026-12-21T07:36:19.572165+09:00",
+   "건강연구소 스데롯에 추적 셰바와 주민 이스라엘 1만명"
+  ],
+  [
+   "2026-12-21T07:36:19.572165+09:00",
+   "지원 클로드의 차단 안전 AI모델 사전학습"
   ]
  ],
- "last_run": "2026-12-21T07:34:54.659908+09:00",
+ "last_run": "2026-12-21T07:36:39.834044+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
