@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://coinreaders.com/279882",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723963",
-  "https://www.etoday.co.kr/news/view/2662921",
-  "https://www.news2day.co.kr/article/20261219500005",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=103509",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722942",
-  "https://www.edaily.co.kr/News/Read?newsId=01407126645680160&mediaCodeNo=257",
-  "https://www.g-enews.com/view.php?ud=202612190646562832e250e8e188_1",
   "https://www.tfmedia.co.kr/news/article.html?no=209881",
   "https://www.aitimes.com/news/articleView.html?idxno=218495",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722678",
@@ -2999,17 +2991,17 @@
   "https://www.insight.co.kr/news/586850",
   "https://www.mt.co.kr/society/2026/12/21/2026122107375742303",
   "https://kpenews.com/View.aspx?No=4367276",
-  "https://www.dailian.co.kr/news/view/1729615/?sc=Naver"
+  "https://www.dailian.co.kr/news/view/1729615/?sc=Naver",
+  "https://www.ajunews.com/view/20261207142708723",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1734038",
+  "https://www.newsis.com/view/NISX20261204_0003896473",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008435",
+  "https://www.newspim.com/news/view/20261221000064",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008327",
+  "http://www.babytimes.co.kr/news/articleView.html?idxno=75110",
+  "https://www.sidae.com/article/2026121615094234324"
  ],
  "seen_titles": [
-  "미국증시마감직전..엔비디아'활짝'vs마이크론등메모리주'뚝'",
-  "뉴욕증시,기술주강세에사흘째상승…나스닥1.9%↑",
-  "[시세]테슬라4.6%·팔란티어4.9%상승",
-  "뉴욕증시3일연속웃었는데…비트코인4만5000달러박스권",
-  "뉴욕증시,AI회의론딛고기술주랠리⋯앤스로픽‘2조달러클럽’입...",
-  "뉴욕증시,마이크론급락에도사흘째랠리…나스닥1.92%↑",
-  "뉴욕증시,기술주강세에사흘째상승…나스닥1.92%급등",
-  "앤트로픽CEO\"AI가10년내인류죽일확률,10%미만\"",
   "'산타랠리'시동걸었나…나스닥주간5.5%↑[월스트리트in]",
   "[뉴욕증시]기술주·보안주강세에나스닥1.92%급등...마이크론6.2%급...",
   "美,메가스피드해외법인블랙리스트에추가…한국기업도포함",
@@ -6001,7 +5993,15 @@
   "전청조,의심하는남현희마음얻으려박서준까지?...황당발언재조명",
   "전청조,남현희환심사려박서준들먹여…\"모델교체,내가한것\"",
   "연말혜택에AI체험얹은SKT..멤버십·로밍·전시멤버십혜택마련",
-  "케이크할인부터해외여행포인트까지…SKT,연말혜택은"
+  "케이크할인부터해외여행포인트까지…SKT,연말혜택은",
+  "[AI상담의역설]AI와상담하는인간,인간과상담하는AI모두가불만",
+  "[현장]\"와,중계가한발빠르네\"…고척돔서체감한LGU+5GSA",
+  "정부,'피클논란'에AI신원·책임기준만든다…사업자협의체가동",
+  "미상원,중국AI기술봉쇄강화…동맹국반도체산업까지규제확대",
+  "[특징주]삼전닉스,반도체주수급개선기대에프리마켓서1%대↑",
+  "5천피대신미장으로…서학개미,엔비디아·앤트로픽집중매수",
+  "SK에코플랜트,고강터널발파공사'주민생명위협'비판",
+  "호황기에미래대비…국내주요기업'선제투자'잰걸음"
  ],
  "recent_sigs": [
   [
@@ -6363,9 +6363,21 @@
   [
    "2026-12-21T08:26:24.721629+09:00",
    "연말 ~SKT 할인부터 포인트까지 케이크 해외여행 혜택은"
+  ],
+  [
+   "2026-12-21T08:28:20.080941+09:00",
+   "주민 공사 발파 생명 비판 SK에코플랜트 고강터널 위협"
+  ],
+  [
+   "2026-12-21T08:28:20.080941+09:00",
+   "대비 잰걸음 국내 기업 미래 선제 투자 호황기에 주요"
+  ],
+  [
+   "2026-12-21T08:28:20.080941+09:00",
+   "5천피 대신 매수 앤트로픽 미장으로 서학개미 집중"
   ]
  ],
- "last_run": "2026-12-21T08:26:40.178283+09:00",
+ "last_run": "2026-12-21T08:28:43.263753+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
