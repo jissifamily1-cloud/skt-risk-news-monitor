@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kwnews.co.kr/article/20261217501847",
-  "https://www.mk.co.kr/article/12237039",
-  "https://www.news1.kr/it-science/internet-platform/6390698",
-  "https://www.bloter.net/news/articleView.html?idxno=681678",
   "https://www.yna.co.kr/view/AKR20261217065500017?input=1195m",
   "https://www.newsis.com/view/NISX20261217_0003913304",
   "https://www.kpanews.co.kr/news/articleView.html?idxno=551607",
@@ -2999,13 +2995,13 @@
   "https://view.asiae.co.kr/article/2026122106102793202",
   "https://www.newspim.com/news/view/20261217001097",
   "https://www.yna.co.kr/view/AKR20261219056900002?input=1195m",
-  "https://www.dt.co.kr/article/12101581"
+  "https://www.dt.co.kr/article/12101581",
+  "https://www.news1.kr/it-science/cc-newmedia/6392003",
+  "https://www.newsverse.kr/news/articleView.html?idxno=12316",
+  "https://www.fnnews.com/news/202612210611456763",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/10001954_37012.html"
  ],
  "seen_titles": [
-  "방미통위,MBN5년재승인…팩트체크강화등11개조건부과",
-  "방미통위,MBN재승인…2031년까지방송사업유지",
-  "李'레임덕'경고한경향신문,尹과비교한조선일보",
-  "최혁진의원,‘언론중재및피해구제등에관한법률일부개정법률안...",
   "방미통위,MBN재승인세부조건공개…보도공정성제고·콘텐츠투자...",
   "추천알고리즘투명성높인다…국회서이용자선택권보장논의",
   "'공짜폰'광고뒤고가요금제…정부,삼성·애플과단말기유통손본다",
@@ -6001,7 +5997,11 @@
   "보안점검용AI도구'아르텍스'확산…60개국290여곳해킹당해",
   "[AI에권한을준기업들]②AI에사번주고권한부여…기업내부통제의...",
   "AI가대신쇼핑하고결제하는시대…카드업계공동대응",
-  "대중반도체·제조장비수출통제법안美상원통과…“삼전닉스에도영..."
+  "대중반도체·제조장비수출통제법안美상원통과…“삼전닉스에도영...",
+  "\"65세면버스무료야?\"…'모두의AI'생활밀착형질문엔달랐다",
+  "AI해킹공포에'종이·현금'으로돌아간세계...'통조림'비축까지",
+  "러트닉향한'초당적'비판…사임요구도",
+  "미국방수권법무산‥주한미군감축견제약화?"
  ],
  "recent_sigs": [
   [
@@ -6147,9 +6147,21 @@
   [
    "2026-12-21T06:14:24.401881+09:00",
    "AI에 기업 주고 내부통제의 권한 사번 부여"
+  ],
+  [
+   "2026-12-21T06:16:20.392523+09:00",
+   "버스 달랐다 65세면 생활밀착형 질문엔 무료야 모두의"
+  ],
+  [
+   "2026-12-21T06:16:20.392523+09:00",
+   "종이 비축까지 돌아간 세계 공포에 현금 통조림"
+  ],
+  [
+   "2026-12-21T06:16:20.392523+09:00",
+   "무산 약화 감축 견제 주한미군 국방수권법"
   ]
  ],
- "last_run": "2026-12-21T06:14:46.160928+09:00",
+ "last_run": "2026-12-21T06:16:42.979663+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
