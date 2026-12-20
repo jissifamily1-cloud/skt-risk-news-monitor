@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065565771397837",
-  "https://www.yna.co.kr/view/AKR20261219017200091?input=1195m",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723968",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=148611",
-  "https://www.thereport.co.kr/news/articleView.html?idxno=94482",
-  "http://kor.theasian.asia/archives/426422",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743201",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=174167",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723967",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723966",
   "https://www.fnnews.com/news/202612091813430518",
@@ -2999,17 +2991,17 @@
   "https://www.g-enews.com/view.php?ud=202612210823308384923c501012_1",
   "https://www.dailian.co.kr/news/view/1729634/?sc=Naver",
   "https://www.aitimes.com/news/articleView.html?idxno=218499",
-  "http://www.beyondpost.co.kr/view.php?ud=20261221084403235846a9e4dd7f_30"
+  "http://www.beyondpost.co.kr/view.php?ud=20261221084403235846a9e4dd7f_30",
+  "http://www.datanews.co.kr/news/article.html?no=148243",
+  "https://www.sctoday.co.kr/news/articleView.html?idxno=49291",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3787861",
+  "https://www.news1.kr/industry/general-industry/6393149",
+  "https://www.econovill.com/news/articleView.html?idxno=761628",
+  "https://www.mt.co.kr/stock/2026/12/21/2026122108352865775",
+  "https://www.cstimes.com/news/articleView.html?idxno=732695",
+  "https://www.thebigdata.co.kr/view.php?ud=20261221082823492d0a8833aad_23"
  ],
  "seen_titles": [
-  "트럼프,대만산반도체에\"메이드인차이나\"…'하나의중국'의식했나",
-  "'현상유지'착각에빠진KT위즈,대권의추는KIA타이거즈로기울었다",
-  "뉴욕증시,마이크론6.22%급락딛고사흘째랠리…나스닥1.92%↑·S&P500...",
-  "바이낸스8.5조원해킹뒤엔北위장회사…가짜블록체인스타트업",
-  "앤트로픽시총2조달러돌파…나스닥100편입앞두고12%'급등'",
-  "[오늘의글로벌마켓]뉴욕증시,기술주강세속미3대지수일제히1%대...",
-  "김현의원,민주당국정감사우수의원3년연속선정",
-  "[오늘의신문]한미정상회담개최·고려대이어서울대도학생총회소...",
   "북한,바이낸스8.5조원해킹위해가짜회사설립",
   "미국증시나스닥100'또급등'...빅테크주'뛰고'vs반도체주'뚝'",
   "앤트로픽엔지니어\"AI코딩토큰80%는다듬기에쓴다\"",
@@ -6001,7 +5993,15 @@
   "[개장전주요공시]현대로템·LIGD&A·대덕전자·유안타증권·포스코...",
   "현대모비스,R&D투자2조육박…미래모빌리티기술고도화",
   "오픈AI,100만달러수학난제증명주장...외부형식검증도통과",
-  "도미노피자,23일올해마지막‘SKTTday’진행"
+  "도미노피자,23일올해마지막‘SKTTday’진행",
+  "토큰증권,조각투자넘어기업금융으로영역확장중",
+  "국악방송,AI로옛명인재현하고현역명인10인연주기록",
+  "반도체·피지컬AI인재양성…경북도,글로컬대학4곳350억재투자",
+  "웍스피어,15년채용공고분석…\"열정보다꼼꼼함·협업\"",
+  "뉴욕증시'18년만의크리스마스기적'기대커졌는데…코스피도산타랠...",
+  "폴라리스오피스,글로벌AI영상플랫폼힉스필드와맞손",
+  "SKT,연말연시프로모션진행…디저트·외식할인부터청년로밍혜택등...",
+  "[주간오너家빅데이터]이재용회장,12월셋째주관심도1위...이재현..."
  ],
  "recent_sigs": [
   [
@@ -6431,9 +6431,13 @@
   [
    "2026-12-21T08:48:19.164224+09:00",
    "day 23일 도미노피자 마지막 올해 ~SKT 진행"
+  ],
+  [
+   "2026-12-21T08:50:30.734198+09:00",
+   "1위 이재현 관심도 이재용 12월 회장 셋째"
   ]
  ],
- "last_run": "2026-12-21T08:48:38.728758+09:00",
+ "last_run": "2026-12-21T08:50:46.218653+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
