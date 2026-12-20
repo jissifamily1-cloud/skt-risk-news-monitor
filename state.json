@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900259&plink=ORI&cooper=NAVER",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3786780",
-  "http://www.worktoday.co.kr/news/articleView.html?idxno=94079",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890302.html",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890300.html",
   "https://www.hankyung.com/article/2026121897677",
@@ -2999,12 +2996,12 @@
   "http://www.rookie.co.kr/news/articleView.html?idxno=132810",
   "https://www.sedaily.com/article/20128895",
   "https://www.joongdo.co.kr/web/view.php?key=20261220010006644",
-  "https://www.fntoday.co.kr/news/articleView.html?idxno=408795"
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=408795",
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5237347",
+  "https://www.segye.com/newsView/20261220508034?OutUrl=naver",
+  "https://www.yna.co.kr/view/PYH20261220087100013?input=1196m"
  ],
  "seen_titles": [
-  "中하이난자유무역항출범1년…관광·항공정비·교육산업'날개'",
-  "中,초대형해저터널실드굴착기'융안호'출고",
-  "中,핵기술산업육성본격화…2035년글로벌혁신허브도약",
   "'해결사'이정현,30점폭발…소노,삼성꺾고2연패탈출",
   "충남TP,중부권첨단바이오육성본격화…기업지원167.9억원",
   "AI로AI해킹막는다…사이버보안체계'사후대응'에서'선제방어'로...",
@@ -6001,13 +5998,12 @@
   "김상식감독\"올게왔다.뭐든해봐야한다\"",
   "“돈못벌어도이용자확대”…막오른AI에이전트‘치킨게임’",
   "[월요논단]일상파고드는보이스피싱,'의심'이최선의방어다",
-  "국제융합인재교육평가원,생성형AI지도사양성과정개강"
+  "국제융합인재교육평가원,생성형AI지도사양성과정개강",
+  "트럼프,대만반도체에'중국산'표현…대만정부공개반발",
+  "AI사이버공격4개월새91배…기업들비상대응나서",
+  "수원KT문경은감독"
  ],
  "recent_sigs": [
-  [
-   "2026-12-20T11:06:19.549830+09:00",
-   "향방 SK의 9440억원의 재산분할 재상고심과"
-  ],
   [
    "2026-12-20T11:18:32.729500+09:00",
    "분쟁 24일 대법 판단 11년 재산분할 나온다"
@@ -6355,9 +6351,13 @@
   [
    "2026-12-20T17:04:20.842892+09:00",
    "이용자 오른 확대 치킨게임 못벌어도 에이전트"
+  ],
+  [
+   "2026-12-20T17:06:19.744858+09:00",
+   "수원 문경은 감독 ~KT"
   ]
  ],
- "last_run": "2026-12-20T17:04:39.884479+09:00",
+ "last_run": "2026-12-20T17:06:40.385803+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
