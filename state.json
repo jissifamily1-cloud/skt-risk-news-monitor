@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218500313?wlog_tag3=naver",
-  "https://www.etnews.com/20261218000443",
   "https://www.hankookilbo.com/news/article/A2026121814160003356?did=NA",
   "https://news.jtbc.co.kr/article/NB12333768?influxDiv=NAVER",
   "https://www.gukjenews.com/news/articleView.html?idxno=3786627",
@@ -2999,11 +2997,11 @@
   "https://www.huffingtonpost.kr/article/263086",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201430205140067",
   "http://www.yonhapnewstv.co.kr/news/AKR20261218180953HmY",
-  "https://www.edaily.co.kr/News/Read?newsId=01659686645680488&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=01659686645680488&mediaCodeNo=257",
+  "https://www.etnews.com/20261220000081",
+  "https://www.chosun.com/economy/science/2026/12/20/2TDWFLCX6VBRZN4ZSH5TMP6TEI/"
  ],
  "seen_titles": [
-  "'세무사황금시대완성'다짐한한국세무사회,회직자워크숍서새로운...",
-  "우리금융,'정보보호센터'신설·포용금융확대...우리은행임원68%'7...",
   "엔비디아가찾은삼성전기세종공장…'루빈'패키지기판내년양산박...",
   "우리금융,포용금융·정보보호강화…70년대생전진배치",
   "'엔비디아가찾은'삼성전기,세종사업장서'루빈'용패키지기판샘플...",
@@ -6001,7 +5999,9 @@
   "보름새대기업최소31곳뚫렸다:사이버침해사고신고건수지난해...",
   "대기업조차침해사고10배가까이폭증…털린곳더있었다",
   "범여권과방위원,방미통위찾아\"YTN정상화서둘러야\"",
-  "자율주행·로봇전면에…CES2027,'피지컬AI'격전장예고"
+  "자율주행·로봇전면에…CES2027,'피지컬AI'격전장예고",
+  "빅테크AI경쟁지속…오픈AI·구글,서비스확장·앤트로픽은기술공유...",
+  "클로드가인간연구자에연구숙제270개던졌다…검증에1억달러걸어"
  ],
  "recent_sigs": [
   [
@@ -6359,9 +6359,17 @@
   [
    "2026-12-20T14:40:30.407646+09:00",
    "격전장 전면에 자율주행 피지컬 로봇 CES 예고"
+  ],
+  [
+   "2026-12-20T14:42:20.524813+09:00",
+   "빅테크 앤트로픽은 구글 공유 경쟁 지속 기술 확장 서비스"
+  ],
+  [
+   "2026-12-20T14:42:20.524813+09:00",
+   "클로드가 270개 검증에 1억달러 걸어 연구자에 숙제 인간 던졌다 연구"
   ]
  ],
- "last_run": "2026-12-20T14:40:51.559564+09:00",
+ "last_run": "2026-12-20T14:42:41.556207+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
