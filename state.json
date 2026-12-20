@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=907022",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1734667",
-  "https://www.metroseoul.co.kr/article/20261216500930",
-  "https://www.etnews.com/20261216000273",
-  "https://www.greened.kr/news/articleView.html?idxno=357644",
-  "https://www.mt.co.kr/tech/2026/12/16/2026121615211540887",
-  "https://www.mk.co.kr/article/12235555",
-  "https://zdnet.co.kr/view/?no=20261216122054",
   "http://www.choicenews.co.kr/news/articleView.html?idxno=174076",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087139",
   "https://magazine.hankyung.com/business/article/202612163040b",
@@ -2999,17 +2991,17 @@
   "http://www.osen.co.kr/article/G1112925554",
   "https://www.sedaily.com/article/20128929",
   "https://www.newsis.com/view/NISX20261220_0003916537",
-  "https://biz.sbs.co.kr/article_hub/20000353931?division=NAVER"
+  "https://biz.sbs.co.kr/article_hub/20000353931?division=NAVER",
+  "https://www.sportschosun.com/basketball/2026-12-20/202612200100117560009016",
+  "https://www.sportschosun.com/basketball/2026-12-20/202612200100117550009015",
+  "https://www.sportschosun.com/basketball/2026-12-20/202612200100117540009014",
+  "https://www.yna.co.kr/view/PYH20261220090200013?input=1196m",
+  "https://www.hankyung.com/article/2026122012861",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16305287",
+  "http://www.newstomato.com/ReadNews.aspx?no=1324860&inflow=N",
+  "https://www.yna.co.kr/view/PYH20261220090300013?input=1196m"
  ],
  "seen_titles": [
-  "\"IPTV1800만대시청데이터로TV광고경쟁력높여야\"",
-  "위기의IPTV,OTT시대살길은…\"1800만시청데이터를돌파구로\"",
-  "AI데이터센터늘리면뭐하나…해저케이블용량,예상수요의12%뿐",
-  "IPTV업계,정부규제개선촉구…황성연\"흩어진IPTV데이터하나로꿰...",
-  "[현장]셋톱박스1800만대의힘…IPTV,개인시청데이터확보나선다",
-  "AIDC뗀SK브로드밴드,신성장동력확보과제",
-  "“IPTV시청데이터,가구넘어개인단위로…검증·인증체계갖춰야”",
-  "통신3사,와이파이7확대에도6세대대량발주…인터넷요금제프리미...",
   "IPTV업계,AI·데이터로돌파구찾는다…규제개선한목소리",
   "‘제주용암해수특허소금’품은프리미엄김치나왔다",
   "IPTV시청데이터로빛난엣지티비·드라맥스",
@@ -6001,7 +5993,15 @@
   "[사진]배스'점수가필요해'",
   "“AI해킹4개월새91배급증…글로벌기업비상”",
   "日기업들,자금수요국내충당힘들어외화채급증",
-  "한수원도해킹당했다…임직원1만7천명개인정보유출"
+  "한수원도해킹당했다…임직원1만7천명개인정보유출",
+  "[포토]서민수,맥컬러수비에고전",
+  "[포토]맥컬러,집중",
+  "[포토]배스,마무리",
+  "리바운드잡아내는배스",
+  "[단독]LG,인스타그램전용칩개발",
+  "전청조,남현희속이려박서준까지이용했나",
+  "삼성전기,엔비디아루빈용샘플투입…AI기판협력속도",
+  "슛하는수원KT배스"
  ],
  "recent_sigs": [
   [
@@ -6383,9 +6383,13 @@
   [
    "2026-12-20T17:48:20.038723+09:00",
    "기업 비상 4개월새 글로벌 급증 91배"
+  ],
+  [
+   "2026-12-20T17:52:20.923150+09:00",
+   "~KT 수원KT 배스 슛하는"
   ]
  ],
- "last_run": "2026-12-20T17:51:00.965438+09:00",
+ "last_run": "2026-12-20T17:52:38.575683+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
