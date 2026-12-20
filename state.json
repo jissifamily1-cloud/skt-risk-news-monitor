@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.maniareport.com/view.php?ud=20261218172957642491b55a0d56_19",
-  "https://news.appstory.co.kr/daily19801",
-  "https://www.hankyung.com/article/2026121895541",
-  "https://www.mk.co.kr/article/12238038",
   "https://economist.co.kr/article/view/ecn202612180043",
   "https://biz.heraldcorp.com/article/10974334",
   "https://www.hankyung.com/article/2026121895561",
@@ -2999,13 +2995,13 @@
   "https://www.etnews.com/20261218000375",
   "https://www.etnews.com/20261220000078",
   "https://www.gukjenews.com/news/articleView.html?idxno=3787522",
-  "https://www.imaeil.com/page/view/2026121815293944094"
+  "https://www.imaeil.com/page/view/2026121815293944094",
+  "https://www.raonnews.com/news/article.html?no=63781",
+  "https://www.kdpress.co.kr/news/articleView.html?idxno=210408",
+  "https://www.g-enews.com/view.php?ud=202612201358402462e250e8e188_1",
+  "https://www.etoday.co.kr/news/view/2663080"
  ],
  "seen_titles": [
-  "엔비디아'빈틈'파고드는韓NPU",
-  "2700억원짜리엔비디아칩트럭째털렸다…고속도로추격끝회수,젠슨...",
-  "[유미의시선]원스토어경영까지맡은장현국…게임유통·결제힘준다",
-  "'같은1990년생·잠실대표중견수인데'…박해민65억vs정수빈44억,...",
   "중국의AI반도체확보작전…동남아막히자한국·유럽으로우회",
   "'자금난'네오클라우드AI생태계약한고리됐다",
   "우리금융CIFO에고원명…정보보호센터장에박진호",
@@ -6001,13 +5997,13 @@
   "[뉴스줌인]기아·아모레퍼시픽·두산에너빌리티…탄소줄이고매출늘렸...",
   "韓,글로벌모바일네트워크종합평가1위…서비스안전성부문은한단...",
   "시간이남긴흔적,예술이되다…시몽갤러리서만나는다섯작가의시선",
-  "\"해킹막아라\"⋯은행권,AI해킹반복에대응'비상'"
+  "\"해킹막아라\"⋯은행권,AI해킹반복에대응'비상'",
+  "상속인이고인자동납부내역한곳서일괄조회…카드결제분제외",
+  "애플생태계탈피노린오픈AI하드웨어지연…'맥락데이터'확보와45...",
+  "비트코인,'파괴적암호화공격'경고에패닉확산",
+  "먹거리안전의새복병‘해킹’…식품기업,보안투자20%↑"
  ],
  "recent_sigs": [
-  [
-   "2026-12-20T08:04:20.880111+09:00",
-   "막는다 정부대응 징역 해킹은 AI로 20년 범죄"
-  ],
   [
    "2026-12-20T08:16:20.121412+09:00",
    "인류 미국인 시나리오는 절반 위기 위협 이상"
@@ -6335,9 +6331,13 @@
   [
    "2026-12-20T14:04:19.197052+09:00",
    "은행권 대응 막아라 반복에 비상"
+  ],
+  [
+   "2026-12-20T14:06:34.129669+09:00",
+   "패닉 암호화 확산 경고에 공격 파괴적 비트코인"
   ]
  ],
- "last_run": "2026-12-20T14:04:42.827360+09:00",
+ "last_run": "2026-12-20T14:06:53.893253+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
