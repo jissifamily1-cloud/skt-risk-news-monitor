@@ -1,17 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mk.co.kr/article/12238719",
-  "https://www.mk.co.kr/article/12238718",
-  "https://www.mk.co.kr/article/12238712",
-  "http://www.osen.co.kr/article/G1112925549",
-  "https://www.mk.co.kr/article/12238739",
-  "https://isplus.com/article/view/isp202612200052",
-  "https://www.mk.co.kr/article/12238730",
-  "https://www.yna.co.kr/view/PYH20261220089400013?input=1196m",
-  "https://www.sedaily.com/article/20128906",
-  "https://www.seoul.co.kr/news/society/law/2026/12/20/20261220500083?wlog_tag3=naver",
-  "https://www.mk.co.kr/article/12238734",
-  "https://www.nytimes.com/es/2026/12/20/espanol/estilos-de-vida/fin-mundo-humor.html?partner=naver",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601026852305",
   "https://www.mk.co.kr/article/12238732",
   "https://www.mk.co.kr/article/12238748",
@@ -2999,21 +2987,21 @@
   "https://byline.network/?p=9004111222632759",
   "https://www.sedaily.com/article/20129260",
   "https://www.busan.com/view/busan/view.php?code=2026122114414368436",
-  "https://vop.co.kr/A00001698189.html"
+  "https://vop.co.kr/A00001698189.html",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3788509",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3787479",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724186",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724193",
+  "https://www.abcn.kr/news/articleView.html?idxno=95863",
+  "http://www.newsmp.com/news/articleView.html?idxno=260058",
+  "https://www.metroseoul.co.kr/article/20261221500383",
+  "https://www.koit.co.kr/news/articleView.html?idxno=210573",
+  "https://www.ekn.kr/web/view.php?key=20261221027275994",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261221144416l15",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190174.html",
+  "https://www.job-post.co.kr/news/articleView.html?idxno=246785"
  ],
  "seen_titles": [
-  "신서윤치어리더‘놀란표정도귀엽네’[MK포토]",
-  "신서윤치어리더‘삼성의요정’[MK포토]",
-  "고예지치어리더‘양손에야구배트’[MK포토]",
-  "[사진]최성모'다비켜'",
-  "재기노리는잠수함,호주에뜬다!박종훈멜버른합류[공식발표]",
-  "[IS포커스]김도영유격수전환이가져올세가지판도변화",
-  "고예지치어리더‘웃는모습이아름다워’[MK포토]",
-  "골밑에서슛하는서울삼성칸터",
-  "용산전자상가까지뒤진미국…트럼프는“대만반도체는중국산”발언...",
-  "헌재서안통했던‘소추권남용’…조희대측,남미까지눈돌렸다",
-  "미국AI패권견제나선中…29國결집국제기구가동",
-  "Cómobromearsobreelfindelmundo",
   "[메가이슈]年450억달러현금소진…오픈AIIPO지연부른'적자·자금...",
   "\"엔비디아사태는네탓\"…갈라진美내각",
   "삼성칸터‘대활약’[MK포토]",
@@ -6001,7 +5989,19 @@
   "농협은행,애자일소다‘AgenticOCR2.1’로여신·연금심사업무자동...",
   "인천항AI전환속도…로봇실무인력키운다",
   "졸업하면성심당바로취업…1명뽑는데120명몰린대전의'성심당학과...",
-  "AI음악에감동하는시대,인간의음악은어떻게될까"
+  "AI음악에감동하는시대,인간의음악은어떻게될까",
+  "제주도,우박피해농가긴급지원…63억6000만원투입·875억원특별융...",
+  "보아뱀닮은비양도에어린왕자가?…섬에서만난특별한크리스마스",
+  "구글'스패너CG'공개…AI코딩에이전트토큰최대50%줄였다",
+  "美전SEC위원장,AI거품붕괴경고…\"AI공장연매출4000조원필요\"",
+  "머니업클래스,쇼디초청AI활용미국커머스특강",
+  "릴리,에디슨사이언티픽과AI신약발굴협력",
+  "SK브로드밴드,교육전산망공급·운영역량입증…2회연속1순위사업...",
+  "SKB,교육전산망2기연속1순위사업자선정",
+  "中반도체옥죄는美의회…삼전닉스에불똥튀나[이슈+]",
+  "싱가포르,'엔비디아칩밀반출'메가스피드재조사착수",
+  "美상원,대중첨단AI칩수출통제강화법만장일치통과…발효시韓도...",
+  "SK텔레콤7만3300원…전화와문자로쓰는'에이닷올'출시"
  ],
  "recent_sigs": [
   [
@@ -6823,9 +6823,13 @@
   [
    "2026-12-21T14:44:18.739650+09:00",
    "시대 될까 음악에 감동하는 음악은 인간의 어떻게"
+  ],
+  [
+   "2026-12-21T14:46:22.040305+09:00",
+   "전화와 ~SKT 문자로 7만3300원 출시 쓰는 에이닷올"
   ]
  ],
- "last_run": "2026-12-21T14:44:42.064853+09:00",
+ "last_run": "2026-12-21T14:46:37.926542+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
