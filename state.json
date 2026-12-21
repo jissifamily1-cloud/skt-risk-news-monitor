@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nocutnews.co.kr/news/6624272",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743459",
-  "https://www.gokorea.kr/news/articleView.html?idxno=889869",
-  "https://zdnet.co.kr/view/?no=20261220034315",
-  "https://www.inthenews.co.kr/news/article.html?no=96135",
-  "https://www.tokenpost.kr/news/insights/457712",
-  "http://www.osen.co.kr/article/G1112925438",
-  "http://www.kjdaily.com/article.php?aid=1797723361695837276",
-  "https://www.jemin.com/news/articleView.html?idxno=853448",
-  "https://www.chosun.com/economy/stock-finance/2026/12/20/KUC2MOSFS5DRRGJ2MRVQRE3IYE/",
-  "https://www.jemin.com/news/articleView.html?idxno=853449",
   "http://www.yonhapnewstv.co.kr/news/AKR20261220084523UzW",
   "https://www.fnnews.com/news/202612200834108032",
   "http://journal.kobeta.com/?post_type=post&p=64823",
@@ -2999,20 +2988,20 @@
   "https://www.catchnews.kr/news/articleView.html?idxno=131789",
   "https://www.newscj.com/news/articleView.html?idxno=3459170",
   "https://www.wolyo.co.kr/news/articleView.html?idxno=322453",
-  "https://www.etnews.com/20261221000195"
+  "https://www.etnews.com/20261221000195",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3788249",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=907483",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=896627",
+  "https://www.newsis.com/view/NISX20261221_0003917161",
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=174175",
+  "https://www.datasom.co.kr/news/articleView.html?idxno=211385",
+  "https://www.newsquest.co.kr/news/articleView.html?idxno=307433",
+  "https://biz.heraldcorp.com/article/10975870",
+  "https://www.ytn.co.kr/_ln/0104_202612211121563113",
+  "https://www.g-enews.com/view.php?ud=202612211121002163e250e8e188_1",
+  "https://www.mt.co.kr/world/2026/12/21/2026122110502975236"
  ],
  "seen_titles": [
-  "전남광주특별시,통합첫해사이버보안평가전국1위",
-  "AI활용사이버공격넉달새91배로…“핵심자료는종이로출력”",
-  "12월첫보름대기업해킹신고68건…작년같은기간의10배",
-  "\"우리도한국처럼\"…해외서호평받는'모두의AI'",
-  "부산대,AI에듀테크서밋개최…국내외교육전문가600여명참여",
-  "[온체인주식선물]현대차,정규장종가보다1.88%웃돈",
-  "6700만원에프로데뷔→팔꿈치수술→한국서67억벌었다…美매체가...",
-  "[이번주증시전망]산타랠리기대…美PCE주목",
-  "오픈AI,연구진도모르는AI의독자적판단…핵심결정이해도51%에그...",
-  "내년에도자사주가떠받치고외국인은계속팔까",
-  "세레브라스,한달새주가51%반등…2027년매출29억8,000만달러전...",
   "AI사이버공격넉달새91배…글로벌CEO들도공포",
   "'젠슨황복귀'막전막후…美행정부접촉인정한엔비디아이사회",
   "방미통위,2026방송대상수상작8편무료공개",
@@ -6001,7 +5990,18 @@
   "\"병원데이터AI플랫폼으로의료AX시장선점\"KT,연세의료원과'AI-Rea...",
   "보안점검용이었던AI도구'아르텍스'전세계290여곳해킹",
   "구광모회장\"AI시대,LG가준비해온시간...기회반드시잡아야\"",
-  "아이씨뱅큐,MDS테크와공식리셀러계약…엔비디아젯슨국내공급확..."
+  "아이씨뱅큐,MDS테크와공식리셀러계약…엔비디아젯슨국내공급확...",
+  "손뜻모아봉사회강동오회원,이웃돕기성금100만원기탁",
+  "[시큐리티포커스]지란지교'양자내성암호인증시스템출시'·나루'글...",
+  "포티넷,AI에이전트공격실험…네트워크흔적탐지",
+  "티모시샬라메\"우리모두죽고싶진않다\"…美,AI규제론확산",
+  "미국인절반이상\"AI,인류위협\"…위기시나리오는?",
+  "LGCNS,산업현장로봇사업으로가트너보고서이름올려",
+  "[단독]케이뱅크,계열사영업에결혼여부·거래내역까지...인뱅3사중...",
+  "KT·연세의료원,의료AI플랫폼만든다…“내년시범도입”",
+  "\"스스로목표추구\"...오픈AI,실험용모델사용에이전트사고",
+  "오픈AI에이전트의섬뜩한일탈…AI‘딸’만들고결혼식까지준비",
+  "앤트로픽은돈몰리는데…오픈AI는투자도대출도'난항'"
  ],
  "recent_sigs": [
   [
@@ -6895,9 +6895,17 @@
   [
    "2026-12-21T11:22:18.549521+09:00",
    "연쇄 해킹에 CISO 책임론"
+  ],
+  [
+   "2026-12-21T11:26:17.771918+09:00",
+   "섬뜩한 준비 일탈 에이전트의 만들고 결혼식까지"
+  ],
+  [
+   "2026-12-21T11:26:17.771918+09:00",
+   "투자도 몰리는데 대출도 앤트로픽은 오픈AI는 난항"
   ]
  ],
- "last_run": "2026-12-21T11:24:36.300928+09:00",
+ "last_run": "2026-12-21T11:26:41.039471+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
