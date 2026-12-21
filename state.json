@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161725063240101059",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612181421330280105212",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171044310120103011",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171507027680108164",
   "https://www.etoday.co.kr/news/view/2663138",
   "https://weekly.donga.com/3/all/11/6506644/1",
   "https://www.newscj.com/news/articleView.html?idxno=3458238",
@@ -2999,13 +2995,13 @@
   "https://www.wolyo.co.kr/news/articleView.html?idxno=322492",
   "https://www.ceoscoredaily.com/page/view/2026122116162124410",
   "http://www.newskr.kr/news/articleView.html?idxno=109109",
-  "https://www.greened.kr/news/articleView.html?idxno=358117"
+  "https://www.greened.kr/news/articleView.html?idxno=358117",
+  "https://www.yna.co.kr/view/PYH20261221200200013?input=1196m",
+  "https://www.newscj.com/news/articleView.html?idxno=3458859",
+  "https://www.newscj.com/news/articleView.html?idxno=3458862",
+  "https://www.newsis.com/view/NISX20261221_0003918104"
  ],
  "seen_titles": [
-  "[더벨][2027현대차프리뷰]정의선의'2년시계'첫해…자율주행반격...",
-  "[더벨]SK하이닉스,청주P&T6조기가동…HBM4생산확대",
-  "[더벨][현대차그룹임원인사]외부영입'백오피스'로확장…PR에도구...",
-  "[더벨][SKAI플라이휠전략]반도체부터전력까지,최태원의'데이터센...",
   "美상원,‘中첨단칩수출통제법’만장일치통과⋯하원도21일처리...",
   "[영상]“AI근본이흔들린게아니라AI로돈버는방식에대한의심이...",
   "[2026국제5대뉴스]전쟁·기후재난·기술패권…격변의세계질서",
@@ -6001,7 +5997,11 @@
   "현대차증권1만9225명개인정보유출…홈페이지까지접속중단",
   "[현장]우리은행,‘AI에이전트’출시...“AI는일하고직원은고객만...",
   "크릭앤리버엔터테인먼트,해킹으로구인구직개인정보유출",
-  "KT,미디어사업재편…콘텐츠제작넘어IP·판권유통확장"
+  "KT,미디어사업재편…콘텐츠제작넘어IP·판권유통확장",
+  "개통선포세리머니하는박홍근장관",
+  "Quantumcomputerscouldbreaktheencryptionprotectingtheinternet",
+  "[세계의창]인터넷암호체계무너뜨릴양자컴퓨터…세계는준비됐나",
+  "美상원,'中반도체수출통제법'만장일치통과…中\"조치취할것\"(종합..."
  ],
  "recent_sigs": [
   [
@@ -6833,7 +6833,7 @@
    "사업 재편 판권 유통 미디어 넘어 IP 제작 ~KT 콘텐츠 확장"
   ]
  ],
- "last_run": "2026-12-21T17:34:42.205116+09:00",
+ "last_run": "2026-12-21T17:36:38.303934+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
