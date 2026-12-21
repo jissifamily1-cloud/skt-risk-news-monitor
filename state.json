@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261219024100002?input=1195m",
-  "http://kor.theasian.asia/archives/426776",
-  "https://www.news1.kr/it-science/security-hacking/6392209",
-  "https://www.segye.com/newsView/20261220508262?OutUrl=naver",
-  "https://www.mt.co.kr/society/2026/12/21/2026122022105895711",
-  "https://www.joongang.co.kr/article/25489279",
-  "https://www.wikitree.co.kr/articles/1184882",
-  "https://www.jibs.co.kr/news/articles/articlesDetail/68917?feed=na",
-  "https://www.munhwa.com/article/11640040",
-  "https://www.chosun.com/national/labor/2026/12/21/SCMWGBL6PJABPLCPWUSCJM4OVY/",
-  "https://www.chosun.com/economy/industry-company/2026/12/21/FR4L6FMY3ZAQZGGJ4D43JCL2ZA/",
   "https://www.greened.kr/news/articleView.html?idxno=358031",
   "https://www.wikitree.co.kr/articles/1184872",
   "https://www.gametoc.co.kr/news/articleView.html?idxno=114202",
@@ -2999,20 +2988,20 @@
   "https://news.jtbc.co.kr/article/NB12334070?influxDiv=NAVER",
   "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92446",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000095916",
-  "https://www.joongang.co.kr/article/25489486"
+  "https://www.joongang.co.kr/article/25489486",
+  "https://www.mediapen.com/news/view/1146270",
+  "https://www.cnbnews.com/news/articleView.html?idxno=1029600",
+  "https://www.insightkorea.co.kr/news/articleView.html?idxno=261850",
+  "https://www.kgnews.co.kr/news/article.html?no=924587",
+  "https://www.newstnt.com/news/articleView.html?idxno=735213",
+  "https://www.dailian.co.kr/news/view/1730050/?sc=Naver",
+  "https://www.mt.co.kr/finance/2026/12/21/2026122115393348377",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724285",
+  "https://www.edaily.co.kr/News/Read?newsId=03312806645680816&mediaCodeNo=257",
+  "https://www.segye.com/newsView/20261221514708?OutUrl=naver",
+  "http://www.inews24.com/view/9990491"
  ],
  "seen_titles": [
-  "신한베트남또2억원대횡령…본점은두달넘게몰랐다",
-  "[오늘의신문]대학생23일국회행진·당정정년연장상생대책추진·조...",
-  "기업책임강화한사이버보안대책…국가대응체계실효성은과제",
-  "[경제단신]현대차,2027년전승용차종원격진단확대외",
-  "머니투데이오프라인헤드라인-21일",
-  "이게다해커때문?유부남비상금통장이불티난다",
-  "딜로이트직원38만9450명급여기록털려…사고발견80일만에통지시...",
-  "한수원이어산업인력공단도뚫렸다...공공기관보안'구멍숭숭'",
-  "AI사이버공격4개월새91배…공포빠진글로벌기업들,핵심자료종이...",
-  "‘시험부실관리’산업인력공단8만명정보유출",
-  "중국산태양광제품수입5억弗돌파…탈석탄기조,中기업만배불릴...",
   "'원전자료유출'한수원,또뚫렸다…이번엔임직원1만7000명정보유출",
   "디지털자산2단계법,백서·거래지원보고서의무화추진…서류있어도...",
   "김호광대표\"사이버위협,규정은지켜졌지만공장은멈췄다\"",
@@ -6001,25 +5990,20 @@
   "구광모\"AI는반드시잡아야할기회\"…LG'빅테크동맹'통할까",
   "[업계만화경]우리銀,'AI도입'넘어'AI전환'단계로…책임은관리자...",
   "일본서구형OS아이폰은행앱통해수천만원무단송금…해킹의심",
-  "“골드바는해킹못하잖아”다시늘어난은행골드바판매"
+  "“골드바는해킹못하잖아”다시늘어난은행골드바판매",
+  "조좌진호하나투어,초개인화본격화...AI비서예약은숙제",
+  "[포토뉴스]케이뱅크,양육시설청소년위한'미래준비프로그램'진행",
+  "[페이인바운드①]K관광2000만시대…외국인가로막는'결제장벽'",
+  "인천항만공사,피지컬AI로봇청년인재양성지원",
+  "김석필천안시부시장,시정안정과미래성장기반구축기여",
+  "공공부문유출신고61%는업무과실…개인정보위,부처긴급점검강화",
+  "\"3년내AI네이티브뱅크로\"…우리은행,금융권첫전사적AI에이전트...",
+  "NIA,국내최초엔비디아'ARC-PRO'기반AI-RAN실증망가동",
+  "\"양자해킹대비서둘러야\"…레드햇,암호체계전환강조",
+  "전북도산하출연기관9곳,공동업무시스템‘해킹’의심",
+  "우리銀\"AI에이전트150개투입연간70만시간절감\"⋯정진완해킹사..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-21T10:52:32.873937+09:00",
-   "일자리 대안으로 토큰세 유럽 흔든다 AI가 세수까지 로봇세"
-  ],
-  [
-   "2026-12-21T10:52:32.873937+09:00",
-   "CEO들은 취약할까 메디파크 부와 불륜 천문학적 권력을 가진"
-  ],
-  [
-   "2026-12-21T10:52:32.873937+09:00",
-   "한국방송기술인연합회 2026년 방송계와"
-  ],
-  [
-   "2026-12-21T10:54:20.005348+09:00",
-   "알렸다 선데이저널USA 광주 더투데이와 손잡 검열로 지워진"
-  ],
   [
    "2026-12-21T10:56:20.840546+09:00",
    "여파 글로벌 보안체계 공급 급증 90배 금융 아르텍스"
@@ -6835,9 +6819,21 @@
   [
    "2026-12-21T16:52:22.432510+09:00",
    "골드바는 하잖아 판매 다시 은행 늘어난 골드바"
+  ],
+  [
+   "2026-12-21T16:54:20.386412+09:00",
+   "암호체계 대비 레드햇 강조 서둘러야 양자"
+  ],
+  [
+   "2026-12-21T16:54:20.386412+09:00",
+   "전북도 의심 시스템 공동 9곳 산하 출연기관 업무"
+  ],
+  [
+   "2026-12-21T16:54:20.386412+09:00",
+   "150개 정진완 연간 투입 70만 우리 에이전트 시간 절감"
   ]
  ],
- "last_run": "2026-12-21T16:52:38.419165+09:00",
+ "last_run": "2026-12-21T16:54:43.343217+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
