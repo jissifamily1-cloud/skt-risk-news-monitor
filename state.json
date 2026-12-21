@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=307671",
-  "https://view.asiae.co.kr/article/2026122106001487159",
-  "https://www.mt.co.kr/finance/2026/12/21/2026121920200510531",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000003723",
-  "http://www.4th.kr/news/articleView.html?idxno=2124541",
-  "https://www.bloter.net/news/articleView.html?idxno=681914",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261221053202aWt",
-  "https://www.news1.kr/world/international-economy/6393010",
   "https://www.newspim.com/news/view/20261219000055",
   "https://www.edaily.co.kr/News/Read?newsId=01184086645680816&mediaCodeNo=257",
   "http://www.newstomato.com/ReadNews.aspx?no=1324767&inflow=N",
@@ -2999,17 +2991,17 @@
   "https://www.joongang.co.kr/article/25488929",
   "https://www.wikitree.co.kr/articles/1185117",
   "https://www.yna.co.kr/view/AKR20261221092851002?input=1195m",
-  "http://www.4th.kr/news/articleView.html?idxno=2124611"
+  "http://www.4th.kr/news/articleView.html?idxno=2124611",
+  "https://www.sportsseoul.com/news/read/1657970",
+  "https://www.seoulfn.com/news/articleView.html?idxno=646398",
+  "https://www.newspim.com/news/view/20261221001101",
+  "http://www.newsdream.kr/news/articleView.html?idxno=124905",
+  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262608",
+  "http://www.segyebiz.com/newsView/20261221515453?OutUrl=naver",
+  "http://www.jeollailbo.com/news/articleView.html?idxno=820493",
+  "http://www.iminju.net/news/articleView.html?idxno=174463"
  ],
  "seen_titles": [
-  "[정대진의촉]구글·오픈AI도겪은성장통?…'모두의AI'는달라야한다",
-  "美상원,반도체수출통제강화법통과…韓기업도영향권",
-  "[MMM]다시찾아온탈세계화시대의텐베거투자전략",
-  "AI가낮춘해킹문턱…공급망·인증정보·API노렸다",
-  "[4th리포트]AI가스스로AI를개발하는시대…인간의통제권은어디까...",
-  "[박종면칼럼]'설계자'SK최태원의경고",
-  "한수원해킹으로직원1만7천명개인정보유출",
-  "MS나델라CEO\"사이버보안용AI원가에제공해야\"…해킹위협경고",
   "[60초노인정책]\"노인일자리활동비미지급?\"…노인일자리참여자스미...",
   "AI9.4조어디에쓸까…모델넘어‘돈버는AI’키워야",
   "(늙어가는혼삶의그늘)①'가구절벽'…지방은홀로늙는다",
@@ -6001,7 +5993,15 @@
   "GPU대신본업CPU강화…‘반맞춤칩’으로1등과차별화",
   "“삼전7만·하닉20만하락불가능,산수다시해라“vs”감산효과가...",
   "이찬진\"단일종목레버리지ETF도입후회…일부상폐논의\"(종합)",
-  "AI해킹은초고속,보안대응은제자리…국가핵심기술비상"
+  "AI해킹은초고속,보안대응은제자리…국가핵심기술비상",
+  "1위부터9위까지단‘5.5경기’→프로농구‘미친순위경쟁’,3R에도...",
+  "AI에이전트초반성적표나왔다···피클선두,뮤즈·에이닷올추격",
+  "나랏돈어디에얼마나썼나…중앙·지방·교육재정한눈에",
+  "[주식도락]금값내리막여파…미래·한투ETF'하락세'",
+  "현대차증권고객1만9225명정보유출···계좌번호까지샜다",
+  "현대차증권해킹사고…1만9225명고객정보유출",
+  "전북도산하공공기관공통업무시스템해킹…개인정보유출우려",
+  "[민주IT]LGCNS·코오롱베니트·LG유플러스"
  ],
  "recent_sigs": [
   [
@@ -6799,9 +6799,13 @@
   [
    "2026-12-21T17:14:20.633807+09:00",
    "중동 세계 검찰청 전쟁에 만에 78년 폐지"
+  ],
+  [
+   "2026-12-21T17:18:21.476143+09:00",
+   "LG유플러스 코오롱베니트 CNS ~LGU LG"
   ]
  ],
- "last_run": "2026-12-21T17:16:34.557111+09:00",
+ "last_run": "2026-12-21T17:18:42.486433+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
