@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kukinews.com/article/view/kuk202612160227?mtm_campaign=naver",
-  "https://news.mtn.co.kr/article/2026121618010834686",
-  "https://www.etoday.co.kr/news/view/2661866",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=907045",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650336.html",
-  "http://www.yonhapnewstv.co.kr/news/AKR20261216174743usp",
-  "https://www.newsis.com/view/NISX20261216_0003912064",
-  "https://www.edaily.co.kr/News/Read?newsId=04480486645679176&mediaCodeNo=257",
   "https://zdnet.co.kr/view/?no=20261216173826",
   "https://www.dailian.co.kr/news/view/1728198/?sc=Naver",
   "https://www.dailian.co.kr/news/view/1728183/?sc=Naver",
@@ -2999,17 +2991,17 @@
   "https://www.obsnews.co.kr/news/articleView.html?idxno=1547678",
   "https://www.edaily.co.kr/News/Read?newsId=02955286645680816&mediaCodeNo=257",
   "https://www.thepowernews.co.kr/view.php?ud=202612211538581776de3f0aa1be_7",
-  "https://www.the-pr.co.kr/news/articleView.html?idxno=63844"
+  "https://www.the-pr.co.kr/news/articleView.html?idxno=63844",
+  "https://www.techm.kr/news/articleView.html?idxno=158557",
+  "https://www.newspim.com/news/view/20261221000880",
+  "https://www.newsquest.co.kr/news/articleView.html?idxno=307527",
+  "https://www.harpersbazaar.co.kr/article/1915233",
+  "http://www.breaknews.com/1262300",
+  "https://www.m-i.kr/news/articleView.html?idxno=2033647",
+  "http://www.breaknews.com/1262299",
+  "https://www.thepublic.kr/news/articleView.html?idxno=332485"
  ],
  "seen_titles": [
-  "1800만대셋톱박스에쌓인시청데이터…IPTV새먹거리될까[현장+]",
-  "방미통위,SKB'SK호라이즌'법인분할허가…8700억원추가투자조건",
-  "방미통위,SK브로드밴드법인분할허가…8700억원투자조건",
-  "방미통위,SK브로드밴드법인분할조건부허가…8700억원추가투자이...",
-  "방미통위,SK브로드밴드법인분할조건부허가…8700억원추가투자...",
-  "방미통위,SK브로드밴드분할조건부승인…SK텔링크과징금14.4억",
-  "방미통위,SKB'SK호라이즌'법인분할조건부승인…'8700억추가투자'...",
-  "SK브로드밴드,데이터센터떼고AI전환…8700억투자조건부허가",
   "방미통위,SKB데이터센터·해저케이블사업분할허가",
   "SKB,방송콘텐츠·AI에8700억추가투자…방미통위,분할조건부승인",
   "방미통위,SK텔링크에과징금14.4억…SKB분할조건부승인",
@@ -6001,7 +5993,15 @@
   "임형도의경제노트(66회)",
   "좌완박성웅(전박주홍),울산웨일즈이적1호로KT간다",
   "KT,장기고객300명스키캠프초청…문화·여가지원확대",
-  "KT,장기고객우대'초대드림'겨울판…100가족모나용평스키캠프초청"
+  "KT,장기고객우대'초대드림'겨울판…100가족모나용평스키캠프초청",
+  "무료배달혜택늘렸더니불공정거래?…쿠팡겨냥한공정위규제에커지...",
+  "우리은행,AI에이전트150개도입…기업대출10일→6일단축목표",
+  "[데스크칼럼]한국은행주소를바꾸는날,시장은권력의방향을본다",
+  "요즘K-드라마가악인을응징하는방식",
+  "SKT,연말멤버십혜택확대..파스쿠찌홀케이크40%할인",
+  "이찬진금감원장\"반복해킹사고제재검토\"…서울잔류·ETF손실도언급",
+  "도미노피자\"23일SKTT데이,방문포장50%할인\"",
+  "연쇄해킹,누군지밝히지않는이유[노빠꾸필터리스]"
  ],
  "recent_sigs": [
   [
@@ -6827,9 +6827,17 @@
   [
    "2026-12-21T15:42:19.287948+09:00",
    "초대드림 100가족 겨울판 모나용평 우대 초청 ~KT 스키캠프 장기고객"
+  ],
+  [
+   "2026-12-21T15:44:19.740387+09:00",
+   "T데이 도미노피자 23일 ~SKT 할인 방문포장"
+  ],
+  [
+   "2026-12-21T15:44:19.740387+09:00",
+   "이유 누군지 밝히지 연쇄 않는"
   ]
  ],
- "last_run": "2026-12-21T15:42:40.760391+09:00",
+ "last_run": "2026-12-21T15:44:41.659107+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
