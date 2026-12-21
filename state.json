@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://zdnet.co.kr/view/?no=20261220215820",
-  "https://www.newspim.com/news/view/20261218001168",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170032&t=NN",
-  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55184",
-  "https://www.sedaily.com/article/20128892",
   "https://www.yna.co.kr/view/AKR20261219024100002?input=1195m",
   "http://kor.theasian.asia/archives/426776",
   "https://www.news1.kr/it-science/security-hacking/6392209",
@@ -2999,14 +2994,14 @@
   "https://www.kukinews.com/article/view/kuk202612210169?mtm_campaign=naver",
   "https://www.hankookilbo.com/news/article/A2026122113280004896?did=NA",
   "https://www.nocutnews.co.kr/news/6625070",
-  "https://www.econovill.com/news/articleView.html?idxno=761738"
+  "https://www.econovill.com/news/articleView.html?idxno=761738",
+  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988761",
+  "https://news.jtbc.co.kr/article/NB12334070?influxDiv=NAVER",
+  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92446",
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000095916",
+  "https://www.joongang.co.kr/article/25489486"
  ],
  "seen_titles": [
-  "CCK솔루션\"국가지원GPU로기술개발해국고보조금지켜\"",
-  "AI데이터센터에돈줄죄는월가…치솟는조달비용에투자제동",
-  "“GPT가우리제품추천하게”…K뷰티업계,GEO트렌드본격화",
-  "\"지폐몇장챙겨두세요\"중앙은행총재의심상찮은당부",
-  "이름·직업에차량보유정보까지…개인정보암거래기승",
   "신한베트남또2억원대횡령…본점은두달넘게몰랐다",
   "[오늘의신문]대학생23일국회행진·당정정년연장상생대책추진·조...",
   "기업책임강화한사이버보안대책…국가대응체계실효성은과제",
@@ -6001,7 +5996,12 @@
   "“돈쓸곳만다섯군데”…이찬진이밝힌내년금융감독방향",
   "우리은행\"업무때AI로절약한70만시간,고객에게쓸게요\"",
   "전북도공공기관9곳시스템해킹…개인정보유출조사",
-  "현대차증권,해킹사고발생…고객1만9225명개인정보유출"
+  "현대차증권,해킹사고발생…고객1만9225명개인정보유출",
+  "미상원,대중반도체수출통제법통과…K반도체영향은",
+  "구광모\"AI는반드시잡아야할기회\"…LG'빅테크동맹'통할까",
+  "[업계만화경]우리銀,'AI도입'넘어'AI전환'단계로…책임은관리자...",
+  "일본서구형OS아이폰은행앱통해수천만원무단송금…해킹의심",
+  "“골드바는해킹못하잖아”다시늘어난은행골드바판매"
  ],
  "recent_sigs": [
   [
@@ -6831,9 +6831,13 @@
   [
    "2026-12-21T16:46:24.076307+09:00",
    "신뢰성에 스마트 메타 삼성전자 나선 추격 글래스 방점"
+  ],
+  [
+   "2026-12-21T16:52:22.432510+09:00",
+   "골드바는 하잖아 판매 다시 은행 늘어난 골드바"
   ]
  ],
- "last_run": "2026-12-21T16:50:46.285333+09:00",
+ "last_run": "2026-12-21T16:52:38.419165+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
