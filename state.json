@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newspim.com/news/view/20261219000055",
-  "https://www.edaily.co.kr/News/Read?newsId=01184086645680816&mediaCodeNo=257",
-  "http://www.newstomato.com/ReadNews.aspx?no=1324767&inflow=N",
-  "https://www.edaily.co.kr/News/Read?newsId=01187366645680816&mediaCodeNo=257",
-  "https://www.hani.co.kr/arti/economy/it/1292876.html",
-  "https://www.fntimes.com/html/view.php?ud=2026121817202674865e6e69892f_18",
-  "https://www.metroseoul.co.kr/article/20261220500539",
   "https://realty.chosun.com/site/data/html_dir/2026/12/18/2026121801812.html",
   "https://www.etnews.com/20261221000001",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008157",
@@ -2999,16 +2992,16 @@
   "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262608",
   "http://www.segyebiz.com/newsView/20261221515453?OutUrl=naver",
   "http://www.jeollailbo.com/news/articleView.html?idxno=820493",
-  "http://www.iminju.net/news/articleView.html?idxno=174463"
+  "http://www.iminju.net/news/articleView.html?idxno=174463",
+  "https://www.maxmovie.com/news/articleView.html?idxno=503572",
+  "https://en.yna.co.kr/view/AEN20261221001952315?input=2106m",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3788846",
+  "https://www.knnews.co.kr/news/articleView.php?idxno=1558005",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=301507",
+  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262607",
+  "https://www.hani.co.kr/arti/economy/economy_general/1292988.html"
  ],
  "seen_titles": [
-  "[60초노인정책]\"노인일자리활동비미지급?\"…노인일자리참여자스미...",
-  "AI9.4조어디에쓸까…모델넘어‘돈버는AI’키워야",
-  "(늙어가는혼삶의그늘)①'가구절벽'…지방은홀로늙는다",
-  "AI주권=국산모델?…모델국적보다기술·데이터통제력이중요",
-  "노동의가치와양심을위협한AI…인간의쓸모를묻다",
-  "2차인증도뚫렸다…4대銀보안사각지대된‘외부업무시스템’[금융...",
-  "메트로신문12월21일자한줄뉴스",
   "'300억메모'낸노소영,다섯차례불출석…비자금수사해넘기나",
   "보안점검용AI도구가해킹무기로…글로벌보안업계비상",
   "[특파원시선]도장의나라日,北해킹방어韓日사이버연합군만들자",
@@ -6001,17 +5994,16 @@
   "현대차증권고객1만9225명정보유출···계좌번호까지샜다",
   "현대차증권해킹사고…1만9225명고객정보유출",
   "전북도산하공공기관공통업무시스템해킹…개인정보유출우려",
-  "[민주IT]LGCNS·코오롱베니트·LG유플러스"
+  "[민주IT]LGCNS·코오롱베니트·LG유플러스",
+  "[포토]김요한,'귀여운먹보일병'",
+  "(2ndLD)7freeagentsremainunsignedinKBOasChristmasnears",
+  "바리톤유한승,KBS교향악단70주년연말무대오른다…4개도시5회공연",
+  "마창진환경연합“수요부풀리기·폐쇄적공론화,신규원전멈춰야”",
+  "['26년결산과'27년전망:사이버보안]AI시대의개인정보보호와활...",
+  "[현장]쿠팡을홍길동만드는공정위···배달비깎아준죄로2108억원?",
+  "반도체·배터리등79개핵심기술해킹막는다…현장점검·기술지원TF..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-21T11:18:30.971835+09:00",
-   "중단 벗어난 에이전트 실험 통제"
-  ],
-  [
-   "2026-12-21T11:18:30.971835+09:00",
-   "기업 출범 기술유출 막아라 대응 사이버침해 정부TF"
-  ],
   [
    "2026-12-21T11:22:18.549521+09:00",
    "연쇄 해킹에 CISO 책임론"
@@ -6803,9 +6795,17 @@
   [
    "2026-12-21T17:18:21.476143+09:00",
    "LG유플러스 코오롱베니트 CNS ~LGU LG"
+  ],
+  [
+   "2026-12-21T17:20:33.752742+09:00",
+   "배달비 홍길동 만드는 공정위 쿠팡을 깎아준 2108억원 죄로"
+  ],
+  [
+   "2026-12-21T17:20:33.752742+09:00",
+   "현장점검 79개 반도체 TF 막는다 기술지원 핵심기술 배터리"
   ]
  ],
- "last_run": "2026-12-21T17:18:42.486433+09:00",
+ "last_run": "2026-12-21T17:20:52.603214+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
