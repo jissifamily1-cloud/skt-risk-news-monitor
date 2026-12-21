@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.donga.com/news/Opinion/article/all/20261220/135234913/2",
-  "http://www.inews24.com/view/9990129",
-  "https://www.donga.com/news/Inter/article/all/20261220/135234111/2",
-  "https://www.fnnews.com/news/202612210548501921",
-  "https://www.newsis.com/view/NISX20261221_0003916653",
-  "https://biz.sbs.co.kr/article_hub/20000353947?division=NAVER",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516079",
-  "https://www.donga.com/news/Society/article/all/20261220/135235253/2",
-  "https://www.news1.kr/economy/env-policy/6392980",
-  "https://www.livebiz.today/news/articleView.html?idxno=207836",
   "https://www.wikitree.co.kr/articles/1184857",
   "https://www.donga.com/news/People/article/all/20261221/135235022/2",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=896385",
@@ -2999,19 +2989,19 @@
   "https://www.businesspost.co.kr/BP?command=article_view&num=454968",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190200.html",
   "https://www.domin.co.kr/news/articleView.html?idxno=1579548",
-  "https://imnews.imbc.com/replay/2026/nw1700/article/10002118_36981.html"
+  "https://imnews.imbc.com/replay/2026/nw1700/article/10002118_36981.html",
+  "https://byline.network/?p=9004111222632837",
+  "http://www.thevaluenews.co.kr/news/view.php?idx=204605",
+  "http://www.jjn.co.kr/news/articleView.html?idxno=1060723",
+  "https://www.ddaily.co.kr/page/view/2026122114093194379",
+  "https://www.dt.co.kr/article/12101729",
+  "https://www.ddaily.co.kr/page/view/2026122116361889333",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003520",
+  "https://www.job-post.co.kr/news/articleView.html?idxno=246915",
+  "http://www.inews24.com/view/9990476",
+  "http://coinreaders.com/280238"
  ],
  "seen_titles": [
-  "[독자위원회]복지담론추상성깬‘내일에서밀려난청년들’시리즈...",
-  "엔비디아이사회\"젠슨황복귀,어쩔수없었다\"",
-  "“AI체르노빌우려”구글핵심연구원사임",
-  "보안점검용AI도구'아르텍스',전세계해킹주무기로변했다",
-  "보안용AI가해킹무기로…\"아텍스,60개국290여기관해킹\"",
-  "보안용AI가해킹무기로…글로벌금융권해킹비상",
-  "JP모건·씨티까지노렸다…AI해킹공포에보안주주목",
-  "한수원해킹…직원1만7000명정보유출",
-  "한수원해킹닷새뒤인지…임직원1만6993명이름·사번유출",
-  "한수원,웹페이지해킹공격에'1만7천명직원개인정보유출'",
   "한국수력원자력해킹에임직원1만7천명개인정보유출…원전제어망은...",
   "[부고]김삼대자씨별세外",
   "[2027주목,이선수]태권도4단의300m장타…윤경식의도전",
@@ -6001,7 +5991,17 @@
   "[채널Who]사임한젠슨황11일만에복귀시킨엔비디아,미국의회에해...",
   "美상원,'中반도체수출통제법'만장일치통과",
   "전북자치도산하공공기관9곳업무시스템해킹",
-  "현대차증권도해킹‥고객1만9천여명정보유출"
+  "현대차증권도해킹‥고객1만9천여명정보유출",
+  "‘파죽지세’피클…일주일만에이용자100만명증가",
+  "[유통레이더]CJ제일제당·빙그레·bhc,올해성과공유…스타트업실...",
+  "전북은행,외국인금융지원브라보코리아!",
+  "마이크론역대급실적에도드리운경계감…'28년마진·HBM4역전'에쏠...",
+  "美AI산업‘조단위도박’성공할까…갈림길에선‘빚투성장’",
+  "삼성전자·SK하이닉스,4분기도사상최대전망…전방수요둔화변수로",
+  "[아듀2026]AI가바꾼메모리시장…호황속증설딜레마",
+  "SKT,연말맞아멤버십·로밍·갤럭시할인혜택확대...해외여행포인트...",
+  "\"휴대폰이용정지예정입니다\"⋯통신사사칭피싱잇따라",
+  "LLM연구막은앤스로픽…개발자들‘차단도구’맞불"
  ],
  "recent_sigs": [
   [
@@ -6803,9 +6803,17 @@
   [
    "2026-12-21T17:04:20.671289+09:00",
    "의회에 젠슨 복귀시킨 만에 사임한 11일 미국"
+  ],
+  [
+   "2026-12-21T17:06:17.461529+09:00",
+   "사칭 잇따라 이용정지 휴대폰 피싱 예정입니다"
+  ],
+  [
+   "2026-12-21T17:06:17.461529+09:00",
+   "피클 만에 100만명 파죽지세 증가 일주일 이용자"
   ]
  ],
- "last_run": "2026-12-21T17:04:41.424738+09:00",
+ "last_run": "2026-12-21T17:06:40.087247+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
