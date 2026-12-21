@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newspim.com/news/view/20261216001083",
-  "http://www.newswatch.kr/news/articleView.html?idxno=82370",
-  "http://enews.imbc.com/News/RetrieveNewsInfo/528242",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095544",
-  "https://www.inven.co.kr/webzine/news/?news=324832",
-  "https://www.ccdn.co.kr/news/articleView.html?idxno=1118947",
   "https://www.polinews.co.kr/news/articleView.html?idxno=751271",
   "https://www.insight.co.kr/news/586917",
   "https://www.etnews.com/20261221000276",
@@ -2999,15 +2993,15 @@
   "https://www.hankyung.com/article/2026122241757",
   "http://www.opinionnews.co.kr/news/articleView.html?idxno=148690",
   "https://www.ajunews.com/view/20261221151250529",
-  "https://www.newspim.com/news/view/20261222000064"
+  "https://www.newspim.com/news/view/20261222000064",
+  "https://www.bntnews.co.kr/article/view/bnt202612220044",
+  "https://biz.sbs.co.kr/article_hub/20000354245?division=NAVER",
+  "https://www.ziksir.com/news/articleView.html?idxno=157906",
+  "https://zdnet.co.kr/view/?no=20261218194131",
+  "https://www.edaily.co.kr/News/Read?newsId=02469846645681144&mediaCodeNo=257",
+  "https://www.yna.co.kr/view/AKR20261222018200071?input=1195m"
  ],
  "seen_titles": [
-  "李대통령\"민간AI언제까지무료겠나\"…'모두의AI'예산낭비론정면...",
-  "SKT\"적대적변호사가과징금심의까지…중대한하자\"[법정워치]",
-  "'코난성우'강수진,선배따라갔다에로비디오더빙\"끔찍한트라우마...",
-  "정재헌'에이닷올'vs박윤영'이음큐브'vs정신아'톡톡박사'…국민AI승부",
-  "CPU멀티스레드로푼피직스,16fps가245fps로...엔비디아글카없어도",
-  "김석필천안시부시장,26년공직여정…70만도시성장·시정안정에힘...",
   "AI가상품선택부터카드결제까지…카드업계,내년초공동대응체계...",
   "'40억빚'고백하고돌연은퇴했던장동주근황...\"건설현장서막내노...",
   "국내최초엔비디아ARC-프로적용AI-RAN연구실증망가동",
@@ -6001,7 +5995,13 @@
   "스페이스X주식2주씩美어린이품으로…머스크기부에트럼프감탄",
   "[오늘의글로벌마켓]뉴욕증시,빅테크강세속3대지수일제히올라",
   "한계보이는칩플레이션,내년HBM진검승부…K-반도체中따돌리기적...",
-  "美'고성능·고가'vs中'저비용·개방',미중AI의다른길,홍콩SCMP"
+  "美'고성능·고가'vs中'저비용·개방',미중AI의다른길,홍콩SCMP",
+  "크래시2,오늘최종회",
+  "머스크,美아동에스페이스X2주씩지급…트럼프\"위대한인물\"",
+  "미하원,'반도체수출통제법안'만장일치가결…트럼프서명만남아",
+  "건강정보방송인줄알았는데홈쇼핑광고?…방미통위,연계편성규제...",
+  "美상원이어하원도,대중AI반도체수출통제강화…트럼프서명만남...",
+  "속끓는트럼프…우군들,엔비디아사태發탄핵정국경고음"
  ],
  "recent_sigs": [
   [
@@ -6263,9 +6263,13 @@
   [
    "2026-12-22T07:42:30.262527+09:00",
    "저비용 개방 다른 홍콩SCMP vs AI의 미중 고가 고성능"
+  ],
+  [
+   "2026-12-22T07:44:22.917402+09:00",
+   "탄핵정국 사태 트럼프 끓는 경고음 우군들"
   ]
  ],
- "last_run": "2026-12-22T07:42:49.751169+09:00",
+ "last_run": "2026-12-22T07:44:39.147212+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
