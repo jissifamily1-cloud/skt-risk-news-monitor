@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://n.news.naver.com/mnews/article/077/0007271688",
-  "https://www.ddaily.co.kr/page/view/2026121806132646451",
-  "https://www.ddaily.co.kr/page/view/2026121806043926796",
-  "https://www.woodkorea.co.kr/news/articleView.html?idxno=93282",
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4125736",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742415",
   "https://www.yna.co.kr/view/AKR20261218030500091?input=1195m",
@@ -2999,13 +2995,13 @@
   "https://www.newsworks.co.kr/news/articleView.html?idxno=907685",
   "https://www.thepublic.kr/news/articleView.html?idxno=332670",
   "https://www.greened.kr/news/articleView.html?idxno=358296",
-  "https://zdnet.co.kr/view/?no=20261222144923"
+  "https://zdnet.co.kr/view/?no=20261222144923",
+  "https://www.m-i.kr/news/articleView.html?idxno=2034083",
+  "https://zdnet.co.kr/view/?no=20261222145102",
+  "https://imnews.imbc.com/news/2026/society/article/10002362_36918.html",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250113.html"
  ],
  "seen_titles": [
-  "뉴욕증시,엔비디아11.75%·반도체8.65%폭등···국내증시훈풍예고",
-  "HeatInitiativeRally",
-  "앤트로픽클로드,음성받아쓰기60개언어로확대…실시간번역베타...",
-  "AI로엡스타인섬파쇄문서맞췄다…조각9000여개로문서182건재구성",
   "이찬일의글로벌경제브리프241",
   "오픈AI,첫AI기기출시또연기…내년3∼4월전망",
   "오픈AI,첫AI기기출시또연기…내년2월→3∼4월로",
@@ -6001,7 +5997,11 @@
   "[통신풍향계]LG유플러스,피클과'협력'-'키즈폰무너폰3출시'·'클로...",
   "LG유플러스,AI안심·교육담은'무너폰3'출시…키즈폰시장공략",
   "KT,AI에이전트'피클'손잡았다…AX서비스시장세몰이",
-  "AWS·엔비디아,피지컬AI스타트업육성…로봇상용화지원"
+  "AWS·엔비디아,피지컬AI스타트업육성…로봇상용화지원",
+  "[기자수첩]AI비서시대,편리함뒤에남은책임",
+  "SKB분할인허가마무리...AIDC전문'SK호라이즌'출범초읽기",
+  "[단독]공소청,'비자금의혹'노재헌기소않기로‥중수첩이첩전망",
+  "中메타·구글공급망침투…AI안경,메모리반도체새격전지로"
  ],
  "recent_sigs": [
   [
@@ -6847,9 +6847,17 @@
   [
    "2026-12-22T14:50:26.966789+09:00",
    "산업계 관세 경제단체장 인선 격랑 스피커 본격화 규제"
+  ],
+  [
+   "2026-12-22T14:54:18.500575+09:00",
+   "이첩 공소청 않기로 중수첩 전망 노재헌 기소 의혹 비자금"
+  ],
+  [
+   "2026-12-22T14:54:18.500575+09:00",
+   "반도체 안경 격전지로 구글 공급망 메타 메모리 침투"
   ]
  ],
- "last_run": "2026-12-22T14:52:38.891588+09:00",
+ "last_run": "2026-12-22T14:54:38.810167+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
