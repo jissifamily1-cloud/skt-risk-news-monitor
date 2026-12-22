@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://zdnet.co.kr/view/?no=20261215175353",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=411543",
   "https://view.asiae.co.kr/article/2026122208122789867",
   "https://www.newspim.com/news/view/20261222000066",
   "https://www.sidae.com/article/2026122208022992029",
@@ -2999,11 +2997,11 @@
   "http://www.gnmaeil.com/news/articleView.html?idxno=601566",
   "https://isplus.com/article/view/isp202612220168",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745683",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745682"
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745682",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3790271",
+  "https://www.idaegu.co.kr/news/articleView.html?idxno=569177"
  ],
  "seen_titles": [
-  "美하원,상원에이어대중국반도체수출통제법가결",
-  "삼성·SK,메모리고점론'정면돌파'…설비투자·R&D속도전",
   "한국인공지능산업협회,AI에이전트검증체계공개…한국형데이터셋구...",
   "美반도체수출통제법통과…국내증시하락출발전망[굿모닝증시]",
   "[AIMY뉴스]22일중국증시'美기술주랠리vs대중국반도체규제속...",
@@ -6001,7 +5999,9 @@
   "LG,KCC잡고5연승…공동3위추격",
   "[IS잠실]‘칸터·이관희·한호빈62점합작’삼성,연장전끝현대모...",
   "[단독]한전에이어수자원공사까지…공기업조달망보안비상",
-  "[단독]한전해킹에‘비공개군사자료’무더기유출…“안보위협가..."
+  "[단독]한전해킹에‘비공개군사자료’무더기유출…“안보위협가...",
+  "중수청·경찰·해경,중대범죄통보·이첩기준합의…112는수사착수...",
+  "李,대학가'曺탄핵'규탄확산에언급없어"
  ],
  "recent_sigs": [
   [
@@ -6647,9 +6647,13 @@
   [
    "2026-12-22T21:24:20.628613+09:00",
    "해킹에 한전 유출 안보 무더기 비공개 군사자료 위협"
+  ],
+  [
+   "2026-12-22T21:26:20.761207+09:00",
+   "대학가 언급 확산에 없어 규탄 탄핵"
   ]
  ],
- "last_run": "2026-12-22T21:24:42.378326+09:00",
+ "last_run": "2026-12-22T21:26:39.064025+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
