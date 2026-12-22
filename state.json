@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nocutnews.co.kr/news/6624971",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008739",
-  "https://www.hani.co.kr/arti/society/society_general/1292858.html",
-  "https://sports.donga.com/sports/article/all/20261221/135238859/1",
-  "https://www.mydaily.co.kr/page/view/2026122111340333033",
-  "https://www.yeongnam.com/web/view.php?key=20261221027297322",
-  "https://basketkorea.com/news/newsview.php?ncode=1065594023515960",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3788578",
-  "http://www.bizwnews.com/news/articleView.html?idxno=156017",
-  "https://www.mt.co.kr/living/2026/12/21/2026122112265279776",
-  "https://www.ajunews.com/view/20261221144411370",
   "https://news.dealsitetv.com/articles/180319",
   "https://www.ddaily.co.kr/page/view/2026122115202594732",
   "https://www.etnews.com/20261221000315",
@@ -2999,20 +2988,20 @@
   "https://www.hankyung.com/article/202612224462i",
   "https://www.gukjenews.com/news/articleView.html?idxno=3789297",
   "https://daily.hankooki.com/news/articleView.html?idxno=1437828",
-  "https://biz.heraldcorp.com/article/10976721"
+  "https://biz.heraldcorp.com/article/10976721",
+  "https://www.ilovepc.co.kr/news/articleView.html?idxno=61742",
+  "https://view.asiae.co.kr/article/2026122209174963973",
+  "https://www.g-enews.com/view.php?ud=202612220915439703923c501012_1",
+  "https://www.tjb.co.kr/news05/bodo/view/id/107504",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516585",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003753",
+  "https://www.yna.co.kr/view/AKR20261222040700017?input=1195m",
+  "https://www.sedaily.com/article/20129531",
+  "https://www.g-enews.com/view.php?ud=202612220910091236bb91c46fcd_1",
+  "https://www.ziksir.com/news/articleView.html?idxno=157923",
+  "https://www.koreajoongangdaily.com/bilingual-news/koreas-future-fund-is-losing-its-way-kor/13034554"
  ],
  "seen_titles": [
-  "KT-연세의료원,'AI플랫폼'구축착수…개방형의료AI첫발",
-  "배정대,kt와계약즉시두산행…\"팀우익수에큰힘\"",
-  "공소청직접수사유예기간‘D-10’…홈플러스등결론낼까",
-  "울산소속첫KBO리그이적선수탄생…박성웅,연봉4000만원에KT행",
-  "'미쳤다'정수빈44억→김호령55억→최지훈67억…\"박해민급이상좋아...",
-  "삼성라이온즈,‘완전체불펜’으로KS2연패노린다",
-  "김도명KBL심판,통산1,000경기출장",
-  "박완수경남도지사,창녕서취약계층겨울나기봉사",
-  "브리즘,스마트글라스체험공간확대…현대백화점신촌점팝업운영",
-  "손님대신전화한AI에\"예약안받습니다\"…유통·외식업계'진땀'",
-  "AI·반도체다시보는월가…\"지난여름후처음으로긍정적전망\"",
   "[뉴스TOP5]포티투닷·한화생명·현대건설·대한항공",
   "내년공공정보보호예산,최근5개년중가장크다…최초1조원돌파",
   "이찬진금감원장“지방이전반대공식제출”…내년가계대출관리유...",
@@ -6001,7 +5990,18 @@
   "젠슨황\"값비싼교훈얻었다\"…이사회감독강화·기술보호체계정비...",
   "KB금융,오픈AI와그룹차원AX·보안강화논의",
   "KB금융,오픈AI와AI전환협력논의…사이버보안강화추진",
-  "‘AI발인류멸망’예감하나…400억원집짓는샘올트먼,전문가도“이..."
+  "‘AI발인류멸망’예감하나…400억원집짓는샘올트먼,전문가도“이...",
+  "[디지털포스트모닝픽]美수출통제명단오른용산PC업체…국내조...",
+  "야간에도기다림없이…키움증권,조건검색문의AI가답한다",
+  "코스피,美반도체수출통제에하방압력…0.5%내린5260선출발",
+  "[T나는세계]美의회,對中AI칩수출통제법가결…中\"단호한조치\"",
+  "코스피,장초반0.59%내려5250선등락...반도체대형주약세",
+  "[아듀2026]OTT광고경쟁본격화…토종합병·제작기반과제는해넘...",
+  "업스테이지해킹에일부고객정보유출…\"민감정보는없어\"",
+  "KB자산운용,‘RISE코리아AI데이터센터TOP10’ETF출시",
+  "KB금융,오픈AI와AI전환·보안협력확대…'데이브레이크'도입",
+  "KB금융,오픈AI와기술협력확대모색…AI전환·사이버보안강화",
+  "Korea'sFutureFundislosingitsway(KOR)"
  ],
  "recent_sigs": [
   [
@@ -6451,9 +6451,13 @@
   [
    "2026-12-22T09:18:20.794049+09:00",
    "인류멸망 400억원 짓는 전문가도 AI발 예감하나"
+  ],
+  [
+   "2026-12-22T09:20:28.980895+09:00",
+   "Korea is its Fund Future losing way KOR"
   ]
  ],
- "last_run": "2026-12-22T09:18:36.350320+09:00",
+ "last_run": "2026-12-22T09:20:50.139256+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
