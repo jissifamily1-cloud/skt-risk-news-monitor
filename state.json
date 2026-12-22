@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "http://www.segyebiz.com/newsView/20261221512963?OutUrl=naver",
-  "https://www.mk.co.kr/article/12239448",
-  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269943",
-  "https://www.mt.co.kr/tech/2026/12/21/2026122116295460313",
-  "https://www.dt.co.kr/article/12101726",
-  "https://www.mt.co.kr/industry/2026/12/21/2026122110265819214",
-  "https://www.todayeconomic.com/news/article.html?no=33377",
-  "https://www.newsway.co.kr/news/view?ud=2026122114593937127",
-  "https://www.jemin.com/news/articleView.html?idxno=853990",
-  "https://www.segye.com/newsView/20261221514923?OutUrl=naver",
   "https://news.jtbc.co.kr/article/NB12334074?influxDiv=NAVER",
   "https://www.newspim.com/news/view/20261221001092",
   "https://www.maxmovie.com/news/articleView.html?idxno=503569",
@@ -2999,19 +2989,19 @@
   "https://www.thepublic.kr/news/articleView.html?idxno=332579",
   "https://www.thepublic.kr/news/articleView.html?idxno=332580",
   "https://biz.sbs.co.kr/article_hub/20000354304?division=NAVER",
-  "https://www.ppss.kr/news/articleView.html?idxno=327961"
+  "https://www.ppss.kr/news/articleView.html?idxno=327961",
+  "https://www.sportschosun.com/baseball/2026-12-22/202612220100127000009546",
+  "https://www.tgdaily.co.kr/news/articleView.html?idxno=408701",
+  "https://www.newspim.com/news/view/20261221000342",
+  "https://www.dizzotv.com/site/data/html_dir/2026/12/22/2026122280041.html",
+  "https://www.ekn.kr/web/view.php?key=20261222022486588",
+  "https://www.yna.co.kr/view/AKR20261222068300030?input=1195m",
+  "https://www.khan.co.kr/article/202612221030001",
+  "https://www.techm.kr/news/articleView.html?idxno=158573",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220057&t=NN",
+  "http://www.4th.kr/news/articleView.html?idxno=2124653"
  ],
  "seen_titles": [
-  "AI시대달라진인재상‘열정·책임감’보다‘꼼꼼함·소통능력’따...",
-  "갈라섰던'기억하는칩''생각하는칩'…HBM서다시만났네",
-  "KT,장기가입자가족스키장초청'초대드림스키캠프'",
-  "NIA,차세대지능형통신실증고도화…엔비디아ARC-프로적용",
-  "스티어,알로라(Allora)AI예측으로유니스왑수수료가격범위조정",
-  "카이랩,\"소스공개형AIERP로기업라이선스비부담낮출것\"",
-  "구광모LG회장“AI는반드시잡아야할기회”…계열사경계허물고글...",
-  "증권업계연쇄해킹피해…현대차증권,고객1만9225명정보유출",
-  "현대차증권해킹1만9225명정보유출,계좌번호·주소까지…비밀번호...",
-  "와우회원55%는쓰지도않는데…쿠팡이츠무료배달이끼워팔기라고?",
   "일하던AI들이단체결혼식을?…오픈AI도놀란돌발행동",
   "[AI그래픽]KBOFA체결현황(21일)…계약완료15명(잔류10,이적5)",
   "[포토]김민호,'군수저를명받았습니다'",
@@ -6001,7 +5991,17 @@
   "\"산타랠리시동거나\"기술주가끌어올린美증시...나흘연속상승",
   "KB금융,오픈AI와AI전환협력...사이버보안역량도강화",
   "오픈AI,선별고객에미공개최첨단AI모델유료제공",
-  "\"프랑스혁명올까두렵다\"…샘올트먼,400억쏟아부은'지하벙커'"
+  "\"프랑스혁명올까두렵다\"…샘올트먼,400억쏟아부은'지하벙커'",
+  "ML57승,노히트노런,올스타가왔다.그런데ML오퍼오면떠날수도있...",
+  "['2026아듀~게임결산:모바일]안방내준MMORPG의반격",
+  "[2027경제정책]정부\"내년3.9%+α성장추진…양극화대책연초공개...",
+  "LG유플러스,키즈폰'무너폰3'출시...AI가유해이미지감지",
+  "KT,AI에이전트스타트업‘피클’손잡는다…차세대AX사업협력",
+  "소노스테이션,해킹으로회원개인정보유출…연락처·주소포함",
+  "KT,‘AI에이전트인기’피클과손잡았다…“통신인프라로신뢰성...",
+  "오픈AI·메타와손잡은G마켓,내부체질도바꾼다…'AI네이티브'전환...",
+  "[속보]삼전닉스개미,'불똥'에당황…미국對중국규제에낙폭↑",
+  "업스테이지·오픈AI·딥시크...AI기업도해킹무방비"
  ],
  "recent_sigs": [
   [
@@ -6655,9 +6655,25 @@
   [
    "2026-12-22T10:28:33.528857+09:00",
    "지하 벙커 400억 두렵다 쏟아부은 프랑스 혁명 올까"
+  ],
+  [
+   "2026-12-22T10:30:40.604682+09:00",
+   "잡았다 인기 통신 에이전트 신뢰성 인프라로 피클과 ~KT"
+  ],
+  [
+   "2026-12-22T10:30:40.604682+09:00",
+   "G마켓 손잡은 바꾼다 메타와 네이티브 체질도 내부"
+  ],
+  [
+   "2026-12-22T10:30:40.604682+09:00",
+   "불똥 개미 당황 미국 규제에 낙폭 중국 삼전닉스"
+  ],
+  [
+   "2026-12-22T10:30:40.604682+09:00",
+   "딥시크 업스테이지 무방비 기업도"
   ]
  ],
- "last_run": "2026-12-22T10:28:53.202011+09:00",
+ "last_run": "2026-12-22T10:31:05.162723+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
