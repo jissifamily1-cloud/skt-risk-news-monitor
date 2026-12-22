@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hankookilbo.com/news/article/A2026122113280004896?did=NA",
-  "https://www.nocutnews.co.kr/news/6625070",
-  "https://www.econovill.com/news/articleView.html?idxno=761738",
-  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988761",
-  "https://news.jtbc.co.kr/article/NB12334070?influxDiv=NAVER",
-  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92446",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000095916",
-  "https://www.joongang.co.kr/article/25489486",
-  "https://www.mediapen.com/news/view/1146270",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1029600",
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=261850",
   "https://www.kgnews.co.kr/news/article.html?no=924587",
   "https://www.newstnt.com/news/articleView.html?idxno=735213",
   "https://www.dailian.co.kr/news/view/1730050/?sc=Naver",
@@ -2999,20 +2988,20 @@
   "https://www.bloter.net/news/articleView.html?idxno=682057",
   "https://www.socialvalue.kr/news/view/1065575914013872",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=330892",
-  "https://www.fntoday.co.kr/news/articleView.html?idxno=410093"
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=410093",
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=603173",
+  "https://www.bntnews.co.kr/article/view/bnt202612220170",
+  "http://www.newslock.co.kr/news/articleView.html?idxno=143119",
+  "https://www.it-b.co.kr/news/articleView.html?idxno=91233",
+  "https://www.ajunews.com/view/20261222101934363",
+  "https://www.newspim.com/news/view/20261222000457",
+  "https://www.kmib.co.kr/article/20261220501414",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=142826",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745091",
+  "https://view.asiae.co.kr/article/2026122209385379055",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261222102415UXb"
  ],
  "seen_titles": [
-  "우리은행\"업무때AI로절약한70만시간,고객에게쓸게요\"",
-  "전북도공공기관9곳시스템해킹…개인정보유출조사",
-  "현대차증권,해킹사고발생…고객1만9225명개인정보유출",
-  "미상원,대중반도체수출통제법통과…K반도체영향은",
-  "구광모\"AI는반드시잡아야할기회\"…LG'빅테크동맹'통할까",
-  "[업계만화경]우리銀,'AI도입'넘어'AI전환'단계로…책임은관리자...",
-  "일본서구형OS아이폰은행앱통해수천만원무단송금…해킹의심",
-  "“골드바는해킹못하잖아”다시늘어난은행골드바판매",
-  "조좌진호하나투어,초개인화본격화...AI비서예약은숙제",
-  "[포토뉴스]케이뱅크,양육시설청소년위한'미래준비프로그램'진행",
-  "[페이인바운드①]K관광2000만시대…외국인가로막는'결제장벽'",
   "인천항만공사,피지컬AI로봇청년인재양성지원",
   "김석필천안시부시장,시정안정과미래성장기반구축기여",
   "공공부문유출신고61%는업무과실…개인정보위,부처긴급점검강화",
@@ -6001,7 +5990,18 @@
   "1348억원확정될까…유심털린SKT,과징금선고한달앞두고여론전박...",
   "KB자산운용,데이터센터구축부터GPU임대까지국내핵심기업10곳투...",
   "KT나스미디어\"내년디지털마케팅화두는'크로스오버'",
-  "KB금융그룹,오픈AI와AI전환·사이버보안협력강화…금융AI혁신가..."
+  "KB금융그룹,오픈AI와AI전환·사이버보안협력강화…금융AI혁신가...",
+  "SKT,크리스마스·연말맞아혜택쏟아낸다⋯외식최대50%할인·해외로...",
+  "크래시2등장인물중범인은?",
+  "토스증권,시각장애인위한증권앱개발가이드무료공개",
+  "하나금융티아이,금융특화AI통합플랫폼개발…그룹AX가속",
+  "클루커스,일본클라우드사업본격화…日후지소프트·네이버클라우드...",
+  "[특징주]정부지원·우주데이터센터기대에우주항공株'AP위성·루미...",
+  "[단독]“AI가뭘안다고나를평가해?”기본권침해첫분쟁",
+  "KB금융이재근회장,오픈AI와기술협력…AI전환·사이버보안강화",
+  "엔비디아주주반격“이사해임쉽게·로비지출공개해야”",
+  "내우외환엔비디아…임직원에사과한젠슨황\"올인중\"",
+  "'MLB통산57승·노히트노런'로렌젠,KT와100만달러계약"
  ],
  "recent_sigs": [
   [
@@ -6647,9 +6647,13 @@
   [
    "2026-12-22T10:24:21.636079+09:00",
    "급등 4배 갈까 열풍 보안주 3개월새 안랩 언제까지"
+  ],
+  [
+   "2026-12-22T10:26:20.196378+09:00",
+   "노히트노런 계약 ~KT MLB 100만달러 KT와 통산 로렌젠 57승"
   ]
  ],
- "last_run": "2026-12-22T10:24:47.722881+09:00",
+ "last_run": "2026-12-22T10:26:35.748402+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
