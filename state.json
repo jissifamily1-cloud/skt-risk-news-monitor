@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=897173",
-  "https://www.wikitree.co.kr/articles/1185358",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1734986",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=907678",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=247003",
-  "https://www.ggilbo.com/news/articleView.html?idxno=1201097",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516731",
-  "https://www.etnews.com/20261222000270",
   "https://www.cstimes.com/news/articleView.html?idxno=732926",
   "https://www.insight.co.kr/news/587096",
   "https://www.viva100.com/article/20261222500788",
@@ -2999,17 +2991,17 @@
   "https://biz.heraldcorp.com/article/10977933",
   "https://news.tf.co.kr/read/world/2404533.htm",
   "http://www.newsprime.co.kr/news/article.html?no=760395",
-  "http://www.srtimes.kr/news/articleView.html?idxno=221117"
+  "http://www.srtimes.kr/news/articleView.html?idxno=221117",
+  "https://biz.chosun.com/stock/stock_general/2026/12/23/ZMWITSCINVG63LU6UEX52YNVJ4/",
+  "https://www.theguru.co.kr/news/article.html?no=111421",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3790066",
+  "https://www.newstopkorea.com/ko-kr/articles/49905",
+  "https://www.newspim.com/news/view/20261223000146",
+  "http://www.4th.kr/news/articleView.html?idxno=2124683",
+  "https://view.asiae.co.kr/article/2026122216032134490",
+  "https://www.dailian.co.kr/news/view/1730837/?sc=Naver"
  ],
  "seen_titles": [
-  "최태원'하늘위집무실'에계열사돈···SK전용기비용분담의민낯",
-  "IPARK현대산업개발,AI로협력사발굴…입찰참여기회확대",
-  "AI에게주식투자맡겼더니…불과몇주만에벌어진일",
-  "한전해킹에…삼성·LG스마트홈이용자도전력사용량'깜깜'",
-  "[부동산나들이]LH'내부통제위원회개최'·DL이앤씨'e편한세상센텀...",
-  "하나금융,금융특화AI플랫폼구축…그룹업무혁신추진",
-  "[2027정시특집]AI부터반도체까지첨단교육강화…배재대,미래산업인...",
-  "미중AI전쟁,데이터센터로번졌다…삼성SDS·네이버·전력기기'눈길'",
   "KTSAT,5년전확보한'저궤도위성망파일링'정부에활용제안…우선권...",
   "LG,사회복지공동모금회에120억원전달…27년간누적2600억돌파",
   "CJ제일제당,푸드테크스타트업과혁신가속...'프론티어랩스'6기성료",
@@ -6001,7 +5993,15 @@
   "“엔비디아빈자리노린다”…인텔,中빅테크에AI칩200만개공급약속",
   "S&P,엔비디아신용'AA-'로하향조정…\"추가하향도고려\"",
   "[해외시황]뉴욕증시,반도체수출통제·엔비디아강등에'하락'…나스...",
-  "100대주식부호,삼성일가빼면3조감소"
+  "100대주식부호,삼성일가빼면3조감소",
+  "유안타證“LG,실적성장과주주환원재원확보…목표가12만6000원으로...",
+  "AI비용급등에'컴퓨팅자원'암시장등장…스타트업피해액최소4100만...",
+  "[조간신문뉴스라인]광주·전남23일(수)",
+  "뉴욕증시,美수출통제에기술주휘청…반도체지수4.57%↓",
+  "케이쓰리아이,삼보에이앤티와제조AX플랫폼공동개발추진",
+  "전화·예약·결제까지..글로벌통신사AI에이전트동맹",
+  "5대은행마지막퍼즐'농협은행장'24일윤곽…강태영연임이냐,새인...",
+  "SKT·싱텔,6G동맹3년더…AI가운영하고주변감지하는통신망그린다"
  ],
  "recent_sigs": [
   [
@@ -6467,9 +6467,13 @@
   [
    "2026-12-23T08:42:19.299879+09:00",
    "일가 3조 주식부호 빼면 100대 감소 삼성"
+  ],
+  [
+   "2026-12-23T08:44:19.508264+09:00",
+   "동맹 ~SKT AI가 3년 통신망 그린다 운영하고 주변 감지하는 싱텔 6G"
   ]
  ],
- "last_run": "2026-12-23T08:42:40.404633+09:00",
+ "last_run": "2026-12-23T08:44:40.056216+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
