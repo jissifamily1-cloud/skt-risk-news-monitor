@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.heraldcorp.com/article/10977128",
-  "https://www.newsis.com/view/NISX20261222_0003919104",
-  "https://www.mediawatch.kr/news/article.html?no=262216",
-  "https://biz.heraldcorp.com/article/10975863",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=454555",
-  "https://www.etoday.co.kr/news/view/2663971",
-  "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553805122",
-  "https://www.jbnews.com/news/articleView.html?idxno=1518732",
   "https://www.hankyung.com/article/202612224939i",
   "https://www.newstnt.com/news/articleView.html?idxno=735352",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=196742",
@@ -2999,17 +2991,17 @@
   "https://www.financialpost.co.kr/news/articleView.html?idxno=308273",
   "https://www.viva100.com/article/20261222500036",
   "https://www.topstarnews.net/news/articleView.html?idxno=16307306",
-  "https://www.chosun.com/economy/int_economy/2026/12/23/PJV5CLST2RA4HOGJWGABHE4L3U/"
+  "https://www.chosun.com/economy/int_economy/2026/12/23/PJV5CLST2RA4HOGJWGABHE4L3U/",
+  "https://www.vegannews.co.kr/news/article.html?no=428268",
+  "https://www.cstimes.com/news/articleView.html?idxno=731955",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892975&plink=ORI&cooper=NAVER",
+  "https://www.ilovepc.co.kr/news/articleView.html?idxno=61684",
+  "https://www.viva100.com/article/20261222500018",
+  "https://www.mt.co.kr/world/2026/12/23/2026122306532768399",
+  "https://news.mtn.co.kr/article/2026122306544446821",
+  "https://www.munhwa.com/article/11640624"
  ],
  "seen_titles": [
-  "통신사와손잡은AI비서피클…KT·LG유플러스와신사업모색",
-  "“와우멤버십,쿠팡이츠사용강제안해”",
-  "오픈AI,내년상반기상장추진…'몸값1조달러'IPO험로예고",
-  "SKT·LG유플러스,자동차시장서맞붙는다…차량용AI경쟁본격화",
-  "AI발해킹공포에‘화이트해커’쟁탈전",
-  "[12월16일자]비즈니스포스트아침의주요기사",
-  "LG유플,피클과에이전트생태계확장…익시오·커머스연계추진",
-  "[공식발표]와미쳤다!'보급형오타니'이선수가한국오다니…'MLB57...",
   "창원LG,마레이트리플더블…부산KCC90-86꺾고5연승",
   "AI거품경고하는채권시장…오라클·스페이스X회사채위험프리미엄...",
   "[특징주]브리핑]외국인DB·기관엠비디순매수…기아동반매수",
@@ -6001,7 +5993,15 @@
   "[뉴욕증시]반도체가끊은나흘랠리…나스닥1.08%하락",
   "[데스크칼럼]반도체문법깰‘빛의혁명’",
   "미국반도체통제법가결…삼성전자·SK하이닉스악재일까,호재일까",
-  "美반도체수출규제에엔비디아신용등급강등까지…뉴욕증시닷새만..."
+  "美반도체수출규제에엔비디아신용등급강등까지…뉴욕증시닷새만...",
+  "동네공공와이파이,공공데이터로설치장소찾기",
+  "앤트로픽,한일IT9개사통해'클로드'판매…삼성SDS·LGCNS참여",
+  "비서앱'모두의AI'출시…기차표·식당예약까지",
+  "GS건설허윤홍'픽'통할까…이니마팔고AI데이터센터베팅",
+  "[수석기자의창]AI에생각과행동까지맡기는시대",
+  "美반도체수출통제강화에휘청…엔비디아4.6%↓[뉴욕마감]",
+  "반도체수출통제·엔비디아강등에나스닥1.08%↓[뉴욕마감]",
+  "[속보]엔비디아신용등급강등,뉴욕증시일제하락…필리4.5%↓"
  ],
  "recent_sigs": [
   [
@@ -6205,7 +6205,7 @@
    "수출 신용등급 뉴욕증시 강등까지 닷새 규제에 반도체"
   ]
  ],
- "last_run": "2026-12-23T06:56:38.107103+09:00",
+ "last_run": "2026-12-23T06:58:35.275943+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
