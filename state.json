@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211423539600214",
-  "https://www.thepublic.kr/news/articleView.html?idxno=332463",
-  "https://www.ytn.co.kr/_ln/0102_202612211500198525",
-  "https://www.koit.co.kr/news/articleView.html?idxno=210576",
-  "https://www.newsway.co.kr/news/view?ud=2026122114315068988",
-  "https://www.dt.co.kr/article/12101664",
-  "http://coinreaders.com/280205",
-  "https://www.ajunews.com/view/20261221140158176",
-  "https://www.g-enews.com/view.php?ud=202612211454306417e250e8e188_1",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=307936",
-  "http://www.paxetv.com/news/articleView.html?idxno=289889",
   "http://www.newstomato.com/ReadNews.aspx?no=1324899&inflow=N",
   "http://www.4th.kr/news/articleView.html?idxno=2124600",
   "http://www.mbn.co.kr/pages/vod/programContents.php?progCode=683&menuCode=4385&bcastSeqNo=1436571",
@@ -2999,20 +2988,20 @@
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724380",
   "https://theviewers.co.kr/View.aspx?No=4369110",
   "https://www.lawtv.kr/news/articleView.html?idxno=61789",
-  "https://www.itbiznews.com/news/articleView.html?idxno=235386"
+  "https://www.itbiznews.com/news/articleView.html?idxno=235386",
+  "https://www.etnews.com/20261222000016",
+  "https://www.yna.co.kr/view/AKR20261222036400017?input=1195m",
+  "https://www.news1.kr/it-science/cc-newmedia/6394500",
+  "https://www.newsis.com/view/NISX20261222_0003918604",
+  "https://www.maxmovie.com/news/articleView.html?idxno=503575",
+  "https://www.mk.co.kr/article/12239578",
+  "https://isplus.com/article/view/isp202612210084",
+  "https://view.asiae.co.kr/article/2026122115301212201",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=452657",
+  "https://www.dailian.co.kr/news/view/1730185/?sc=Naver",
+  "https://view.asiae.co.kr/article/2026122208310600578"
  ],
  "seen_titles": [
-  "제조업판모두의AI가속…“2030년피지컬AI1강도약”",
-  "건물짓던데이터센터,이젠공장에서찍어낸다…'6개월공사'가14일로",
-  "이찬진,단종레에\"금감원독립적판단했어야...뼈저린반성\"",
-  "에버스핀,병원·제약사웹보안무상검증나선다",
-  "이찬진\"보여주기식감독안돼…국민이체감하는변화이끌것\"(종합)",
-  "“보여주기식감독안한다”…이찬진금감원장,소비자체감형금융개...",
-  "[서학개미레이더]엔비디아주가2.5%↑…BofA목표가280→180달러",
-  "이찬진\"해킹사고금융권전반확산\"…검사인력증원·제재검토",
-  "엔비디아향한공매도공세재점화…800억달러‘자체금융’의혹정...",
-  "현대차증권해킹피해…\"현재까지금전피해없어\"",
-  "[주말뉴스FULL]현대차,아반떼·투싼이어싼타페도'신차급'재단장...",
   "빅테크동맹두각‘LG’…내년AI사업승부수",
   "[유통소식]상미당홀딩스,발달장애인근로자대상제과제빵기술교육",
   "화면가려도비밀번호푸는AI…사진보고주소도추리[포크뉴스]",
@@ -6001,7 +5990,18 @@
   "LG유플러스,AI로유해이미지감지하는'무너폰3'출시",
   "현대차증권도해킹피해…1.9만명개인정보유출",
   "쿠팡'와우+이츠'묶음은위법?...법·경제학자들\"강제성입증이먼저...",
-  "글로벌10대팹리스3분기매출80%급증…엔비디아·브로드컴이견인"
+  "글로벌10대팹리스3분기매출80%급증…엔비디아·브로드컴이견인",
+  "LGU+,키즈폰'무너폰3'출시…AI안심·교육탑재",
+  "LGU+,AI안심·교육기능담은키즈용무너폰3출시",
+  "LGU+,AI기반자녀보호기능담은'무너폰3'출시",
+  "LGU+,35만원대키즈폰'무너폰3'출시…AI안심기능강화",
+  "[리뷰]'신병더무비'군병원에귀신이산다?웃으러갔다가마주한섬...",
+  "엔엑스엔랩스,‘LVMH스타트업프로그램12기’파일럿트랙선정",
+  "액셀러레이터와이앤아처,스포츠산업의새로운성장가능성에투자",
+  "모아시스템즈,개별물류솔루션공급넘어‘모듈형물류통합SCM’사업...",
+  "[WhoIs?]이종명삼성전자DS부문CTO사장ㆍ반도체연구소장",
+  "오픈AI·앤트로픽,미공개AI모델수백만달러에판매추진",
+  "KB금융,오픈AI와맞손…AI전환·보안강화논의"
  ],
  "recent_sigs": [
   [
@@ -6415,9 +6415,13 @@
   [
    "2026-12-22T09:01:08.001253+09:00",
    "견인 10대 매출 브로드컴이 급증 3분기 팹리스 글로벌"
+  ],
+  [
+   "2026-12-22T09:02:21.993841+09:00",
+   "보안 논의 강화 맞손 KB금융 오픈AI와"
   ]
  ],
- "last_run": "2026-12-22T09:01:26.963308+09:00",
+ "last_run": "2026-12-22T09:02:41.464822+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
