@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ddaily.co.kr/page/view/2026122117392980295",
-  "https://sports.khan.co.kr/article/202612221309013?pt=nv",
-  "http://www.iminju.net/news/articleView.html?idxno=174507",
-  "http://www.iminju.net/news/articleView.html?idxno=174505",
-  "http://www.iminju.net/news/articleView.html?idxno=174506",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516648",
-  "http://www.worktoday.co.kr/news/articleView.html?idxno=94270",
-  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725589",
-  "https://www.jemin.com/news/articleView.html?idxno=854226",
-  "https://www.fnnews.com/news/202612221258413350",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516720",
   "https://www.techm.kr/news/articleView.html?idxno=158592",
   "https://www.mt.co.kr/policy/2026/12/22/2026122115295221351",
   "https://thetracker.co.kr/View.aspx?No=4369796",
@@ -2999,20 +2988,20 @@
   "http://www.bizwnews.com/news/articleView.html?idxno=155936",
   "https://www.cstimes.com/news/articleView.html?idxno=733050",
   "https://imnews.imbc.com/news/2026/world/article/10002561_36925.html",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724757"
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724757",
+  "http://www.osen.co.kr/article/G1112926413",
+  "https://www.newspim.com/news/view/20261223000089",
+  "http://coinreaders.com/280428",
+  "https://www.itworld.co.kr/article/4264637/지나치게-깊이-생각하지-않는-ai-의사결정-모델-도입.html",
+  "https://www.newsquest.co.kr/news/articleView.html?idxno=307625",
+  "https://www.newsquest.co.kr/news/articleView.html?idxno=307626",
+  "https://www.edaily.co.kr/News/Read?newsId=02715846645681472&mediaCodeNo=257",
+  "http://www.4th.kr/news/articleView.html?idxno=2124731",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746057",
+  "https://www.insight.co.kr/news/587171",
+  "https://www.dt.co.kr/article/12102077"
  ],
  "seen_titles": [
-  "\"올트먼,400억원들인나파별장…지하엔생존벙커'까지?\"",
-  "25년된아시아해저케이블연말퇴역,韓영향은[IT클로즈업]",
-  "“그럼김기연은?”이한마디에판은커졌고…일주일전시작된부산...",
-  "[금융계동향]토스증권·신한투자증권·한국투자증권",
-  "[산업계동향]KCC·트리니티항공·기아",
-  "[민주유통가]시몬스·로보락·세라젬",
-  "KB자산운용,국내AI데이터센터ETF출시...핵심기업10곳투자",
-  "오픈AI,사이버보안AI'GPT-6.2Cyber'공개…소스코드없는실행파일...",
-  "한미약품의역설···비만약축포가린거버넌스·보안악재에살얼음...",
-  "앤트로픽,클로드오퍼스·소넷5.6동시출격…오픈AI와기술패권경쟁",
-  "ESS해킹땐전력망흔들린다…기후부,배터리3사·VPP기업과보안점...",
   "AI보안강화에정보보안주매수세…한컴위드상승률두각",
   "[테크M리포트]한컴,잉여현금45%이상주주환원...AI·PQC기대겹치며...",
   "차단해도주소바꿔부활…불법성착취사이트10개중6개살아남았다",
@@ -6001,7 +5990,18 @@
   "도미노피자,23일단하루'SK텔레콤T멤버십'고객에게'50%반값'혜택...",
   "올해주식부호100명가치18조증가…이재용39조1위",
   "고개숙인젠슨황‥\"AI칩임대키워세계최대반복매출구상\"",
-  "AI해킹위협커진홍콩…금융권크리스마스연휴반납"
+  "AI해킹위협커진홍콩…금융권크리스마스연휴반납",
+  "정경호,수영과결별6개월만에전여빈과좋은소식전했다…‘혹하는...",
+  "[모닝리포트]\"알트,내년시니어폰신제품출시…실적턴어라운드기...",
+  "[코인예측]비트코인(BTC)3만7,500달러하락확률11%…하루5%p식었다",
+  "‘지나치게깊이생각하지않는’AI의사결정모델,도입전따져볼위...",
+  "[굿모닝!글로벌뉴욕증시]대중국반도체수출규제법안통과및엔비...",
+  "[박정식의국내주식시황]반도체투심부진에바닥권역박스권횡보국...",
+  "S&P,엔비디아신용등급강등…젠슨황“경영공백대비임시조직구성...",
+  "트럼프,대중반도체수출규제제동…\"미국에도타격\"",
+  "젠슨황,복귀후첫인터뷰서사과…‘AI칩임대’확대구상",
+  "S&P,엔비디아신용등급'AA-'로강등...추가하향가능성도경고",
+  "엔비디아강등·수출통제에도…프리마켓삼전·SK하닉강보합출발"
  ],
  "recent_sigs": [
   [
@@ -6363,9 +6363,17 @@
   [
    "2026-12-23T08:14:18.295472+09:00",
    "금융권 연휴 위협 반납 커진 크리스마스 홍콩"
+  ],
+  [
+   "2026-12-23T08:16:35.298455+09:00",
+   "턴어라운드 시니어폰 알트 출시 내년 신제품 실적"
+  ],
+  [
+   "2026-12-23T08:16:35.298455+09:00",
+   "출발 SK하닉 프리마켓 강보합 수출통제에도 강등 삼전"
   ]
  ],
- "last_run": "2026-12-23T08:14:42.277502+09:00",
+ "last_run": "2026-12-23T08:16:57.600531+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
