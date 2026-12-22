@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.sbs.co.kr/article_hub/20000354345?division=NAVER",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000003912",
-  "http://www.popcornnews.net/news/articleView.html?idxno=145112",
-  "https://www.munhwa.com/article/11640463",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3789603",
-  "http://www.segyebiz.com/newsView/20261222508398?OutUrl=naver",
-  "https://www.newscammp.co.kr/news/articleView.html?idxno=7490",
   "https://www.gukjenews.com/news/articleView.html?idxno=3782065",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722264",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=308146",
@@ -2999,16 +2992,16 @@
   "https://it.chosun.com/news/articleView.html?idxno=3000000003985",
   "https://www.sidae.com/article/2026122307040313901",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065564436828870",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724643"
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724643",
+  "https://www.munhwa.com/article/11640456",
+  "https://www.fnnews.com/news/202611191134414534",
+  "https://view.asiae.co.kr/article/2026111516505463421",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088118",
+  "https://www.kukinews.com/article/view/kuk202612230011?mtm_campaign=naver",
+  "https://www.sedaily.com/article/20130000",
+  "https://www.ytn.co.kr/_ln/0104_202612230712412818"
  ],
  "seen_titles": [
-  "19일나스닥상장⋯기업가치최대1조4000억달러[엔스로픽IPO출사표]",
-  "LG전자브라질고객정보유출가능성…다른나라는?",
-  "오픈AI,'GPT-에이다'공개…일부기업·연구기관에제공",
-  "KB금융-오픈AI,AI전환·사이버보안협력강화위해'맞손'",
-  "오픈AI손잡은KB…AI전환·보안체계고도화",
-  "2027년첫태양,제주성산에서만나다…제34회성산일출축제",
-  "‘에이전트AI·피지컬AI’…2027년AX핵심화두",
   "하나금융티아이,금융특화AI통합플랫폼자체개발",
   "AI한컷,챗GPT에'잘해줘'라고했는데,답이애매하다면?",
   "오픈AI,새수학난제해법무더기공개",
@@ -6001,7 +5994,14 @@
   "엔비디아신용등급강등…AI투자생태계에도불똥튀나",
   "뉴욕증시,美반도체수출규제에일제히하락…엔비디아4.6%↓",
   "엔비디아4.6%·반도체지수4.57%급락…美수출통제법·S&P등급강등에...",
-  "청소년SNS규제어떻게…연령별차등·중독유발기능쟁점"
+  "청소년SNS규제어떻게…연령별차등·중독유발기능쟁점",
+  "인간명령무시하고…멋대로가상결혼식올린AI",
+  "미국의반도체규제정책어떻게달라질까....대중국규제및제재강화...",
+  "[마켓ING]코스피반등,여전히엔비디아에달렸다",
+  "모두의AI,국민을모으지말고국민의문제를해결해야",
+  "S&P,엔비디아신용등급‘AA-’로강등…‘부정적’전망제시",
+  "S&P,엔비디아신용등급강등...“조사결과나쁘면더내릴수도”",
+  "엔비디아신용등급강등...미국소비자신뢰지수급락"
  ],
  "recent_sigs": [
   [
@@ -6267,9 +6267,13 @@
   [
    "2026-12-23T07:14:20.152129+09:00",
    "어떻게 유발 중독 SNS 연령별 규제 기능 청소년 차등 쟁점"
+  ],
+  [
+   "2026-12-23T07:16:18.388430+09:00",
+   "말고 국민의 모으지 국민을 해결해야 모두의 문제를"
   ]
  ],
- "last_run": "2026-12-23T07:14:44.454486+09:00",
+ "last_run": "2026-12-23T07:16:37.327899+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
