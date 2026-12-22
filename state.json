@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "http://www.yonhapnewstv.co.kr/news/AKR20261221160923wrP",
-  "https://www.hankyung.com/article/2026122120191",
-  "https://www.newspim.com/news/view/20261221001018",
-  "https://www.hankyung.com/article/2026122120241",
-  "https://www.gokorea.kr/news/articleView.html?idxno=889994",
-  "http://www.newstomato.com/ReadNews.aspx?no=1324940&inflow=N",
-  "https://sateconomy.co.kr/news/view/1065591182335694",
   "https://www.m-joongang.com/news/articleView.html?idxno=403442",
   "http://www.inews24.com/view/9990454",
   "https://www.dailybrief.co.kr/news/articleView.html?idxno=7644",
@@ -2999,16 +2992,16 @@
   "https://www.smartbizn.com/news/articleView.html?idxno=163133",
   "https://www.eroun.net/news/articleView.html?idxno=99939",
   "https://www.ezyeconomy.com/news/articleView.html?idxno=243118",
-  "http://www.dailysmart.co.kr/news/articleView.html?idxno=134419"
+  "http://www.dailysmart.co.kr/news/articleView.html?idxno=134419",
+  "https://www.chosun.com/economy/tech_it/2026/12/22/RWPEMQYXIRH67EIZZZ4UQUB7UQ/",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3789354",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=638242",
+  "https://www.pointdaily.co.kr/news/articleView.html?idxno=330882",
+  "http://www.weeklytoday.com/news/articleView.html?idxno=806225",
+  "https://www.mt.co.kr/finance/2026/12/22/2026122209335459693",
+  "https://www.newsis.com/view/NISX20261222_0003918808"
  ],
  "seen_titles": [
-  "전북출연기관업무시스템해킹…개인정보유출가능성확인",
-  "등본떼고기차표사고…앱대신'AI비서'가다해준다",
-  "[2027해외유망주]AI가못뺏는통신망…트윌리오,사용량따라성장",
-  "토스,네이버맞수로…'네카오'대체한다",
-  "수만휘스파르타부천시청점신규개원…2027윈터스쿨모집",
-  "대웅제약,디지털헬스인프라구축…매출확대과제",
-  "게임업계,연말팬심잡고내년흥행노린다",
   "\"뭉치면이긴다?소수는뒤집어야…총선물론대선서도내길간다\"",
   "현대차증권1만9000여명정보유출⋯계좌·비밀번호도털렸다",
   "우리은행,내년부터임원성과평가에AI활용여부도평가",
@@ -6001,7 +5994,14 @@
   "LG유플러스,어린이용스마트폰'무너폰3'23일출시",
   "LG유플러스,AI안심기능에교육콘텐츠더한'무너폰3'출시",
   "LG유플러스,AI로유해이미지감지'무너폰3'출시…자녀보호·교육강화",
-  "LG유플러스,AI안심기능담은'무너폰3'출시…키즈폰시장공략"
+  "LG유플러스,AI안심기능담은'무너폰3'출시…키즈폰시장공략",
+  "‘모두의AI’이용자큰폭감소...피클·뮤즈·버드는증가",
+  "세종시문화관광재단,K-Art청년예술인15명창작활동지원강화",
+  "앤트로픽,클로드5.6공개..가격유지하고코딩·분석·디자인강화",
+  "IPARK현대산업개발,AI협력사플랫폼'Hub'개편…입찰후보군확대",
+  "[위클리오늘]이동통신소식_KT,LG유플러스(12.22)",
+  "KB금융,오픈AI와그룹AI전환·보안체계강화협력논의",
+  "'독파모'참여사업스테이지도해킹당해…일부개인정보유출"
  ],
  "recent_sigs": [
   [
@@ -6547,9 +6547,17 @@
   [
    "2026-12-22T09:52:20.385029+09:00",
    "잇단 인도 브라질 금융망은 한국 안전한가 프랑스 은행"
+  ],
+  [
+   "2026-12-22T09:56:21.051138+09:00",
+   "감소 모두의 이용자 피클 큰폭 뮤즈 버드는 증가"
+  ],
+  [
+   "2026-12-22T09:56:21.051138+09:00",
+   "~LGU LG유플러스 이동통신 소식 ~KT"
   ]
  ],
- "last_run": "2026-12-22T09:54:49.613445+09:00",
+ "last_run": "2026-12-22T09:56:42.331008+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
