@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.greened.kr/news/articleView.html?idxno=358011",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990015.html",
-  "https://www.safetimes.co.kr/news/articleView.html?idxno=248763",
-  "https://zdnet.co.kr/view/?no=20261218194131",
-  "https://www.munhwa.com/article/11639831",
-  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5237186",
-  "https://www.mediaus.co.kr/news/articleView.html?idxno=319689",
-  "https://news.jtbc.co.kr/article/NB12333714?influxDiv=NAVER",
-  "https://www.ajunews.com/view/20261218171130498",
-  "https://www.mk.co.kr/article/12237956",
   "https://www.mk.co.kr/article/12237936",
   "https://zdnet.co.kr/view/?no=20261218164033",
   "http://www.newstomato.com/ReadNews.aspx?no=1324772&inflow=N",
@@ -2999,19 +2989,19 @@
   "https://www.hankyung.com/article/2026122388351",
   "https://www.etnews.com/20261223000462",
   "https://www.mediapen.com/news/view/1146846",
-  "https://www.joongangenews.com/news/articleView.html?idxno=573218"
+  "https://www.joongangenews.com/news/articleView.html?idxno=573218",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3791433",
+  "http://www.srtimes.kr/news/articleView.html?idxno=221210",
+  "http://www.sisacast.kr/news/articleView.html?idxno=103584",
+  "https://www.bloter.net/news/articleView.html?idxno=682284",
+  "http://www.financialreview.co.kr/news/articleView.html?idxno=47449",
+  "https://www.livebiz.today/news/articleView.html?idxno=208010",
+  "https://www.ajunews.com/view/20261223174625564",
+  "https://www.thepublic.kr/news/articleView.html?idxno=332902",
+  "https://www.hani.co.kr/arti/international/international_general/1293400.html",
+  "https://www.ekn.kr/web/view.php?key=20261223024467536"
  ],
  "seen_titles": [
-  "이대통령\"한국미디어시장OTT와AI에따른전환기\"",
-  "韓15세청소년82%\"온라인차별콘텐츠접해\"…불쾌감OECD1위",
-  "구글,31일수수료개편해도기존설치게임엔여전히30%…과거환급안...",
-  "'건강정보프로그램'개선방안논의…방미통위·방미심위공동세미나개...",
-  "건강정보프로그램인지하면신뢰도'하락'",
-  "건강정보방송인줄알았는데홈쇼핑광고?…방미통위,연계편성규제...",
-  "“동의한걸로알게요”…국제전화서비스가입요청에“괜찮다”했는...",
-  "방미통위·방미심위,건강프로그램연계편성문제토론회개최",
-  "국힘,'YTN사영화청문'반발",
-  "[세모토]국가가나선'청소년SNS제한'…보호인가통제인가",
   "\"스마트글래스,촬영·녹음시주변에알려야\"…정부,가이드라인발표",
   "해킹범최고20년刑…피해은닉기업엔매출3%과징금",
   "AI안경몰래촬영·녹음막는다지만…",
@@ -6001,7 +5991,17 @@
   "'그때살걸'vs'그때팔걸'…반년사이뒤집힌'개미성적표'",
   "한국자율제조플랫폼협회·한국정보보호산업협회,제조AX보안강화협력",
   "신한금융,자본시장·AI보안조직신설",
-  "신한금융,자본시장·정보보호파트신설…KB출신영입"
+  "신한금융,자본시장·정보보호파트신설…KB출신영입",
+  "김해시,지역사랑상품권평가우수지방정부선정…특별교부세2억5,00...",
+  "SK그룹,미소금융재원800억원출연…SK하이닉스등7개계열사참여",
+  "SK그룹,7개계열사와미소금융재원800억출연…금융취약계층지원",
+  "\"놀면뭐하니\"한마디에예능찾아준다…말통하는'Btv에이닷'인기",
+  "신한금융,자본시장·AI조직힘준다…1970년대생경영진전진배치",
+  "SK그룹7개계열사,미소금융에800억원출연…금융취약계층대출지원",
+  "[단독]KT,GSMA이사회복귀…박윤영대표MWC2027기조연설자로나서",
+  "'젠슨황복귀'엔비디아이사회반기든650주개미…\"이사해임문턱...",
+  "S&P,엔비디아신용등급한단계강등…‘밀수출스캔들·경영진감독실...",
+  "신한지주,자본시장·AI보안조직신설…‘미래금융’체질바꾼다"
  ],
  "recent_sigs": [
   [
@@ -6695,9 +6695,17 @@
   [
    "2026-12-23T17:48:19.482788+09:00",
    "짜리 양극화에 도둑 까지 판매 계정 토큰"
+  ],
+  [
+   "2026-12-23T17:52:22.829182+09:00",
+   "MWC2027 복귀 GSMA 박윤영 대표 이사회 ~KT 기조연설자로 나서"
+  ],
+  [
+   "2026-12-23T17:52:22.829182+09:00",
+   "신설 체질 미래금융 신한지주 바꾼다 보안 자본시장"
   ]
  ],
- "last_run": "2026-12-23T17:50:46.486871+09:00",
+ "last_run": "2026-12-23T17:52:46.520194+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
