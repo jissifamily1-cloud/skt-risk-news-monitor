@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.techm.kr/news/articleView.html?idxno=158599",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593690222245",
-  "https://www.thepublic.kr/news/articleView.html?idxno=332675",
-  "https://www.fnnews.com/news/202612221520090693",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516779",
-  "https://www.joongangenews.com/news/articleView.html?idxno=572885",
-  "http://www.kjdaily.com/article.php?aid=1797920710696089255",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3789805",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594193692403",
   "http://www.dailylog.co.kr/news/articleView.html?idxno=26976",
   "https://www.sedaily.com/article/20129774",
@@ -2999,17 +2991,17 @@
   "http://www.newsdream.kr/news/articleView.html?idxno=125054",
   "https://www.businesspost.co.kr/BP?command=article_view&num=455128",
   "http://www.00news.co.kr/news/articleView.html?idxno=109044",
-  "https://www.hankyung.com/article/202612236746g"
+  "https://www.hankyung.com/article/202612236746g",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261222183313pO7",
+  "https://www.m-joongang.com/news/articleView.html?idxno=403445",
+  "https://www.wikitree.co.kr/articles/1185605",
+  "https://weekly.chosun.com/news/articleView.html?idxno=60967",
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=248841",
+  "https://www.fnnews.com/news/202612230956430296",
+  "https://www.news2day.co.kr/article/20261223500112",
+  "https://www.mk.co.kr/article/12241019"
  ],
  "seen_titles": [
-  "[속보]공소청,‘노태우비자금의혹’중수청이송키로",
-  "KT·LG유플러스,AI에이전트'피클'손잡는다",
-  "[메가이슈]국내IT업계해킹잇따라…'국가대표AI'업스테이지도뚫려",
-  "국산AI띄우기나섰지만…외산AI에이전트이용자더늘었다",
-  "'노태우비자금은닉'고발사건,공소청서중수청으로넘어가",
-  "양자시계초읽기…인증·광케이블주,상한가사냥꾼들몰린다",
-  "국방부,5G특화망개통…AI·유무인복합체계운용기반마련",
-  "KIA국내선발이닝비중40%밑으로…양현종의존여전",
   "대구광역시,제조AI확산센터내년상반기착공...2029년준공",
   "세라젬,CES2027서AI기반개인맞춤형건강관리주거공간제시",
   "해진공이여는AI시대…'해양산업AX대전환'",
@@ -6001,7 +5993,15 @@
   "KT인베스트먼트,역대최대펀드결성…반도체·디스플레이·AI투자",
   "S&P엔비디아신용등급한단계낮춰,추가강등가능성도시사",
   "AI반도체가밀고이재용웃었다",
-  "\"해킹당하면부자들신상이털린다\"…전세계명품업계'비상'"
+  "\"해킹당하면부자들신상이털린다\"…전세계명품업계'비상'",
+  "공소청,'노태우비자금은닉사건'중수청이첩",
+  "\"R&D는한미의심장,선대회장철학받들어글로벌제약바이오그룹도...",
+  "어젯밤규모3.6지진에도휴대전화가조용했다면…꼭'이것'부터확인...",
+  "AI시대열어놓고벙커짓는올트먼…\"프랑스혁명같은사태우려\"",
+  "1억아끼다1348억폭탄맞은SKT'해명'의모순",
+  "KODEX미국AI에이전트액티브,메타·앤스로픽에집중…42.6%편입",
+  "최종현학술원\"HBM호황넘어장기경쟁력갖춰야\"",
+  "컨트롤엠,구글·앤트로픽이어엔비디아‘인셉션’선정"
  ],
  "recent_sigs": [
   [
@@ -6663,9 +6663,17 @@
   [
    "2026-12-23T10:01:03.381339+09:00",
    "비상 부자들 털린다 전세계 명품업계 당하면 신상이"
+  ],
+  [
+   "2026-12-23T10:02:21.079176+09:00",
+   "HBM 최종현학술원 호황 넘어 갖춰야 경쟁력 장기"
+  ],
+  [
+   "2026-12-23T10:02:21.079176+09:00",
+   "선정 이어 구글 앤트로픽 인셉션 컨트롤엠"
   ]
  ],
- "last_run": "2026-12-23T10:01:29.870326+09:00",
+ "last_run": "2026-12-23T10:02:42.897587+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
