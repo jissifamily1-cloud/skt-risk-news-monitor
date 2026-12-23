@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.cbci.co.kr/news/articleView.html?idxno=630155",
-  "https://www.ezyeconomy.com/news/articleView.html?idxno=242136",
-  "https://www.donga.com/news/article/all/20261106/134971335/1",
-  "https://www.g-enews.com/view.php?ud=202611040914216797923c501012_1",
-  "https://www.joongboo.com/news/articleView.html?idxno=363741134",
-  "https://www.fnnews.com/news/202610271605312097",
-  "https://view.asiae.co.kr/article/2026102805484232112",
-  "https://www.edaily.co.kr/News/Read?newsId=03145526645615216&mediaCodeNo=257",
   "https://www.g-enews.com/view.php?ud=202610202117158278fda4f5ab74_1",
   "https://www.chosun.com/economy/tech_it/2026/10/20/PWDMRSRJJNEAPGIRHT3TEDH5KU/",
   "https://www.todaykorea.co.kr/news/articleView.html?idxno=407327",
@@ -2999,17 +2991,17 @@
   "http://www.bizwnews.com/news/articleView.html?idxno=156240",
   "https://www.gokorea.kr/news/articleView.html?idxno=890298",
   "https://www.obsnews.co.kr/news/articleView.html?idxno=1548117",
-  "https://www.edaily.co.kr/News/Read?newsId=04946246645681472&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=04946246645681472&mediaCodeNo=257",
+  "https://www.donga.com/news/Inter/article/all/20261223/135255938/1",
+  "https://www.pointe.co.kr/news/articleView.html?idxno=89744",
+  "http://www.newslock.co.kr/news/articleView.html?idxno=143242",
+  "http://www.worktoday.co.kr/news/articleView.html?idxno=94357",
+  "https://www.newsis.com/view/NISX20261223_0003921576",
+  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55229",
+  "https://www.g-enews.com/view.php?ud=202612191646445016906806b77b_1",
+  "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89850"
  ],
  "seen_titles": [
-  "[AI블랙박스]②AI'클로드'내부들여다보는앤트로픽연구원(하)",
-  "비트코인'극단적공포구간'진입⋯21만명강제청산·퇴출",
-  "[기업家]앤트로픽④ㅣ사상최대IPO의명암…파격적상장부터AI투자...",
-  "삼성운용ETF,엔트로픽상장직후담았다...편입비중19.4%",
-  "AI가AI를만드는단계왔다…“시스템종료거부할수도”[김현지의wi...",
-  "NH-Amundi운용\"AI시장평가,현금창출력·AIforScience로이동\"",
-  "[시대만필]AI시대,책을읽는다는것",
-  "엔스로픽IPO에등장한K반도체…\"보장할수없다\"는이유",
   "[뉴욕증시]엔스로픽이쏘아올린AI투자기대에반도체주강세…일제히...",
   "韓도서무단학습한‘클로드’의자서전…‘나는기억하지못할것이다...",
   "MS떠난자리에60조원칩을깔다…앤스로픽과엔스케일의승부수",
@@ -6001,7 +5993,15 @@
   "[단독]엔비디아,생소한부품도학습없이조립하는'제로샷'로봇특허",
   "외교부영사콜센터해킹,상담관등210명개인정보유출",
   "외교부영사안전콜센터해킹…210명정보유출",
-  "SK,금융취약계층지원재원으로800억원출연한다"
+  "SK,금융취약계층지원재원으로800억원출연한다",
+  "외신들,曺탄핵규탄시위주목…“韓청년들,불공정에엄격”",
+  "포스코,AI전환·1조원금융지원은'덤'…중소기업과철강공급망체질...",
+  "SKT,싱텔과6G백서발간…기술협력3년연장",
+  "SK그룹,서민금융지원에800억원출연…금융취약계층자립돕는다",
+  "'AI중앙은행'엔비디아,올해94조원투자…내년엔속도조절하나",
+  "331대0,엔비디아에뼈아픈스코어",
+  "[김대호진단]엔비디아콜옵션...빅쇼트마이클버리의승부수?",
+  "[해킹의표적된일상]⑧직장인급여시스템도해킹"
  ],
  "recent_sigs": [
   [
@@ -6695,9 +6695,21 @@
   [
    "2026-12-23T17:16:29.786255+09:00",
    "금융취약계층 SK 재원으로 지원 출연한다 800억원"
+  ],
+  [
+   "2026-12-23T17:18:19.258317+09:00",
+   "콜옵션 승부수 빅쇼트 버리의 마이클"
+  ],
+  [
+   "2026-12-23T17:18:19.258317+09:00",
+   "엔비디아에 331대 뼈아픈 스코어"
+  ],
+  [
+   "2026-12-23T17:18:19.258317+09:00",
+   "급여 시스템도 직장인"
   ]
  ],
- "last_run": "2026-12-23T17:16:46.053165+09:00",
+ "last_run": "2026-12-23T17:18:42.124749+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
