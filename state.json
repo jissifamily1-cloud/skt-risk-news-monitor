@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=05402166645681144&mediaCodeNo=257",
-  "http://www.srtimes.kr/news/articleView.html?idxno=221074",
-  "https://www.mk.co.kr/article/12240666",
-  "https://www.consumuch.com/news/articleView.html?idxno=79901",
-  "http://www.breaknews.com/1262902",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3790071",
-  "https://www.handmk.com/news/articleView.html?idxno=46267",
-  "https://www.gokorea.kr/news/articleView.html?idxno=890177",
   "https://www.gukjenews.com/news/articleView.html?idxno=3790086",
   "https://www.gukjenews.com/news/articleView.html?idxno=3790081",
   "https://www.news1.kr/it-science/internet-platform/6395686",
@@ -2999,17 +2991,17 @@
   "http://www.breaknews.com/1263186",
   "https://www.fnnews.com/news/202612231330049934",
   "http://www.breaknews.com/1263188",
-  "https://www.chosun.com/economy/tech_it/2026/12/23/TWAVMFXS7BDDHNYNMCFISJV7NA/"
+  "https://www.chosun.com/economy/tech_it/2026/12/23/TWAVMFXS7BDDHNYNMCFISJV7NA/",
+  "https://www.thedailypost.kr/news/articleView.html?idxno=118229",
+  "https://www.m-i.kr/news/articleView.html?idxno=2034616",
+  "http://www.econonews.co.kr/news/articleView.html?idxno=448998",
+  "https://www.m-i.kr/news/articleView.html?idxno=2034611",
+  "https://www.fnnews.com/news/202612211353240562",
+  "https://www.metroseoul.co.kr/article/20261223500307",
+  "https://www.mediawatch.kr/news/article.html?no=262239",
+  "https://www.news1.kr/economy/trend/6396524"
  ],
  "seen_titles": [
-  "개인정보유출신고1508건,작년의3.4배…\"CEO가직접챙겨라\"",
-  "'닥치고AI투자'부메랑맞은농슬라",
-  "김택진단독체제전환...'엔씨'를더'엔씨'답게만들수있을까",
-  "KT,익산시에‘사랑의선물꾸러미’전달",
-  "LG유플러스,4분기본업안정적흐름전망",
-  "대전시교육청,'AI교육인프라확충'5단계스쿨넷구축착수",
-  "대구광역시,AI종합계획수립용역착수...내년6월완료",
-  "세이퍼존,AI기반이메일보안방화벽출시",
   "체육기자들이뽑은올해스포츠톱뉴스…한국축구월드컵조별리그탈...",
   "대구광역시,독거노인마음잇기사업평가회...자원봉사자22명표창",
   "대구광역시,대구청년5명'올해대한민국인재상'수상...모두교육부...",
@@ -6001,7 +5993,15 @@
   "LG유플러스개발차량용AI에이전트,KGM렉스턴첫탑재",
   "KT,AI투자위해800억'실탄'...KT인베스트먼트,역대최대펀드구성",
   "KT인베스트먼트,800억원규모펀드결성..AI밸류체인투자",
-  "부정행위잡으랬더니…감시AI마저성적높이려거짓말"
+  "부정행위잡으랬더니…감시AI마저성적높이려거짓말",
+  "빗썸,'AI트레이드킷'누적거래대금1조원달성기념'API수수료무료...",
+  "KB국민카드,AI가마케팅고객군콕집어준다…'AIMs2.0'오픈",
+  "뉴욕증시,대형기술주와자동차강세힘입어나흘연속상승⋯알파벳2%...",
+  "삼성운용,'KODEX미국AI에이전트액티브'메타·앤트로픽비중42.55%",
+  "\"고객불편겪기전에AI가알아채고해결\"…LG유플러스의품질혁신",
+  "LG유플러스,차량용AI에이전트‘익시드라이빙’공개…완성차시장...",
+  "반도체훈풍에주식부호100인주식가치18조증가…이재용39조로1위",
+  "\"전면전선포\"·\"멘붕\"…2차지방이전에공공기관반발확산(종합)"
  ],
  "recent_sigs": [
   [
@@ -6751,9 +6751,17 @@
   [
    "2026-12-23T13:42:21.268586+09:00",
    "높이려 성적 거짓말 부정행위 AI마저 잡으랬더니 감시"
+  ],
+  [
+   "2026-12-23T13:44:23.091005+09:00",
+   "주식가치 1위 이재용 18조 100인 훈풍에 39조로 반도체 증가 주식부호"
+  ],
+  [
+   "2026-12-23T13:44:23.091005+09:00",
+   "확산 2차 멘붕 지방이전에 반발 전면전 선포 공공기관"
   ]
  ],
- "last_run": "2026-12-23T13:42:37.223165+09:00",
+ "last_run": "2026-12-23T13:44:46.792639+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
