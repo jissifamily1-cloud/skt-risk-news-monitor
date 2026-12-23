@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.donga.com/news/Economy/article/all/20261005/134787364/1",
-  "https://www.ziksir.com/news/articleView.html?idxno=148285",
-  "https://www.chosun.com/opinion/manmulsang/2026/09/30/OVDZ5E2GDJFI3HAED53UKTAB6Q/",
-  "https://www.segye.com/newsView/20260930508627?OutUrl=naver",
-  "https://www.etoday.co.kr/news/view/2630635",
-  "https://www.g-enews.com/view.php?ud=202609280733315127fda4f5ab74_1",
-  "https://www.chosun.com/economy/tech_it/2026/09/28/P5I6M6UXTFAJBG7QEUVW7LTVFM/",
-  "https://www.edaily.co.kr/News/Read?newsId=02023766645583728&mediaCodeNo=257",
-  "https://www.imaeil.com/page/view/2026092217452577697",
-  "https://www.hankyung.com/article/202609229388i",
-  "https://www.etoday.co.kr/news/view/2628239",
   "https://www.chosun.com/economy/tech_it/2026/09/17/PPS7LRQ3N5EH5PVOUKUY74BMMU/",
   "https://www.donga.com/news/Economy/article/all/20260916/134676459/2",
   "https://www.newspim.com/news/view/20260915000598",
@@ -2999,20 +2988,20 @@
   "https://www.ajunews.com/view/20261223104426764",
   "https://www.ezyeconomy.com/news/articleView.html?idxno=243220",
   "https://www.sedaily.com/article/20130377",
-  "https://www.ccdailynews.com/news/articleView.html?idxno=2458330"
+  "https://www.ccdailynews.com/news/articleView.html?idxno=2458330",
+  "https://www.ceoscoredaily.com/page/view/2026122316145348470",
+  "https://www.kmib.co.kr/article/20261223501486",
+  "https://www.ngonews.kr/news/articleView.html?idxno=246931",
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=411068",
+  "https://www.job-post.co.kr/news/articleView.html?idxno=247555",
+  "https://www.slist.kr/news/articleView.html?idxno=792000",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907192&plink=ORI&cooper=NAVER",
+  "https://www.socialvalue.kr/news/view/1065601210055349",
+  "https://www.fnnews.com/news/202612231703338729",
+  "https://www.smartbizn.com/news/articleView.html?idxno=163395",
+  "https://www.huffingtonpost.kr/article/263210"
  ],
  "seen_titles": [
-  "인공지능(AI)으로펼쳐지는일상경험하세요",
-  "9월마지막주ETF시장,코스닥·반도체·전고체배터리강세",
-  "앤스로픽내달상장추진…희망공모액135조원역대최대전망",
-  "AI로전방위해킹…기업·금융권보안체계점검·개편필요",
-  "[만물상]헌책방의‘AI퇴직금’?",
-  "63만원vs27만원…‘대장주’삼성전자주가향방은",
-  "AI거물20여명불러모은트럼프⋯규제대신‘자율통제’",
-  "국빈만찬빠진아모데이백악관독대…트럼프,AI가드레일풀까",
-  "국가도기업도‘AI감속’딜레마…“통제필요하지만뒤처지면끝장...",
-  "\"63만원간다\"VS\"27만원하락\"…삼성전자목표주가온도차",
-  "[야고부-석민]AI(인공지능)의반란",
   "MS부회장의경고\"AI가무섭다면기업세금부터줄여야\"",
   "트럼프“AI통제수단이미있어⋯안전성논의는사기극”",
   "AI끼리살게했더니...인간이해독할수없는비밀언어를만들어냈다",
@@ -6001,7 +5990,18 @@
   "中견제하겠다며주요AI기업에정보공유한美정보기관...AI는생존하...",
   "SK그룹,미소금융에800억출연…하이닉스가90%부담",
   "KT,800억펀드조성…AI반도체·피지컬AI투자확대",
-  "연쇄해킹의시대,승패는'기록'과'공조'에서갈린다"
+  "연쇄해킹의시대,승패는'기록'과'공조'에서갈린다",
+  "LGU+,‘차량용AI’모빌리티공략‘속도’…“신형렉스턴에첫탑재...",
+  "김주원310억원역대최고액…KBO리그역대급돈잔치",
+  "이재명대통령국정지지도,20%대추락···민주당지지율도20%대기록",
+  "[칼럼]검색과쇼핑의관문이바뀐다…AI에이전틱커머스시대,왜자사...",
+  "미래에셋운용,글로벌LLM액티브ETF상장후32.74%수익률달성",
+  "'앤트로픽창업자'아모데이남매,美타임이어英FT'올해의인물'",
+  "미래기금투자개시,외인·기관'사자'…코스피0.97%↑",
+  "SK그룹,미소금융에800억원출연…금융취약계층자립지원확대",
+  "SK,미소금융에800억원출연…하이닉스720억원",
+  "SK,미소금융에800억원출연···금융취약계층자립지원확대",
+  "KT박윤영취임첫해AI사업구조재정비,2027년에는산업별맞춤형AI..."
  ],
  "recent_sigs": [
   [
@@ -6707,9 +6707,13 @@
   [
    "2026-12-23T17:22:20.015615+09:00",
    "승패는 해킹의 기록 갈린다 공조 연쇄 시대 에서"
+  ],
+  [
+   "2026-12-23T17:24:17.179831+09:00",
+   "산업별 취임 사업구조 2027년에는 맞춤형 ~KT 박윤영 첫해 재정비"
   ]
  ],
- "last_run": "2026-12-23T17:22:41.109620+09:00",
+ "last_run": "2026-12-23T17:24:39.093298+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
