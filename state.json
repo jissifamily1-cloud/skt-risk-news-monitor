@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newswatch.kr/news/articleView.html?idxno=82348",
-  "https://woman.donga.com/3/all/12/6509251/1",
-  "https://www.greened.kr/news/articleView.html?idxno=358192",
-  "https://www.seoul.co.kr/news/economy/industry/2026/12/22/20261222020001?wlog_tag3=naver",
-  "https://www.wolyo.co.kr/news/articleView.html?idxno=322470",
-  "https://zdnet.co.kr/view/?no=20261215175353",
-  "https://www.m-i.kr/news/articleView.html?idxno=2033537",
   "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308419",
   "http://www.thevaluenews.co.kr/news/view.php?idx=204585",
   "https://biz.heraldcorp.com/article/10975832",
@@ -2999,16 +2992,16 @@
   "https://hbnpress.com/news/view/1065593598450246",
   "https://www.mk.co.kr/article/12241254",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906840&plink=ORI&cooper=NAVER",
-  "https://www.etnews.com/20261223000374"
+  "https://www.etnews.com/20261223000374",
+  "https://isplus.com/article/view/isp202612230074",
+  "https://thetracker.co.kr/View.aspx?No=4370801",
+  "https://www.hankyung.com/article/202612238215O",
+  "http://www.joseilbo.com/news/news_read.php?uid=582491&class=53",
+  "https://www.wikitree.co.kr/articles/1185773",
+  "https://www.bloter.net/news/articleView.html?idxno=682215",
+  "https://news.tf.co.kr/read/economy/2404849.htm"
  ],
  "seen_titles": [
-  "전국민대상'모두의AI'공개…SKT·KT·카카오3색승부수",
-  "[현장]SKT·KT·카카오,'모두의AI'출격…'피클'과주도권경쟁",
-  "80년대생재계3·4세전면배치…후계실험대",
-  "[분석]'CES2027'전면에선피지컬AI·로보틱스…이재용·최태원·정...",
-  "3년간체질개선한SK…AI로성장판넓힌다",
-  "[기자수첩]재계전면에선8090오너가...기대보다무거운검증의무게",
-  "삼성·SK,메모리고점론'정면돌파'…설비투자·R&D속도전",
   "최태원'운명의주'…9년사법리스크털고AI올인",
   "'1984년생'이규호코오롱회장시대개막…창립70주년앞둔'4세'승부...",
   "정진욱의원,3년연속더불어민주당국정감사우수의원선정…서남권...",
@@ -6001,21 +5994,16 @@
   "KT인베스트먼트,800억원규모펀드결성...AI밸류체인투자확대",
   "연말아이맥스통째로빌린LG유플러스…장기고객4000명초청했다",
   "\"엔비디아서버가'고장난폐기물'로둔갑…중국밀수\"",
-  "KT클라우드,비즈오피스개인정보유출…국내주요CSP사이어침해사고"
+  "KT클라우드,비즈오피스개인정보유출…국내주요CSP사이어침해사고",
+  "\"세계각국의WBC전사들이한국으로\"日언론도주목한MLB직장폐쇄여...",
+  "[임종룡2기우리금융⑨]'상생DNA'강조한우리은행…캄보디아농민엔...",
+  "세계8대마라톤이어남극빙하까지달렸다…최상현리버레인APAC대표...",
+  "투자속도는美와같은데…韓스타트업,시리즈D가는곳은3분의1",
+  "현금없는사회라더니…유럽중앙은행이집에현금쟁여두라고한이유",
+  "정부'6G비전'2주만에…SKT,싱텔과'돈되는6G'노린다",
+  "SKT·싱텔,6G공동백서발간…2029년까지협력연장"
  ],
  "recent_sigs": [
-  [
-   "2026-12-23T09:18:39.869678+09:00",
-   "전망 반도체 하나증권 수급 관련주 경기방어주로 이동 악화에 투심"
-  ],
-  [
-   "2026-12-23T09:20:29.549312+09:00",
-   "역대 ~KT 투자 유망 800억원 조성 기업에 KT인베스트먼트 펀드"
-  ],
-  [
-   "2026-12-23T09:20:29.549312+09:00",
-   "차로 GDP 역전 6달러 다시 한국 일본 앞선"
-  ],
   [
    "2026-12-23T09:22:19.739426+09:00",
    "업무 2027년 성능보다 달렸 성패 모델 기업 노션 맥락"
@@ -6729,7 +6717,7 @@
    "유출 CSP사 주요 침해사고 이어 KT클라우드 비즈오피스 ~KT 국내 개인정보"
   ]
  ],
- "last_run": "2026-12-23T15:18:40.216801+09:00",
+ "last_run": "2026-12-23T15:20:48.459146+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
