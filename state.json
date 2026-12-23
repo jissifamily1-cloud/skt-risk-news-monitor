@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.wikitree.co.kr/articles/1185394",
-  "https://www.busan.com/view/busan/view.php?code=2026122117303351140",
-  "https://www.newsis.com/view/NISX20261222_0003919203",
-  "https://www.news1.kr/it-science/security-hacking/6393877",
-  "https://www.donga.com/news/Economy/article/all/20261222/135246317/1",
-  "https://www.thebigdata.co.kr/view.php?ud=202612221410552229d0a8833aad_23",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=891605",
-  "https://www.mydaily.co.kr/page/view/2026122211445820127",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3789724",
   "https://www.gukjenews.com/news/articleView.html?idxno=3789699",
   "https://www.theguru.co.kr/news/article.html?no=111351",
   "http://www.iminju.net/news/articleView.html?idxno=174518",
@@ -2999,18 +2990,18 @@
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4450955",
   "https://www.wikitree.co.kr/articles/1185595",
   "https://www.ytn.co.kr/_ln/0104_202612230913018450",
-  "https://www.yna.co.kr/view/AKR20261223031300009?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261223031300009?input=1195m",
+  "https://www.dailian.co.kr/news/view/1730876/?sc=Naver",
+  "https://www.econovill.com/news/articleView.html?idxno=761984",
+  "https://www.newspim.com/news/view/20261223000249",
+  "http://www.breaknews.com/1262738",
+  "https://www.yna.co.kr/view/AKR20261223037600008?input=1195m",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=455125",
+  "https://www.newspim.com/news/view/20261223000254",
+  "https://www.econovill.com/news/articleView.html?idxno=761983",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=891710"
  ],
  "seen_titles": [
-  "불법사이트운영자올해41명검거…음란사이트32%줄었다",
-  "시키지도않았는데결혼식까지…오픈AI가AI실험중단한이유",
-  "부산의기억을정리하다",
-  "AI가다알려주니클릭'뚝'…구글,AI검색수익화고심",
-  "CI재발급만으로는2차피해차단한계…\"전달·갱신체계마련해야\"",
-  "한국고객만족경영학회,‘초개인화AI시대’정기학술세미나개최",
-  "KB금융,오픈AI와그룹AI전환·보안강화협력논의...11월그룹관심...",
-  "LG그룹,연말이웃사랑성금120억원기탁",
-  "한화는어떻게할까?...양의지2년‘55억’→김태군3년‘25억’→박동...",
   "김대권수성구청장,오승환홍보대사위촉...수성못·라이온즈파크홍보",
   "금산군올해10대뉴스에기본소득·교육혁신선도지역선정및베트남...",
   "코어위브,美미시시피주엘리스빌에61억달러규모데이터센터투자",
@@ -6001,7 +5992,16 @@
   "엘-에리언\"내가젠슨황이라면밖으로나오지않았을것\"",
   "엔비디아신용등급한단계강등…주가도하루새4.6%급락",
   "고개숙인젠슨황...\"AI칩임대확대·임시최고운영팀마련\"",
-  "미군공격한이란드론에엔비디아칩…\"中·동남아서밀수\""
+  "미군공격한이란드론에엔비디아칩…\"中·동남아서밀수\"",
+  "[코인뉴스]비트코인4만8000달러눈앞…극도의공포여전",
+  "와디즈펀딩데이터로2027년소비지도그렸다",
+  "[미국특징주]애플\"아이폰취약점,정교한표적공격에악용가능성\"…...",
+  "영상·게임업계멘붕올'GPT-에이다'..반나절만에게임제작",
+  "[특징주]삼전·닉스,美반도체급락에도장초반2%대강세",
+  "하나증권\"반도체·AI투심악화에경기방어주로수급이동전망,관련주...",
+  "[AIMY뉴스]23일중국증시'반도체주덮친美규제리스크…유가부담...",
+  "SKT·싱텔6G동맹2029년까지간다",
+  "'주식부호'가치올해18조이상↑...이재용39조1위"
  ],
  "recent_sigs": [
   [
@@ -6551,9 +6551,13 @@
   [
    "2026-12-23T09:16:19.482047+09:00",
    "동남아서 공격한 이란 미군 드론에 엔비디아칩 밀수"
+  ],
+  [
+   "2026-12-23T09:18:39.869678+09:00",
+   "전망 반도체 하나증권 수급 관련주 경기방어주로 이동 악화에 투심"
   ]
  ],
- "last_run": "2026-12-23T09:16:40.123826+09:00",
+ "last_run": "2026-12-23T09:18:56.290146+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
