@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.bloter.net/news/articleView.html?idxno=682106",
-  "https://basketkorea.com/news/newsview.php?ncode=1065592944798978",
-  "https://www.joongang.co.kr/article/25489868",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000003926",
-  "https://www.yna.co.kr/view/AKR20261222146200007?input=1195m",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3789858",
-  "https://www.ajunews.com/view/20261222151844681",
   "https://www.ajunews.com/view/20261222153852816",
   "https://www.edaily.co.kr/News/Read?newsId=04670726645681144&mediaCodeNo=257",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612181249443760105522",
@@ -2999,16 +2992,16 @@
   "https://www.yna.co.kr/view/AKR20261223065900009?input=1195m",
   "http://www.breaknews.com/1263093",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=331089",
-  "https://www.dailysecu.com/news/articleView.html?idxno=210451"
+  "https://www.dailysecu.com/news/articleView.html?idxno=210451",
+  "http://www.srtimes.kr/news/articleView.html?idxno=221155",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724805",
+  "https://www.sedaily.com/article/20130129",
+  "https://www.sedaily.com/article/20130130",
+  "https://www.thelec.kr/news/articleView.html?idxno=67289",
+  "https://www.hankyung.com/article/202612237212g",
+  "https://www.hankyung.com/article/2026122366386"
  ],
  "seen_titles": [
-  "[단독]한화생명,고객정보로전산테스트하다937명에오발송...6.2억과...",
-  "\"적대신동맹\"…KT·LG유플,SKT와달리피클에손내민이유",
-  "[D리그]10분57초동안3점2개,KT김태형은경험을쌓고있다",
-  "“돈낸기업만쓰고,후발연구막는다“…오픈AI·앤트로픽‘AI장벽...",
-  "구글,韓'수수료개편'늦춰수백억원대추가수입논란",
-  "'MLB애리조나입단'엄준상의각오…\"4년안에메이저리거!\"",
-  "경남농협·LG전자,경남산딸기구매·기탁…아동센터전달",
   "AI가결제하는시대…카드사,에이전트제휴·인프라구축속도",
   "샬라메\"우리모두죽고싶지않다\"…SNL서AI규제호소",
   "민관AI협력성과192건…해외진출·산업현장적용확대",
@@ -6001,7 +5994,14 @@
   "앤트로픽,'AI가AI만드는'자기개선내년여름예상",
   "주식부호100명,주식가치200조육박..이재용회장독보적1위",
   "KT인베스트먼트,역대최대800억AI·반도체펀드결성",
-  "해킹조직'실버폭스',텔레그램피싱으로공격범위확대…밸리RAT유포"
+  "해킹조직'실버폭스',텔레그램피싱으로공격범위확대…밸리RAT유포",
+  "KB국민카드,'AIMs2.0'도입…마케팅대상발굴부터기획까지지원",
+  "中,내몽골데이터센터계약용량34GW…2028년운영규모3배로",
+  "SKT,싱가포르싱텔과6G기술동맹…자율네트워크공동실증",
+  "올해주식부호100명가치18조↑…이재용39조1위",
+  "KT인베스트먼트,800억원펀드결성…반도체·디스플레이투자",
+  "\"AI투자집중했더니…\"유니콘5곳일군KT,반도체투자확대",
+  "대장주도새내기주도날았다…해킹공포에보안주개미'싱글벙글'[IT테..."
  ],
  "recent_sigs": [
   [
@@ -6787,9 +6787,17 @@
   [
    "2026-12-23T10:42:17.717729+09:00",
    "RAT 밸리 공격 유포 해킹조직 범위 피싱으로 실버폭스 텔레그램 확대"
+  ],
+  [
+   "2026-12-23T10:44:18.851031+09:00",
+   "확대 일군 ~KT 유니콘 투자 5곳 집중했더니 반도체"
+  ],
+  [
+   "2026-12-23T10:44:18.851031+09:00",
+   "날았다 IT 새내기주도 공포에 싱글벙글 보안주 대장주도 개미"
   ]
  ],
- "last_run": "2026-12-23T10:42:35.505813+09:00",
+ "last_run": "2026-12-23T10:44:39.470332+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
