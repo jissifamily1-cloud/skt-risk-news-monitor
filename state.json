@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.cnbizm.com/news/articleView.html?idxno=325693",
-  "https://www.cnbizm.com/news/articleView.html?idxno=325686",
-  "https://www.updownnews.co.kr/news/articleView.html?idxno=320142",
-  "https://www.jemin.com/news/articleView.html?idxno=854257",
-  "https://www.mk.co.kr/article/12240425",
-  "https://sports.khan.co.kr/article/202612221613023?pt=nv",
-  "https://www.todaykorea.co.kr/news/articleView.html?idxno=410810",
-  "https://www.yna.co.kr/view/AKR20261222141800009?input=1195m",
-  "https://www.newspim.com/news/view/20261222001012",
   "https://www.asiatime.co.kr/article/20261222500459",
   "https://news.bizwatch.co.kr/article/mobile/2026/12/22/0025",
   "https://www.kado.net/news/articleView.html?idxno=2093156",
@@ -2999,18 +2990,18 @@
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745342",
   "http://www.smarttimes.co.kr/news/articleView.html?idxno=51683",
   "https://www.inthenews.co.kr/news/article.html?no=96309",
-  "https://ditoday.com/%eb%85%b8%ec%85%98%c2%b7%ec%98%a4%ed%94%88ai-2027%eb%85%84-ai-%ec%84%b1%ea%b3%b5%ec%9d%80-%eb%a7%a5%eb%9d%bd%ea%b3%bc-%ec%84%b1%ea%b3%bc%c2%b7%ea%b4%80%eb%a6%ac%ec%97%90-%ec%9e%88%eb%8b%a4/"
+  "https://ditoday.com/%eb%85%b8%ec%85%98%c2%b7%ec%98%a4%ed%94%88ai-2027%eb%85%84-ai-%ec%84%b1%ea%b3%b5%ec%9d%80-%eb%a7%a5%eb%9d%bd%ea%b3%bc-%ec%84%b1%ea%b3%bc%c2%b7%ea%b4%80%eb%a6%ac%ec%97%90-%ec%9e%88%eb%8b%a4/",
+  "https://sports.khan.co.kr/article/202612231047003?pt=nv",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3790716",
+  "http://www.newsdream.kr/news/articleView.html?idxno=125070",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451000",
+  "http://www.sisacast.kr/news/articleView.html?idxno=103556",
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=174275",
+  "https://www.donga.com/news/Economy/article/all/20261223/135253244/1",
+  "https://www.mt.co.kr/tech/2026/12/23/2026122310373998613",
+  "https://www.gokorea.kr/news/articleView.html?idxno=890229"
  ],
  "seen_titles": [
-  "KB운용,'코리아AI데이터센터TOP10ETF'출시…구축·운영·GPU임대에투...",
-  "LG유플러스,개인AI에이전트'피클'과협력…AI사업확대",
-  "KB금융,오픈AI와그룹AI전환협력…보안특화모델'데이브레이크'도...",
-  "KB금융,오픈AI와손잡고그룹AI전환·보안체계강화",
-  "일본스미토모미쓰이신탁은행해킹…연금·계좌377만건유출우려",
-  "중앙대,수능전형도출결반영…산업보안학과채용조건형전형신설",
-  "KBL터줏대감들의‘트리플더블’러시···8년만에두자릿수돌파유...",
-  "네이트,창작자와이용자연결하는'메이커스'오픈",
-  "中문샷·텐센트,가성비강조AI모델잇따라공개",
   "美반도체규제에中당국,CXMT·YMTC불러핵심장비부품점검",
   "[정순채칼럼]2026년사이버위협의경고,대한민국의보안은안전한가",
   "KT·LGU+,피클과맞손…AI협력확대",
@@ -6001,7 +5992,16 @@
   "공소청,‘노태우비자금의혹사건’중수청에넘기기로",
   "삼성자산운용'KODEX미국AI에이전트액티브',메타·앤트로픽에42.55%집...",
   "SKT-싱텔,6G공동백서발간…협약2029년까지연장",
-  "노션·오픈AI,\"2027년AI성공은맥락과성과·관리에있다\""
+  "노션·오픈AI,\"2027년AI성공은맥락과성과·관리에있다\"",
+  "갈곳잃은빅리거영입대작전···KT는57승투수와계약하고,라틴아...",
+  "계명대학교,동계봉사단7개팀6개국으로...교직원·학생207명",
+  "KB국민카드,생성형AI마케팅시스템'AIMs2.0'오픈",
+  "美증시산타마법4년만에가능한이유'셋'",
+  "LG유플러스,피클과AI에이전트협력…익시오·커머스연계추진",
+  "삼성전자,국내최초스마트빌딩최고등급획득…LG와KT는?",
+  "아임웹,오픈AI‘닷츠’협력사참여…자사몰상품탐색지원",
+  "방미통위따라간다…방미심위·코바코·언중위세종으로이전",
+  "헌재,23일재판소원첫선고…방미통위법·권한쟁의심판까지"
  ],
  "recent_sigs": [
   [
@@ -6803,9 +6803,13 @@
   [
    "2026-12-23T10:46:18.870252+09:00",
    "뭐가 피해 지갑 복구에 암호화폐 은행 계좌 유리할까 vs"
+  ],
+  [
+   "2026-12-23T10:50:30.234653+09:00",
+   "획득 등급 KT는 ~KT 삼성전자 LG와 국내 최고 스마트빌딩"
   ]
  ],
- "last_run": "2026-12-23T10:48:36.058029+09:00",
+ "last_run": "2026-12-23T10:50:48.085501+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
