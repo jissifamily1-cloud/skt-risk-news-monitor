@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kmib.co.kr/article/20261222501563",
-  "https://www.edaily.co.kr/News/Read?newsId=04920006645681144&mediaCodeNo=257",
-  "https://news.dealsitetv.com/articles/180359",
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088017",
-  "http://www.financialreview.co.kr/news/articleView.html?idxno=47408",
-  "https://biz.heraldcorp.com/article/10977591",
-  "https://www.straightnews.co.kr/news/articleView.html?idxno=318335",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597016763385",
-  "https://www.imaeil.com/page/view/2026122216324949692",
-  "https://www.yna.co.kr/view/AKR20261222146800017?input=1195m",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745365",
   "http://www.gocj.net/news/articleView.html?idxno=155672",
   "https://www.wikitree.co.kr/articles/1185223",
@@ -2999,19 +2989,19 @@
   "https://zdnet.co.kr/view/?no=20261223112353",
   "https://www.mt.co.kr/world/2026/12/23/2026122310585129224",
   "https://www.dailysecu.com/news/articleView.html?idxno=210452",
-  "https://www.esgeconomy.com/news/articleView.html?idxno=17890"
+  "https://www.esgeconomy.com/news/articleView.html?idxno=17890",
+  "https://www.itdaily.kr/news/articleView.html?idxno=243879",
+  "https://www.mt.co.kr/world/2026/12/23/2026122310253490529",
+  "https://www.lawissue.co.kr/view.php?ud=2026122311141894959817d053b9_12",
+  "https://www.hankyung.com/article/202612237466i",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451029",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451030",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=455147",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=142968",
+  "https://www.lawissue.co.kr/view.php?ud=2026122311033781949817d053b9_12",
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=56346"
  ],
  "seen_titles": [
-  "유럽금융·공공기관해킹확산…ECB\"비상용현금준비해야\"",
-  "온신협,AI의기사무단이용대응…구글·네이버에대책촉구",
-  "\"초소액결제·금융사간정산은스테이블코인몫\"…비자가그리는AI결제",
-  "[보험·카드24시]카카오페이·포스텍,금융AI에이전트맞손外",
-  "[농협그룹역할추적]②이찬우계열사경영계획점검…강태영AI전환·...",
-  "[오늘의금융지주]KB금융·우리금융·BNK금융",
-  "‘이족보행로봇공개앞두고’…류재철LG전자사장“1000번반복해도...",
-  "\"AI경쟁,칩확보보다활용에달렸다\"…최형두,피지컬AI육성4대과제...",
-  "한화자산운용,‘PLUS미국나스닥100’ETF신규상장",
-  "선거참패에젠슨황사태,내분까지…트럼프정부'데드덕'몰릴수도",
   "과기부,SKB'SK호라이즌'분할조건부인가…5년간4.2조투자",
   "방송AI생성물접한10명중6명“실제영상·음성으로오인”",
   "대전교육청,AI교육시대핵심디지털인프라기반마련",
@@ -6001,7 +5991,17 @@
   "아임웹,오픈AI‘닷츠’협력사참여…\"에이전틱커머스지원확대\"",
   "엔비디아주춤한틈파고든인텔…中빅테크서AI칩200만개'찜'",
   "[단독]랜섬웨어조직'건라',국내채용전문기업해킹주장…50GB데이...",
-  "임기만료정태영현대카드부회장,해킹사고'뒷북사과'…연임군불때..."
+  "임기만료정태영현대카드부회장,해킹사고'뒷북사과'…연임군불때...",
+  "LGU+,렉스턴PHEV에'익시드라이빙'탑재…차량용AI시장공략",
+  "앤트로픽AI에이전트,규칙위반은폐…\"회사도몰랐던기만행위\"",
+  "미래에셋운용TIGER글로벌LLM액티브ETF,상장이후수익률32.74%",
+  "산타랠리너무기대말고\"다우의개(Dog)주목\"[박신영의월가아나토미...",
+  "日증시,美반도체주급락에하락개장",
+  "[외환]코스피상승세속보합권…1,330원후반대유지",
+  "IBK투자\"삼성전자4분기실적하향조정,내년HBM출하량은점유율1위...",
+  "SKT·싱텔,AI가통신망운영하고전파로주변감지…6G청사진공개",
+  "KT인베스트먼트,반도체·디스플레이·AI분야800억원규모펀드결성",
+  "스위스본사해킹에한국로렉스개인정보유출"
  ],
  "recent_sigs": [
   [
@@ -6885,7 +6885,7 @@
    "부회장 해킹사고 뒷북 연임 사과 군불때 현대카드 정태영 임기만료"
   ]
  ],
- "last_run": "2026-12-23T11:26:51.539176+09:00",
+ "last_run": "2026-12-23T11:28:36.832405+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
