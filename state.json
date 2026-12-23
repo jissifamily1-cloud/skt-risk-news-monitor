@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905353&plink=ORI&cooper=NAVER",
-  "https://www.hidomin.com/news/articleView.html?idxno=735061",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=364935",
-  "http://www.yonhapnewstv.co.kr/news/AKR202612222026379zg",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=364925",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=364928",
-  "https://www.venturesquare.net/1139339/",
   "https://www.gukjenews.com/news/articleView.html?idxno=3790208",
   "https://www.gukjenews.com/news/articleView.html?idxno=3790211",
   "http://coinreaders.com/280351",
@@ -2999,16 +2992,16 @@
   "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230076&t=NNv",
   "https://www.sedaily.com/article/20130242",
   "https://www.the-pr.co.kr/news/articleView.html?idxno=63881",
-  "https://www.g-enews.com/view.php?ud=20261223141727785153ddfb15a_1"
+  "https://www.g-enews.com/view.php?ud=20261223141727785153ddfb15a_1",
+  "https://www.khan.co.kr/article/202612222014025",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003642",
+  "https://www.news1.kr/it-science/cc-newmedia/6389008",
+  "https://www.newsmap.co.kr/news/articleView.html?idxno=7265",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350217.html",
+  "http://www.ftoday.co.kr/news/articleView.html?idxno=372715",
+  "https://www.news2day.co.kr/article/20261223500171"
  ],
  "seen_titles": [
-  "SK하이닉스,美실리콘밸리에AI메모리테스트베드구축..고객사와협력...",
-  "\"현금챙겨라\"실제사태벌어지나…'마비'경고",
-  "'바이오역량집결'포스텍,의과학자양성새길여나",
-  "토스증권,AI로시각장애인금융접근성높인다…개발가이드무료공개",
-  "SK하이닉스,美실리콘밸리에'AI칩테스트베드'구축",
-  "세라젬,CES2027서'AI웰니스홈'공개…헬스케어구독영역공간으로...",
-  "KB금융,오픈AI와AI전환협력확대…사이버보안특화모델도입",
   "소스코드해외전송없이AI로개발한다…CASTAI·KT,국내데이터센터...",
   "김용판달서구청장,가족봉사로취약계층아동나눔꾸러미100상자마...",
   "김용판달서구청장,종합청렴도평가2등급...역대12번째우수등급",
@@ -6001,7 +5994,14 @@
   "AI투자사이클에경고등…반도체투톱눈높이도갈렸다[딥시그널]",
   "이해민“프론티어AI는핵무기와같아”…내년4월독자모델개발착...",
   "KT인베스트먼트,역대최대800억펀드결성…\"AI시대차세대유니콘키...",
-  "\"땡큐엔스로픽\"…TIGER글로벌LLM액티브ETF,상장후32%상승"
+  "\"땡큐엔스로픽\"…TIGER글로벌LLM액티브ETF,상장후32%상승",
+  "KT·LGU+,AI에이전트‘피클’손잡는다",
+  "위성통신망빌리고결합하고…사업모델다변화",
+  "'가입의사미확인'SK텔링크,과징금14억4000만원",
+  "KB국민카드,AI에이전트'MAKO'로캠페인기획자동화",
+  "㈜한진,물류실무진이직접AI에이전트개발…물류현장혁신이끈...",
+  "한달새해킹3배뛴금융권…'주변부시스템'뚫렸다",
+  "[경제인사이드]오너리스크대신가중되는2027재계의부담"
  ],
  "recent_sigs": [
   [
@@ -6747,9 +6747,13 @@
   [
    "2026-12-23T14:20:28.126809+09:00",
    "수천 마비 지급 활용 실업급여 지연 해킹에 시스템 캔자스주"
+  ],
+  [
+   "2026-12-23T14:24:20.109030+09:00",
+   "재계의 대신 오너 가중되는 부담 리스크"
   ]
  ],
- "last_run": "2026-12-23T14:22:33.734672+09:00",
+ "last_run": "2026-12-23T14:24:41.097441+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
