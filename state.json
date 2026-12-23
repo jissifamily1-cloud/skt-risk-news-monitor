@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.asiatime.co.kr/article/20261222500459",
-  "https://news.bizwatch.co.kr/article/mobile/2026/12/22/0025",
-  "https://www.kado.net/news/articleView.html?idxno=2093156",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=907709",
-  "https://www.newscj.com/news/articleView.html?idxno=3459606",
-  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269987",
   "https://www.updownnews.co.kr/news/articleView.html?idxno=320143",
   "https://it.chosun.com/news/articleView.html?idxno=3000000003953",
   "http://www.e-platform.net/news/articleView.html?idxno=108148",
@@ -2999,15 +2993,15 @@
   "http://www.choicenews.co.kr/news/articleView.html?idxno=174275",
   "https://www.donga.com/news/Economy/article/all/20261223/135253244/1",
   "https://www.mt.co.kr/tech/2026/12/23/2026122310373998613",
-  "https://www.gokorea.kr/news/articleView.html?idxno=890229"
+  "https://www.gokorea.kr/news/articleView.html?idxno=890229",
+  "https://www.theguru.co.kr/news/article.html?no=111440",
+  "https://www.lawtimes.co.kr/news/articleView.html?idxno=231631",
+  "https://www.1conomynews.co.kr/news/articleView.html?idxno=52281",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=638613",
+  "https://www.hankookilbo.com/news/article/A2026122309440004375?did=NA",
+  "https://www.edaily.co.kr/News/Read?newsId=03384966645681472&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "美반도체규제에中당국,CXMT·YMTC불러핵심장비부품점검",
-  "[정순채칼럼]2026년사이버위협의경고,대한민국의보안은안전한가",
-  "KT·LGU+,피클과맞손…AI협력확대",
-  "'노태우일가비자금은닉사건'중수청이송",
-  "공소청,'노태우일가비자금은닉'사건중수청이송…수사기한임박",
-  "KT·LGU+,AI에이전트'피클'과협력…인프라·통신·커머스확장",
   "KT·LGU+,'개인AI에이전트'피클과맞손···AI인프라확대",
   "LG유플러스,개인AI에이전트피클과'5색협력'…AI생태계확장",
   "정태영현대카드부회장,해킹2주만에사과",
@@ -6001,7 +5995,13 @@
   "삼성전자,국내최초스마트빌딩최고등급획득…LG와KT는?",
   "아임웹,오픈AI‘닷츠’협력사참여…자사몰상품탐색지원",
   "방미통위따라간다…방미심위·코바코·언중위세종으로이전",
-  "헌재,23일재판소원첫선고…방미통위법·권한쟁의심판까지"
+  "헌재,23일재판소원첫선고…방미통위법·권한쟁의심판까지",
+  "'한화·현대로템파트너'폴란드PGZ,동유럽방산기업인수추진",
+  "김·장-한국정보통신법학회,AI시대정보보호와법적책임논의",
+  "SKT·싱텔,6G공동백서발간…AI자율망·위성통합기술제시",
+  "SKT,싱텔과6G공동백서발간…\"AI가운영하고주변을감지하는네트워...",
+  "KT인베스트먼트,800억규모펀드결성...반도체·디스플레이·AI투자",
+  "S&P,엔비디아신용등급하향…제프킬버그“역사적저평가구간”-[M..."
  ],
  "recent_sigs": [
   [
@@ -6807,9 +6807,13 @@
   [
    "2026-12-23T10:50:30.234653+09:00",
    "획득 등급 KT는 ~KT 삼성전자 LG와 국내 최고 스마트빌딩"
+  ],
+  [
+   "2026-12-23T10:52:21.145820+09:00",
+   "하향 신용등급 구간 제프 킬버그 역사적 저평가"
   ]
  ],
- "last_run": "2026-12-23T10:50:48.085501+09:00",
+ "last_run": "2026-12-23T10:52:39.967085+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
