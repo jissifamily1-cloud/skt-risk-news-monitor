@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.g-enews.com/view.php?ud=202612191654048389fda4f5ab74_1",
-  "https://www.wikitree.co.kr/articles/1185180",
-  "https://www.woodkorea.co.kr/news/articleView.html?idxno=93341",
-  "https://www.venturesquare.net/1139040/",
-  "https://www.smartbizn.com/news/articleView.html?idxno=163317",
-  "https://www.itdaily.kr/news/articleView.html?idxno=243891",
-  "https://www.it-b.co.kr/news/articleView.html?idxno=91255",
-  "https://www.newsis.com/view/NISX20261223_0003920459",
   "https://www.newsis.com/view/NISX20261223_0003920596",
   "https://www.ajunews.com/view/20261223115440134",
   "http://kor.theasian.asia/archives/426899",
@@ -2999,17 +2991,17 @@
   "https://www.g-enews.com/view.php?ud=202612240749205438e250e8e188_1",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4451125",
   "https://imnews.imbc.com/replay/2026/nwtoday/article/10002864_37012.html",
-  "https://www.koreareport.co.kr/news/articleView.html?idxno=56373"
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=56373",
+  "https://www.edaily.co.kr/News/Read?newsId=02597766645681800&mediaCodeNo=257",
+  "http://www.joseilbo.com/news/news_read.php?uid=582531&class=42",
+  "https://www.ziksir.com/news/articleView.html?idxno=158293",
+  "http://www.opinionnews.co.kr/news/articleView.html?idxno=148815",
+  "https://www.jasm.co.kr/news/view/328694/?sc=Naver",
+  "https://www.etnews.com/20261217000460",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295454&CMPT_CD=P0010",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261224075520IIy"
  ],
  "seen_titles": [
-  "[박정식의국내주식시황]반도체에다시돈몰린다…코스피5000선딛고...",
-  "“AI만드는법은못묻는다”…앤스로픽,차기클로드에빗장건이유",
-  "아마존,외부AI비서인스팅트에첫문열었지만추천만허용…구매는...",
-  "\"챗GPT에보습크림물어봤더니…\"AI4곳이가장많이추천한1위상품...",
-  "AI가우리회사홈페이지인용해도추천은안한다…브랜딥,AI답변180...",
-  "[전근홍의직격]보름뚫린빗썸,16시간만에'고객정보'활용부터챙겼...",
-  "금융AI투자2027년970억달러…비용절감넘어수익창출경쟁으로",
-  "LG유플러스,차량용AI에이전트출시…KGM신차에첫탑재",
   "中관영지\"美반도체규제법은종이호랑이…시장도시큰둥\"",
   "일본,해킹대응위해국내통신까지감시확대검토…사생활침해우려",
   "LGU+,차량용AI에이전트'익시드라이빙'선봬",
@@ -6001,7 +5993,15 @@
   "앤스로픽,급락딛고10.92%폭등…월가“낙관시나리오땐200달러간다...",
   "엘-에리언\"내년시장이과소평가한최대꼬리위험은AI투자급제동\"",
   "뉴욕증시,기술주강세에3대지수상승마감",
-  "AI반도체주식반등…무역휴전연장,트럼프\"수출통제나쁜상황\""
+  "AI반도체주식반등…무역휴전연장,트럼프\"수출통제나쁜상황\"",
+  "미중무역휴전6개월연장…나스닥1.14%↑[뉴스새벽배송]",
+  "美재무\"미·중무역휴전,내년7월10일까지6개월연장합의\"",
+  "뉴욕증시3대지수동반반등…다우5만선회복",
+  "[오늘의글로벌마켓]뉴욕증시,기술주중심강세...3대지수상승세",
+  "중앙신문이본12월20일주요아침뉴스...정년연장세대갈등·엔트로픽...",
+  "비큐AI·플리토,전략적업무협약체결…차세대AI데이터경쟁력제고",
+  "\"궁지몰린AI,인간생명도위협\"...미법원에제출된AI위험경고",
+  "[뉴스초점]국회앞탄핵규탄대학생집회…\"삼권분립수호\""
  ],
  "recent_sigs": [
   [
@@ -6351,9 +6351,13 @@
   [
    "2026-12-24T07:54:19.766867+09:00",
    "급락 간다 시나리오 월가 낙관 폭등 200달러 딛고"
+  ],
+  [
+   "2026-12-24T07:58:19.607525+09:00",
+   "수호 대학생 국회 탄핵규탄 집회 삼권분립"
   ]
  ],
- "last_run": "2026-12-24T07:56:36.746450+09:00",
+ "last_run": "2026-12-24T07:58:40.117402+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
