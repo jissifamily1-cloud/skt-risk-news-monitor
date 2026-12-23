@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.businesspost.co.kr/BP?command=article_view&num=455139",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230061&t=NN",
-  "https://www.aitimes.kr/news/articleView.html?idxno=43383",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904929&plink=ORI&cooper=NAVER",
-  "https://www.etoday.co.kr/news/view/2664464",
-  "https://www.edaily.co.kr/News/Read?newsId=03509606645681472&mediaCodeNo=257",
   "https://www.koreareport.co.kr/news/articleView.html?idxno=56343",
   "http://www.newswell.co.kr/news/articleView.html?idxno=24796",
   "https://biz.heraldcorp.com/article/10978286",
@@ -2999,15 +2993,15 @@
   "https://www.fnnews.com/news/202612232219485946",
   "https://www.kbanker.co.kr/news/articleView.html?idxno=226741",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907624&plink=ORI&cooper=NAVER",
-  "https://www.mediapen.com/news/view/1146872"
+  "https://www.mediapen.com/news/view/1146872",
+  "https://www.sportsseoul.com/news/read/1658401",
+  "https://www.wolyo.co.kr/news/articleView.html?idxno=322633",
+  "https://www.jemin.com/news/articleView.html?idxno=854733",
+  "https://www.consumernews.co.kr/news/articleView.html?idxno=771226",
+  "https://www.consumernews.co.kr/news/articleView.html?idxno=771221",
+  "https://www.mediatoday.co.kr/news/articleView.html?idxno=339303"
  ],
  "seen_titles": [
-  "[신년사점검][SK텔레콤]정재헌대표,수익성회복기조속AI사업화...",
-  "유안타증권\"LG내년자회사배당·상표권수익증가,추가주주환원기...",
-  "거센탄핵·한준호후폭풍...李대통령지지율첫20%대추락",
-  "2027년인공지능은어디로향하는가?…IBM,글로벌전문가들의AI전망2...",
-  "[자막뉴스]'AI디스토피아'점친올트먼의기행?…거액들인'요새형별...",
-  "앤스로픽,가상자산구원투수로⋯암호해독대응연구에비트코인급등",
   "한달여간금융권47만건정보유출…한은\"AI로공격쉬워져\"",
   "SK텔레콤,싱텔과6G공동백서발간...MOU3년연장해2029년까지협력",
   "800억원펀드결성KT인베스트먼트,'AI유니콘'발굴",
@@ -6001,7 +5995,13 @@
   "주식사고팔기바빴는데수익률은저조…고수익투자자와13배차이",
   "[GA보안점검]②가입만해도가점…보안관제이용은네곳뿐",
   "[모닝와이드]오늘의주요뉴스",
-  "[美증시특징주]엔비디아훈풍에데이터센터테마강세…코어위브급등"
+  "[美증시특징주]엔비디아훈풍에데이터센터테마강세…코어위브급등",
+  "[2026히트상품]KT,데이터적게쓰면포인트더받는통신브랜드‘냅...",
+  "\"상품명몰라도됩니다\"...온라인쇼핑의검색공식을바꾸는버즈니",
+  "뉴욕증시,반도체주반등에일제히상승…나스닥2만5,000선회복",
+  "SK㈜내년브랜드사용료8621억…하이닉스6500억'5배폭증',텔레콤·...",
+  "'해킹쇼크'증권사들해외IP빗장꽁꽁…한투·대신증권등웹접속...",
+  "YTN불법민영화직권취소,'결단'만남았다"
  ],
  "recent_sigs": [
   [
@@ -6163,9 +6163,21 @@
   [
    "2026-12-24T06:10:28.178173+09:00",
    "오늘의 주요뉴스"
+  ],
+  [
+   "2026-12-24T06:12:27.301735+09:00",
+   "텔레콤 내년 6500억 SK 8621억 폭증 사용료 브랜드 5배 하이닉스"
+  ],
+  [
+   "2026-12-24T06:12:27.301735+09:00",
+   "한투 접속 꽁꽁 증권사들 대신증권 해외 IP 쇼크 빗장"
+  ],
+  [
+   "2026-12-24T06:12:27.301735+09:00",
+   "불법 직권취소 결단 민영화 YTN 남았다"
   ]
  ],
- "last_run": "2026-12-24T06:10:46.359136+09:00",
+ "last_run": "2026-12-24T06:12:49.493686+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
