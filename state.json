@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.lawissue.co.kr/view.php?ud=2026122310031380269817d053b9_12",
-  "https://www.lawissue.co.kr/view.php?ud=2026122309521225429817d053b9_12",
-  "https://zdnet.co.kr/view/?no=20261223112353",
-  "https://www.mt.co.kr/world/2026/12/23/2026122310585129224",
-  "https://www.dailysecu.com/news/articleView.html?idxno=210452",
-  "https://www.esgeconomy.com/news/articleView.html?idxno=17890",
   "https://www.itdaily.kr/news/articleView.html?idxno=243879",
   "https://www.mt.co.kr/world/2026/12/23/2026122310253490529",
   "https://www.lawissue.co.kr/view.php?ud=2026122311141894959817d053b9_12",
@@ -2999,15 +2993,15 @@
   "https://view.asiae.co.kr/article/2026122405334778537",
   "https://www.dailian.co.kr/news/view/1730354/?sc=Naver",
   "https://www.ytn.co.kr/_ln/0101_202612240651308479",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16308213"
+  "https://www.topstarnews.net/news/articleView.html?idxno=16308213",
+  "http://www.the-biz.co.kr/news/articleView.html?idxno=733379",
+  "https://www.econovill.com/news/articleView.html?idxno=762118",
+  "https://www.jasm.co.kr/news/view/329050/?sc=Naver",
+  "https://biz.sbs.co.kr/article_hub/20000354773?division=NAVER",
+  "https://www.daejonilbo.com/news/articleView.html?idxno=2322779",
+  "https://biz.heraldcorp.com/article/10979143"
  ],
  "seen_titles": [
-  "[기자수첩]은행,최대실적에도창구줄고'보안'구멍",
-  "SK텔레콤,싱텔과6G공동백서발간및기술협력3년연장",
-  "LG유플러스,장기고객과동반인4000명규모영화초청행사개최",
-  "아임웹,오픈AI‘닷츠’협력사참여…\"에이전틱커머스지원확대\"",
-  "엔비디아주춤한틈파고든인텔…中빅테크서AI칩200만개'찜'",
-  "[단독]랜섬웨어조직'건라',국내채용전문기업해킹주장…50GB데이...",
   "임기만료정태영현대카드부회장,해킹사고'뒷북사과'…연임군불때...",
   "LGU+,렉스턴PHEV에'익시드라이빙'탑재…차량용AI시장공략",
   "앤트로픽AI에이전트,규칙위반은폐…\"회사도몰랐던기만행위\"",
@@ -6001,7 +5995,13 @@
   "[뉴욕증시]미·중무역휴전6개월연장…나스닥1.1%↑",
   "[디지털자산법의역설④]국내발행엔엄격…해외발행엔‘느슨한잣대...",
   "[YTN실시간뉴스]24개대학8,500명집결...\"탄핵규탄\"",
-  "미국증시반등,나스닥2만5000선회복…엔비디아급등에도남은위험은"
+  "미국증시반등,나스닥2만5000선회복…엔비디아급등에도남은위험은",
+  "[인형뽑기의민낯③]끊이지않는가품에'속타는'IP기업",
+  "美근원PCE3년만에최고…금리인상우려에도뉴욕증시반등",
+  "중앙신문이본12월24일주요아침뉴스...미·중무역휴전6개월연장...",
+  "미·중무역휴전6개월연장…2027년7월10일까지[증시전략]",
+  "[기자수첩]금융이묻는새해의답",
+  "엔비디아VIP된스페이스X,내년칩334조원구매전망"
  ],
  "recent_sigs": [
   [
@@ -6241,7 +6241,7 @@
    "500명 집결 24개 탄핵 규탄 대학"
   ]
  ],
- "last_run": "2026-12-24T06:58:41.935652+09:00",
+ "last_run": "2026-12-24T07:00:58.668508+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
