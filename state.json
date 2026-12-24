@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296838&CMPT_CD=P0010",
-  "https://www.hankookilbo.com/news/article/A2026122116010005166?did=NA",
-  "https://www.youthdaily.co.kr/news/article.html?no=231589",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907128&plink=ORI&cooper=NAVER",
-  "https://www.lawissue.co.kr/view.php?ud=202612231657283458204ead0791_12",
-  "https://www.livebiz.today/news/articleView.html?idxno=208004",
   "https://www.fnnews.com/news/202612231013265653",
   "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553809133",
   "https://www.slist.kr/news/articleView.html?idxno=791997",
@@ -2999,15 +2993,15 @@
   "https://biz.sbs.co.kr/article_hub/20000354858?division=NAVER",
   "http://www.yonhapnewstv.co.kr/news/AKR20261224111504oYA",
   "https://www.ytn.co.kr/_ln/0104_202612241112203180",
-  "http://www.nongaek.com/news/articleView.html?idxno=98010"
+  "http://www.nongaek.com/news/articleView.html?idxno=98010",
+  "https://www.straightnews.co.kr/news/articleView.html?idxno=318414",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725243",
+  "https://www.mk.co.kr/article/12242060",
+  "https://www.lawtv.kr/news/articleView.html?idxno=61818",
+  "https://www.newsis.com/view/NISX20261224_0003922778",
+  "https://sateconomy.co.kr/news/view/1065579159792549"
  ],
  "seen_titles": [
-  "제네시스GV90와르노필랑트,2027대한민국올해의차SUV부문공동1...",
-  "미스트랄AI삼성·CERN손잡고과학AI연구팀출범,수학올림피아드4...",
-  "[여전사풍향계]“AI가마케팅기획까지”…KB국민카드,생성형AI시스...",
-  "[20261223]요약은더힘들다뉴스공장",
-  "AI기반식품안전정보서비스고도화",
-  "LG유플러스,차량용AI'익시드라이빙'출시…KGM신형렉스턴에첫탑...",
   "LG유플러스,차량용AI'익시드라이빙'출시",
   "[비즈톡톡]피클에러브콜보내는통신사들…자체AI키우면서도손잡는...",
   "해넘기는YTN정상화",
@@ -6001,7 +5995,13 @@
   "은행연합회도해킹…대출모집인5만9천명정보유출",
   "[속보]은행연합회해킹사고…대출모집인5만9천명정보유출",
   "\"25분만에기밀탈취\"...중국산오픈웨이트AI악용해킹급증",
-  "[논평]'전광훈알뜰폰'폭리사실로드러나…처벌미흡,제도개선을"
+  "[논평]'전광훈알뜰폰'폭리사실로드러나…처벌미흡,제도개선을",
+  "[종목이보영]SK텔레콤,적자전망에도AI성장성에목표가유지",
+  "앤트로픽·Arm,하드웨어표준구축…AI가직접기계움직이는시대온다",
+  "최태원,9년이혼소송마침표…“이제SK경영에전념”",
+  "최태원,노소영에9,440억원지급확정...'세기의이혼'마침표",
+  "[속보]은행연합회도해킹에뚫려…대출모집인5만9000명정보유출",
+  "금융보안원,AI해킹위협맞춰업계자율보안역량제고추진"
  ],
  "recent_sigs": [
   [
@@ -6863,9 +6863,13 @@
   [
    "2026-12-24T11:16:40.319369+09:00",
    "웨이트 급증 만에 탈취 25분 기밀 오픈 악용 중국산"
+  ],
+  [
+   "2026-12-24T11:18:25.057723+09:00",
+   "금융보안원 맞춰 위협 자율보안역량 AI해킹 제고 업계"
   ]
  ],
- "last_run": "2026-12-24T11:17:06.018198+09:00",
+ "last_run": "2026-12-24T11:18:45.976699+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
