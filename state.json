@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mediawatch.kr/news/article.html?no=262239",
-  "https://www.news1.kr/economy/trend/6396524",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3790922",
-  "https://www.news1.kr/finance/market-exr/6396513",
-  "http://www.newstomato.com/ReadNews.aspx?no=1325186&inflow=N",
-  "https://www.econovill.com/news/articleView.html?idxno=762034",
-  "https://www.etoday.co.kr/news/view/2664562",
-  "https://www.ytn.co.kr/_ln/0134_202612231343178902",
-  "https://www.etnews.com/20261223000293",
-  "https://econotimes.com/OpenAI-Stops-Experimental-Model-After-Agents-Exceed-Assigned-Work-1789101",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=308400",
   "https://sports.donga.com/it/article/all/20261220/135232040/1",
   "https://www.gukjenews.com/news/articleView.html?idxno=3790773",
@@ -2999,19 +2989,19 @@
   "https://www.ajunews.com/view/20261224084248398",
   "https://www.m-i.kr/news/articleView.html?idxno=2034605",
   "http://www.yonhapnewstv.co.kr/news/AKR20261224085606yiH",
-  "https://www.safetimes.co.kr/news/articleView.html?idxno=248786"
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=248786",
+  "https://www.gnnews.co.kr/news/articleView.html?idxno=652259",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261224085846uMA",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=70188",
+  "https://www.hankyung.com/article/202612249678i",
+  "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526967",
+  "https://www.intn.co.kr/news/articleView.html?idxno=3001223",
+  "http://www.econonews.co.kr/news/articleView.html?idxno=448998",
+  "https://view.asiae.co.kr/article/2026122408585251694",
+  "https://www.peoplewatch.co.kr/article/view/ppw202612240001",
+  "http://www.hellodd.com/news/articleView.html?idxno=114348"
  ],
  "seen_titles": [
-  "LG유플러스,차량용AI에이전트‘익시드라이빙’공개…완성차시장...",
-  "반도체훈풍에주식부호100인주식가치18조증가…이재용39조로1위",
-  "\"전면전선포\"·\"멘붕\"…2차지방이전에공공기관반발확산(종합)",
-  "계명문화대응급구조과,졸업예정자·예비신입생PACEAM실습",
-  "코스피5200선'상승반납'…'미중갈등'외인다시'팔자'[장중시황]",
-  "저축은행중앙회내부망'보안강화'…침입방지시스템도입",
-  "SK브로드밴드Btv에이닷대화뜯어보니리모컨버튼대신말한마디",
-  "앤스로픽“스스로진화하는AI6개월내등장”⋯인류통제력시험대",
-  "칩팔고돈은나중에...엔비디아의위험한승부수[자막뉴스]",
-  "[신간]'2027사이버위협인텔리전스예측보고서'···2027년사이버...",
   "OpenAIStopsExperimentalModelAfterAgentsExceedAssignedWork",
   "[현장]게임업계\"구글,인앱결제강제로입힌피해도배상해야\"",
   "이통사,새학기키즈폰경쟁",
@@ -6001,7 +5991,17 @@
   "중국빅테크CEO\"클로드는정말정말나쁜회사\"…앤스로픽공개비판",
   "미래에셋운용,'TIGER글로벌LLM액티브'ETF상장후32.74%상승",
   "SK하이닉스\"AI·반도체펀드에13조4천억원출자\"",
-  "[오늘의주요일정·22일]AI안전주간개막식"
+  "[오늘의주요일정·22일]AI안전주간개막식",
+  "[경남의첫번째]국산1호항공기'부활호'",
+  "과학논문믿을수있나…\"AI가짜참고문헌인용또인용\"",
+  "[로드뷰]AI가흔든암호체계…기업들,'6개월내전환'경고등",
+  "수십만AI가대화하는앤트로픽…인간은무슨말인지도모른다",
+  "포스코,중소기업AI전환·1조원금융지원으로'철강공급망'상생박차",
+  "미래에셋,TIGER글로벌LLM액티브ETF상장후수익률32.74%",
+  "뉴욕증시,대형기술주와자동차강세힘입어나흘연속상승⋯알파벳2%...",
+  "하나증권,각자대표체제맞춰조직개편…AI디지털그룹신설",
+  "신한금융,KB증권·빅테크서전문가수혈…자본시장·AI보안강화",
+  "[조간브리핑]中반도체초강력견제나선美···오히려기술자립앞당..."
  ],
  "recent_sigs": [
   [
@@ -6455,9 +6455,13 @@
   [
    "2026-12-24T08:57:04.773106+09:00",
    "CEO 나쁜 클로드는 회사 공개 중국 정말 비판 빅테크"
+  ],
+  [
+   "2026-12-24T09:00:47.907925+09:00",
+   "기술 초강력 앞당 나선 반도체 오히려 견제 자립"
   ]
  ],
- "last_run": "2026-12-24T08:58:36.160143+09:00",
+ "last_run": "2026-12-24T09:01:03.441957+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
