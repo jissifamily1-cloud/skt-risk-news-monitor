@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722059",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722039",
-  "https://www.aitimes.com/news/articleView.html?idxno=218318",
-  "https://www.gametoc.co.kr/news/articleView.html?idxno=113893",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721877",
-  "https://www.ddaily.co.kr/page/view/2026121006170569600",
-  "https://www.aitimes.com/news/articleView.html?idxno=218208",
-  "https://www.bbc.com/korean/articles/c60qj9qly399o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
-  "https://www.aitimes.com/news/articleView.html?idxno=218225",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721393",
   "https://www.aitimes.com/news/articleView.html?idxno=218205",
   "https://www.aitimes.com/news/articleView.html?idxno=218172",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721078",
@@ -2999,19 +2989,19 @@
   "https://www.livebiz.today/news/articleView.html?idxno=208049",
   "https://www.swtvnews.com/news/newsview.php?ncode=1065595600630016",
   "https://www.newscj.com/news/articleView.html?idxno=3460437",
-  "https://www.kmib.co.kr/article/20261224501126"
+  "https://www.kmib.co.kr/article/20261224501126",
+  "https://www.segye.com/newsView/20261224512194?OutUrl=naver",
+  "https://dealsite.co.kr/articles/175323",
+  "https://www.mt.co.kr/stock/2026/12/24/2026122416430127436",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=639056",
+  "http://www.joseilbo.com/news/news_read.php?uid=582580&class=17",
+  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221506486080104989",
+  "https://www.newscj.com/news/articleView.html?idxno=3460440",
+  "https://biz.chosun.com/it-science/ict/2026/12/24/6YYQCYAOA5DOVOYGKTGIAUNU6M/",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725389",
+  "https://www.m-i.kr/news/articleView.html?idxno=2035301"
  ],
  "seen_titles": [
-  "중국AI없었으면챗GPT이용료월2900만원씩냈을까",
-  "애플생태계탈피노린오픈AI하드웨어지연…'맥락데이터'확보와45...",
-  "비트코인양자보안강화와기관도입,다음상승이끌까",
-  "[재계핫이슈]삼성전자빼앗길위험초래한금산분리,금산법",
-  "'팍스실리카'주도美국무부헬버그경제차관사임[이상은의워싱턴...",
-  "오픈AI,기업용제품매출목표42%미달…내년상반기IPO추진",
-  "마크롱·해리왕자까지…여권정보털렸다",
-  "영국,AI안전주도권확보에총력…G20앞두고미·중협약중재나서",
-  "오픈AI,새AI모델GPT-6.3출시…24시간고난도작업수행",
-  "오픈AI,GPT-6.3아스트라출시…코딩·업무성능강화",
   "[12월11일]\"2028년이면인간최고전문가능가\"...구체화하는초지능의...",
   "오픈AI,'GPT-6.3아스트라'출시...알트먼\"우리가돌아왔다\"",
   "알트먼·빌게이츠여권정보노출…한국인비자신청서9843건도포함",
@@ -6001,7 +5991,17 @@
   "시중은행베트남법인에무슨일이?...신한은행이어우리은행도10억대...",
   "현대카드,개인정보유출사고는‘개발실수’…노출경위엔“해커주...",
   "오픈AI·앤트로픽'최신AI'돈낸기업에먼저공개논의",
-  "머스크·젠슨황‘334조AI칩밀월’…공급쏠림경고등"
+  "머스크·젠슨황‘334조AI칩밀월’…공급쏠림경고등",
+  "NYT기고“‘모두의AI’는美패권전략에경고”…FT“韓등과손잡...",
+  "이나인페이,외국인회원60만명기반커머스사업확대…송금앱에'톡...",
+  "AI투자둔화우려속SK하이닉스13조베팅…소부장株훈풍불까",
+  "람다256CTO,경찰대학세미나서디지털자산수사정보보호강조",
+  "SK하이닉스,'SK'두글자쓰는데내년6532억낸다",
+  "[더벨]SK브로드밴드,DC분할이후남은5조투자과제",
+  "스페이스X,내년엔비디아칩2500억달러쓴다",
+  "“보안투자우수기업도AI해킹엔속수무책”…상장사정보보호공시...",
+  "[테크인사이드]해커와AI는어떤대화나눌까...베일속AI해킹의세계",
+  "中·베트남진출문턱높은K-OTT…현지사업자협력필요"
  ],
  "recent_sigs": [
   [
@@ -6687,9 +6687,25 @@
   [
    "2026-12-24T16:48:17.918456+09:00",
    "경고등 334조 머스크 젠슨 공급 AI칩 밀월 쏠림"
+  ],
+  [
+   "2026-12-24T16:50:30.101699+09:00",
+   "투자 이후 과제 DC 분할 남은 5조"
+  ],
+  [
+   "2026-12-24T16:50:30.101699+09:00",
+   "속수무책 정보보호 상장사 우수기업도 보안투자 공시 해킹엔"
+  ],
+  [
+   "2026-12-24T16:50:30.101699+09:00",
+   "대화 세계 어떤 해킹의 나눌까 베일 해커와 AI는"
+  ],
+  [
+   "2026-12-24T16:50:30.101699+09:00",
+   "베트남 협력 진출 사업자 현지 높은 필요 OTT 문턱"
   ]
  ],
- "last_run": "2026-12-24T16:48:40.572661+09:00",
+ "last_run": "2026-12-24T16:50:57.188548+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
