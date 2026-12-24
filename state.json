@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newspim.com/news/view/20261217000697",
-  "https://www.newspim.com/news/view/20261223000045",
-  "https://www.g-enews.com/view.php?ud=2026122218060180420c8c1c064d_1",
-  "https://www.chosun.com/economy/tech_it/2026/12/23/RY7YW2NSVVFYDOCRFLLHJVJFQE/",
   "https://www.donga.com/news/Health/article/all/20261222/135241836/2",
   "https://www.chosun.com/economy/tech_it/2026/12/23/GAWACRNKYJGA5A7ZVSMB4U3PVI/",
   "https://www.chosun.com/economy/tech_it/2026/12/23/SFV37CAB3FAMZJY4NCXP5HNWRY/",
@@ -2999,13 +2995,13 @@
   "https://www.mediaus.co.kr/news/articleView.html?idxno=319798",
   "http://www.popcornnews.net/news/articleView.html?idxno=145499",
   "https://www.kmib.co.kr/article/20261224501239",
-  "https://www.edaily.co.kr/News/Read?newsId=04614966645681800&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=04614966645681800&mediaCodeNo=257",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088389",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088436",
+  "https://news-s.kr/view.html?id=L261224172136e3af",
+  "https://www.hankyung.com/article/2026122412881"
  ],
  "seen_titles": [
-  "뉴욕증시,PCE소화하며상승출발",
-  "월가,2027년S&P5008400선전망…고금리·AI투자최대변수",
-  "[속보]미국뉴욕증시산타선물무엇…엔비디아상승·테슬라하락",
-  "\"외국인이가장많이판종목은삼성전자\"…반도체주흔드는불안한신...",
   "뉴욕증시혼조출발…다우0.14%↑vsS&P500·나스닥하락",
   "미래기금투자개시…코스피5,220선안착",
   "미국증시전망,PCE물가3.8%에도선물상승…근원물가·반도체규제변...",
@@ -6001,7 +5997,11 @@
   "AI신약개발열풍…글로벌바이오장비주시총360조원증가",
   "[법률톡톡]부부라는이름의종착역,이혼은어떻게성립하는가?",
   "현금114조쌓은SK하이닉스…AI생태계에내년13.4조푼다",
-  "亞은행들,성탄연휴노린AI해킹에초비상…휴가도반납"
+  "亞은행들,성탄연휴노린AI해킹에초비상…휴가도반납",
+  "[베어로보틱스리스크]LG전자로봇사업인수2년차…美상표잠정거절...",
+  "넥슨스마일게이트外(게임ON)",
+  "퀀트플랫폼뉴지스탁,해킹에전서비스중단…\"개인정보유출가능성...",
+  "\"성탄절엔AI개발경쟁휴전하자\""
  ],
  "recent_sigs": [
   [
@@ -6683,9 +6683,13 @@
   [
    "2026-12-24T17:28:18.173787+09:00",
    "연휴 성탄 노린 휴가도 해킹에 반납 은행들 초비상"
+  ],
+  [
+   "2026-12-24T17:30:39.454637+09:00",
+   "경쟁 개발 성탄절엔 휴전하자"
   ]
  ],
- "last_run": "2026-12-24T17:28:39.824242+09:00",
+ "last_run": "2026-12-24T17:30:57.698073+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
