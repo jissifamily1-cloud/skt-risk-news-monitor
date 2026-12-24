@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://daily.hankooki.com/news/articleView.html?idxno=1438373",
-  "http://www.newscape.co.kr/news/articleView.html?idxno=126731",
-  "https://www.mydaily.co.kr/page/view/2026122311340673906",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004029",
-  "https://www.sisaon.co.kr/news/articleView.html?idxno=207233",
-  "https://www.m-i.kr/news/articleView.html?idxno=2034620",
-  "http://www.dailypop.kr/news/articleView.html?idxno=106194",
-  "https://www.fntoday.co.kr/news/articleView.html?idxno=410320",
-  "https://www.fntoday.co.kr/news/articleView.html?idxno=409340",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517318",
   "https://www.gukjenews.com/news/articleView.html?idxno=3791236",
   "https://www.epnc.co.kr/news/articleView.html?idxno=411674",
   "https://www.ezyeconomy.com/news/articleView.html?idxno=243212",
@@ -2999,19 +2989,19 @@
   "https://www.financialpost.co.kr/news/articleView.html?idxno=308611",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=331259",
   "https://www.obsnews.co.kr/news/articleView.html?idxno=1548216",
-  "https://www.e-science.co.kr/news/articleView.html?idxno=143057"
+  "https://www.e-science.co.kr/news/articleView.html?idxno=143057",
+  "https://www.munhwa.com/article/11640884",
+  "https://www.yna.co.kr/view/AKR20261224059700007?input=1195m",
+  "http://www.technoa.co.kr/news/articleView.html?idxno=101799",
+  "https://www.news2day.co.kr/article/20261224500114",
+  "http://www.newswatch.kr/news/articleView.html?idxno=82465",
+  "https://www.kyeonggi.com/article/20261224580043",
+  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196880",
+  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008163",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099030",
+  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196882"
  ],
  "seen_titles": [
-  "포스코,중소기업AI전환·금융지원확대…동반성장지수7년연속최우...",
-  "[증시-마감]코스피5,200선회복…증권가미래대응기금투입관측도",
-  "기관1조원순매수,코스피5200선회복…코스닥은‘뚝’",
-  "[코스닥기관]엔키화이트햇·안랩담았다…엠디에스코리아는대거매도",
-  "\"이젠실적낼차례\"...본업성장여력약화속통신3사,AIDC·AI솔루션...",
-  "‘PHEV불모지’뛰어든KGM렉스턴…하이브리드수요흔들까",
-  "PHEV대중화선언…KGM렉스턴PHEV시작가4390만원",
-  "KGM,렉스턴PHEV사전계약…전기주행141km",
-  "[현장]4000만원대승부수띄운KGM…‘렉스턴PHEV’로글로벌8만대정...",
-  "곽재선회장\"렉스턴PHEV는우리가만든우리의차\"",
   "KGM첫플러그인하이브리드'렉스턴PHEV'출격…최대1191km달린다",
   "KGM,첫PHEV에'렉스턴'이름걸었다…연8만대도전",
   "[사회공헌]골프존그룹김영찬회장,'이웃사랑버디기금'기탁外…돌...",
@@ -6001,7 +5991,17 @@
   "[속보]대법원\"최태원SK회장,노소영에9440억원현금지급\"",
   "대법원,최태원재상고기각···파기환송심원심확정",
   "방미통위,중국·베트남등OTT시장조사결과발표",
-  "금융보안원,AI해킹·망분리완화대비…금융권자율보안체계고도화"
+  "금융보안원,AI해킹·망분리완화대비…금융권자율보안체계고도화",
+  "SKT,싱가포르통신사싱텔과6G공동백서발간…“2029년까지기술협...",
+  "체육공단,인공지능경영시스템국제표준인증획득",
+  "이노그리드,연구기관디지털트윈용GPU인프라수주",
+  "대법“최태원,노소영에9440억지급”…재산분할확정(속보)",
+  "[핫이슈]최태원-노소영,재상고심기각…'재산분할9440억'확정",
+  "[속보]대법원“최태원,노소영에현금9천440억줘야”재산분할확정",
+  "[속보]대법\"최태원,노소영에9440억원재산분할금지급확정\"",
+  "최태원,노소영에게9440억원현금지급판결최종확정",
+  "대법원,최태원·노소영재상고기각…9440억확정",
+  "SK브로드밴드,사업재편속IPTV경쟁력높인다"
  ],
  "recent_sigs": [
   [
@@ -6703,9 +6703,13 @@
   [
    "2026-12-24T10:32:36.937972+09:00",
    "금융보안원 완화 고도화 대비 자율보안체계 망분리 금융권"
+  ],
+  [
+   "2026-12-24T10:34:18.602620+09:00",
+   "경쟁력 IPTV 높인다 사업 재편"
   ]
  ],
- "last_run": "2026-12-24T10:32:58.911218+09:00",
+ "last_run": "2026-12-24T10:34:40.820601+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
