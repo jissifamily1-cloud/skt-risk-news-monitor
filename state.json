@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://edu.donga.com/news/articleView.html?idxno=114613",
-  "https://zdnet.co.kr/view/?no=20261224103237",
-  "https://www.mstoday.co.kr/news/articleView.html?idxno=200893",
-  "https://www.etnews.com/20261224000050",
   "https://www.widedaily.com/news/articleView.html?idxno=306850",
   "https://www.etnews.com/20261224000051",
   "https://www.todaykorea.co.kr/news/articleView.html?idxno=410923",
@@ -2999,13 +2995,13 @@
   "https://www.edaily.co.kr/News/Read?newsId=03102886645681800&mediaCodeNo=257",
   "https://www.hankyung.com/article/202612240026i",
   "https://www.obsnews.co.kr/news/articleView.html?idxno=1548216",
-  "https://www.viva100.com/article/20261224500218"
+  "https://www.viva100.com/article/20261224500218",
+  "https://www.ddaily.co.kr/page/view/2026122506100026603",
+  "https://www.bloter.net/news/articleView.html?idxno=682435",
+  "https://biz.sbs.co.kr/article_hub/20000355015?division=NAVER",
+  "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378641"
  ],
  "seen_titles": [
-  "이노그리드,연구기관디지털트윈용GPU인프라수주",
-  "대법“최태원,노소영에9440억지급”…재산분할확정(속보)",
-  "[핫이슈]최태원-노소영,재상고심기각…'재산분할9440억'확정",
-  "[속보]대법원“최태원,노소영에현금9천440억줘야”재산분할확정",
   "[속보]대법\"최태원,노소영에9440억원재산분할금지급확정\"",
   "최태원,노소영에게9440억원현금지급판결최종확정",
   "대법원,최태원·노소영재상고기각…9440억확정",
@@ -6001,7 +5997,11 @@
   "'안전조치의무'위반델인터내셔널과징금처분",
   "[단독]SKB,3조원대투자관련정정공시제출…\"분사관련공익성심사...",
   "방미통위,중국·베트남등OTT시장조사결과발표",
-  "‘1만6420명개인정보유출’델인터내셔널에과징금6.3억원"
+  "‘1만6420명개인정보유출’델인터내셔널에과징금6.3억원",
+  "북미항공우주방위사령부산타추적71년…전화에서생성형AI체험으로...",
+  "트럼프,첨단AI칩수출통제법서명예고…中보복경고",
+  "트럼프\"칩수출통제법안서명할것\"…주미中대사관,\"단호대응\"",
+  "'3연패탈출하며선두탈환'정관장,kt에85-70승리...박지훈22점활약"
  ],
  "recent_sigs": [
   [
@@ -6147,9 +6147,13 @@
   [
    "2026-12-25T06:04:19.693372+09:00",
    "쇼핑 예약 AI비서 개인정보 간소화된다 절차 동의 대신"
+  ],
+  [
+   "2026-12-25T06:12:18.272517+09:00",
+   "22점 정관장 탈환 박지훈 활약 3연패 ~KT 승리 선두 kt에 탈출하며"
   ]
  ],
- "last_run": "2026-12-25T06:10:58.336696+09:00",
+ "last_run": "2026-12-25T06:12:41.952218+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
