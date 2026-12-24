@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/photos/8279853",
-  "https://www.newsis.com/view/NISI20261224_0021579330",
-  "https://zdnet.co.kr/view/?no=20261224103225",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=455248",
-  "https://www.newsis.com/view/NISI20261224_0021579327",
   "https://www.mt.co.kr/society/2026/12/24/2026122410273558372",
   "https://www.newsis.com/view/NISI20261224_0021579332",
   "http://www.biztribune.co.kr/news/articleView.html?idxno=365052",
@@ -2999,14 +2994,14 @@
   "https://www.wikitree.co.kr/articles/1186296",
   "https://www.wolyo.co.kr/news/articleView.html?idxno=322700",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517882",
-  "https://view.asiae.co.kr/article/2026122414310298634"
+  "https://view.asiae.co.kr/article/2026122414310298634",
+  "https://dealsite.co.kr/articles/175237",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517883",
+  "https://www.hankyung.com/article/2026122517667",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/10003117_37012.html",
+  "https://www.g-enews.com/view.php?ud=202612250717132445e250e8e188_1"
  ],
  "seen_titles": [
-  "초고속충전·전력연계기대…그리드위즈·보성파워텍'기지개'",
-  "김대권수성구청장,공무원AI경진대회개최...23건중6건본선진출",
-  "김대권수성구청장,살피소평가3년연속최우수기관선정",
-  "제주지역사회단체장,\"공공기관배치결과전면재검토하라\"",
-  "AI기업광고는왜다똑같아보일까…빅테크의속내는",
   "中연구진,美AI로암호해독돌파구찾았다…글로벌안보비상",
   "최태원·노소영재산분할9440억원확정...9년만에소송마무리",
   "[그래픽]최태원-노소영이혼·재산분할재판결과",
@@ -6001,7 +5996,12 @@
   "‘가족계획2’3·4화,크리스마스아침10시로당겼다…시즌11.5배흥행...",
   "'산타랠리'기대감에뉴욕증시상승마감…반도체는제외",
   "미국의반도체압박에중국반발…한국반도체장비주희비갈리나",
-  "고객넘어임직원정보까지털렸다…유통업계보안'경고등'"
+  "고객넘어임직원정보까지털렸다…유통업계보안'경고등'",
+  "[AI시프트]LG그룹3조들인파주AI데이터센터…구글이쓴다",
+  "앤트로픽클로드,챗GPT추월…AI·반도체주어디가웃나",
+  "'산타랠리'기대감커진美증시…반도체주는나홀로약세[뉴욕증시브...",
+  "트럼프\"대중국반도체수출통제법서명할것\"",
+  "엔비디아·브로드컴경쟁속진짜승자는TSMC…AI칩전쟁핵심수혜주"
  ],
  "recent_sigs": [
   [
@@ -6231,9 +6231,17 @@
   [
    "2026-12-25T07:04:17.971358+09:00",
    "무상여론조사 무죄 이혼소송"
+  ],
+  [
+   "2026-12-25T07:24:19.885360+09:00",
+   "3조 파주 LG그룹 구글이 들인 AI데이터센터 쓴다"
+  ],
+  [
+   "2026-12-25T07:24:19.885360+09:00",
+   "경쟁 수혜주 전쟁 승자는 핵심 브로드컴 TSMC 진짜"
   ]
  ],
- "last_run": "2026-12-25T07:22:31.868719+09:00",
+ "last_run": "2026-12-25T07:24:38.949753+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
