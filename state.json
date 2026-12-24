@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.livebiz.today/news/articleView.html?idxno=207121",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453374",
-  "https://www.etnews.com/20261201000319",
-  "https://hbnpress.com/news/view/1065590196665332",
-  "https://www.koit.co.kr/news/articleView.html?idxno=210194",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872045&plink=ORI&cooper=NAVER",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733591",
-  "https://www.sedaily.com/article/20121215",
-  "https://view.asiae.co.kr/article/2026120108171043073",
   "https://www.etnews.com/20261201000250",
   "https://www.itdaily.kr/news/articleView.html?idxno=243352",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150103.html",
@@ -2999,18 +2990,18 @@
   "https://www.khan.co.kr/article/202612241550011",
   "http://www.paxetv.com/news/articleView.html?idxno=290311",
   "https://www.chosun.com/economy/tech_it/2026/12/24/ULIC37LRMVDRDGSOTWMTSTATZI/",
-  "https://www.bloter.net/news/articleView.html?idxno=682392"
+  "https://www.bloter.net/news/articleView.html?idxno=682392",
+  "https://www.donga.com/news/Inter/article/all/20261224/135261892/1",
+  "http://www.ttlnews.com/news/articleView.html?idxno=3175636",
+  "https://ditoday.com/%ec%9d%b4%eb%aa%a8%ec%85%98%ea%b8%80%eb%a1%9c%eb%b2%8c-%ec%9b%b9%ec%96%b4%ec%9b%8c%eb%93%9c-%ec%bd%94%eb%a6%ac%ec%95%84-2026%ec%84%9c-2%ea%b4%80%ec%99%95-%eb%8b%ac%ec%84%b1/",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490182.html",
+  "https://www.delighti.co.kr/news/articleView.html?idxno=127380",
+  "https://www.idaegu.co.kr/news/articleView.html?idxno=569421",
+  "https://www.ajunews.com/view/20261224151827433",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747530",
+  "https://weekly.hankooki.com/news/articleView.html?idxno=7200592"
  ],
  "seen_titles": [
-  "매달18만원이따박따박…\"이것만아껴도돈이얼마야\"",
-  "과기정통부,보이스피싱방지복합인증시행…최적요금제도정기안내",
-  "이통3사,이달부터‘지금보다싼요금제’알려준다",
-  "통신비줄이고대포폰막는다",
-  "대포폰근절나선정부…다인증확대에통신사·유통점관리책임강화",
-  "'진짜5G'시대,통신요금제어떻게변할까···\"특화서비스시행이...",
-  "이통3사,가입자이용량분석해'더싼요금제'매년안내한다",
-  "이통3사'더싼요금제'매년알린다",
-  "통신3사,이달부터최적요금제안내의무화…통신비부담↓",
   "\"이요금제가더유리해요\"이통3사'최적요금제'고지시작...대포폰근...",
   "이통3사,이달부터'더저렴한요금제'알려준다⋯최적요금제고지의무...",
   "이통3사,12월부터더저렴한요금제안내…부정개통제재강화",
@@ -6001,7 +5992,16 @@
   "‘앤트로픽통제못참겠다’···부글부글끓는개발자들,오픈소스진...",
   "콘텐츠페이,통신3사'콘텐츠이용료·정보이용료자동매입'시스템도...",
   "中,美규제에‘엔비디아떼고’모델·칩·장비까지AI동시자립드라...",
-  "\"여권사본으로대포폰개통방치\"…알뜰폰7곳,4.8억과징금'철퇴'"
+  "\"여권사본으로대포폰개통방치\"…알뜰폰7곳,4.8억과징금'철퇴'",
+  "과학논문550만편분석해보니…AI가지어낸가짜문헌인용12만건",
+  "동아에스티,일라이릴리AI신약개발플랫폼LillyTuneLab참여",
+  "이모션글로벌,‘웹어워드코리아2026’서2관왕달성",
+  "'AI안경'오픈런에…젠틀몬스터,예약구매매장13곳으로확대",
+  "SK그룹,이웃사랑성금400억원기탁…지난해보다200억원늘려",
+  "대법\"최태원,노소영에9천440억원지급\"…9년소송종지부",
+  "\"AI해킹급증배경엔딥시크등中오픈웨이트모델3종\"",
+  "은행연합회해킹으로대출모집인5만9천명정보유출",
+  "[ESG]거래소53사단장병위문·SK證노후PC840대기증…토스證해킹..."
  ],
  "recent_sigs": [
   [
@@ -6807,9 +6807,13 @@
   [
    "2026-12-24T15:54:20.029099+09:00",
    "개통 과징금 사본으로 철퇴 8억 여권 7곳 방치 대포폰 알뜰폰"
+  ],
+  [
+   "2026-12-24T15:56:20.177353+09:00",
+   "장병 PC 토스 거래소 노후 53사단 SK 위문 840대 기증"
   ]
  ],
- "last_run": "2026-12-24T15:54:41.776838+09:00",
+ "last_run": "2026-12-24T15:56:41.019303+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
