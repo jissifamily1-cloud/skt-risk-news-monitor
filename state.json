@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261217_0003913955",
-  "https://www.newsis.com/view/NISX20261217_0003913952",
-  "https://zdnet.co.kr/view/?no=20261217232514",
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=632263",
   "http://www.newsdream.kr/news/articleView.html?idxno=124683",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=907172",
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4125538",
@@ -2999,13 +2995,13 @@
   "http://www.yonhapnewstv.co.kr/news/MYH20261224211358lkp",
   "http://www.rookie.co.kr/news/articleView.html?idxno=133123",
   "https://www.hanyangeconomy.com/news/articleView.html?idxno=80315",
-  "http://www.osen.co.kr/article/G1112927496"
+  "http://www.osen.co.kr/article/G1112927496",
+  "https://www.veritas-a.com/news/articleView.html?idxno=644788",
+  "https://www.khan.co.kr/article/202612242113015",
+  "https://www.khan.co.kr/article/202612242111035",
+  "https://www.jemin.com/news/articleView.html?idxno=854971"
  ],
  "seen_titles": [
-  "[단독]케이뱅크,계열사영업에결혼여부·거래내역까지...인뱅3사중...",
-  "해킹범죄법정형2배로높인다",
-  "政“내년부터개인정보과징금감경사례나올것”",
-  "해킹범죄법정형2배로강화…정부,AI로해킹‘상시예방·능동방어’",
   "[일문일답]정부,'보안특화AI'내년1월투입⋯\"주요기반시설우선활...",
   "GPU4512장‘보안특화AI모델’정부,내년1분기에조기투입[일상파...",
   "사이버보안·개인정보보호종합대책발표하는양청삼개보위사무처장",
@@ -6001,7 +5997,11 @@
   "최태원,노소영에‘9,440억완납’…소송종결",
   "박지훈-에르난데스나란히맹활약한정관장,KT꺾고3연패탈출!",
   "[2026결산LG]AI를미래성장동력으로…구광모,글로벌AI동맹으로미...",
-  "[사진]오효정치어리더,'러블리산타걸'"
+  "[사진]오효정치어리더,'러블리산타걸'",
+  "[단독]2027정시지원'가늠자'대기업계약학과7개교지난해정시충원...",
+  "레임덕위기트럼프,4연임여부시진핑…최악은피했다",
+  "재산분할금‘9440억원’확정…최태원,노소영에즉각지급",
+  "엔비디아반도체우회수출의혹…싱가포르,메가스피드기소추진"
  ],
  "recent_sigs": [
   [
@@ -6479,9 +6479,13 @@
   [
    "2026-12-24T21:16:19.684138+09:00",
    "성장동력으로 구광모 미래 동맹으로 AI를 글로벌"
+  ],
+  [
+   "2026-12-24T21:20:29.778942+09:00",
+   "수출 의혹 반도체 기소 메가스피드 싱가포르 우회"
   ]
  ],
- "last_run": "2026-12-24T21:18:37.604108+09:00",
+ "last_run": "2026-12-24T21:20:51.066143+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
