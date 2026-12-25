@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.bloter.net/news/articleView.html?idxno=682284",
-  "https://www.mk.co.kr/article/12242093",
-  "https://news.unn.net/news/articleView.html?idxno=603253",
-  "https://www.kpanews.co.kr/news/articleView.html?idxno=552080",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241209073400749",
-  "https://www.bloter.net/news/articleView.html?idxno=682341",
-  "https://imnews.imbc.com/replay/2026/nw1200/article/10002927_36967.html",
   "http://www.stoo.com/article.php?aid=110517913390",
   "https://imnews.imbc.com/replay/2026/nw1200/article/10002928_36967.html",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747446",
@@ -2999,16 +2992,16 @@
   "https://www.lecturernews.com/news/articleView.html?idxno=215927",
   "https://www.mt.co.kr/society/2026/12/25/2026122514591938523",
   "https://view.asiae.co.kr/article/2026122514591631231",
-  "https://www.sedaily.com/article/20130972"
+  "https://www.sedaily.com/article/20130972",
+  "https://www.sedaily.com/article/20130403",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261225150347RZU",
+  "https://www.kado.net/news/articleView.html?idxno=2093780",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748507",
+  "https://www.hidomin.com/news/articleView.html?idxno=735367",
+  "https://www.mdtoday.co.kr/news/articleView.html?idxno=633737",
+  "https://www.boannews.com/news/articleView.html?idxno=148242"
  ],
  "seen_titles": [
-  "은행연합회해킹에대출모집인5만9000여명정보유출…당국신고·개별...",
-  "연말해킹공포에정부사이트줄줄이닫았다…호주,1월4일까지오프...",
-  "속슬(SOXL)1억3천만달러순매수…속스도매수우위",
-  "홈플러스,임직원8700명정보유출…생년월일·연락처털렸다",
-  "최태원·노소영‘세기의재산분할’9년만에종결...9440억지급확정",
-  "은행연합회도털렸다…은행권해킹비상",
-  "미·중무역휴전가까스로연장···수출통제갈등속‘6개월의평화...",
   "최태원,노소영에재산분할금9440억원지급확정…9년5개월법정다툼...",
   "연말국내외금융권해킹피해속출…정보유출·자금탈취·서비스중단",
   "\"놀면뭐하니\"한마디에예능찾아준다…말통하는'Btv에이닷'인기",
@@ -6001,13 +5994,16 @@
   "경기도교육청,김정호KAIST교수초청강연개최…AI반도체석학과함...",
   "[속보]관세청'여행자세관신고웹'AI해킹...86만명정보유출추정",
   "관세청세관신고웹‘AI해킹’…86만명개인정보유출추정",
-  "AI해킹공포가부른아날로그…제록스·코닥이뜬다"
+  "AI해킹공포가부른아날로그…제록스·코닥이뜬다",
+  "200弗짜리계정3弗에판매…AI양극화에‘토큰도둑’까지",
+  "청와대,연말연시민관군'사이버위협'대응태세점검",
+  "관세청세관신고웹해킹…86만명개인정보유출추정",
+  "관세청세관신고웹사이트해킹…86만명개인정보유출추정",
+  "관세청세관신고웹'AI해킹'정황…86만명개인정보유출추정",
+  "싱가포르공공의료기관해킹…110만명개인정보무단접근",
+  "연세대,두달만에또해킹정황...대표홈페이지도'먹통'"
  ],
  "recent_sigs": [
-  [
-   "2026-12-25T09:02:21.648426+09:00",
-   "갔나 인민 멋진 악플 아이유 토론 테러에 고대생 재판 어디"
-  ],
   [
    "2026-12-25T09:04:21.996499+09:00",
    "뚫린 보안 투자 지갑 기업들 뒤에야"
@@ -6267,9 +6263,17 @@
   [
    "2026-12-25T15:02:18.262787+09:00",
    "뜬다 아날로그 제록스 공포가 코닥이 부른"
+  ],
+  [
+   "2026-12-25T15:04:20.152632+09:00",
+   "무단 공공의료기관 개인정보 접근 싱가포르 110만명"
+  ],
+  [
+   "2026-12-25T15:04:20.152632+09:00",
+   "연세대 만에 홈페이지도 대표 먹통 정황"
   ]
  ],
- "last_run": "2026-12-25T15:02:35.951884+09:00",
+ "last_run": "2026-12-25T15:04:44.424953+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
