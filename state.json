@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=308703",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004008",
   "https://www.newsis.com/view/NISX20261224_0003922841",
   "https://www.hankyung.com/article/2026122410406",
   "https://www.newsis.com/view/NISX20261224_0003923316",
@@ -2999,11 +2997,11 @@
   "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786402",
   "https://www.lcnews.co.kr/news/articleView.html?idxno=213654",
   "https://www.jemin.com/news/articleView.html?idxno=855217",
-  "https://www.newsis.com/view/NISX20261226_0003924171"
+  "https://www.newsis.com/view/NISX20261226_0003924171",
+  "https://www.jemin.com/news/articleView.html?idxno=855229",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=10042"
  ],
  "seen_titles": [
-  "[산업레이더]삼표그룹·SK,연말나눔활동…아동센터가구후원·성금...",
-  "'세기의재산분할'마무리…최태원,노소영에9440억원지급",
   "회생절차홈플러스,사내망해킹…임직원정보유출",
   "콘텐츠페이,통신3사콘텐츠이용료·정보이용료자동매입시스템도입",
   "양자컴퓨터위협에통신망암호체계전환시동",
@@ -6001,7 +5999,9 @@
   "에픽게임즈스토어,데스루프24시간무료배포",
   "[증권Pick]이번주신상품모아보기",
   "아마존,메타·오픈AI쇼핑비서연결협상…데이터·수수료가쟁점",
-  "인공지능반도체수출통제법대중국기술격차2개월늘릴듯-NYT"
+  "인공지능반도체수출통제법대중국기술격차2개월늘릴듯-NYT",
+  "엔비디아AI칩이란까지흘러갔다…미국반도체통제망허점드러나",
+  "멈추지않은해킹…공공클라우드·세관시스템뚫렸다"
  ],
  "recent_sigs": [
   [
@@ -6119,9 +6119,13 @@
   [
    "2026-12-26T06:10:27.333593+09:00",
    "메타 연결 비서 아마존 수수료가 쟁점 데이터 협상 쇼핑"
+  ],
+  [
+   "2026-12-26T06:16:30.170005+09:00",
+   "통제망 이란까지 허점 반도체 흘러갔다 미국 드러나"
   ]
  ],
- "last_run": "2026-12-26T06:14:34.487324+09:00",
+ "last_run": "2026-12-26T06:16:46.795350+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
