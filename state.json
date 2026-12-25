@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "http://www.fieldnews.kr/news/articleView.html?idxno=34197",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3792065",
-  "https://www.medipana.com/news/articleView.html?idxno=425050",
   "https://www.gokorea.kr/news/articleView.html?idxno=890387",
   "https://www.widedaily.com/news/articleView.html?idxno=306882",
   "https://www.globalepic.co.kr/view.php?ud=2026122411162156797cc35ccc5c_29",
@@ -2999,12 +2996,12 @@
   "https://www.ytn.co.kr/_ln/0104_202612251030315028",
   "https://www.edaily.co.kr/News/Read?newsId=01472726645682128&mediaCodeNo=257",
   "https://mhnse.com/news/articleView.html?idxno=1750809",
-  "https://www.hani.co.kr/arti/society/society_general/1293656.html"
+  "https://www.hani.co.kr/arti/society/society_general/1293656.html",
+  "https://www.betanews.net/article/view/beta202612250001",
+  "http://www.nongaek.com/news/articleView.html?idxno=98010",
+  "https://biz.sbs.co.kr/article_hub/20000355035?division=NAVER"
  ],
  "seen_titles": [
-  "[종목이보영]SK텔레콤,적자전망에도AI성장성에목표가유지",
-  "앤트로픽·Arm,하드웨어표준구축…AI가직접기계움직이는시대온다",
-  "최태원,9년이혼소송마침표…“이제SK경영에전념”",
   "최태원,노소영에9,440억원지급확정...'세기의이혼'마침표",
   "[속보]은행연합회도해킹에뚫려…대출모집인5만9000명정보유출",
   "금융보안원,AI해킹위협맞춰업계자율보안역량제고추진",
@@ -6001,7 +5998,10 @@
   "올해S&P500기업자사주매입1.2조달러...사상최대",
   "경찰,'클롭랜섬웨어'핵심피의자국내송환…20개국과공조성과",
   "크리스마스악몽…해킹한방에일본경륜장8곳멈췄다,프로농구도피...",
-  "국내대학·기업해킹해비트코인65개갈취…외국국적피의자송환"
+  "국내대학·기업해킹해비트코인65개갈취…외국국적피의자송환",
+  "뉴욕증시,미·중무역휴전연장에상승…빅테크강세에도반도체ETF...",
+  "[논평]'전광훈알뜰폰'폭리사실로드러나…처벌미흡,제도개선을",
+  "첫AI기기출시하는오픈AI,한국시장노린다"
  ],
  "recent_sigs": [
   [
@@ -6403,9 +6403,13 @@
   [
    "2026-12-25T10:32:19.331419+09:00",
    "대학 국내 해킹한 국제 랜섬웨어 기업 송환 조직원"
+  ],
+  [
+   "2026-12-25T10:36:21.046869+09:00",
+   "한국시장 AI기기 출시하는 노린다"
   ]
  ],
- "last_run": "2026-12-25T10:34:33.242771+09:00",
+ "last_run": "2026-12-25T10:36:36.249907+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
