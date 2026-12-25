@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.sbs.co.kr/article_hub/20000354855?division=NAVER",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16308184",
   "https://www.gukjenews.com/news/articleView.html?idxno=3792151",
   "https://www.rapportian.com/news/articleView.html?idxno=244072",
   "https://www.epnc.co.kr/news/articleView.html?idxno=411732",
@@ -2999,11 +2997,11 @@
   "https://it.chosun.com/news/articleView.html?idxno=3000000004200",
   "http://www.econonews.co.kr/news/articleView.html?idxno=449246",
   "https://www.khan.co.kr/article/202612251425001",
-  "https://www.hidomin.com/news/articleView.html?idxno=735363"
+  "https://www.hidomin.com/news/articleView.html?idxno=735363",
+  "https://www.fomos.kr/redirect/news_view?news_cate_id=7&entry_id=158501",
+  "https://www.donga.com/news/It/article/all/20261225/135266141/1"
  ],
  "seen_titles": [
-  "은행연합회해킹에대출모집인5만9000명개인정보유출",
-  "'만점주라'채점AI속인AI…개발사들은왜부정행위까지공개할까",
   "'11년분쟁마무리'최태원,SK미래경영고삐죈다…\"국민기대에부응...",
   "대법“최태원,노소영에9440억원현금지급”확정",
   "\"스페이스X,내년엔비디아칩334조원어치구매\"...주가3%↑",
@@ -6001,7 +5999,9 @@
   "기업용AI앞세운앤트로픽,글로벌LLM시장1위",
   "트럼프,대중국AI반도체통제법서명예고…수출규제에대통령재...",
   "잇단해킹에기업들사이버보험가입증가",
-  "이대통령\"잘키운모두아이,열끌로드안부럽다\"…'모두의AI'이용..."
+  "이대통령\"잘키운모두아이,열끌로드안부럽다\"…'모두의AI'이용...",
+  "[토픽]해외게임통신600호,\"영화'젤다의전설'첫트레일러공개\"",
+  "앤스로픽시총이틀새343조원증가…산업곳곳파고드는‘기업용..."
  ],
  "recent_sigs": [
   [
@@ -6263,9 +6263,13 @@
   [
    "2026-12-25T14:30:38.403750+09:00",
    "부럽다 대통령 끌로드 이용 모두아이 모두의 키운"
+  ],
+  [
+   "2026-12-25T14:40:27.536300+09:00",
+   "증가 산업 파고드는 곳곳 기업용 시총 이틀 343조"
   ]
  ],
- "last_run": "2026-12-25T14:38:43.472125+09:00",
+ "last_run": "2026-12-25T14:40:48.913054+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
