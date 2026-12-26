@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://daily.hankooki.com/news/articleView.html?idxno=1438979",
-  "http://www.weeklytoday.com/news/articleView.html?idxno=806903",
-  "http://www.osen.co.kr/article/G1112927274",
   "https://www.sedaily.com/article/20130931",
   "https://www.hankyung.com/article/2026122413461",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240176&t=NN",
@@ -2999,12 +2996,12 @@
   "https://www.chosun.com/national/education/2026/12/26/GH6655ZP6JF7JMVOA4K6U6V6SQ/",
   "https://www.newspim.com/news/view/20261226000122",
   "https://www.dailysecu.com/news/articleView.html?idxno=210500",
-  "https://weekly.chosun.com/news/articleView.html?idxno=61090"
+  "https://weekly.chosun.com/news/articleView.html?idxno=61090",
+  "https://www.segye.com/newsView/20261226504068?OutUrl=naver",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210501",
+  "https://www.artinsight.co.kr/news/view.php?no=83930"
  ],
  "seen_titles": [
-  "해킹에개인정보유출‘속수무책’…정부는‘수수방관’",
-  "홈플러스,사내시스템해킹…임직원8,800명개인정보유출",
-  "엔비디아법무부사장기본급최대9억원…엔지니어도6억원수준",
   "대웅제약,'혁신형제약기업'인증획득",
   "[위클리오늘]코스피0.44%오른5246.43마감···기관1조5424억순매수",
   "류경수\"저는육수\"..트와이스정연도\"어디든들어갈수있는육수될것...",
@@ -6001,7 +5998,10 @@
   "대학들잇단해킹피해에…교육부,전국대학에‘긴급보안권고’",
   "[AI상보]'강소휘·김세빈30점합작'도로공사,IBK기은꺾고4연승질주",
   "[단독]카카오자회사디케이테크인또해킹…스마트민원행정·마을방송...",
-  "최태원이다시묻는한국경제의성장공식"
+  "최태원이다시묻는한국경제의성장공식",
+  "환자반박에의료권고뒤집는AI…안전하지않은조언내놔",
+  "교육부,전국대학에긴급보안권고…연세대·경희대잇단해킹에악성...",
+  "[PRESS]AI와1년간의동거-로봇이아닙니다[도서]"
  ],
  "recent_sigs": [
   [
@@ -6143,9 +6143,13 @@
   [
    "2026-12-26T18:02:19.860187+09:00",
    "묻는 성장 경제의 한국 다시 최태원이"
+  ],
+  [
+   "2026-12-26T18:04:19.337607+09:00",
+   "아닙니다 동거 간의 로봇이 AI와 1년"
   ]
  ],
- "last_run": "2026-12-26T18:02:39.906458+09:00",
+ "last_run": "2026-12-26T18:04:40.830256+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
