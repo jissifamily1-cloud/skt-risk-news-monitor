@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.apnews.kr/news/articleView.html?idxno=3054576",
-  "https://www.ekn.kr/web/view.php?key=20261224024457970",
-  "https://www.thereport.co.kr/news/articleView.html?idxno=94706",
   "https://it.chosun.com/news/articleView.html?idxno=3000000004149",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908900&plink=ORI&cooper=NAVER",
   "https://www.jemin.com/news/articleView.html?idxno=854921",
@@ -2999,12 +2996,12 @@
   "https://www.gukjenews.com/news/articleView.html?idxno=3793230",
   "https://www.gukjenews.com/news/articleView.html?idxno=3793229",
   "https://biz.sbs.co.kr/article_hub/20000355063?division=NAVER",
-  "https://www.thescoop.co.kr/news/articleView.html?idxno=312773"
+  "https://www.thescoop.co.kr/news/articleView.html?idxno=312773",
+  "https://www.yeongnam.com/web/view.php?key=20261226021268986",
+  "https://view.asiae.co.kr/article/2026122610074460139",
+  "https://econotimes.com/OpenAI-Plans-Second-Usage-Limit-Reset-by-Saturday-Evening-1789852"
  ],
  "seen_titles": [
-  "홈플러스,외부해킹에임직원8천800명정보유출",
-  "토스증권,해킹방어대회상금전액아동양육시설에기부...11월'보안'...",
-  "넷마블‘세븐나이츠리버스’,원작캐릭터활용도높인다..영웅육성...",
   "동아ST,릴리'AI신약개발플랫폼'합류…후보물질발굴속도높인다",
   "예금보험공사,대국민안내서비스에생성형AI활용",
   "코스피,기관1.5조'사자'에이틀째상승···5246선마감",
@@ -6001,7 +5998,10 @@
   "김대권수성구청장,일자리창출우수기업3곳선정...신규고용10%이상",
   "대구시수성구청,내관지수변안전인프라구축...CCTV6대·경고방송설...",
   "NYT\"칩수출통제법,美中기술격차6개월서두달더벌려\"",
-  "삼전닉스주춤하자현대차펄펄…자동차아닌로봇이띄운주가[주간..."
+  "삼전닉스주춤하자현대차펄펄…자동차아닌로봇이띄운주가[주간...",
+  "[Y르포]‘고급차50대값’GPU풀가동…동대구에펼쳐진‘AI신세계’",
+  "李대통령\"우리목숨줄,타국민간업체에맡길수없다\"…'모두아이'거...",
+  "OpenAIPlansSecondUsageLimitResetbySaturdayEvening"
  ],
  "recent_sigs": [
   [
@@ -6275,9 +6275,17 @@
   [
    "2026-12-26T10:04:21.442822+09:00",
    "모두의 설득 AI에 의존할 없어 이틀째 외국 나선 목숨줄"
+  ],
+  [
+   "2026-12-26T10:10:26.748901+09:00",
+   "모두아이 목숨줄 타국 민간업체에 우리 대통령 맡길 없다"
+  ],
+  [
+   "2026-12-26T10:10:26.748901+09:00",
+   "Reset Limit Second by Usage Saturday Plans Evening"
   ]
  ],
- "last_run": "2026-12-26T10:08:37.371465+09:00",
+ "last_run": "2026-12-26T10:10:48.480898+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
