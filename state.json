@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004175",
-  "https://www.hanyangeconomy.com/news/articleView.html?idxno=80306",
   "https://www.fnnews.com/news/202612241820452113",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=908121",
   "https://www.bloter.net/news/articleView.html?idxno=682422",
@@ -2999,11 +2997,11 @@
   "https://www.the-today.com/news/articleView.html?idxno=95748",
   "http://www.osen.co.kr/article/G1112928250",
   "https://www.yna.co.kr/view/AKR20261226040951007?input=1195m",
-  "https://www.itdaily.kr/news/articleView.html?idxno=243964"
+  "https://www.itdaily.kr/news/articleView.html?idxno=243964",
+  "http://www.rookie.co.kr/news/articleView.html?idxno=133280",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690132.html"
  ],
  "seen_titles": [
-  "5개월간대출50건뿐…우체국'은행대리업'시원찮네",
-  "초보도명령어1줄로수십곳동시해킹..해커들가성비무기된'中개...",
   "은행聯도해킹…대출모집인5만9000명정보유출",
   "대만,AI호황에국민1인당40만원쏜다…내년1월첫입금",
   "최태원의'선제적인재투자'…SK하이닉스,서울대에반도체계약학과...",
@@ -6001,7 +5999,9 @@
   "中인민은행,통화완화기조유지…유동성충분히공급",
   "[Oh!쎈롤챔스]혈액암‘시한부’딛고선'히라이'강동훈,그를세운...",
   "프로농구정관장,부상공백딛고DB에역전승…단독선두로(종합)",
-  "네이버클라우드,공공기관서비스해킹…고객사'이메일·전화번호'유..."
+  "네이버클라우드,공공기관서비스해킹…고객사'이메일·전화번호'유...",
+  "야전사령관이탈속원정에서패배,KCC이상민감독\"허훈의공백이느...",
+  "대학겨냥해킹공격잇따르자교육부\"해외IP제한하라\"권고"
  ],
  "recent_sigs": [
   [
@@ -6135,9 +6135,13 @@
   [
    "2026-12-26T18:40:29.561155+09:00",
    "고객사 서비스 네이버클라우드 이메일 공공기관 전화번호"
+  ],
+  [
+   "2026-12-26T18:42:21.934205+09:00",
+   "해외 잇따르자 대학 IP 교육부 겨냥 권고 공격 제한하라"
   ]
  ],
- "last_run": "2026-12-26T18:40:50.746351+09:00",
+ "last_run": "2026-12-26T18:42:37.474984+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
