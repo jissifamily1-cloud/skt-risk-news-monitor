@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.press9.kr/news/articleView.html?idxno=90805",
-  "https://www.thefairnews.co.kr/news/articleView.html?idxno=98605",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284464",
   "http://www.popcornnews.net/news/articleView.html?idxno=145243",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065573398749761",
   "https://www.businesskorea.co.kr/news/articleView.html?idxno=284458",
@@ -2999,12 +2996,12 @@
   "https://www.etnews.com/20261223000431",
   "https://www.hellot.net/news/article.html?no=117412",
   "https://www.busan.com/view/busan/view.php?code=2026122710311840019",
-  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5238431"
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5238431",
+  "https://www.xportsnews.com/article/2232733",
+  "http://www.4th.kr/news/articleView.html?idxno=2124971",
+  "https://zdnet.co.kr/view/?no=20261227101547"
  ],
  "seen_titles": [
-  "Notion-OpenAI,2027년AI업무키워드로'컨텍스트·ROI·거버넌스'제시",
-  "미래에셋운용,LLMETF한달32%수익…앤트로픽이견인",
-  "앤트로픽급등에…미래에셋글로벌LLMETF,상장한달수익률32.74%",
   "미래에셋운용,TIGER글로벌LLM액티브한달새32.74%↑",
   "앤트로픽29.98%담은힘…미래에셋'TIGER글로벌LLM액티브',상장후32....",
   "BitcoinRebounds6.8%asAnthropicPublishesQuantum-SecurityResea",
@@ -6001,7 +5998,10 @@
   "5G식별암호도양자컴에취약…이통사,접속구간에PQC도입검토",
   "[봇규가간다]로봇,씨앗을찾아라⑥|로봇팔은'A+',로봇다리도...",
   "오리온,해킹에개인정보2440건유출…주민번호포함",
-  "보안구멍뚫린'AI에이전트'…새롭게떠오른해킹통로"
+  "보안구멍뚫린'AI에이전트'…새롭게떠오른해킹통로",
+  "\"삼성우승이끈투수,꼭데려오고싶었어\"…日롯데감독,페덱영입에...",
+  "SK하이닉스,HBM4E조기양산…1위수성전",
+  "해킹조직아누비스\"프랑스대형로펌자료991GB탈취\""
  ],
  "recent_sigs": [
   [
@@ -6275,9 +6275,13 @@
   [
    "2026-12-27T10:34:19.519561+09:00",
    "떠오른 뚫린 에이전트 통로 새롭게 보안 구멍"
+  ],
+  [
+   "2026-12-27T10:36:36.342581+09:00",
+   "991GB 프랑스 로펌 자료 아누비스 대형 탈취 해킹조직"
   ]
  ],
- "last_run": "2026-12-27T10:34:40.760069+09:00",
+ "last_run": "2026-12-27T10:36:55.756534+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
