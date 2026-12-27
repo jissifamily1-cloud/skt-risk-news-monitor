@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746539",
-  "https://zdnet.co.kr/view/?no=20261223183443",
   "https://www.yna.co.kr/view/AKR20261223164600017?input=1195m",
   "https://www.sisaweek.com/news/articleView.html?idxno=239711",
   "https://zdnet.co.kr/view/?no=20261223183120",
@@ -2999,11 +2997,11 @@
   "https://www.asiatime.co.kr/article/20261227500045",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=908188",
   "https://www.asiatime.co.kr/article/20261223500446",
-  "https://www.asiatime.co.kr/article/20261223500442"
+  "https://www.asiatime.co.kr/article/20261223500442",
+  "https://www.etnews.com/20261227000134",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=103918"
  ],
  "seen_titles": [
-  "방미통위,'방송법위반'지역민방·KBS·YTN에과징금등의결",
-  "방미통위전체회의주재하는김종철위원장",
   "방미통위전체회의",
   "‘편성규약’미이행지역민방8곳에과징금5천만원씩…제주방송고발",
   "방미통위,지역민방8곳에과징금4억원...제주방송형사고발",
@@ -6001,7 +5999,9 @@
   "[202610대뉴스]②젠슨황과엔비디아의질주…그리고스캔들파문",
   "토스,美보안업체해킹에임직원정보유출…4507명피해",
   "[202610대뉴스]⑦AI에이전트시대…고용시장넘어경제질서바꾼다",
-  "[202610대뉴스]⑤끊이질않는개인정보‘해킹포비아’"
+  "[202610대뉴스]⑤끊이질않는개인정보‘해킹포비아’",
+  "'모두의AI'서비스개선속도…답변정확도높이고KTX예매지원",
+  "토스,외부보안업체해킹에임직원·제휴사직원정보유출"
  ],
  "recent_sigs": [
   [
@@ -6321,7 +6321,7 @@
    "끊이질 않는 개인정보 포비아"
   ]
  ],
- "last_run": "2026-12-27T17:04:47.982282+09:00",
+ "last_run": "2026-12-27T17:06:33.023300+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
