@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.bloter.net/news/articleView.html?idxno=679959",
-  "https://www.dt.co.kr/article/12097847",
   "https://sports.donga.com/it/article/all/20261129/135109095/1",
   "https://it.chosun.com/news/articleView.html?idxno=3000000002029",
   "https://www.widedaily.com/news/articleView.html?idxno=304986",
@@ -2999,11 +2997,11 @@
   "https://zdnet.co.kr/view/?no=20261226093239",
   "https://www.yna.co.kr/view/AKR20261227016300030?input=1195m",
   "https://www.boannews.com/news/articleView.html?idxno=148190",
-  "http://www.yonhapnewstv.co.kr/news/AKR20261227093415ukQ"
+  "http://www.yonhapnewstv.co.kr/news/AKR20261227093415ukQ",
+  "https://www.jemin.com/news/articleView.html?idxno=855419",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210515"
  ],
  "seen_titles": [
-  "상용화8년만에'진짜5G'?\"반쪽5G로비싼요금받았나\"",
-  "SKT'진짜5G'전국망연다더니,품질혜택은고가요금제만",
   "돈더내면지하철서도인터넷'쌩쌩'…5GSA시대달라지는통신요금",
   "LGU+,30일부터5GSA전국서비스…\"맞춤형통신서비스확대\"",
   "美이동통신3사,광인터넷사업확대…유무선결합상품시장공략",
@@ -6001,7 +5999,9 @@
   "[AI고속도로]엔비디아는GPU임대,美는수출통제…韓AI업계촉각",
   "오리온협력사포털·내부시스템해킹…개인정보2천440건유출",
   "호주기업·기관잇단해킹...정부\"공개된공격거의모두해외범죄...",
-  "오리온협력사포털·내부시스템해킹…개인정보2,440건유출"
+  "오리온협력사포털·내부시스템해킹…개인정보2,440건유출",
+  "오닉스코인(XCN),메인넷재개했지만패치105일지연자인…업비트40%...",
+  "[단독]24일해킹당한연세대,다크웹피해명단에등장…옵소프트\"420..."
  ],
  "recent_sigs": [
   [
@@ -6243,9 +6243,13 @@
   [
    "2026-12-27T09:34:19.903727+09:00",
    "정부 호주 공격 거의 모두 공개된 범죄 잇단 기업 기관 해외"
+  ],
+  [
+   "2026-12-27T09:38:19.365685+09:00",
+   "다크웹 등장 피해 24일 명단에 옵소프트 연세대 해킹당한"
   ]
  ],
- "last_run": "2026-12-27T09:36:35.262989+09:00",
+ "last_run": "2026-12-27T09:38:38.462095+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
