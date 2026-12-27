@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453374",
-  "https://www.etnews.com/20261201000319",
   "https://hbnpress.com/news/view/1065590196665332",
   "https://www.koit.co.kr/news/articleView.html?idxno=210194",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872045&plink=ORI&cooper=NAVER",
@@ -2999,11 +2997,11 @@
   "https://zdnet.co.kr/view/?no=20261227090900",
   "https://www.newsis.com/view/NISX20261227_0003924590",
   "https://zdnet.co.kr/view/?no=20261226122144",
-  "https://www.venturesquare.net/1140197/"
+  "https://www.venturesquare.net/1140197/",
+  "https://www.joongang.co.kr/article/25491013",
+  "https://www.edaily.co.kr/News/Read?newsId=01239846645682784&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "\"더싼요금제쓰세요\"…이달부터'최적요금제'고지의무화",
-  "[통신픽]이통3사,이달부터'최적요금제정기고지'의무화",
   "이통3사에최적요금제정기고지의무화...대포폰개통관여통신사업자...",
   "3일부터이용자에이동통신최적요금제고지의무화,불법개통이통사...",
   "이통3사,최적요금제고지의무화…'대포폰'방지복합인증체계도입",
@@ -6001,7 +5999,9 @@
   "\"근처CU에머랭롤있어?\"…챗GPT로재고찾는다",
   "코딩하는'AI비서'노렸다…악성스킬1만개로인기순위장악",
   "\"기존IDE는사라지고있다\"…젯브레인,26년간이어온개발환경전면개...",
-  "“GPU,많이보다잘쓰는시대”…매니코어소프트,냉각으로AI인프라..."
+  "“GPU,많이보다잘쓰는시대”…매니코어소프트,냉각으로AI인프라...",
+  "“엔비디아HBM점유율,내년50%밑돌아…AMD·ASIC비중높아져”",
+  "오리온,협력사포털해킹공격받아…개인정보2440건유출"
  ],
  "recent_sigs": [
   [
@@ -6227,9 +6227,13 @@
   [
    "2026-12-27T09:16:19.150894+09:00",
    "시대 많이보다 매니코어소프트 인프라 냉각으로 쓰는 GPU"
+  ],
+  [
+   "2026-12-27T09:20:40.677903+09:00",
+   "오리온 개인정보 포털 유출 받아 협력사 2440건 공격"
   ]
  ],
- "last_run": "2026-12-27T09:18:34.319109+09:00",
+ "last_run": "2026-12-27T09:21:00.343861+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
