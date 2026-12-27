@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.wikitree.co.kr/articles/1184228",
-  "https://www.hankyung.com/article/202612175854i",
-  "https://www.news1.kr/industry/general-industry/6390847",
-  "https://zdnet.co.kr/view/?no=20261217173607",
-  "https://www.huffingtonpost.kr/article/263021",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723423",
-  "https://www.mk.co.kr/article/12236738",
   "https://biz.chosun.com/it-science/ict/2026/12/17/ISYBEZP6EBC4BIJF6RZAGKKUUY/",
   "https://www.hankyung.com/article/202612174979g",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4450122",
@@ -2999,16 +2992,16 @@
   "https://www.gukjenews.com/news/articleView.html?idxno=3793710",
   "https://www.gukjenews.com/news/articleView.html?idxno=3793722",
   "https://www.ajunews.com/view/20261227161233077",
-  "https://www.fnnews.com/news/202612271615553652"
+  "https://www.fnnews.com/news/202612271615553652",
+  "http://www.breaknews.com/1264319",
+  "https://www.newspim.com/news/view/20261227000160",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=908186",
+  "https://www.thebigdata.co.kr/view.php?ud=202612271611261267d0a8833aad_23",
+  "https://www.hani.co.kr/arti/economy/it/1293831.html",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010644",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=898573"
  ],
  "seen_titles": [
-  "[통장잔GO]“넷플대신챗GPT시대”…AI구독료아끼는카드는?",
-  "쫓아내고쫓겨나고…AI비서플랫폼쟁탈전",
-  "\"하나의AI보다협업하는AI가강하다\"…퍼플렉시티,3210억파라미터멀...",
-  "퍼플렉시티히드라1플래시,에이전트4개협업에점수65.5→80.6%…비용...",
-  "임영웅콘서트다녀온65세주부…요즘'이재미'에눈떴다[유지희의I...",
-  "\"AI에게동물병원물었더니10곳중6곳이름안나와\"…이유는",
-  "[ZDSW투데이]퍼플렉시티,기업가치350억달러인정",
   "[허프트렌드]변호사없이챗GPT로보험사에승소한30대부부:AI태풍...",
   "AI쇼핑에이전트의현주소…추천은성장,자율결제는걸음마",
   "퍼플렉시티,기업가치350억달러인정...엔비디아도투자참여",
@@ -6001,7 +5994,14 @@
   "김용판달서구청장,지역복지사업평가3개분야장관상...최우수상2개",
   "김대권수성구청장,가족지원사업141개담은안내책자배부",
   "M7가고하이퍼스케일러뜬다…월가가찍은2027년기술주",
-  "엔비디아,애플,테슬라가고아마존,MS,알파벳,메타플랫폼스뜬다"
+  "엔비디아,애플,테슬라가고아마존,MS,알파벳,메타플랫폼스뜬다",
+  "5천년민초의생활문명이대한민국잠재력..'생활문명대발굴프로젝트...",
+  "[AI상보]'호키·김우진52점합작'삼성화재,왕빈결장에도우리카드...",
+  "연세대또개인정보유출…주민번호·계좌번호까지털려",
+  "[주간재계동향]철강·소재정보량42%증가...고려아연2.6배·한화에어...",
+  "클라우드연쇄해킹에공공부문도불안…“인증뒤사후관리강화해야...",
+  "[단독]구광모회장,로봇용반도체추가베팅…LG,美시마AI에투자단...",
+  "토스계열사·제휴사임직원4507명정보유출…美보안업체해킹여파"
  ],
  "recent_sigs": [
   [
@@ -6291,9 +6291,17 @@
   [
    "2026-12-27T16:28:20.552072+09:00",
    "MS 애플 가고 테슬라 메타플랫폼스 뜬다 아마존 알파벳"
+  ],
+  [
+   "2026-12-27T16:30:48.142114+09:00",
+   "한화에어 증가 고려아연 6배 정보량 철강 소재"
+  ],
+  [
+   "2026-12-27T16:30:48.142114+09:00",
+   "베팅 LG 추가 구광모 시마AI에 반도체 회장 로봇용 투자"
   ]
  ],
- "last_run": "2026-12-27T16:28:36.381205+09:00",
+ "last_run": "2026-12-27T16:31:07.826084+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
