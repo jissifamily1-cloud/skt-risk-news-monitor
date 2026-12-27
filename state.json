@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "http://www.inews24.com/view/2038981",
-  "https://biz.heraldcorp.com/article/10973819",
-  "https://www.newsis.com/view/NISI20261218_0021572813",
-  "https://www.newsis.com/view/NISI20261218_0021572809",
-  "https://biz.heraldcorp.com/article/10973571",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742378",
   "https://www.yna.co.kr/view/AKR20261218029300017?input=1195m",
   "https://view.asiae.co.kr/article/2026121808054343141",
@@ -2999,14 +2994,14 @@
   "https://weekly.hankooki.com/news/articleView.html?idxno=7200729",
   "https://www.dailian.co.kr/news/view/1732357/?sc=Naver",
   "https://www.mt.co.kr/tech/2026/12/27/2026122717253178891",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010682"
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010682",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088655",
+  "https://www.yna.co.kr/view/AKR20261227046500017?input=1195m",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088656",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010683",
+  "https://www.ziksir.com/news/articleView.html?idxno=158538"
  ],
  "seen_titles": [
-  "해킹범죄법정형2배로높인다",
-  "政“내년부터개인정보과징금감경사례나올것”",
-  "해킹범죄법정형2배로강화…정부,AI로해킹‘상시예방·능동방어’",
-  "[일문일답]정부,'보안특화AI'내년1월투입⋯\"주요기반시설우선활...",
-  "GPU4512장‘보안특화AI모델’정부,내년1분기에조기투입[일상파...",
   "사이버보안·개인정보보호종합대책발표하는양청삼개보위사무처장",
   "개보위-과기부,선제적·회복력중심사이버보안·개인정보보호종합대...",
   "AI발해킹공포확산에…政“보안특화AI·신고창구단일화”",
@@ -6001,7 +5996,12 @@
   "SK하이닉스,세계최초HBM4E8단양산…AI메모리주도권굳히기",
   "중수청,공소청·법무부등5개기관해킹내사·수사착수",
   "네이버클라우드,해킹공격자형사고소…200여개기관'영향권'",
-  "가전·부품경쟁력으로시너지…LG,AI로봇상용화드라이브"
+  "가전·부품경쟁력으로시너지…LG,AI로봇상용화드라이브",
+  "[AI시대보안비상]②AI딥페이크피싱…유출된이름과얼굴로노린다",
+  "세차장에걸어가라던'모두의AI'…답변오류개선나서",
+  "[AI시대보안비상]③개인정보유출대처법…과징금부터차단5단계까...",
+  "소송·상의의장'두짐'덜고…최태원\"이제그룹경영집중\"",
+  "네이버클라우드해킹에고객사200여곳영향…외부공격자형사고소추..."
  ],
  "recent_sigs": [
   [
@@ -6355,9 +6355,13 @@
   [
    "2026-12-27T17:40:29.723198+09:00",
    "부품 경쟁력으로 드라이브 가전 시너지 상용화 AI로봇 LG"
+  ],
+  [
+   "2026-12-27T17:42:19.809966+09:00",
+   "소송 의장 집중 덜고 이제 그룹경영 상의"
   ]
  ],
- "last_run": "2026-12-27T17:40:50.596656+09:00",
+ "last_run": "2026-12-27T17:42:35.843658+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
