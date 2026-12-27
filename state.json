@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://news.skbroadband.com/news/articleView.html?idxno=246965",
-  "http://www.ikoreanspirit.com/news/articleView.html?idxno=88939",
-  "http://www.breaknews.com/1263498",
-  "https://www.hankyung.com/article/2026122390341",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=455232",
   "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261214.22016004231",
   "https://www.koreareport.co.kr/news/articleView.html?idxno=55762",
   "https://www.dailypharm.com/user/news/346123?REFERER=NP",
@@ -2999,14 +2994,14 @@
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518178",
   "https://www.g-enews.com/view.php?ud=202612280816464260906806b77b_1",
   "https://www.newsis.com/view/NISX20261228_0003925138",
-  "https://www.etoday.co.kr/news/view/2665592"
+  "https://www.etoday.co.kr/news/view/2665592",
+  "http://www.newsprime.co.kr/news/article.html?no=760834",
+  "https://www.yna.co.kr/view/AKR20261228020600008?input=1195m",
+  "https://www.dailian.co.kr/news/view/1732417/?sc=Naver",
+  "http://www.ftoday.co.kr/news/articleView.html?idxno=372948",
+  "https://kpenews.com/View.aspx?No=4375947"
  ],
  "seen_titles": [
-  "세종시재난방송협의회출범…신속한재난정보전달",
-  "국악공연의감동이나눔으로…국악방송,공개방송수익금전액기부",
-  "대신증권\"SKT,AIDC투자실탄8조원넘어\"목표가11만원",
-  "IPTV'점유율3분의1'제한규제폐지",
-  "[12월24일자]비즈니스포스트아침의주요기사",
   "통신망이AI로봇두뇌로…이통3사‘6G’핵심기술성과공개",
   "삼성전자,이통사와산업현장서피지컬AI실증...순찰·용접로봇투입",
   "릴리AI신약생태계확장…국내제약바이오7곳'튠랩'합류",
@@ -6001,7 +5996,12 @@
   "AI투자열풍에숨겨진빚폭탄…데이터센터부채위험에반도체주긴장",
   "[김대호진단]2027년대예측...뜨는종목vs지는종목",
   "지슨,코세스코리아와MOU…출제보안시장진출",
-  "오픈AI사장“AI가짠코드도개발자책임⋯민관공동안전기준필수”"
+  "오픈AI사장“AI가짠코드도개발자책임⋯민관공동안전기준필수”",
+  "LIG아큐버,3년만에'세자릿수이익체력'회복…\"스페이스X모멘텀에...",
+  "NH증권\"CES2027,AI상용화성적표확인…로봇·에이전트주목\"",
+  "TTA,12대디지털핵심기술표준전략마련…AI·6G국제표준주도권겨냥",
+  "사명변경첫해금융수주연타…인티큐브,AI영토확장",
+  "321만가구가VOD1.76억시간시청..SK브로드밴드,올해Btv결산공개"
  ],
  "recent_sigs": [
   [
@@ -6431,9 +6431,17 @@
   [
    "2026-12-28T08:22:18.377852+09:00",
    "FOMC 의사록 주목 입찰 뉴욕 인사이 마지막 올해 거래 국채 주간 미국"
+  ],
+  [
+   "2026-12-28T08:26:21.603370+09:00",
+   "금융 확장 사명 연타 변경 첫해 인티큐브 영토 수주"
+  ],
+  [
+   "2026-12-28T08:26:21.603370+09:00",
+   "321만 tv 76억시간 결산 올해 공개 가구가 VOD 시청"
   ]
  ],
- "last_run": "2026-12-28T08:24:33.509646+09:00",
+ "last_run": "2026-12-28T08:26:43.018033+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
