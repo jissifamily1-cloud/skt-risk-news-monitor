@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://imnews.imbc.com/replay/2026/nwtoday/article/10003258_37012.html",
-  "https://mhnse.com/news/articleView.html?idxno=1752479",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16309609",
-  "https://www.yna.co.kr/view/AKR20261221149200017?input=1195m",
-  "http://www.paxetv.com/news/articleView.html?idxno=290311",
-  "https://www.news1.kr/finance/blockchain-fintech/6398231",
-  "https://www.thebigdata.co.kr/view.php?ud=20261226070512280d0a8833aad_23",
   "https://www.bloter.net/news/articleView.html?idxno=682392",
   "https://view.asiae.co.kr/article/2026122415222758783",
   "https://www.g-enews.com/view.php?ud=202612260731111339e250e8e188_1",
@@ -2999,16 +2992,16 @@
   "http://www.ftoday.co.kr/news/articleView.html?idxno=372961",
   "https://www.mt.co.kr/tech/2026/12/28/2026122808185138177",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000099360",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725542"
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725542",
+  "https://view.asiae.co.kr/article/2026122808501886693",
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=174357",
+  "https://www.newsis.com/view/NISX20261228_0003925219",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16311600",
+  "https://www.etnews.com/20261228000022",
+  "https://www.edaily.co.kr/News/Read?newsId=02036886645683112&mediaCodeNo=257",
+  "http://www.newsdream.kr/news/articleView.html?idxno=125226"
  ],
  "seen_titles": [
-  "네이버클라우드도뚫렸다‥고객사정보유출",
-  "폐쇄적인한국프로야구,‘선출’아니면진입조차어려워…심판은100...",
-  "일본골프협회웹사이트해킹…선수1만2천명개인정보유출",
-  "방송광고규제풀었지만…방송시장회복여부는'안갯속'",
-  "콘텐츠페이,통신3사'콘텐츠이용료·정보이용료자동매입'시스템도...",
-  "AI로번돈으로코인사들인다…일주일간28%오른베니스토큰[코인현미...",
-  "[오늘의AI]알리페이앤트그룹,사진·영상도읽는'링3.3플래시'무료...",
   "\"여권사본으로대포폰개통방치\"…알뜰폰7곳,4.8억과징금'철퇴'",
   "연준이금리인상을멈추면…어떤주식이주목받을까[주末머니]",
   "\"2027년AI대반등온다\"...새해앞두고주목할핵심반도체주3선",
@@ -6001,7 +5994,14 @@
   "KT,기업용무선서비스에'앱슬라이싱'도입...\"업무보안·편의성↑\"",
   "'굿굿바이'화사부른대만업체,30분에4억썼나…젠슨황이좋아해서...",
   "투썸전·현직임직원정보유출…주민번호·급여까지털려",
-  "구글,제미나이암호학질문차단…앤트로픽·오픈AI이어세번째"
+  "구글,제미나이암호학질문차단…앤트로픽·오픈AI이어세번째",
+  "폴라리스AI파마,'먹는비만치료제'큐리오사와차세대약물전달소재...",
+  "'AI대부'힌턴,또섬뜩한경고...\"내년체르노빌급재앙올수도\"",
+  "폴라리스AI파마-큐리오사,약물전달소재개발·사업화MOU",
+  "SK하이닉스HBM4E세계최초8단양산…삼성전자추격속공급경쟁",
+  "인티큐브,금융권대형사업수주·AI서비스출시…AX기업도약",
+  "티오리,병원정보보안협회와맞손…AI로의료기관보안강화",
+  "두산로보틱스,CES2027서엔비디아AI'에이전틱샌딩'공개"
  ],
  "recent_sigs": [
   [
@@ -6499,9 +6499,13 @@
   [
    "2026-12-28T08:50:28.017597+09:00",
    "4억 좋아해서 업체 썼나 30분에 화사 굿굿바이 부른 황이 젠슨 대만"
+  ],
+  [
+   "2026-12-28T08:52:18.122782+09:00",
+   "CES 에이전틱 샌딩 두산로보틱스 공개 2027서"
   ]
  ],
- "last_run": "2026-12-28T08:50:48.547921+09:00",
+ "last_run": "2026-12-28T08:52:37.118847+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
