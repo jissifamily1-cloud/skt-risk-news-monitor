@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dt.co.kr/article/12102032",
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=633201",
-  "https://www.sedaily.com/article/20129861",
   "http://www.newstomato.com/ReadNews.aspx?no=1325113&inflow=N",
   "https://news.bizwatch.co.kr/article/finance/2026/12/22/0019",
   "https://www.safetimes.co.kr/news/articleView.html?idxno=248841",
@@ -2999,12 +2996,12 @@
   "https://news-s.kr/view.html?id=L26122522424905d0",
   "https://www.datasom.co.kr/news/articleView.html?idxno=211459",
   "https://www.edaily.co.kr/News/Read?newsId=01889286645683112&mediaCodeNo=257",
-  "http://www.inews24.com/view/9992293"
+  "http://www.inews24.com/view/9992293",
+  "http://kor.theasian.asia/archives/427592",
+  "https://www.venturesquare.net/1139745/",
+  "http://www.newsprime.co.kr/news/article.html?no=760820"
  ],
  "seen_titles": [
-  "[사설]개인정보유출사고잇따르는데,개보위는도대체뭐하나",
-  "﻿SC제일은행해킹,유출된계좌정보로'출금시도'정황확인",
-  "개보위,기업·기관40곳CPO에“CEO책임하에개인정보위험관리해야...",
   "개인정보유출신고1508건…개보위,공공·민간예방체계강화",
   "SC제일은행해킹당시'출금시도'있었다…유출된개인정보활용",
   "1억아끼다1348억폭탄맞은SKT'해명'의모순",
@@ -6001,7 +5998,10 @@
   "네이버클라우드공공용서비스침해사고…일부고객사관리자정보유출",
   "[분석]脫엔비디아모색···국산AI반도체상용화시험대",
   "카드보안코드까지털렸다…넥시·로저스연말해킹피해",
-  "[AI&LAW]AI해킹시대,기업의안전조치의무는어디까지"
+  "[AI&LAW]AI해킹시대,기업의안전조치의무는어디까지",
+  "[오늘의신문]중·고교생국회앞‘교복행진’·탄핵규탄결의대학...",
+  "휴머노이드의두뇌를만드는프랑스스타트업…오지성릴리오코리아대...",
+  "SBS,지상파광고규제완화'수혜'…\"넷플릭스향매출액증가에중국개..."
  ],
  "recent_sigs": [
   [
@@ -6391,9 +6391,13 @@
   [
    "2026-12-28T08:02:20.549049+09:00",
    "기업의 의무는 안전조치 어디까지 시대"
+  ],
+  [
+   "2026-12-28T08:04:30.191637+09:00",
+   "완화 수혜 매출액 중국 광고 SBS 넷플릭스향 규제 지상파 증가에"
   ]
  ],
- "last_run": "2026-12-28T08:02:39.180831+09:00",
+ "last_run": "2026-12-28T08:04:47.471715+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
