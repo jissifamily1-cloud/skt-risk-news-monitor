@@ -1,17 +1,5 @@
 {
  "seen_urls": [
-  "https://www.aitimes.com/news/articleView.html?idxno=218172",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721078",
-  "https://zdnet.co.kr/view/?no=20261207134122",
-  "https://www.aitimes.com/news/articleView.html?idxno=218097",
-  "https://zdnet.co.kr/view/?no=20261204081942",
-  "https://www.aitimes.com/news/articleView.html?idxno=218078",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447923",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720352",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720313",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720272",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719955",
-  "https://zdnet.co.kr/view/?no=20261202085754",
   "https://www.theguru.co.kr/news/article.html?no=110455",
   "https://zdnet.co.kr/view/?no=20261202070852",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=195551",
@@ -2999,21 +2987,21 @@
   "https://www.etoday.co.kr/news/view/2666003",
   "https://www.news1.kr/industry/distribution/6400647",
   "https://www.mk.co.kr/article/12244314",
-  "https://www.lawissue.co.kr/view.php?ud=202612281410077026b50722e900_12"
+  "https://www.lawissue.co.kr/view.php?ud=202612281410077026b50722e900_12",
+  "https://www.hankookilbo.com/news/article/A2026122816470003469?did=NA",
+  "https://news.mtn.co.kr/article/2026122812215176162",
+  "https://econotimes.com/AI-Model-Releases-Spread-Beyond-Major-Labs-as-Computing-Spending-Rises-1790094",
+  "https://www.aitimes.kr/news/articleView.html?idxno=43448",
+  "https://www.etnews.com/20261228000414",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518461",
+  "http://www.foodnews.co.kr/news/articleView.html?idxno=121580",
+  "http://www.srtimes.kr/news/articleView.html?idxno=221490",
+  "http://www.kdfnews.com/news/articleView.html?idxno=192839",
+  "https://www.slist.kr/news/articleView.html?idxno=793162",
+  "https://www.asiaa.co.kr/news/articleView.html?idxno=277955",
+  "https://www.news1.kr/industry/distribution/6400660"
  ],
  "seen_titles": [
-  "엔비디아·오픈AI,블루오리진에투자...우주데이터센터경쟁가세",
-  "[12월7일]\"시키지않은연구까지했다\"...문제를푸는AI에서문제를찾...",
-  "빌게이츠,美의회에AI정책7가지제안…\"입법서둘러야\"",
-  "AI에이전트시대주도권잡는다…AWS가이끄는생태계대전환",
-  "[12월4일]알트먼이예고한2027년'AI르네상스'…누구나'우주최고의...",
-  "오픈AI,머스크와다시손잡았다…AI모델공급중단철회",
-  "\"AI안전명분으로개발경쟁가속\"...앤트로픽에잇따르는비판",
-  "[월가톡톡]하루콜라5캔마신버핏…96세까지장수한비결은",
-  "일론머스크·샘알트먼화해했나…오픈AI,스페이스X에모델공급중단...",
-  "안전앞세우는앤트로픽…전연구원\"오히려AI경쟁부추긴다\"",
-  "\"AI가인류멸종시킨다\"…버니샌더스,국가적비상사태선포·개발중단...",
-  "샘알트먼\"2027년AI,인류가본가장똑똑한존재될수도…새로운르...",
   "[AI는지금]오픈AI,AI패권경쟁에60조원태운다",
   "오픈AI,AI인프라투자확대에올해현금소진액450억달러전망",
   "[르포]AI반도체부터휴머노이드까지…AWS리인벤트현장가보니",
@@ -6001,7 +5989,19 @@
   "동원F&B,콜센터대행업체해킹…고객전화번호5168개유출",
   "GS25이용교육플랫폼'겟스마트'해킹…사번·연락처·시험점수까지...",
   "\"AI해킹막아라\"…구글,암호해독기능차단",
-  "중수청,공소청등5개'국가핵심기반'해킹내사·수사착수"
+  "중수청,공소청등5개'국가핵심기반'해킹내사·수사착수",
+  "'고양의황태자'이정현,프로데뷔후첫KBL올스타투표1위",
+  "[영상]횡성군,송호대에서선포식통해관광500만도전",
+  "AIModelReleasesSpreadBeyondMajorLabsasComputingSpendingRises",
+  "로봇이학습할세상을만드는'넥스트AI유니콘'피직스심랩…설립7개...",
+  "인터넷뱅킹·카드결제암호다바꾼다…금융권,양자컴해킹대비착수",
+  "동원F&B,콜센터대행사해킹…고객전화번호5168개유출",
+  "동원F&B,외부업체서버해킹으로일부고객개인정보유출",
+  "동원F&B,외부업체서버해킹으로고객전화번호5천여개유출",
+  "동원F&B,콜센터대행업체해킹피해...\"고객전화번호5168개유출\"",
+  "동원F&B,외부업체서버해킹으로고객개인정보5168개유출",
+  "동원F&B,콜센터운영업체해킹에고객전화번호유출",
+  "동원F&B,콜센터운영업체해킹…고객전화번호5168개유출"
  ],
  "recent_sigs": [
   [
@@ -6801,7 +6801,7 @@
    "이용 겟스마트 시험 GS25 플랫폼 사번 점수까지 교육 연락처"
   ]
  ],
- "last_run": "2026-12-28T17:08:46.877092+09:00",
+ "last_run": "2026-12-28T17:10:44.451324+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
