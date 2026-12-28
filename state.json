@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fnnews.com/news/202611191134414534",
-  "https://www.etoday.co.kr/news/view/2648021",
-  "https://view.asiae.co.kr/article/2026111516505463421",
-  "https://www.etoday.co.kr/news/view/2647021",
-  "https://www.donga.com/news/article/all/20261106/134971335/1",
-  "https://www.g-enews.com/view.php?ud=202611040914216797923c501012_1",
-  "https://www.joongboo.com/news/articleView.html?idxno=363741134",
   "https://www.fnnews.com/news/202610271605312097",
   "https://view.asiae.co.kr/article/2026102805484232112",
   "https://www.edaily.co.kr/News/Read?newsId=03145526645615216&mediaCodeNo=257",
@@ -2999,16 +2992,16 @@
   "https://www.segye.com/newsView/20261228514771?OutUrl=naver",
   "https://www.gokorea.kr/news/articleView.html?idxno=890791",
   "https://www.1conomynews.co.kr/news/articleView.html?idxno=52386",
-  "https://www.newsway.co.kr/news/view?ud=2026122816084400467"
+  "https://www.newsway.co.kr/news/view?ud=2026122816084400467",
+  "https://www.mk.co.kr/article/12244417",
+  "https://www.sisajournal.com/news/articleView.html?idxno=398979",
+  "https://zdnet.co.kr/view/?no=20261228173903",
+  "https://www.mk.co.kr/article/12244418",
+  "https://www.fnnews.com/news/202612281739107438",
+  "https://news.knn.co.kr/news/article/196352",
+  "https://www.bloter.net/news/articleView.html?idxno=682511"
  ],
  "seen_titles": [
-  "비트코인,미국관세인상우려에증시와동반약세",
-  "앤트로픽,상장나흘만에공모가아래서마감",
-  "미국의반도체규제정책어떻게달라질까....대중국규제및제재강화...",
-  "코스피한달간12%급락,AI·美FOMC·엔비디아실적⋯‘운명의한주...",
-  "[마켓ING]코스피반등,여전히엔비디아에달렸다",
-  "19일나스닥상장⋯기업가치최대1조4000억달러[엔스로픽IPO출사표]",
-  "AI가AI를만드는단계왔다…“시스템종료거부할수도”[김현지의wi...",
   "NH-Amundi운용\"AI시장평가,현금창출력·AIforScience로이동\"",
   "[시대만필]AI시대,책을읽는다는것",
   "엔스로픽IPO에등장한K반도체…\"보장할수없다\"는이유",
@@ -6001,7 +5994,14 @@
   "동원F&B“콜센터서비스대행업체해킹…고객전화번호유출”",
   "동원F&B,콜센터업체서버해킹…고객전화번호5168개유출",
   "동원F&B,고객정보해킹…내부단속강화해도외부유출못막아",
-  "잇단해킹에몸값3배뛴안랩…코스닥시총6위로'껑충'[stock&톡]"
+  "잇단해킹에몸값3배뛴안랩…코스닥시총6위로'껑충'[stock&톡]",
+  "전기·통신끊긴'디지털둠스데이'대비…현금·비상식량챙겨야",
+  "카드밖으로나온동맹…현대카드·네이버,문화로판넓힌다",
+  "[ZDSW투데이]본에이아이,자율무인체계부품국산화추진",
+  "\"국가마비대비하라\"美·유럽실전훈련…韓은부처협의조차안해",
+  "방향성잃은반도체주…삼성전자·SK하이닉스쏠림줄었다",
+  "LG유플러스조사...부산핫플은동구초량3동",
+  "[딜라이브줌인]①자본잠식부담안고재허가조건이행고심"
  ],
  "recent_sigs": [
   [
@@ -6771,9 +6771,13 @@
   [
    "2026-12-28T17:40:39.793461+09:00",
    "6위로 껑충 잇단 3배 해킹에 몸값 코스닥 안랩 시총"
+  ],
+  [
+   "2026-12-28T17:42:19.580091+09:00",
+   "조건 부담 고심 이행 재허가 자본잠식 안고"
   ]
  ],
- "last_run": "2026-12-28T17:40:56.060636+09:00",
+ "last_run": "2026-12-28T17:42:37.012297+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
