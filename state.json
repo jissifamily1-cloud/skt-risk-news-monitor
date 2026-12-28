@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.bizwnews.com/news/articleView.html?idxno=156121",
-  "https://www.news1.kr/bio/general/6399318",
-  "https://www.hani.co.kr/arti/economy/economy_general/1293790.html",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270028&t=NN",
-  "https://www.socialvalue.kr/news/view/1065579394516532",
-  "https://www.bbc.com/korean/articles/ck3rrqrw131po?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
   "https://www.dailysecu.com/news/articleView.html?idxno=210517",
   "https://www.newsis.com/view/NISX20261227_0003924698",
   "https://www.itdaily.kr/news/articleView.html?idxno=243976",
@@ -2999,15 +2993,15 @@
   "http://www.joseilbo.com/news/news_read.php?uid=582680&class=32",
   "https://www.geconomy.co.kr/news/article.html?no=327200",
   "https://www.dailyt.co.kr/article/view/dlt202612280013",
-  "https://www.techm.kr/news/articleView.html?idxno=158716"
+  "https://www.techm.kr/news/articleView.html?idxno=158716",
+  "https://platum.kr/archives/302280",
+  "http://www.weeklytoday.com/news/articleView.html?idxno=807006",
+  "https://biz.chosun.com/topics/topics_social/2026/12/28/XXWDELDVTZDAJCSTZPF3Y6YFCA/",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912404&plink=ORI&cooper=NAVER",
+  "https://www.hankyung.com/article/202612284727i",
+  "https://www.newsis.com/view/NISX20261228_0003925758"
  ],
  "seen_titles": [
-  "LG유플러스,피클과AI에이전트혁신한다…\"클라우드부터커머스까지...",
-  "8%대로추락한신약개발성공률…글로벌제약사,AI로돌파구",
-  "오리온,협력사포털등해킹…개인정보2440건유출",
-  "오리온,협력사포털해킹공격받아…\"2,440건정보유출\"",
-  "엔비디아의존도낮아지는HBM시장…삼성전자,SK하이닉스턱밑추격",
-  "K푸드,세계적인기인데...국내한식당은왜위기일까",
   "하이로컬해킹,내부백업파일탈취…회원메시지·비밀번호·페이팔...",
   "SK하이닉스,HBM4E8단조기양산승부수…차세대메모리주도권경쟁치...",
   "오리온상생협력포털해킹…주민번호·여권번호·계좌번호까지유출",
@@ -6001,25 +5995,15 @@
   "삼성전자DS협력사해킹여파로내부저장소뚫려...개인정보1600건유...",
   "20·30대는해운대,60대이상은남포동…통신데이터로본부산핫플은...",
   "브라질리우폭염경보닷새째…열지수46도,2만5000여곳정전",
-  "[금융人사이트]첫70년생CEO...'재무·전략통'서기원,KB국민은행새..."
+  "[금융人사이트]첫70년생CEO...'재무·전략통'서기원,KB국민은행새...",
+  "네이버버드주간이용자한주새2.6배,피클은300만명넘어",
+  "[위클리오늘]부산시교육청소식(12.28)",
+  "경찰,‘리트만점자’수사위해글로벌AI기업에공조요청",
+  "\"대중반도체통제법안서명않겠다\"…사흘만에입장번복",
+  "중국과는휴전했는데…美,반도체수출두고쪼개진이유",
+  "고팍스,일부가상자산입출금재개…매매서비스는추후안내"
  ],
  "recent_sigs": [
-  [
-   "2026-12-28T06:08:21.492098+09:00",
-   "피해 영국 보다폰도 이동통신사 사이버공격"
-  ],
-  [
-   "2026-12-28T06:08:21.492098+09:00",
-   "기업용 기술지원 CNS 개인정보 LG 챗GPT 스마트팩토리 시스템"
-  ],
-  [
-   "2026-12-28T06:08:21.492098+09:00",
-   "개발자 생성한 사장 AI가 코드도 책임"
-  ],
-  [
-   "2026-12-28T06:10:27.502136+09:00",
-   "클라우드 관리 고객사 급소는 위험 권한 장악 서비스도"
-  ],
   [
    "2026-12-28T06:12:18.512334+09:00",
    "날벼락 증권사 외부접점 맞은 당국 찾아내라 지시에"
@@ -6839,9 +6823,13 @@
   [
    "2026-12-28T12:06:20.010243+09:00",
    "1600건 DS 삼성전자 여파로 협력사 개인정보 내부 뚫려 저장소"
+  ],
+  [
+   "2026-12-28T12:10:28.223524+09:00",
+   "네이버 넘어 6배 300만명 피클은 버드 주간 이용자"
   ]
  ],
- "last_run": "2026-12-28T12:08:32.490247+09:00",
+ "last_run": "2026-12-28T12:10:49.859024+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
