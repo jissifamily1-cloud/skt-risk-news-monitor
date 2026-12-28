@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newscj.com/news/articleView.html?idxno=3459700",
-  "https://www.etoday.co.kr/news/view/2664214",
-  "https://www.fnnews.com/news/202612221812236570",
-  "https://www.thelec.kr/news/articleView.html?idxno=67263",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=455115",
-  "http://www.newstomato.com/ReadNews.aspx?no=1325143&inflow=N",
   "https://news.skbroadband.com/news/articleView.html?idxno=246735",
   "https://www.hankyung.com/article/2026122261511",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=907733",
@@ -2999,15 +2993,15 @@
   "https://www.fnnews.com/news/202612281558112853",
   "https://www.dt.co.kr/article/12102741",
   "https://www.newsis.com/view/NISX20261228_0003926006",
-  "https://www.etnews.com/20261228000223"
+  "https://www.etnews.com/20261228000223",
+  "https://www.donga.com/news/Society/article/all/20261228/135276311/1",
+  "https://www.metroseoul.co.kr/article/20261228500862",
+  "https://www.jemin.com/news/articleView.html?idxno=855764",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912773&plink=ORI&cooper=NAVER",
+  "http://www.kdfnews.com/news/articleView.html?idxno=192832",
+  "https://www.hankookilbo.com/news/article/A2026122815270000959?did=NA"
  ],
  "seen_titles": [
-  "SK호라이즌2월출범…SK브로드밴드,AI인프라사업떼어낸다",
-  "SKB'해저케이블·데이터센터'떼어낸다…'SK호라이즌'출범초읽기",
-  "과기정통부,SKB분할조건부인가…5년간통신망에4조1700억원투자",
-  "SKB,AI인프라사업분리…'SK호라이즌'내년2월출범",
-  "SKB서분리되는SK호라이즌…부채비율3배",
-  "과기정통부SK브로드밴드기업분할조건부인가,4조1700억투자조건",
   "과기정통부,SKB분할조건부인가…5년간4.17조통신망투자",
   "민선9기'전주시89개공약'대시보드",
   "과기부,SKB분할조건부인가…SK호라이즌내년2월출범",
@@ -6001,13 +5995,15 @@
   "고팍스,'거래중단'52일만에입출금·매매재개…\"서비스순차적재개...",
   "불법가상자산업자칼빼든금융당국…미신고9곳접속차단요청",
   "올해도'이재용'…'존경하는리더'2년연속압도적1위",
-  "[기고]쓰나미처럼밀려오는AI해킹,NSC차원대응검토해야"
+  "[기고]쓰나미처럼밀려오는AI해킹,NSC차원대응검토해야",
+  "광명‘미래도시’,수원‘야구열기’…돔구장‘마지막승부’",
+  "불황에AI전환속도내는홈쇼핑…외형성장보다비용절감",
+  "금융위,금융권암호체계양자내성암호전환추진…내년1월협의체출...",
+  "[머니버스]삼전닉스'7세대HBM'주도권경쟁…'탈엔비디아'에판도바...",
+  "교보증권,홈페이지해킹에고객·임직원992명정보유출",
+  "GC녹십자해킹피해…해커\"2주내협상안하면자료공개\""
  ],
  "recent_sigs": [
-  [
-   "2026-12-28T10:04:19.232435+09:00",
-   "교육 이젠아카데미 개발 선보여 기반 로봇 에이전트"
-  ],
   [
    "2026-12-28T10:06:17.885900+09:00",
    "아산 12월 5주 새해맞이 세종 행사 천안"
@@ -6791,9 +6787,13 @@
   [
    "2026-12-28T16:02:26.185249+09:00",
    "쓰나미처럼 밀려오는 차원 NSC 검토해야 대응"
+  ],
+  [
+   "2026-12-28T16:04:21.020375+09:00",
+   "하면 공개 피해 자료 협상 해커 GC녹십자 2주"
   ]
  ],
- "last_run": "2026-12-28T16:02:48.997282+09:00",
+ "last_run": "2026-12-28T16:04:40.897898+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
