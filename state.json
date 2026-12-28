@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=01915526645682784&mediaCodeNo=257",
-  "https://www.livebiz.today/news/articleView.html?idxno=208086",
-  "https://byline.network/?p=9004111222633458",
-  "http://www.newstown.co.kr/news/articleView.html?idxno=726868",
-  "https://www.sisajournal-e.com/news/articleView.html?idxno=425995",
-  "https://www.ngonews.kr/news/articleView.html?idxno=247212",
-  "https://www.g-enews.com/view.php?ud=202612272153371172740eacf404_1",
   "https://www.dailysecu.com/news/articleView.html?idxno=210529",
   "https://www.gukjenews.com/news/articleView.html?idxno=3793822",
   "http://www.4th.kr/news/articleView.html?idxno=2124985",
@@ -2999,16 +2992,16 @@
   "http://www.newscape.co.kr/news/articleView.html?idxno=126801",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850265.html",
   "https://www.newsis.com/view/NISX20261228_0003925544",
-  "https://www.gokorea.kr/news/articleView.html?idxno=890765"
+  "https://www.gokorea.kr/news/articleView.html?idxno=890765",
+  "https://www.businessplus.kr/news/articleView.html?idxno=122174",
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=56476",
+  "https://view.asiae.co.kr/article/2026122815503252037",
+  "https://www.etoday.co.kr/news/view/2665955",
+  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92489",
+  "https://www.catchnews.kr/news/articleView.html?idxno=132113",
+  "https://sateconomy.co.kr/news/view/1065594846915263"
  ],
  "seen_titles": [
-  "[한국보건산업진흥원2026년창업도약패키지선정기업]지능형보험정보...",
-  "[미리보는이데일리신문]불꺼진먹자골목,불티난호텔뷔페",
-  "삼성전자DS부문임직원개인정보유출…협력사소스코드저장소해킹...",
-  "관세청여행자세관신고웹해킹,86만명개인정보유출추정",
-  "'천년손님'을맞이하라!",
-  "MAU100만달성한'피클',설립2년만에누적7300만달러투자유치",
-  "진짜지능은외면하고인공지능에몰입하는사회:내가AI에서가장싫...",
   "中AI기업들,美앤트로픽에빗장…코드·데이터접근차단",
   "스펙트라해킹여파교원웰스까지…카카오상담고객개인정보유출가...",
   "[칼럼]이덕훈전총장의'한일경제공동체와안보공동체의가능성(2)'",
@@ -6001,7 +5994,14 @@
   "박민우포티투닷대표\"자율주행개발속도전…양산경쟁력확보\"",
   "웹젠,‘뮤모나크·뮤온라인’서연쇄개인정보유출…국내외게임...",
   "\"AI암호해독연구제한\"…앤트로픽·오픈AI이어구글동참",
-  "AI가호텔예약·최저가검색맡아도…개보위'책임은사업자,동의는한..."
+  "AI가호텔예약·최저가검색맡아도…개보위'책임은사업자,동의는한...",
+  "[뉴스+]SK하이닉스'8단'선공에삼성전자'물량'맞불…HBM승부처가바...",
+  "HBM4E'왕좌의게임'…하이닉스조기양산,삼성은4나노공정",
+  "웹젠'뮤모나크'·'뮤온라인'이용자개인정보연달아유출",
+  "교보증권,해킹으로개인정보유출…임직원ㆍ고객992명피해",
+  "[통신브리핑]KT·LG유플러스·SK브로드밴드",
+  "LG유플러스\"부산역품은초량3동,방문객272만명늘어가장떴다\"",
+  "가상자산거래소4곳에해킹협박8건…금감원,피해없어도즉시보고"
  ],
  "recent_sigs": [
   [
@@ -6783,9 +6783,29 @@
   [
    "2026-12-28T15:50:28.874918+09:00",
    "맡아도 검색 최저가 예약 동의는 책임은 AI가 사업자 호텔"
+  ],
+  [
+   "2026-12-28T15:52:19.370098+09:00",
+   "LG유플러스 ~LGU ~KT"
+  ],
+  [
+   "2026-12-28T15:52:19.370098+09:00",
+   "LG유플러스 ~LGU ~KT"
+  ],
+  [
+   "2026-12-28T15:52:19.370098+09:00",
+   "부산역 LG유플러스 가장 272만명늘어 초량3동 품은 ~LGU 떴다 방문객"
+  ],
+  [
+   "2026-12-28T15:52:19.370098+09:00",
+   "LG유플러스 ~LGU ~KT"
+  ],
+  [
+   "2026-12-28T15:52:19.370098+09:00",
+   "즉시 보고 8건 가상자산 4곳에 거래소 없어도 피해 협박 금감원"
   ]
  ],
- "last_run": "2026-12-28T15:50:50.270929+09:00",
+ "last_run": "2026-12-28T15:52:50.025939+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
