@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=01925366645682784&mediaCodeNo=257",
-  "https://www.newsis.com/view/NISX20261224_0003923323",
-  "https://www.etoday.co.kr/news/view/2665285",
-  "https://www.mt.co.kr/tech/2026/12/28/2026122719564659494",
   "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378700",
   "https://www.kado.net/news/articleView.html?idxno=2094026",
   "https://www.kwnews.co.kr/article/20261224500659",
@@ -2999,13 +2995,13 @@
   "https://www.dailysecu.com/news/articleView.html?idxno=210569",
   "https://www.edaily.co.kr/News/Read?newsId=04349286645683112&mediaCodeNo=257",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281916376920077",
-  "https://www.thefairnews.co.kr/news/articleView.html?idxno=99128"
+  "https://www.thefairnews.co.kr/news/articleView.html?idxno=99128",
+  "https://www.goodnews1.com/news/articleView.html?idxno=468034",
+  "https://sateconomy.co.kr/news/view/1065608300487380",
+  "https://www.thelec.kr/news/articleView.html?idxno=67479",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210570"
  ],
  "seen_titles": [
-  "토스외부보안업체해킹으로'개인정보유출'",
-  "삼성전자,협력사해킹으로개인정보1600건이상유출",
-  "삼성전자협력사해킹…임직원개인정보1600여건유출",
-  "[오늘의주요일정]과기정통부·방미통위·개보위(12월28일월요일)",
   "[주간수급리포트]개인·외인이던진삼전닉스⋯기관이2.3조담았다",
   "골드만품에안긴티맵…IPO재시동거나",
   "안드레예바,사발렌카누르고영종도에서미소…상금50만달러",
@@ -6001,7 +5997,11 @@
   "국내가상자산거래소4곳에해킹협박메일8건…금감원,긴급보고체...",
   "“미·중에AI패권못내준다”…유럽,독자AI개발반격",
   "[로보로그]두산로보틱스ㆍ원익로보틱스ㆍ브릴스",
-  "양자컴퓨팅주반등전망…월가,디웨이브·아이온큐·인플렉션주목"
+  "양자컴퓨팅주반등전망…월가,디웨이브·아이온큐·인플렉션주목",
+  "'AI대부'의섬뜩한경고…\"내년체르노빌급AI대재앙올수도\"",
+  "골프존,총상금40억원차이나오픈흥행…‘시티골프’글로벌확장속...",
+  "카카오클라우드내부시스템뚫렸다…관리자계정탈취정황",
+  "TTA,AI에이전트해킹·권한오남용대응국제표준화추진"
  ],
  "recent_sigs": [
   [
@@ -6815,9 +6815,13 @@
   [
    "2026-12-28T19:20:42.879188+09:00",
    "중에 독자 개발 패권 유럽 내준다 반격"
+  ],
+  [
+   "2026-12-28T19:24:19.763821+09:00",
+   "권한 국제표준화 오남용 TTA 에이전트 대응"
   ]
  ],
- "last_run": "2026-12-28T19:22:37.455690+09:00",
+ "last_run": "2026-12-28T19:24:40.600340+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
