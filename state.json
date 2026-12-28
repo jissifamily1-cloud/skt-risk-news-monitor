@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://news.jtbc.co.kr/article/NB12334619?influxDiv=NAVER",
-  "https://www.newsis.com/view/NISX20261223_0003921919",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16308065",
-  "http://www.segyebiz.com/newsView/20261223519636?OutUrl=naver",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907422&plink=ORI&cooper=NAVER",
-  "https://www.pennmike.com/news/articleView.html?idxno=135176",
   "https://www.ddaily.co.kr/page/view/2026122318262190009",
   "https://www.etoday.co.kr/news/view/2664816",
   "https://www.ddaily.co.kr/page/view/2026122318082503680",
@@ -2999,15 +2993,15 @@
   "https://www.newsian.co.kr/news/articleView.html?idxno=104003",
   "https://biz.sbs.co.kr/article_hub/20000355416?division=NAVER",
   "https://www.ppss.kr/news/articleView.html?idxno=328891",
-  "https://www.youthdaily.co.kr/news/article.html?no=231742"
+  "https://www.youthdaily.co.kr/news/article.html?no=231742",
+  "https://www.hankyung.com/article/2026122867691",
+  "https://www.kmib.co.kr/article/20261228501337",
+  "http://www.srtimes.kr/news/articleView.html?idxno=221487",
+  "https://www.etnews.com/20261228000433",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210565",
+  "https://www.bloter.net/news/articleView.html?idxno=682584"
  ],
  "seen_titles": [
-  "유료방송성장판다시열릴까…방미통위,규제전반손질",
-  "방미통위\"중국·베트남OTT,직접진출보다현지협력으로\"",
-  "편성규약안고친지역민방8곳에과징금5000만원…제주방송은형사고...",
-  "[오늘의주요일정]과기정통부·방미통위·개보위(12월24일목요일)",
-  "방미심위세종이전반발…\"법률상이전대상아니다\"공식제외요청",
-  "실물신분증확인없이개통…알뜰폰8개사과징금",
   "방미심위,세종이전제외공식요청…노조도강력반발",
   "국민의힘이진숙의원,\"헌법재판소는존재가치없다\"",
   "AI수어·화면해설자동생성…방미통위'미디어기본사회'청사진제시",
@@ -6001,7 +5995,13 @@
   "[금융픽]NH올원뱅크,'가상자산포트폴리오'서비스오픈外",
   "인터넷뱅킹·카드결제암호체계,양자컴퓨터도못풀게바꾼다",
   "싱가포르,엔비디아칩우회반출의혹메가스피드기소...서버576대규...",
-  "교보증권도해킹사고…고객·임직원992명개인정보유출"
+  "교보증권도해킹사고…고객·임직원992명개인정보유출",
+  "\"AI·로봇시대대비하라\"…5G특화서비스속도전",
+  "AI가낸사고,누구몫?…사용자·개발사·도입사‘책임공방’확산",
+  "현대차포티투닷,'조직이원화'딜레마",
+  "이랜드몰,고객상담챗봇에외부인무단침입…개인정보유출여부조...",
+  "교보증권도해킹…비로그인조회서비스통해고객·임직원992명개인정...",
+  "네이버·NHN·LGCNS잇단해킹…'고객의고객'까지뚫렸다"
  ],
  "recent_sigs": [
   [
@@ -6807,9 +6807,17 @@
   [
    "2026-12-28T18:16:23.197235+09:00",
    "개입 방문 명백한 항의 재판 YTN 청문 국힘"
+  ],
+  [
+   "2026-12-28T18:26:20.555159+09:00",
+   "속도전 로봇 5G 시대 대비하라 서비스 특화"
+  ],
+  [
+   "2026-12-28T18:26:20.555159+09:00",
+   "고객 고객의 잇단 CNS 뚫렸다 LG 네이버 까지 NHN"
   ]
  ],
- "last_run": "2026-12-28T18:24:33.918948+09:00",
+ "last_run": "2026-12-28T18:26:43.961210+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
