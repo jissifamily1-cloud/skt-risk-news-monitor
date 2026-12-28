@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://news-s.kr/view.html?id=L261227205254794e",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196882",
-  "https://www.hankyung.com/article/202612239146g",
-  "https://www.the-today.com/news/articleView.html?idxno=95791",
-  "https://www.the-today.com/news/articleView.html?idxno=95703",
-  "https://www.the-today.com/news/articleView.html?idxno=95792",
-  "https://zdnet.co.kr/view/?no=20261227204816",
   "https://www.gukjenews.com/news/articleView.html?idxno=3793812",
   "https://www.webeconomy.co.kr/news/articleView.html?idxno=2431217",
   "https://www.yna.co.kr/view/AKR20261227055951083?input=1195m",
@@ -2999,16 +2992,16 @@
   "https://www.chosun.com/economy/tech_it/2026/12/28/55XFZEO6BFGLLAEM5JAXCVHAOQ/",
   "https://www.yna.co.kr/view/PYH20261228136600017?input=1196m",
   "https://www.newsway.co.kr/news/view?ud=2026122814502665239",
-  "https://www.yna.co.kr/view/PYH20261228136500017?input=1196m"
+  "https://www.yna.co.kr/view/PYH20261228136500017?input=1196m",
+  "https://www.g-enews.com/view.php?ud=202612281531083672638475ab2b_1",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=455424",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=455426",
+  "https://www.etnews.com/20261228000368",
+  "https://news.mtn.co.kr/article/2026122815424434803",
+  "https://www.dizzotv.com/site/data/html_dir/2026/12/28/2026122880120.html",
+  "https://www.hidomin.com/news/articleView.html?idxno=735676"
  ],
  "seen_titles": [
-  "中AI토큰사용량하루1200조개돌파…데이터경제급성장",
-  "삼성전자반도체협력사해킹…임직원정보1625건유출",
-  "SK브로드밴드,사업재편속IPTV경쟁력높인다",
-  "5m넘는거구앞뒤로움직이더니…1억대벤츠의주차실력[신차털기]",
-  "中지리성좌07조위성발사성공",
-  "[글로벌시선]한국이'세기의이혼'볼때,외신은'SK하이닉스지배력...",
-  "中베이징,휴머노이드로봇출하량1위…유니콘기업11곳탄생",
   "토스'2차해킹'피해…임직원·제휴사4507명개인정보유출",
   "울산동구청,5급이상14명인사발령…승진5명·전보9명",
   "[KB금융의생산적금융④]스타트업449개육성…창업에서유니콘까지연...",
@@ -6001,7 +5994,14 @@
   "\"코인거래할수록돈돌려준다더니\"…DAXA,해외거래소레퍼럴업자등...",
   "‘세차장’문제가르치니‘주유소걸어가라’는모두의AI...세금으로...",
   "국힘과방위소속의원들방미통위항의방문",
-  "해킹49일만에칼빼든금융보안원···자체보안조직뜯어고친다"
+  "해킹49일만에칼빼든금융보안원···자체보안조직뜯어고친다",
+  "“AI가알아서했어도책임은사업자몫”…개인정보위,‘에이전틱AI’...",
+  "중국친환경에너지경쟁력이무역전쟁협상카드로부상,미국AI데이터...",
+  "삼성전자'TSMC와기술격차'좁혀도점유율은뒷걸음,한진만파운드리...",
+  "美반도체규제예고에…코스피,2%하락5100선마감",
+  "지슨,출제보안시장진출…코세스코리아와맞손",
+  "피클,주간이용자300만첫돌파...버드는일주일새164%급증",
+  "AI해킹위협갈수록정교화…대구·경북정보보호공동대응나섰다"
  ],
  "recent_sigs": [
   [
@@ -6787,9 +6787,13 @@
   [
    "2026-12-28T15:44:17.594153+09:00",
    "항의방문 의원들 소속 국힘 과방위"
+  ],
+  [
+   "2026-12-28T15:46:18.140905+09:00",
+   "정보보호 정교화 나섰다 위협 공동 경북 대응 갈수록 대구"
   ]
  ],
- "last_run": "2026-12-28T15:44:41.212973+09:00",
+ "last_run": "2026-12-28T15:46:36.641159+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
