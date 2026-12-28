@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.wikitree.co.kr/articles/1186607",
-  "https://www.cstimes.com/news/articleView.html?idxno=733414",
-  "https://www.dailysecu.com/news/articleView.html?idxno=210512",
-  "https://econotimes.com/Anthropic-Leads-Microsoft-and-OpenAI-in-CIO-Survey-of-AI-Partners-1789519",
-  "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?partner=naver",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451256",
   "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html?partner=naver",
   "https://econotimes.com/PJM-Falls-16-3-Gigawatts-Short-of-Power-Reliability-Target-1789367",
   "https://econotimes.com/Blumenthal-Urges-Four-Tech-Companies-to-Protect-Whistleblowers-1789365",
@@ -2999,15 +2993,15 @@
   "https://news.ifm.kr/news/articleView.html?idxno=488471",
   "https://www.mk.co.kr/article/12243988",
   "https://www.delighti.co.kr/news/articleView.html?idxno=127438",
-  "https://www.news1.kr/world/northeast-asia/6400020"
+  "https://www.news1.kr/world/northeast-asia/6400020",
+  "https://thetracker.co.kr/View.aspx?No=4376060",
+  "https://www.newsis.com/view/NISX20261228_0003925553",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099746",
+  "https://biz.heraldcorp.com/article/10981459",
+  "https://www.hankookilbo.com/news/article/A2026122808560002234?did=NA",
+  "https://www.etoday.co.kr/news/view/2665759"
  ],
  "seen_titles": [
-  "의료AI챗봇,첫답변96%안전했지만환자가버티자여섯번째엔17%로...",
-  "인천대,가족회사재직자대상'바이브코딩'이틀실습특강진행",
-  "2027년AI보안8대전망…'AI에이전트의접근권한'이기업보안최대...",
-  "AnthropicLeadsMicrosoftandOpenAIinCIOSurveyofAIPartners",
-  "ToUnderstandA.I.’sLeapForwardin2026,WatchItPlayTheseGames",
-  "[월가톡톡]챗GPT로차사고수리비보상받는방법",
   "Google’sA.I.AgentHasArrived.TryThese5Tasks.",
   "PJMFalls16.3GigawattsShortofPowerReliabilityTarget",
   "BlumenthalUrgesFourTechCompaniestoProtectWhistleblowers",
@@ -6001,7 +5995,13 @@
   "삼성전자,협력사에서샌인증서로뚫렸다…임직원개인정보유출",
   "“업무용앱만사내망에연결”…KT,앱슬라이싱도입",
   "KT,기업용5G스마트폰에서업무·개인용앱통신망분리서비스",
-  "中결제사50여곳연계계좌'AI해킹'…수백만위안탈취"
+  "中결제사50여곳연계계좌'AI해킹'…수백만위안탈취",
+  "DK센텔리안,마데카크림에콜라겐강화…안티에이징제품군확대",
+  "佛AI대표업체미스트랄도해킹당해…샌드박스일부피해",
+  "[2027신년사]포티투닷박민우,자율주행개발속도전…엔비디아·독자...",
+  "박민우포티투닷대표“내년엔비디아·현대차AI도심서맞대결”…자...",
+  "\"매주해킹100건발생\"영국…이번엔통신업체'보다폰'털렸다",
+  "금융보안원,AI해킹대응조직확대⋯침해사고조사조직두배로"
  ],
  "recent_sigs": [
   [
@@ -6815,9 +6815,17 @@
   [
    "2026-12-28T10:50:25.489625+09:00",
    "탈취 수백만 계좌 결제사 연계 위안 50여곳"
+  ],
+  [
+   "2026-12-28T10:52:19.793487+09:00",
+   "영국 매주 털렸다 이번엔 발생 통신업체 100건 보다폰"
+  ],
+  [
+   "2026-12-28T10:52:19.793487+09:00",
+   "대응 침해사고 금융보안원 배로 확대 조사"
   ]
  ],
- "last_run": "2026-12-28T10:50:47.931294+09:00",
+ "last_run": "2026-12-28T10:52:40.184953+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
