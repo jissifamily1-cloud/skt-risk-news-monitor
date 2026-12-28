@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dt.co.kr/article/12102548",
-  "https://www.joongangenews.com/news/articleView.html?idxno=573638",
-  "http://www.inews24.com/view/9992267",
-  "https://www.chosun.com/economy/tech_it/2026/12/27/O6VBHSRYMZBSJCVQY4YQPEI4U4/",
-  "https://www.nocutnews.co.kr/news/6627474",
-  "https://www.metroseoul.co.kr/article/20261227500420",
-  "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
-  "http://www.segyebiz.com/newsView/20261227506892?OutUrl=naver",
   "https://www.news2day.co.kr/article/20261227500026",
   "https://www.edaily.co.kr/News/Read?newsId=01679366645682784&mediaCodeNo=257",
   "https://www.yna.co.kr/view/AKR20261227042400007?input=1195m",
@@ -2999,17 +2991,17 @@
   "https://sateconomy.co.kr/news/view/1065587821680541",
   "http://www.seouleconews.com/news/articleView.html?idxno=95910",
   "https://www.newsworker.co.kr/news/articleView.html?idxno=521994",
-  "http://www.newskr.kr/news/articleView.html?idxno=109303"
+  "http://www.newskr.kr/news/articleView.html?idxno=109303",
+  "https://www.news1.kr/world/northeast-asia/6400300",
+  "https://www.mydaily.co.kr/page/view/2026122811522985626",
+  "https://zdnet.co.kr/view/?no=20261228140620",
+  "https://www.wikitree.co.kr/articles/1186983",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=908265",
+  "https://www.joongang.co.kr/article/25491305",
+  "https://www.newsworker.co.kr/news/articleView.html?idxno=521977",
+  "https://www.hankyung.com/article/202612284632g"
  ],
  "seen_titles": [
-  "네이버클라우드도뚫렸다…공공고객사200여곳정보유출사정권",
-  "오리온,협력사포털해킹에사과…주민번호등2440건유출",
-  "연세대,두달만에또해킹⋯이번엔주민번호·계좌번호까지유출",
-  "美이어日서도‘데이터센터갈등’…도쿄주민,첫건설중단소송",
-  "'최태원회장·권상우도지켜봤다'19살차세대女王의화려한즉위,안...",
-  "소비자대신쇼핑하는AI…유통업계‘개방과차단’갈림길",
-  "[단독]삼성전자도협력사해킹에사내클라우드뚫렸다…개인정보위조...",
-  "AI커머스시대…딱맞는상품찾고장바구니까지척척",
   "AI고객다변화에HBM주도권싸움…삼성·SK양산속도전",
   "靑AI수석\"'모두의AI'성능부족인정…국민피드백으로개선\"",
   "'19세'안드레예바,세계2위사발렌카꺾고'더식스'우승",
@@ -6001,7 +5993,15 @@
   "개인정보위,AI에이전트개인정보처리기준마련…이용자에책임전가...",
   "CU,투썸플레이스서해킹으로개인정보유출",
   "[뉴스워커_LG유플러스]부산방문인구26.2%증가…초량3동증가폭1위",
-  "엔비디아쏠림깨진다…값올라도점유율밀리는SK"
+  "엔비디아쏠림깨진다…값올라도점유율밀리는SK",
+  "'장애인19명학살범'등日사형수2명,사형집행…올해총3명",
+  "이재용,홍콩서새해승부수찾을까…사장단만찬앞둔연말행보",
+  "韓中피지컬AI투자논의…'스파크아시아코리아테크포럼'개막",
+  "두산로보틱스‘에이전틱샌딩’,연마조건시뮬레이션84%단축…CES서...",
+  "BNK금융,산업금융조직재편…부산·경남은행전담부서신설",
+  "AI장밋빛미래외치면서요새짓는실리콘밸리거물들",
+  "AI활용한해킹에中결제업체50곳이상뚫렸다…글로벌금융보안비상",
+  "부모님과여행맡겼더니…\"오,스케줄잘짰네\"→\"예약·계산잘했는지..."
  ],
  "recent_sigs": [
   [
@@ -6755,9 +6755,17 @@
   [
    "2026-12-28T14:08:19.461382+09:00",
    "밀리는 SK 올라도 쏠림 점유율 깨진다"
+  ],
+  [
+   "2026-12-28T14:10:27.988962+09:00",
+   "계산 부모님과 잘짰네 맡겼더니 스케줄 잘했는지 여행 예약"
+  ],
+  [
+   "2026-12-28T14:10:27.988962+09:00",
+   "장밋빛 실리콘밸리 짓는 요새 외치면서 거물들 미래"
   ]
  ],
- "last_run": "2026-12-28T14:08:45.611428+09:00",
+ "last_run": "2026-12-28T14:10:48.834040+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
