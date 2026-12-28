@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dailysecu.com/news/articleView.html?idxno=210516",
-  "https://www.g-enews.com/view.php?ud=20261227104410198e250e8e188_1",
-  "https://www.dailymedi.com/news/news_view.php?wr_id=943909",
-  "https://www.newscj.com/news/articleView.html?idxno=3460898",
-  "https://www.sisajournal.com/news/articleView.html?idxno=398839",
-  "https://www.dailian.co.kr/news/view/1731719/?sc=Naver",
-  "https://www.bloter.net/news/articleView.html?idxno=682368",
-  "https://news.tf.co.kr/read/economy/2405441.htm",
-  "https://www.techm.kr/news/articleView.html?idxno=158696",
   "https://www.cbci.co.kr/news/articleView.html?idxno=639417",
   "https://www.etnews.com/20261227000054",
   "https://www.newsway.co.kr/news/view?ud=2026122710453995358",
@@ -2999,18 +2990,18 @@
   "https://www.press9.kr/news/articleView.html?idxno=91083",
   "https://www.news1.kr/finance/general-finance/6400207",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=898850",
-  "http://coinreaders.com/281544"
+  "http://coinreaders.com/281544",
+  "https://www.mt.co.kr/society/2026/12/28/2026122811300668818",
+  "https://www.newsis.com/view/NISX20261228_0003925716",
+  "https://www.yna.co.kr/view/AKR20261228077900004?input=1195m",
+  "https://biz.heraldcorp.com/article/10981244",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451478",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297733&CMPT_CD=P0010",
+  "https://www.cnbizm.com/news/articleView.html?idxno=326151",
+  "http://www.econonews.co.kr/news/articleView.html?idxno=449281",
+  "https://www.hitnews.co.kr/news/articleView.html?idxno=82048"
  ],
  "seen_titles": [
-  "[단독]11월해킹당한굿닥,12월두번째다크웹에등장…해커조직EXFS...",
-  "2027년글로벌금융시장뒤흔들10가지'황당시나리오'",
-  "KT·연세의료원,내년상반기'AI에이전트'적용",
-  "[농구]정관장,DB에역전승거두고단독선두도약",
-  "오리온내부시스템·협력사포털해킹…개인정보2440건유출",
-  "LG헬로비전김지훈\"현장에권한,구성원에AI\"…2027년재도약선언",
-  "\"수익성회복할까\"…LG헬로비전김지훈號,본업살리고AX로돌파구마련",
-  "김지훈LG헬로비전CEO,3대경영원칙제시…2027년재도약시동",
-  "SK하이닉스,HBM선두사수...'HBM4E8단'조기양산",
   "오픈AI,GPT-6.3아스트라금융분석에투입…투자은행업무평가서50.9...",
   "전세계AI해킹에이전트'8000개'육박…한국내IP는7번째로많아",
   "AI가키운글로벌해킹공포…2027년한국기업은안전할까",
@@ -6001,7 +5992,16 @@
   "[보험업계10대뉴스]5세대실손출격…해외선2조원대'빅딜'잇따라",
   "금보원,'AI해킹'대응2개본부로확대…출범첫공채출신팀장발탁",
   "에스엘즈,노후플랜트도면AI복원…작업시간92%단축",
-  "클로드오퍼스5.6,수학45문제‘거부’…암호필터오탐"
+  "클로드오퍼스5.6,수학45문제‘거부’…암호필터오탐",
+  "경찰,LGU+수사마무리단계…강호동농협회장추가소환가능성도",
+  "경찰,'갑질의혹'DL회장소환검토…한준호고발11건으로늘어",
+  "리트만점자의혹수사경찰,구글등AI업체들에공조요청",
+  "AI투자가바꾼세계수출지도…멕시코2배‘껑충’,대만은中보다美",
+  "트럼프대통령의'中대만공격'경고,美증시파장은",
+  "기억을사고팔수있다면,당신은무엇을내놓겠습니까?",
+  "LG유플러스통신데이터보니…부산방문인구26.2%늘었다",
+  "대한상의,2027년산업기상도…반도체'맑음',자동차·철강·건설'흐림...",
+  "최태원의30년바이오뚝심,장녀최윤정이AI로꽃피울까"
  ],
  "recent_sigs": [
   [
@@ -6907,9 +6907,17 @@
   [
    "2026-12-28T12:00:47.036876+09:00",
    "암호 45문제 거부 오퍼스 수학 필터 오탐 클로드"
+  ],
+  [
+   "2026-12-28T12:02:17.811946+09:00",
+   "자동차 건설 대한상의 2027년 철강 흐림 반도체 맑음 산업기상도"
+  ],
+  [
+   "2026-12-28T12:02:17.811946+09:00",
+   "꽃피울까 30년 최태원의 최윤정이 장녀 AI로 뚝심 바이오"
   ]
  ],
- "last_run": "2026-12-28T12:01:05.722986+09:00",
+ "last_run": "2026-12-28T12:02:43.052160+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
@@ -7524,6 +7532,7 @@
   "jhealthmedia.joins.com": "헬스중앙",
   "gameshot.net": "＠ 2000 - GAMESHOT.NET",
   "movist.com": "copyright (c) 무비스트",
-  "hanyangeconomy.com": "한양경제"
+  "hanyangeconomy.com": "한양경제",
+  "hitnews.co.kr": "히트뉴스"
  }
 }
