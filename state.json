@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.asiatime.co.kr/article/20261223500442",
-  "https://www.etnews.com/20261227000134",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=103918",
-  "https://www.kyeonggi.com/article/20261227580072",
-  "https://biz.sbs.co.kr/article_hub/20000355154?division=NAVER",
-  "https://www.ccdn.co.kr/news/articleView.html?idxno=1120023",
-  "https://www.newscj.com/news/articleView.html?idxno=3460978",
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=633826",
-  "https://www.kyeonggi.com/article/20261227580237",
   "https://www.segye.com/newsView/20261227507811?OutUrl=naver",
   "https://www.mt.co.kr/industry/2026/12/27/2026122713120697733",
   "https://www.jemin.com/news/articleView.html?idxno=855533",
@@ -2999,18 +2990,18 @@
   "https://www.mt.co.kr/world/2026/12/28/2026122814172816498",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=898927",
   "https://www.newsis.com/view/NISX20261228_0003925856",
-  "https://www.sidae.com/article/2026122813264968514"
+  "https://www.sidae.com/article/2026122813264968514",
+  "https://www.fnnews.com/news/202612280905178619",
+  "https://view.asiae.co.kr/article/2026122814422568671",
+  "https://www.hankyung.com/article/202612285721g",
+  "https://www.joongang.co.kr/article/25491319",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004261",
+  "https://www.mediawatch.kr/news/article.html?no=262268",
+  "https://www.hani.co.kr/arti/economy/it/1293933.html",
+  "https://www.etnews.com/20261228000321",
+  "https://www.idaegu.com/news/articleView.html?idxno=668013"
  ],
  "seen_titles": [
-  "[202610대뉴스]⑤끊이질않는개인정보‘해킹포비아’",
-  "'모두의AI'서비스개선속도…답변정확도높이고KTX예매지원",
-  "토스,외부보안업체해킹에임직원·제휴사직원정보유출",
-  "[기고]돔구장건립,수원이답이다",
-  "'매그니피센트7은잊어라'이제'이기업들주목'WSJ",
-  "신용한충북지사,대형로펌선임",
-  "토스,美보안업체해킹에'불똥'…임직원4500여명개인정보유출",
-  "오리온,해킹에개인정보2440건유출…주민번호·계좌번호도포함",
-  "축구계·단체장·지방의회도가세…수원·광명돔구장유치막판총력전",
   "‘칩통제법’임박…美·中갈등재점화",
   "삼전닉스,'HBM왕좌쟁탈전'…SK하이닉스,8단으로양산부터",
   "엔비디아,젠슨황부재대비비상경영팀신설…차기CEO승계체계정비",
@@ -6001,7 +5992,16 @@
   "'AI빚투'보험료사상최고…오라클·스페이스X·코어위브CDS급등",
   "AI금융의그늘…금융지주,내년보안조직도키운다",
   "\"스마트폰한대로통신망분리\"…KT,기업용'앱슬라이싱'도입",
-  "\"한국좋아\"일본인39%,비호감첫추월"
+  "\"한국좋아\"일본인39%,비호감첫추월",
+  "챗GPT나오기전앤트로픽찍었다…그가주목한다음AI투자처[fn이사...",
+  "서울창경운영혁신창업·AI리그,‘K-스타트업2026’대상·최우수상...",
+  "\"이러다삼성에따라잡힌다\"…HBM조기양산'승부수'띄운SK하이닉스[...",
+  "빚으로키운AI호황…부도대비‘보험료’사상최고",
+  "트럼프\"대중반도체통제법,3차세계대전부를수도\"",
+  "CU,12월들어두번째개인정보유출사태…아르바이트직원정보까지...",
+  "숙소예약맡은AI비서,호텔에내정보어디까지전달?…개보위처리...",
+  "해킹협박에멈췄던고팍스,50여일만에매매서비스재개…매도부터...",
+  "명절지나면찾아오는전통시장'보릿고개'…대구시100억원푼다"
  ],
  "recent_sigs": [
   [
@@ -6787,9 +6787,13 @@
   [
    "2026-12-28T14:46:18.044212+09:00",
    "추월 한국 비호감 좋아 일본인"
+  ],
+  [
+   "2026-12-28T14:48:19.899616+09:00",
+   "대구시 100억 명절 전통시장 푼다 보릿고개 찾아오는 지나면"
   ]
  ],
- "last_run": "2026-12-28T14:46:39.488339+09:00",
+ "last_run": "2026-12-28T14:48:35.743764+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
