@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004186",
-  "https://www.khan.co.kr/article/202612242055005",
-  "https://www.ytn.co.kr/_ln/0104_202612242038100980",
-  "https://www.news1.kr/world/usa-canada/6398547",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722264",
-  "https://www.aitimes.com/news/articleView.html?idxno=218383",
-  "https://www.aitimes.com/news/articleView.html?idxno=218381",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564246",
-  "https://www.aitimes.com/news/articleView.html?idxno=218375",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000003232",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722208",
   "https://www.aitimes.com/news/articleView.html?idxno=218338",
   "https://www.aitimes.com/news/articleView.html?idxno=218363",
   "https://www.aitimes.com/news/articleView.html?idxno=218362",
@@ -2999,20 +2988,20 @@
   "https://www.polinews.co.kr/news/articleView.html?idxno=751811",
   "https://www.getnews.co.kr/news/articleView.html?idxno=892219",
   "https://biz.heraldcorp.com/article/10981522",
-  "http://www.4th.kr/news/articleView.html?idxno=2125045"
+  "http://www.4th.kr/news/articleView.html?idxno=2125045",
+  "https://www.kmib.co.kr/article/20261228501142",
+  "https://www.lawissue.co.kr/view.php?ud=202612281406588281b50722e900_12",
+  "https://game.donga.com/125775/",
+  "https://www.m-i.kr/news/articleView.html?idxno=2036007",
+  "https://www.ziksir.com/news/articleView.html?idxno=158685",
+  "https://www.ngetnews.com/news/articleView.html?idxno=557497",
+  "https://www.fntimes.com/html/view.php?ud=20261228165810496923defd0cc_18",
+  "https://www.dt.co.kr/article/12102775",
+  "https://zdnet.co.kr/view/?no=20261228165902",
+  "https://www.press9.kr/news/articleView.html?idxno=91122",
+  "https://www.boannews.com/news/articleView.html?idxno=148289"
  ],
  "seen_titles": [
-  "“인간보다똑똑해졌다”…챗GPT아버지올트먼,AI지능제한촉구",
-  "올트먼\"AI지능도제한해야\"…美연방규제기구신설촉구",
-  "‘딸깍’AI는못하지,인간이책을품고느리게생각하는일[책과삶]",
-  "올트먼\"인간보다똑똑해진AI...통제기구설립해야\"",
-  "올트먼\"지금은급박한순간,AI규제전담연방기구필요\"",
-  "오픈AI,새수학난제해법무더기공개",
-  "오픈AI,첫AI기기공개내년으로연기...\"디자인은이미확정\"",
-  "오픈AI,기업용제품매출목표42%미달…내년상반기IPO추진",
-  "마크롱·해리왕자까지…여권정보털렸다",
-  "영국,AI안전주도권확보에총력…G20앞두고미·중협약중재나서",
-  "오픈AI,새AI모델GPT-6.3출시…24시간고난도작업수행",
   "오픈AI,GPT-6.3아스트라출시…코딩·업무성능강화",
   "[12월11일]\"2028년이면인간최고전문가능가\"...구체화하는초지능의...",
   "오픈AI,'GPT-6.3아스트라'출시...알트먼\"우리가돌아왔다\"",
@@ -6001,7 +5990,18 @@
   "KT,기업용5G앱슬라이싱출시…업무·개인데이터통신망분리",
   "KT,5G앱슬라이싱으로기업무선보안강화",
   "500억원짜리‘요새’세운올트먼,AI發종말시나리오대비하나…NYT...",
-  "직원갑질논란GC녹십자그룹,이번엔해킹'구멍'"
+  "직원갑질논란GC녹십자그룹,이번엔해킹'구멍'",
+  "‘슈퍼루키’이주영이바꾼가스공사…데뷔이후6승1패",
+  "경찰리트만점자의혹수사,구글등AI업체들에공조요청",
+  "[기획]실적반등과성장동력을동시에잡은엔씨,2027년내년은'맑음...",
+  "박민우포티투닷대표\"2027년,현대차자율주행기술제품으로선보일...",
+  "금융위,양자컴퓨터시대대비금융보안대수술…암호체계전면개편",
+  "교보증권개인정보유출…고객·임직원992명피해",
+  "동원F&B,콜센터위탁사서버뚫려…전화번호5168개유출",
+  "이해민靑AI수석“초지능사회의초입”…“단기적기술경쟁에매몰되...",
+  "동원F&B고객전화번호5168개유출…콜센터대행사해킹",
+  "동원F&B고객전화번호5168개유출…외부콜센터서버해킹",
+  "[특별기고]AI해킹시대,시스템이멈춰도국민의일상은지켜야한다"
  ],
  "recent_sigs": [
   [
@@ -6787,9 +6787,13 @@
   [
    "2026-12-28T17:04:30.762040+09:00",
    "이번엔 GC녹십자그룹 논란 갑질 구멍 직원"
+  ],
+  [
+   "2026-12-28T17:06:18.491869+09:00",
+   "한다 시대 국민의 일상은 멈춰도 지켜야 시스템이"
   ]
  ],
- "last_run": "2026-12-28T17:04:52.855979+09:00",
+ "last_run": "2026-12-28T17:06:36.410278+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
