@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.obsnews.co.kr/news/articleView.html?idxno=1548494",
-  "https://www.cnbizm.com/news/articleView.html?idxno=326138",
-  "https://www.dt.co.kr/article/12102684",
-  "https://biz.heraldcorp.com/article/10981636",
   "https://www.gukjenews.com/news/articleView.html?idxno=3794200",
   "https://www.newscj.com/news/articleView.html?idxno=3461165",
   "https://dealsite.co.kr/articles/175387",
@@ -2999,13 +2995,13 @@
   "https://dealsite.co.kr/articles/175350",
   "https://www.sidae.com/article/2026122907175488993",
   "http://coinreaders.com/281695",
-  "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63573"
+  "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63573",
+  "https://www.starnewskorea.com/sports/2026/12/29/2026122907151791871",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725840",
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5238784",
+  "https://www.hankyung.com/article/202612286915i"
  ],
  "seen_titles": [
-  "CU,이번엔점주·알바생4만8469명정보털렸다…재발방지약속열흘만",
-  "KT,5GSA'앱슬라이싱'도입…스마트폰1대에업무∙개인용분리사용",
-  "가상자산거래소4곳해킹협박8건",
-  "동대문구,'AI비서(대리전화)민원응대계획'을확정하고오는28일부...",
   "윤앤디자인그룹,한국중부발전대통령상수상작발표자료제작참여",
   "낙산노을부터인왕산첫해까지…종로에서맞는2027년",
   "창원시,고령자·청년·경제지표발표'청년인구연평균4%씩감소'",
@@ -6001,7 +5997,11 @@
   "[AI비서전쟁]AI가고른것만본다…새로운추천권력의등장",
   "뉴욕증시,쿠바공습·대중AI수출규제에…나스닥0.38%↓",
   "비트코인150만달러고수한캐시우드…4만8,000달러서31배남았다",
-  "“주차부터도심·고속도로까지안전하게”..,볼보·엔비디아,자율주행..."
+  "“주차부터도심·고속도로까지안전하게”..,볼보·엔비디아,자율주행...",
+  "이럴수가,첫1위였다니!'소노에이스'이정현,데뷔6시즌만에올스타...",
+  "마이크로소프트,네오클라우드코어위브인수가능할까?",
+  "'젠슨황픽'화사공연30분에4억?…관계자\"사실아냐\"",
+  "\"당장인터넷선뽑아라\"…AI해킹에발칵뒤집힌중국[차이나워치]"
  ],
  "recent_sigs": [
   [
@@ -6223,9 +6223,21 @@
   [
    "2026-12-29T07:24:17.779204+09:00",
    "고속도로까지 안전하게 자율주행 볼보 주차부터 도심"
+  ],
+  [
+   "2026-12-29T07:26:21.786863+09:00",
+   "가능할까 인수 네오클라우드 마이크로소프트 코어위브"
+  ],
+  [
+   "2026-12-29T07:26:21.786863+09:00",
+   "관계자 화사 젠슨황 사실 4억 공연 30분에 아냐"
+  ],
+  [
+   "2026-12-29T07:26:21.786863+09:00",
+   "뽑아라 중국 인터넷 뒤집힌 발칵 당장 해킹에"
   ]
  ],
- "last_run": "2026-12-29T07:24:42.629935+09:00",
+ "last_run": "2026-12-29T07:26:42.998098+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
