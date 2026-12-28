@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "http://www.yonhapnewstv.co.kr/news/MYH20261225091832ZrW",
-  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238233",
   "https://imnews.imbc.com/replay/2026/nwtoday/article/10003128_37012.html",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909367&plink=ORI&cooper=NAVER",
   "https://www.newscj.com/news/articleView.html?idxno=3460523",
@@ -2999,11 +2997,11 @@
   "http://www.newswatch.kr/news/articleView.html?idxno=82460",
   "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261229.22002009332",
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298116&CMPT_CD=P0010",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=307858"
+  "https://www.newsquest.co.kr/news/articleView.html?idxno=307858",
+  "https://wemakenews.co.kr/news/view.php?no=27190",
+  "https://wemakenews.co.kr/news/view.php?no=27189"
  ],
  "seen_titles": [
-  "김희영의다섯번째공감…144점자화상이말하는'나는존재한다'[현장...",
-  "최태원,판결확정당일9440억원송금…SK경영권지켰다",
   "'세기의이혼'9년만에종지부…우여곡절재산분할",
   "'세기의이혼'다섯번선고끝9년만에확정…9440억원즉시송금",
   "9년걸친분쟁끝‥\"노소영에'9천440억'지급\"",
@@ -6001,7 +5999,9 @@
   "[초점]'모두의AI'출시첫주…KT·SKT'숨고르기'vs피클·네이버'순...",
   "‘부캉이’덕에뜬초량3동…부산방문자증가1위",
   "'괴물신인'이주영,프로7경기만에'첫올스타'쾌거",
-  "\"지난O일통화하셨죠?\"…동원F&B고객번호·통화날짜5168건해킹유출"
+  "\"지난O일통화하셨죠?\"…동원F&B고객번호·통화날짜5168건해킹유출",
+  "1,000억받은날,박채근대표는소파에서쪽잠을잤다…'피클'이다른...",
+  "‘모두의AI’109일의속도전…출시전경고에도2500억투입"
  ],
  "recent_sigs": [
   [
@@ -6807,9 +6807,13 @@
   [
    "2026-12-28T19:24:19.763821+09:00",
    "권한 국제표준화 오남용 TTA 에이전트 대응"
+  ],
+  [
+   "2026-12-28T19:36:24.997315+09:00",
+   "109일의 경고에도 속도전 2500억 투입 모두의 출시"
   ]
  ],
- "last_run": "2026-12-28T19:34:33.216520+09:00",
+ "last_run": "2026-12-28T19:36:45.973851+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
