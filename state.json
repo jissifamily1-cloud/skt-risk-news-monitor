@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/local/daegu-gyeongbuk/6400178",
-  "https://www.mydaily.co.kr/page/view/2026122811471378961",
-  "https://www.dailian.co.kr/news/view/1732630/?sc=Naver",
-  "https://www.yna.co.kr/view/AKR20261228074900017?input=1195m",
   "http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261228&SEQUENCE=0112",
   "https://www.greened.kr/news/articleView.html?idxno=358706",
   "https://www.nbntv.co.kr/news/articleView.html?idxno=4029795",
@@ -2999,13 +2995,13 @@
   "https://www.womennews.co.kr/news/articleView.html?idxno=286225",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=309198",
   "http://www.econonews.co.kr/news/articleView.html?idxno=449334",
-  "https://www.public25.com/news/articleView.html?idxno=61150"
+  "https://www.public25.com/news/articleView.html?idxno=61150",
+  "https://www.ddaily.co.kr/page/view/2026122811314143482",
+  "https://www.itdaily.kr/news/articleView.html?idxno=243942",
+  "https://www.econovill.com/news/articleView.html?idxno=762535",
+  "https://www.mt.co.kr/entertainment/2026/12/29/2026122907123711192"
  ],
  "seen_titles": [
-  "[아시아라운드업20261228]'사형선고'방글라데시전총리귀국임박,폭...",
-  "日NTTCEO“2030년엔현암호기술무력화될것”",
-  "김장호구미시장\"제조기반에AI·로봇얹어'제조AI수도'로\"",
-  "박민우포티투닷대표“내년자율주행가속…양산경쟁력입증할것”",
   "[현장]삼성도협력사뚫리면속수무책…위·수탁자'관여한만큼'책임...",
   "AI비서'피클'주간이용자300만명돌파…네이버'버드'약진",
   "전국대학해킹잇따라‥충북대학3곳도개인정보유출확인",
@@ -6001,7 +5997,11 @@
   "뉴욕증시,기술주약세·미쿠바공습에하락…나스닥0.4%↓",
   "양띠주식부자1위이해진네이버의장…평가액9715억",
   "뉴욕증시,쿠바공습등영향하락⋯마이크론·메타1%대하락-코인베이...",
-  "뉴욕증시,美쿠바공습여파에하락나스닥0.38%↓...국제유가WTI1.3%↓"
+  "뉴욕증시,美쿠바공습여파에하락나스닥0.38%↓...국제유가WTI1.3%↓",
+  "\"AI비서에일맡겨도개인정보안전해야\"…정부안내서발간",
+  "[초점]공공SW시장지각변동예고…IT서비스업계전략달라지나",
+  "[IT큐레이션]플랫폼제국이낳은에이전트네이버버드의역설",
+  "김수용'450억주식부자설'부인…\"상장폐지만3번\""
  ],
  "recent_sigs": [
   [
@@ -6211,9 +6211,13 @@
   [
    "2026-12-29T07:14:18.580536+09:00",
    "경제 뒤흔든 이란 세계"
+  ],
+  [
+   "2026-12-29T07:20:30.436223+09:00",
+   "플랫폼 역설 네이버 버드의 에이전트 제국이 낳은"
   ]
  ],
- "last_run": "2026-12-29T07:18:37.030837+09:00",
+ "last_run": "2026-12-29T07:20:45.721296+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
