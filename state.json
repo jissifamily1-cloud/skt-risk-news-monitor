@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "http://www.seouleconews.com/news/articleView.html?idxno=95925",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=307891",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1030568",
-  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726361",
-  "https://www.dt.co.kr/article/12102892",
   "https://www.fnnews.com/news/202612291017129953",
   "https://news.jtbc.co.kr/article/NB12335253?influxDiv=NAVER",
   "https://ditoday.com/%eb%b0%80%eb%a6%ac%ec%9d%98%ec%84%9c%ec%9e%ac-%ec%a7%84%ec%97%90%ec%96%b4-%ea%b8%b0%eb%82%b4-%ed%8f%ac%ed%84%b8-%ec%9e%85%ec%a0%90-%eb%b0%9c%ed%91%9c/",
@@ -2999,14 +2994,14 @@
   "https://sports.donga.com/it/article/all/20261220/135232040/1",
   "https://it.chosun.com/news/articleView.html?idxno=3000000003642",
   "https://www.news1.kr/it-science/cc-newmedia/6389008",
-  "https://www.dt.co.kr/article/12103107"
+  "https://www.dt.co.kr/article/12103107",
+  "https://zdnet.co.kr/view/?no=20261223094059",
+  "https://www.mdtoday.co.kr/news/articleView.html?idxno=633270",
+  "https://biz.chosun.com/international/international_general/2026/12/22/EX6PFLIACND5ZJ7DMCM6XTGB7M/",
+  "https://www.jemin.com/news/articleView.html?idxno=856173",
+  "https://www.edaily.co.kr/News/Read?newsId=01941766645683768&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "신한·우리·KB증권,베트남서잇단금융사고⋯해외법인관리부실",
-  "안랩,AI피싱의기업피해확산경고…개인정보넘어내부망위협",
-  "SK텔레콤,연말연시특별소통대책…2900여명비상근무",
-  "두산로보틱스,CES2027엔비디아쇼케이스참가'에이전틱샌딩'공개",
-  "반년만에뒤집힌'인기카드1위'…생활비카드가정상탈환",
   "中은행권,AI해킹에결제망비상…보안투자대폭늘린다",
   "\"올해카드뭐가잘나갔나\"…신한Mr.Life·KBYouthClub나란히1위",
   "국민의힘,방미통위항의방문…“YTN승인취소중단하라”",
@@ -6001,7 +5996,12 @@
   "이통사,새학기키즈폰경쟁",
   "위성통신망빌리고결합하고…사업모델다변화",
   "'가입의사미확인'SK텔링크,과징금14억4000만원",
-  "구글‘제미나이4’핵심코드해킹으로유출…美FBI수사"
+  "구글‘제미나이4’핵심코드해킹으로유출…美FBI수사",
+  "美빅테크내년1조달러투자…AI자본조달시험대",
+  "대학생이직접나서자식품지원신청률29%서43%로증가",
+  "AI로풍요로운미래온다던알트먼…美나파에400억원짜리‘종말대...",
+  "뉴욕증시,AI투자불안에3대지수동반하락…나스닥0.66%밀려",
+  "\"보안믿고맡겼는데\"…클라우드업체잇단해킹에기업들불안"
  ],
  "recent_sigs": [
   [
@@ -6163,9 +6163,13 @@
   [
    "2026-12-30T06:06:20.806169+09:00",
    "핵심 해킹으로 유출 코드 구글 수사 제미나이 FBI"
+  ],
+  [
+   "2026-12-30T06:08:19.905283+09:00",
+   "불안 맡겼는데 해킹에 잇단 보안 믿고 클라우드업체 기업들"
   ]
  ],
- "last_run": "2026-12-30T06:06:36.197305+09:00",
+ "last_run": "2026-12-30T06:08:40.660298+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
