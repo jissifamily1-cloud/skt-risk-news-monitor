@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.datanet.co.kr/news/articleView.html?idxno=301699",
-  "https://www.smarttoday.co.kr/ko-kr/articles/114942",
-  "https://news.mtn.co.kr/article/2026122816140177170",
-  "https://www.viva100.com/article/20261228500988",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518428",
-  "https://www.seoulfn.com/news/articleView.html?idxno=647028",
-  "http://www.financialreview.co.kr/news/articleView.html?idxno=47556",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=455429",
-  "https://www.sportsseoul.com/news/read/1659209",
-  "https://www.ddaily.co.kr/page/view/2026122816282762788",
-  "https://www.segye.com/newsView/20261228512890?OutUrl=naver",
   "https://www.edaily.co.kr/News/Read?newsId=03644086645683112&mediaCodeNo=257",
   "https://www.businesspost.co.kr/BP?command=article_view&num=455444",
   "http://www.srtimes.kr/news/articleView.html?idxno=221474",
@@ -2999,20 +2988,20 @@
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=899196",
   "https://www.socialvalue.kr/news/view/1065580302045261",
   "https://www.kukinews.com/article/view/kuk202612290082?mtm_campaign=naver",
-  "https://news.tf.co.kr/read/economy/2406461.htm"
+  "https://news.tf.co.kr/read/economy/2406461.htm",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3795347",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899232",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899230",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=104057",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004339",
+  "https://www.100ssd.co.kr/news/articleView.html?idxno=215729",
+  "https://www.etnews.com/20261229000247",
+  "https://www.wolyo.co.kr/news/articleView.html?idxno=322877",
+  "http://www.dailysmart.co.kr/news/articleView.html?idxno=134706",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=104060",
+  "https://www.pointe.co.kr/news/articleView.html?idxno=89887"
  ],
  "seen_titles": [
-  "HBM높이쌓아야좋다?···SK하이닉스,12단대신8단양산돌입",
-  "금융권암호체계단계적개편…양자컴퓨터보안위협에선제대응",
-  "카카오모빌리티,서울시자율주행운송플랫폼사업자재선정···레벨...",
-  "금융권,양자컴퓨터위협대비암호체계전환나선다",
-  "[파워인터뷰화제人]김혁준나루씨큐리티대표\"침해검증과AI자율방...",
-  "부산도시공사,에코델타시티12블록스마트정보통신건물특등급획득",
-  "[아듀2026금융결산-上]금융의경계허문디지털자산…제도화는'엇박...",
-  "교보증권도해킹피해,992명정보유출···'비로그인조회'뚫려",
-  "[오늘의통신]KT·LGU+",
-  "KT클라우드김용남대표취임전해킹악재,영업전문성발휘전'보안...",
-  "[공식]‘에이스’소노이정현,데뷔첫올스타투표‘1위’…루키이...",
   "알뜰폰IoT회선,휴대폰첫추월…\"車통신이성장견인\"",
   "포티투닷박민우“2027년은자율주행가속의해⋯속도·완성도다잡겠...",
   "반도체시장2배큰사이메모리4배성장…비메모리첫추월",
@@ -6001,7 +5990,18 @@
   "피클하루이용자200만명돌파…'모두의AI'는하락세",
   "오뚜기,콜센터위탁업체해킹에고객정보1621건유출",
   "오뚜기,고객개인정보1621건유출…콜센터서버해킹",
-  "올해증권가해킹릴레이…'10조클럽'서한투만살아남았다"
+  "올해증권가해킹릴레이…'10조클럽'서한투만살아남았다",
+  "국민의힘경남도의회,공공기관이전전면재검토촉구",
+  "와디즈,AI모니터링후프로젝트공개20시간으로단축",
+  "아임웹,AI비서피클과파트너십…자사몰연동추진",
+  "'톡톡박사'이어'하츠'까지…카카오,카톡AI생태계띄운다",
+  "[단독]TSMC·AMD·ASE·앰코까지…랜섬웨어조직'더젠틀맨',무더기해...",
+  "LG유플러스,고객중심변화추진성과…'대한민국브랜드대상'우수상",
+  "과기정통부“LG유플러스위약금면제,수사결과에따라신중검토”",
+  "'모두아이'에승부건李대통령...\"어떻게해서든살려야\"",
+  "오뚜기,콜센터운영업체서버해킹…고객개인정보1621건유출",
+  "오뚜기도…콜센터수탁업체해킹에1621건개인정보유출",
+  "오뚜기,콜센터위탁사해킹으로고객정보1621건유출…\"스미싱·사칭..."
  ],
  "recent_sigs": [
   [
@@ -6875,9 +6875,13 @@
   [
    "2026-12-29T11:36:19.634512+09:00",
    "올해 살아남았다 증권가 릴레이 한투만 10조 클럽"
+  ],
+  [
+   "2026-12-29T11:38:18.978750+09:00",
+   "어떻게 대통령 해서든 승부 모두아이 살려야"
   ]
  ],
- "last_run": "2026-12-29T11:36:40.681067+09:00",
+ "last_run": "2026-12-29T11:38:38.256055+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
