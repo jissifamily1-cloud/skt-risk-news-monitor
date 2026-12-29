@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912691&plink=ORI&cooper=NAVER",
-  "https://biz.chosun.com/industry/company/2026/12/28/CBSCMF3FWVCEPFTPH7FW5I65CA/",
-  "https://www.etnews.com/20261228000332",
-  "https://www.chosun.com/economy/tech_it/2026/12/28/TLDJWHCZ3RHKJJO75L4YDBAPXE/",
-  "http://www.inews24.com/view/9992562",
-  "https://www.thelec.kr/news/articleView.html?idxno=67455",
   "https://www.boannews.com/news/articleView.html?idxno=148271",
   "https://www.pressman.kr/news/articleView.html?idxno=105136",
   "https://www.straightnews.co.kr/news/articleView.html?idxno=318704",
@@ -2999,15 +2993,15 @@
   "http://www.newsprime.co.kr/news/article.html?no=761041",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=309239",
   "https://www.businessplus.kr/news/articleView.html?idxno=122215",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=411903"
+  "https://www.epnc.co.kr/news/articleView.html?idxno=411903",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3795153",
+  "https://kr.aving.net/news/articleView.html?idxno=1818639",
+  "https://www.venturesquare.net/1140629/",
+  "https://zdnet.co.kr/view/?no=20261228140417",
+  "https://www.thelec.kr/news/articleView.html?idxno=67454",
+  "https://www.etnews.com/20261229000141"
  ],
  "seen_titles": [
-  "[한국정보공학기술사보안을論하다–54]속도를줄이지않는보안:멈추...",
-  "김영우케이뱅크행거론…비씨카드,1년만에또수장바뀌나",
-  "\"질문잘못하면후과책임져라\"살벌한경고…'북한판챗GPT'의실체[스...",
-  "국내신생기업10곳중8곳“일본과사업협력해야”",
-  "[뉴스줌인]'모두의AI'40·50대이용자가절반…에이전트경쟁력확보...",
-  "AI빅테크들의‘사다리걷어차기’에개발자들반격…“우리기술도...",
   "KT,'토큰팩토리'기능확대⋯\"음성·이미지생성도지원\"",
   "방화벽비껴간협력사우회해킹확산",
   "AI에이전트가개인정보침해하면?...\"개발사·도입사책임\"",
@@ -6001,7 +5995,13 @@
   "KTis,왓섭과맞손…KT플라자통해구독서비스관리지원",
   "엔비디아택한'촉각'에베팅…네이버D2SF,AI2곳투자",
   "KT,청년작가12명과'행운캘린더'제작…럭키맥싱반영",
-  "카이스트,엔비디아도인정한자율주행AI기술개발"
+  "카이스트,엔비디아도인정한자율주행AI기술개발",
+  "세종시민·언론인,2026년최고성과로'44개중앙행정기관·27개공공기...",
+  "로컬AI작업실을1.2L에담았다…에이서,미니워크스테이션'베리톤...",
+  "사람의손기술부터업무노하우까지AI데이터로…네이버D2SF,스타트업...",
+  "58년간아무도몰랐다…AI가찾아낸中핵실험흔적",
+  "뚫리면고객사줄줄이...개보위,클라우드·SW공급사에도책임묻는다",
+  "美은행들,AI해킹에IT예산재배분…“보안투자최우선”"
  ],
  "recent_sigs": [
   [
@@ -6553,7 +6553,7 @@
    "엔비디아도 기술 인정한 카이스트 자율주행 개발"
   ]
  ],
- "last_run": "2026-12-29T09:50:51.572281+09:00",
+ "last_run": "2026-12-29T09:52:34.442803+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
