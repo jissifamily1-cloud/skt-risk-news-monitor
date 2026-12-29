@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "http://www.breaknews.com/1264871",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899191",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899180",
-  "https://biz.heraldcorp.com/article/10982789",
-  "http://kor.theasian.asia/archives/427738",
-  "http://coinreaders.com/281763",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451677",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4451676",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=899212",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725964",
@@ -2999,16 +2992,16 @@
   "http://www.segyebiz.com/newsView/20261230502767?OutUrl=naver",
   "https://www.insight.co.kr/news/587923",
   "https://www.smartbizn.com/news/articleView.html?idxno=163813",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451797"
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451797",
+  "https://m.sports.naver.com/basketball/article/065/0000307066",
+  "https://www.etoday.co.kr/news/view/2666636",
+  "https://www.ajunews.com/view/20261230080613673",
+  "https://www.cstimes.com/news/articleView.html?idxno=733698",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210593",
+  "https://www.etoday.co.kr/news/view/2666632",
+  "https://www.cstimes.com/news/articleView.html?idxno=733699"
  ],
  "seen_titles": [
-  "생텀(SANC),앱에토큰화주식·다중서명도입…매달1,055만개해제변...",
-  "카드고릴라'2026연말어워즈'..인기1위'신한카드Mr.Life'선정",
-  "[신년사]최태원\"AI시대,결국경쟁력을좌우하는것은사람\"",
-  "이재용은서초·최태원은서린…새해부터'반도체본진'판짠다",
-  "LGU+,‘브랜드대상’산업통상부장관상수상",
-  "[아시아라운드업20261229]방글라데시전총리,귀국거부당해",
-  "키미플래시API개방…입력100만토큰0.30달러",
   "IMF가본AI채권발행충격…\"美국채,모든구간수개월간금리올려\"",
   "오뚜기,고객전화번호등1천621건개인정보유출",
   "인스피언,라온시큐리티사명핵스피언으로변경…오펜시브진출",
@@ -6001,7 +5994,14 @@
   "올해대기업대표이사자사주취득…노태문·곽노정·정기선1위",
   "KIA김대유은퇴선언...다섯팀에서이어온17년간의프로야구인생마...",
   "美국채금리5%돌파·구글AI해킹에뉴욕증시하락···마이크론4.54...",
-  "美전문가\"中대만침공시글로벌증시충격…엔비디아·애플직격탄..."
+  "美전문가\"中대만침공시글로벌증시충격…엔비디아·애플직격탄...",
+  "[뒷북STAT]‘홈경기예매는올스타수준’가스공사,원정경기도최고...",
+  "마이크론7거래일연속하락⋯대중국정책변수에기술주약세[마켓핫...",
+  "[마켓프리뷰]올해마지막거래일'삼전·닉스'2%대약세…연말수급...",
+  "개인정보유출·먹거리담합…소비자울린유통가",
+  "[단독]삼성그룹1TB데이터탈취주장한하이플록,한달만에\"일부자...",
+  "[증시키워드]삼성전자목표가29%낮춘신한證⋯현대차4분기실적눈높...",
+  "GTA6흥행부터게임기가격인상까지…게임업계사건들"
  ],
  "recent_sigs": [
   [
@@ -6311,9 +6311,13 @@
   [
    "2026-12-30T08:14:17.811944+09:00",
    "대만 충격 전문가 직격탄 글로벌 애플 침공 증시"
+  ],
+  [
+   "2026-12-30T08:16:20.742953+09:00",
+   "게임업계 가격 흥행부터 사건들 인상까지 GTA6 게임기"
   ]
  ],
- "last_run": "2026-12-30T08:14:37.977553+09:00",
+ "last_run": "2026-12-30T08:16:36.705283+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
