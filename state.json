@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238158",
-  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238222",
-  "http://www.rightknow.co.kr/news/articleView.html?idxno=35617",
-  "https://www.sentv.co.kr/article/view/sentv202612240091",
-  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238220",
-  "https://www.segye.com/newsView/20261224512257?OutUrl=naver",
-  "https://biz.sbs.co.kr/article_hub/20000354987?division=NAVER",
-  "https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261224511&PRO_CODE=99",
   "https://www.ytn.co.kr/_ln/0102_202612241805039630",
   "https://www.obsnews.co.kr/news/articleView.html?idxno=1548271",
   "https://www.sedaily.com/article/20130922",
@@ -2999,17 +2991,17 @@
   "https://www.sedaily.com/article/20132206",
   "https://news.mtn.co.kr/article/2026122916150665420",
   "https://www.cstimes.com/news/articleView.html?idxno=733702",
-  "https://www.topdaily.kr/articles/113686"
+  "https://www.topdaily.kr/articles/113686",
+  "https://sports.khan.co.kr/article/202612291616003?pt=nv",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3795656",
+  "http://www.joseilbo.com/news/news_read.php?uid=582800&class=32",
+  "https://www.ajunews.com/view/20261229142104826",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=455531",
+  "https://byline.network/?p=9004111222633763",
+  "https://www.yna.co.kr/view/AKR20261229140000001?input=1195m",
+  "https://www.ddaily.co.kr/page/view/2026122916024168254"
  ],
  "seen_titles": [
-  "‘세기의재산분할’마침표…“9,440억원지급”확정",
-  "MBN뉴스7주요뉴스(12월24일)",
-  "\"나는오늘부모님을속였습니다\"…전남대도조희대탄핵소추규탄의결...",
-  "대법\"최태원,노소영에9440억현금지급\"확정…9년소송마침표",
-  "최태원,9년이혼소송마침표…AI·반도체투자가속",
-  "'세기의재산분할'최태원·노소영,9년만에끝났다[뉴스와이드]",
-  "9년공방끝낸최태원·노소영…대법“9440억지급”확정",
-  "최태원,노소영에9440억'완납'…9년소송마침표",
   "[속보]최태원SK회장,노소영관장에9440억전액지급완료…\"9년소...",
   "주식판9,440억바로지급...총수리스크'일단락'",
   "대법\"최태원,노소영에9천440억원지급\"",
@@ -6001,7 +5993,15 @@
   "NHN·네이버이어카카오까지뚫렸다…정부,클라우드보안책임자긴급...",
   "네이버·카카오클라우드연쇄해킹…정부,긴급보안점검회의",
   "콜센터위탁업체해킹여파…팔도도개인정보225개유출",
-  "[30대기업결산][KT]임원슬림화·계열사재편…조직정비잰걸음"
+  "[30대기업결산][KT]임원슬림화·계열사재편…조직정비잰걸음",
+  "‘3대3멤버말고나도있다’고찬유,신인왕경쟁‘다크호스’···전...",
+  "김해시,낙동강수계기금평가9년연속'매우우수'",
+  "[AI정치판]미리보는2027년정치·사회10대뉴스...李정부반환점,총선...",
+  "유행따라간신상ETF,10개중7개'손실'",
+  "오뚜기고객개인정보1621건유출,콜센터솔루션업체서버에외부침...",
+  "센스톤,OT보안국제표준IEC62443인증2종획득",
+  "靑\"연말연시사이버위협특별대응…전략시설방어망사전점검\"",
+  "국정원\"내년자율해킹AI확산…생활가전도안전하지않아\""
  ],
  "recent_sigs": [
   [
@@ -6833,7 +6833,7 @@
    "임원 정비 잰걸음 슬림화 ~KT 재편 계열사"
   ]
  ],
- "last_run": "2026-12-29T16:18:38.098539+09:00",
+ "last_run": "2026-12-29T16:20:58.881016+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
