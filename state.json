@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news2day.co.kr/article/20261228500296",
-  "http://www.srtimes.kr/news/articleView.html?idxno=221494",
-  "https://www.viva100.com/article/20261228501026",
-  "https://www.thelec.kr/news/articleView.html?idxno=67472",
-  "https://www.econovill.com/news/articleView.html?idxno=762507",
-  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262852",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749778",
-  "https://www.mk.co.kr/article/12244340",
-  "https://www.mk.co.kr/article/12244344",
   "https://www.ajunews.com/view/20261228145740111",
   "https://www.mk.co.kr/article/12244339",
   "https://www.ngetnews.com/news/articleView.html?idxno=557504",
@@ -2999,18 +2990,18 @@
   "http://www.popcornnews.net/news/articleView.html?idxno=145787",
   "https://www.epnc.co.kr/news/articleView.html?idxno=411899",
   "http://www.inews24.com/view/9992908",
-  "https://www.edaily.co.kr/News/Read?newsId=03568646645683440&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=03568646645683440&mediaCodeNo=257",
+  "https://www.news1.kr/it-science/security-hacking/6401569",
+  "https://www.thepublic.kr/news/articleView.html?idxno=333606",
+  "https://www.tokenpost.kr/news/blockchain/461637",
+  "https://www.news1.kr/it-science/security-hacking/6401497",
+  "http://www.iminju.net/news/articleView.html?idxno=174780",
+  "https://www.s-journal.co.kr/news/articleView.html?idxno=46859",
+  "https://www.thepublic.kr/news/articleView.html?idxno=333581",
+  "https://www.wikileaks-kr.org/news/articleView.html?idxno=197110",
+  "https://www.obsnews.co.kr/news/articleView.html?idxno=1548647"
  ],
  "seen_titles": [
-  "교보증권,해킹피해⋯고객·임직원992명정보유출",
-  "동원F&B,콜센터대행업체해킹에고객전화번호5168개유출",
-  "GC녹십자,해킹피해발생…일부내부문서유출",
-  "동원F&B,콜센터대행사해킹으로고객전화번호5168개유출",
-  "동원F&B고객번호5168개유출...콜센터위탁업체서버해킹",
-  "동원F&B,해킹으로개인정보유출…\"고객전화번호5168개\"",
-  "고객정보털리더니점주·알바생정보까지···CU·GS25잇단개인정보...",
-  "소노의‘슈퍼에이스’이정현,데뷔첫KBL올스타투표1위",
-  "자율주행고군분투현대차\"내년,더힘든한해\"",
   "\"연마도AI가알아서\"…에이전틱샌딩첫선",
   "다가오는대(對)중국반도체수출통제법…악재마주한삼전닉스동반하...",
   "하이닉스핵심조직,이천떠나SK심장부서린빌딩간다",
@@ -6001,7 +5992,16 @@
   "[현장]구글·애플과징금637억에도…게임업계\"실질적피해회복필요...",
   "네이버D2SF,피지컬AI·기업AX스타트업2곳신규투자",
   "\"삼성표인재양성통했다\"⋯SSAFY누적취업자1만명돌파",
-  "로앤컴퍼니‘슈퍼로이어’,국내법률AI최초ISMS인증"
+  "로앤컴퍼니‘슈퍼로이어’,국내법률AI최초ISMS인증",
+  "\"사장이다뚫리는데\"…국회'반쪽짜리'대응점검(종합)",
+  "AI인프라키울수록커지는빚...빅테크'부도보험료'최고치",
+  "[로빈후드온체인]마이크론토큰12만달러어치가줄어...로켓랩정규장...",
+  "이대통령명령한'사이버차르'…\"현협의체수준뛰어넘어\"",
+  "최태원,기술·사람투자강조…\"다음세대의길을열어야할때\"",
+  "LG유플러스,고객의견1만5000건'서비스개선'으로…산업부장관상수...",
+  "KT,연말연시통신량급증'집중관리'…전국에인력2000여명투입",
+  "[월드투데이]젠슨황이쏘아올린대중국AI칩봉쇄령…\"중국보복의...",
+  "'디지털크리에이터미디어산업'매출액,6조원돌파"
  ],
  "recent_sigs": [
   [
@@ -6835,9 +6835,13 @@
   [
    "2026-12-29T12:38:20.155472+09:00",
    "구글 637억에도 과징금 필요 실질적 애플 회복 게임업계 피해"
+  ],
+  [
+   "2026-12-29T12:44:55.958155+09:00",
+   "젠슨 중국 쏘아 올린 봉쇄령 대중국 황이 보복의"
   ]
  ],
- "last_run": "2026-12-29T12:42:33.467447+09:00",
+ "last_run": "2026-12-29T12:45:11.180730+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
