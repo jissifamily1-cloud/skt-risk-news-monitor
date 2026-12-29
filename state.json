@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.boannews.com/news/articleView.html?idxno=148271",
-  "https://www.pressman.kr/news/articleView.html?idxno=105136",
-  "https://www.straightnews.co.kr/news/articleView.html?idxno=318704",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3794441",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3794433",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3794394",
-  "https://www.ilovepc.co.kr/news/articleView.html?idxno=61787",
-  "https://dhnews.co.kr/news/view/1065592606681977",
-  "https://www.etoday.co.kr/news/view/2665922",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749674",
   "http://www.4th.kr/news/articleView.html?idxno=2125024",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725708",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=331519",
@@ -2999,19 +2989,19 @@
   "https://www.venturesquare.net/1140629/",
   "https://zdnet.co.kr/view/?no=20261228140417",
   "https://www.thelec.kr/news/articleView.html?idxno=67454",
-  "https://www.etnews.com/20261229000141"
+  "https://www.etnews.com/20261229000141",
+  "https://www.inthenews.co.kr/news/article.html?no=96484",
+  "https://www.sidae.com/article/2026122909323039312",
+  "https://www.ddaily.co.kr/page/view/2026122909521360602",
+  "https://www.newsis.com/view/NISX20261229_0003927073",
+  "https://www.chosun.com/economy/tech_it/2026/12/29/7PXU7577ANCJBD4DRRTWGEMMBE/",
+  "https://www.chosun.com/economy/tech_it/2026/12/28/TLDJWHCZ3RHKJJO75L4YDBAPXE/",
+  "https://www.koreaittimes.com/news/articleView.html?idxno=160603",
+  "http://www.4th.kr/news/articleView.html?idxno=2125103",
+  "http://www.dailysmart.co.kr/news/articleView.html?idxno=134680",
+  "https://www.boannews.com/news/articleView.html?idxno=148299"
  ],
  "seen_titles": [
-  "KT,'토큰팩토리'기능확대⋯\"음성·이미지생성도지원\"",
-  "방화벽비껴간협력사우회해킹확산",
-  "AI에이전트가개인정보침해하면?...\"개발사·도입사책임\"",
-  "김정남신한은행장후보,수탁고1000조돌파성과...부행장건너뛰고...",
-  "세븐일레븐,제철딸기담은즉석스무디선보여",
-  "김제시,2027년화두'선즉제인'…3대성장축에승부",
-  "'㈜대동협력기업경영위기'진주시발빠른대응으로'피해최소화'",
-  "정성주김제시장,'가시적성과'5년연속국가예산1조원…올해1조23...",
-  "오픈월드몰입위한게이밍기어...GTA6와함께하기좋은콘솔게이...",
-  "리퍼블릭미디어,POD출판플랫폼'셀더북'오픈",
   "도레이첨단소재,국내7개대학과반도체·에너지등5대분야기술협력...",
   "‘AI대부’힌턴“내년에‘체르노빌’같은AI대재앙가능성”",
   "5천원이하상품으로회원1천만…AI로푸는초저가유통의역설",
@@ -6001,7 +5991,17 @@
   "사람의손기술부터업무노하우까지AI데이터로…네이버D2SF,스타트업...",
   "58년간아무도몰랐다…AI가찾아낸中핵실험흔적",
   "뚫리면고객사줄줄이...개보위,클라우드·SW공급사에도책임묻는다",
-  "美은행들,AI해킹에IT예산재배분…“보안투자최우선”"
+  "美은행들,AI해킹에IT예산재배분…“보안투자최우선”",
+  "이통3사,연말연시통신품질강화…특별소통대책마련하고품질점...",
+  "미계약FA7명해넘기나…1000억원앞두고잠잠",
+  "노타,AI문서기억에쓰는GPU메모리70%줄였다",
+  "네이버D2SF,피지컬AI·업무자동화스타트업투자",
+  "챗GPT도제미나이도아니다…한·미AI개발자들이꼽은최고모델은?",
+  "AI빅테크들의‘사다리걷어차기’에개발자들반격…“우리기술도...",
+  "LG유플러스,대한민국브랜드대상산업부장관상수상",
+  "[산업소식]LG유플러스,대한민국브랜드대상산업통상부장관상수상",
+  "LG유플러스,연말연시통신량급증대비…AI기반비상운영체계가동",
+  "동원F&B고객전화번호유출...'매트릭스클라우드'해킹탓"
  ],
  "recent_sigs": [
   [
@@ -6551,9 +6551,13 @@
   [
    "2026-12-29T09:50:28.452185+09:00",
    "엔비디아도 기술 인정한 카이스트 자율주행 개발"
+  ],
+  [
+   "2026-12-29T09:54:17.616190+09:00",
+   "최고 챗GPT도 제미나이도 모델은 아니다 개발자들이 꼽은"
   ]
  ],
- "last_run": "2026-12-29T09:52:34.442803+09:00",
+ "last_run": "2026-12-29T09:54:38.624144+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
