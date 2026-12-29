@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892975&plink=ORI&cooper=NAVER",
-  "https://www.ilovepc.co.kr/news/articleView.html?idxno=61684",
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086773",
-  "https://www.g-enews.com/view.php?ud=202612110349422846906806b77b_1",
-  "http://www.gnmaeil.com/news/articleView.html?idxno=600860",
-  "https://www.segye.com/newsView/20261211513490?OutUrl=naver",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110150&t=NN",
   "https://biz.sbs.co.kr/article_hub/20000352234?division=NAVER",
   "https://www.cstimes.com/news/articleView.html?idxno=731590",
   "https://biz.chosun.com/stock/stock_general/2026/12/11/FPPIJEGRIFG4FNQCUAHM4WFBOM/",
@@ -2999,16 +2992,16 @@
   "https://www.inven.co.kr/webzine/news/?news=325012",
   "https://www.techm.kr/news/articleView.html?idxno=158751",
   "http://www.srtimes.kr/news/articleView.html?idxno=221581",
-  "https://www.hankyung.com/article/2026122992631"
+  "https://www.hankyung.com/article/2026122992631",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899137",
+  "https://www.econovill.com/news/articleView.html?idxno=762676",
+  "https://www.hellot.net/news/article.html?no=117471",
+  "https://www.sidae.com/article/2026122916331989815",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011576",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=908501",
+  "https://www.news1.kr/it-science/security-hacking/6402131"
  ],
  "seen_titles": [
-  "앤트로픽,한일IT9개사통해'클로드'판매…삼성SDS·LGCNS참여",
-  "비서앱'모두의AI'출시…기차표·식당예약까지",
-  "GS건설허윤홍'픽'통할까…이니마팔고AI데이터센터베팅",
-  "AI해킹5개월새100배폭증해킹도구아르텍스한국서버344대공격...",
-  "[김대호인물]아모데이...엔트로픽미토스(Mythos)",
-  "AI와벗하는신선놀음",
-  "단21초면비트코인뚫린다?…‘양자쇼크’에흔들리는디지털자산[코...",
   "“오픈AI·앤트로픽제치고‘구글제미나이’가판뒤집었다”[매크로...",
   "\"2년뒤인간압도초지능출연가능성\"엔트로픽",
   "앤트로픽,AI에이전트'클로드듀엣'150개국출시",
@@ -6001,7 +5994,14 @@
   "[프리뷰]60년맞이한세계최대IT전시회,CES2027미리보기",
   "삼성SDS,CES서로봇통합운영플랫폼공개...LGCNS와RX경쟁점화",
   "NHN·네이버·카카오줄줄이뚫리자…과기정통부,클라우드업계긴급소...",
-  "동시다발로뚫린의료계…의협·미소몰·메디스태프도해킹"
+  "동시다발로뚫린의료계…의협·미소몰·메디스태프도해킹",
+  "아스테로모프,AI리랭커모델개발",
+  "[2026년IT10대뉴스⑤]앤트로픽813억달러조달",
+  "[헬로스톡]12/29주목할종목:스튜디오드래곤·신세계·에스투더블유...",
+  "해킹정보실시간공유…금융권보안장벽높인다",
+  "신약1.1조승부수띄운이동훈…SK바이오팜새성장축시험대",
+  "iM금융,AI전환·자금시장강화위해KTDS·국민은행출신영입",
+  "국정원\"AI자율해킹확산…생활가전까지공격대상으로\""
  ],
  "recent_sigs": [
   [
@@ -6835,9 +6835,21 @@
   [
    "2026-12-29T17:48:21.348115+09:00",
    "의료계 뚫린 메디스태프도 동시다발로 의협 미소몰"
+  ],
+  [
+   "2026-12-29T17:50:31.171411+09:00",
+   "신약 승부수 SK바이오팜 띄운 이동훈 시험대 성장축 1조"
+  ],
+  [
+   "2026-12-29T17:50:31.171411+09:00",
+   "iM금융 국민은행 강화 ~KT 영입 자금시장 DS 출신"
+  ],
+  [
+   "2026-12-29T17:50:31.171411+09:00",
+   "국정원 생활가전까지 확산 자율해킹 대상으로 공격"
   ]
  ],
- "last_run": "2026-12-29T17:48:38.941173+09:00",
+ "last_run": "2026-12-29T17:50:56.609545+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
