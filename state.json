@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004339",
-  "https://www.100ssd.co.kr/news/articleView.html?idxno=215729",
-  "https://www.etnews.com/20261229000247",
-  "https://www.wolyo.co.kr/news/articleView.html?idxno=322877",
-  "http://www.dailysmart.co.kr/news/articleView.html?idxno=134706",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=104060",
-  "https://www.pointe.co.kr/news/articleView.html?idxno=89887",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291118237520134",
   "https://biz.sbs.co.kr/article_hub/20000355561?division=NAVER",
   "https://www.inven.co.kr/webzine/news/?news=325002",
   "https://www.newsis.com/view/NISX20261229_0003927219",
@@ -2999,17 +2991,17 @@
   "https://www.epnc.co.kr/news/articleView.html?idxno=411943",
   "https://theviewers.co.kr/View.aspx?No=4379405",
   "https://www.pressian.com/pages/articles/2026122915025627348",
-  "https://www.ajunews.com/view/20261230082501739"
+  "https://www.ajunews.com/view/20261230082501739",
+  "https://www.chosun.com/economy/tech_it/2026/12/30/NDQJRIGLHRFXDK3PF6GZ6FDROQ/",
+  "https://www.mk.co.kr/article/12245703",
+  "https://www.yna.co.kr/view/AKR20261230025400009?input=1195m",
+  "http://www.econonews.co.kr/news/articleView.html?idxno=449427",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=104117",
+  "http://www.srtimes.kr/news/articleView.html?idxno=221607",
+  "https://www.edaily.co.kr/News/Read?newsId=02568246645683768&mediaCodeNo=257",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451803"
  ],
  "seen_titles": [
-  "[단독]TSMC·AMD·ASE·앰코까지…랜섬웨어조직'더젠틀맨',무더기해...",
-  "LG유플러스,고객중심변화추진성과…'대한민국브랜드대상'우수상",
-  "과기정통부“LG유플러스위약금면제,수사결과에따라신중검토”",
-  "'모두아이'에승부건李대통령...\"어떻게해서든살려야\"",
-  "오뚜기,콜센터운영업체서버해킹…고객개인정보1621건유출",
-  "오뚜기도…콜센터수탁업체해킹에1621건개인정보유출",
-  "오뚜기,콜센터위탁사해킹으로고객정보1621건유출…\"스미싱·사칭...",
-  "[테크NOW]네이버ㆍ카카오ㆍNHN링크",
   "개인매수전환코스피장중5200회복",
   "김승수의원,게임업계·게이머제언\"우선적으로고려하겠다\"",
   "젠슨황,CES서대외행보본격화…삼성전자·SK하이닉스메모리협력메...",
@@ -6001,7 +5993,15 @@
   "센스톤\"제품개발체계·보안신뢰성입증으로글로벌OT보안사업확...",
   "[애널픽]AI투자지형넓어진다...새해해외주식10선",
   "과기정통부\"7월이후AI활용사이버공격확연히다른차원\"",
-  "[국제금융리포트]구글AI모델코드해킹에…알파벳1.3%하락"
+  "[국제금융리포트]구글AI모델코드해킹에…알파벳1.3%하락",
+  "“한곳뚫리면끝”해커들표적된클라우드",
+  "제주창경,오픈이노베이션전용펀드로실증-투자생태계구축",
+  "옵션시장내년초기술주반등베팅…콜옵션대량매수",
+  "삼성전자,CES2027서'2027년형오디세이게이밍모니터'신제품6종공...",
+  "노태문삼성전자대표,올해자사주144억원취득…전문경영인1위",
+  "노태문144억·곽노정91억…전문경영인자사주취득액절반이'삼전닉...",
+  "中텐센트,토종AI칩에만5000억원…거세지는‘탈엔비디아’",
+  "딥시크,천달러예산제한테스트서앤트로픽·오픈AI제쳐"
  ],
  "recent_sigs": [
   [
@@ -6335,9 +6335,21 @@
   [
    "2026-12-30T08:28:21.839562+09:00",
    "돈이 구글 몰렸다 사이버보안주로 소식에"
+  ],
+  [
+   "2026-12-30T08:32:19.229602+09:00",
+   "표적된 뚫리면 클라우드 해커들"
+  ],
+  [
+   "2026-12-30T08:32:19.229602+09:00",
+   "5000억원 거세지는 AI칩에만 토종 탈엔비디아 텐센트"
+  ],
+  [
+   "2026-12-30T08:32:19.229602+09:00",
+   "제쳐 앤트로픽 딥시크 천달러 예산 제한 테스트서"
   ]
  ],
- "last_run": "2026-12-30T08:30:56.812790+09:00",
+ "last_run": "2026-12-30T08:32:43.223437+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
