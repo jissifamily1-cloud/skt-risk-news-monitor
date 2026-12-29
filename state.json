@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nbntv.co.kr/news/articleView.html?idxno=4029853",
-  "https://www.etoday.co.kr/news/view/2666307",
-  "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045894",
-  "https://www.newsworker.co.kr/news/articleView.html?idxno=522209",
-  "https://m.skyedaily.com/news_view.html?ID=316923",
-  "https://www.dt.co.kr/article/12102747",
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2323594",
-  "https://futurechosun.com/?p=171002",
   "https://weekly.khan.co.kr/article/202612281611001",
   "https://www.newsis.com/view/NISX20261229_0003927289",
   "https://isplus.com/article/view/isp202612290040",
@@ -2999,17 +2991,17 @@
   "http://www.yonhapnewstv.co.kr/news/MYH20261230075518iII",
   "https://www.etoday.co.kr/news/view/2666637",
   "https://www.edaily.co.kr/News/Read?newsId=02476406645683768&mediaCodeNo=257",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=149048"
+  "http://www.opinionnews.co.kr/news/articleView.html?idxno=149048",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=309403",
+  "http://www.inews24.com/view/9993305",
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=174419",
+  "https://www.yna.co.kr/view/AKR20261230017100011?input=1195m",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=301737",
+  "https://www.ngonews.kr/news/articleView.html?idxno=247466",
+  "http://www.popcornnews.net/news/articleView.html?idxno=145778",
+  "https://www.epnc.co.kr/news/articleView.html?idxno=411936"
  ],
  "seen_titles": [
-  "노타,GPU메모리사용량줄이는AI최적화기술로ICLR논문2편채택",
-  "엘박스,KB금융과법률AI공동개발…그룹계열사활용확대추진",
-  "국내클라우드3사연쇄해킹…카카오도개인정보유출피해",
-  "의협·메디스태프잇단해킹…의사개인정보보호'비상'",
-  "교보증권,해킹당해고객·임직원992명개인정보유출…14시간여만에...",
-  "최태원“올해수출1조달러성과내년에도이어가야”",
-  "보안체계강화하는SKT…통신망취약점·침해대응전문인력동시채용",
-  "신용한충북지사,전직고법판사등변호인단구성",
   "[AI시대,필란트로피를묻다]AI가벌어준시간,사람에게돌려줘야한...",
   "달착륙영상은조작됐을까…AI가찾아낸또하나의증거",
   "과기정통부산하기관해킹시도2배급증…전산망구조재검토",
@@ -6001,7 +5993,15 @@
   "[3분증시]뉴욕증시,반도체·기술주약세에하락",
   "[오늘의투자전략]코스피올해마지막거래일…반도체저가매수에반등...",
   "구글AI칩생산량,내년엔비디아맞먹는다…빅테크‘탈엔비디아’가...",
-  "구글,해킹으로제미나이4코드유출...주가1.6%↓"
+  "구글,해킹으로제미나이4코드유출...주가1.6%↓",
+  "[체크포인트]'제미나이4'코드탈취...美10년물국채금리5%돌파",
+  "AI규제·성장둔화우려에뉴욕증시하락",
+  "미국증시다우지수'약보합'...CSCO'활짝',빅테크주'하락'",
+  "[전국주요신문사설](30일조간)",
+  "[평가와전망:OT보안]AI,제조시설넘어국가기반시설위협",
+  "대기업대표자사주취득612억원…노태문144억·곽노정91억",
+  "[2026통신결산③]\"통신틀깨는LG유플러스\"…AI소프트웨어기업으로...",
+  "어드밴텍,3개월새두차례해킹표적…韓고객정보유출에늑장대응..."
  ],
  "recent_sigs": [
   [
@@ -6271,9 +6271,17 @@
   [
    "2026-12-30T07:58:18.130396+09:00",
    "맞먹는다 구글 AI칩 빅테크 탈엔비디아 내년 생산량"
+  ],
+  [
+   "2026-12-30T08:00:46.398887+09:00",
+   "깨는 ~LGU 소프트웨어 기업으로 LG유플러스 통신"
+  ],
+  [
+   "2026-12-30T08:00:46.398887+09:00",
+   "유출에 고객정보 차례 3개월 표적 늑장 대응 어드밴텍"
   ]
  ],
- "last_run": "2026-12-30T07:58:36.742427+09:00",
+ "last_run": "2026-12-30T08:01:07.757873+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
