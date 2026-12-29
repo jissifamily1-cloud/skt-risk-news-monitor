@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=197108",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=908402",
-  "https://www.edaily.co.kr/News/Read?newsId=03148806645683440&mediaCodeNo=257",
   "https://www.news1.kr/it-science/cc-newmedia/6401403",
   "https://www.ddaily.co.kr/page/view/2026122910483021424",
   "https://byline.network/?p=9004111222633681",
@@ -2999,12 +2996,12 @@
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519008",
   "https://www.sidae.com/article/2026123007062549754",
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100064",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=639968"
+  "https://www.cbci.co.kr/news/articleView.html?idxno=639968",
+  "https://imnews.imbc.com/replay/2026/nw1400/article/10003633_36974.html",
+  "https://www.dailian.co.kr/news/view/1733518/?sc=Naver",
+  "https://www.kbmaeil.com/article/20261230500021"
  ],
  "seen_titles": [
-  "바이낸스,올해이용자보상에5.8억달러…보호기금'SAFU'검증체계공...",
-  "'라온시큐리티'에서'핵스피언'으로…인스피언,오펜시브시큐리티사업...",
-  "LG유플러스,IPTV품질평가5개항목중4개서선두…MSO는항목별로엇...",
   "과기정통부\"'LG유플러스위약금면제,수사발표후종합검토\"",
   "정부\"LGU+해킹은폐의혹수사아직진행중…결과못받아\"",
   "\"지난해K-크리에이터미디어매출,6조넘었다\"…60%는생성형AI활용",
@@ -6001,7 +5998,10 @@
   "미국증시돈의흐름바뀌나…AI반도체넘어전력·광통신까지",
   "뉴욕증시,이틀연속하락…S&P5000.34%·나스닥0.61%↓",
   "'해킹포비아'삼성·한컴PQC개발속도",
-  "[속보]구글제미나이4코드유출해킹당했다…FBI수사,AI보안문제부..."
+  "[속보]구글제미나이4코드유출해킹당했다…FBI수사,AI보안문제부...",
+  "[이슈+]최태원-노소영이혼소송마무리‥'선경300억'비자금수사는...",
+  "AI불안에국채금리까지급등…美증시이틀연속하락",
+  "S&P500·다우‘데드크로스’…산타랠리상승폭0.2%"
  ],
  "recent_sigs": [
   [
@@ -6245,7 +6245,7 @@
    "늘어나는데 연결망 바닷속 AIDC 충분한가"
   ]
  ],
- "last_run": "2026-12-30T07:12:38.721535+09:00",
+ "last_run": "2026-12-30T07:14:36.294445+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
