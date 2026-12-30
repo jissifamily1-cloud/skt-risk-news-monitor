@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.globale.co.kr/news/articleView.html?idxno=42529",
-  "https://view.asiae.co.kr/article/2026122919012525774",
-  "https://www.fnnews.com/news/202612291905420901",
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=634196",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3795883",
-  "http://www.jndn.com/article.php?aid=1798538571445828029",
-  "https://www.fnnews.com/news/202612291905475607",
-  "https://www.donga.com/news/Economy/article/all/20261228/135277789/2",
-  "https://www.donga.com/news/Economy/article/all/20261229/135286901/1",
-  "http://www.4th.kr/news/articleView.html?idxno=2125170",
   "https://biz.heraldcorp.com/article/10983401",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=670897",
   "https://www.newsis.com/view/NISX20261228_0003925916",
@@ -2999,19 +2989,19 @@
   "http://www.smedaily.co.kr/news/articleView.html?idxno=368285",
   "https://www.ezyeconomy.com/news/articleView.html?idxno=243399",
   "http://www.worktoday.co.kr/news/articleView.html?idxno=94661",
-  "http://www.ttlnews.com/news/articleView.html?idxno=3176789"
+  "http://www.ttlnews.com/news/articleView.html?idxno=3176789",
+  "https://www.etnews.com/20261230000382",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3796819",
+  "https://www.aitimes.com/news/articleView.html?idxno=218998",
+  "https://www.metroseoul.co.kr/article/20261229500791",
+  "http://www.4th.kr/news/articleView.html?idxno=2125245",
+  "https://www.nytimes.com/es/2026/12/29/espanol/ciencia-y-tecnologia/sam-altman-casa-ia-fin-del-mundo.html?partner=naver",
+  "https://www.dt.co.kr/article/12103234",
+  "https://www.donga.com/news/Economy/article/all/20261230/135291582/1",
+  "https://www.boannews.com/news/articleView.html?idxno=148360",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=908631"
  ],
  "seen_titles": [
-  "법무부출입국홈페이지해킹…외국인정보약40만건유출추정",
-  "와디즈,고객상담위탁업체해킹으로개인정보유출",
-  "법무부출입국홈페이지3곳해킹…외국인정보39만8000건노출",
-  "삼성청년SW·AI아카데미,취업자1만명돌파",
-  "﻿국내클라우드또뚫렸다…카카오클라우드,해킹으로이메일·비밀번...",
-  "태안군,민선9기첫조직개편…3국1단체제·정원38명증원",
-  "“28년함께한전남매일…따뜻한세상밝혀주길”",
-  "[fn이사람]\"연9%적금등금융상품엮어'알뜰폰10만회선'돌파성공...",
-  "[애널리스트의마켓뷰]2027년,AI활용에따른성장산업으로대안을넓...",
-  "콜센터업체해킹에…식품업체줄줄이고객정보유출",
   "모두의AI는가장비싼AI다",
   "법무부마저뚫은해킹…외국인개인정보약40만건유출[세상&]",
   "동원F&B,콜센터대행사해킹에고객보호총력",
@@ -6001,7 +5991,17 @@
   "외국인·기관'팔자'코스피5170대로D램가격둔화우려…삼성전자3%...",
   "네오위즈피망,5만6926명정보유출…사고는11일,공지는29일?",
   "프라이빗대여금고서비스볼트1932…3단계첨단보안시스템으로완...",
-  "광주신산업선국가철도망반영·교통약자지원확대...2027년예산반영..."
+  "광주신산업선국가철도망반영·교통약자지원확대...2027년예산반영...",
+  "아이티센엔텍,에듀파인2순위협상중단가처분…“소명기회불충분”",
+  "경남도교육청,의류·생활용품등1,073점아름다운가게전달",
+  "\"로봇노린사이버공격차단\"...안랩,ROS전용보안솔루션출시",
+  "[AI에이전트시대본격개막]②무단접속막고제휴·표준으로…AI연...",
+  "은행권,스타트업해외진출에자금·판로지원",
+  "SamAltmanpreparasucasaparaelfindelmundo.¿Deberíamospreocupar",
+  "[이상현의테크수첩]피클돌풍언제까지?…경쟁앱쏟아지자차별화‘...",
+  "젠슨황사태후빨라진‘탈엔비디아’…구글·아마존자체칩공세에...",
+  "[기자수첩]해킹더심해질2027년,'일을위한일폭탄'제거할'사이버...",
+  "KT클라우드,데이터센터4곳임차에2조…커지는재무부담은과제"
  ],
  "recent_sigs": [
   [
@@ -6571,9 +6571,21 @@
   [
    "2026-12-30T15:56:18.789764+09:00",
    "국가철도망 반영 광주 신산업선 확대 예산 교통약자 2027년 지원"
+  ],
+  [
+   "2026-12-30T15:58:17.672040+09:00",
+   "피클 쏟아지자 차별화 돌풍 언제까지 경쟁"
+  ],
+  [
+   "2026-12-30T15:58:17.672040+09:00",
+   "데이터센터 ~KT 2조 커지는 과제 임차에 4곳 KT클라우드 부담은 재무"
+  ],
+  [
+   "2026-12-30T15:58:17.672040+09:00",
+   "공세에 자체 젠슨 아마존 사태 탈엔비디아 빨라진 구글"
   ]
  ],
- "last_run": "2026-12-30T15:56:39.864482+09:00",
+ "last_run": "2026-12-30T15:58:40.418371+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
