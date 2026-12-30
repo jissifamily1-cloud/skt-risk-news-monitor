@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://news.jtbc.co.kr/article/NB12335305?influxDiv=NAVER",
-  "https://www.sedaily.com/article/20132366",
-  "https://www.ksmnews.co.kr/news/view.php?idx=635312",
-  "https://www.jemin.com/news/articleView.html?idxno=856111",
-  "https://www.segye.com/newsView/20261228513868?OutUrl=naver",
-  "https://view.asiae.co.kr/article/2026122921062196509",
   "https://www.newspim.com/news/view/20261229001211",
   "https://www.wikitree.co.kr/articles/1187469",
   "https://www.segye.com/newsView/20261229517576?OutUrl=naver",
@@ -2999,15 +2993,15 @@
   "https://www.joongangenews.com/news/articleView.html?idxno=574341",
   "http://www.inews24.com/view/9993657",
   "http://www.techholic.co.kr/news/articleView.html?idxno=224251",
-  "https://magazine.hankyung.com/business/article/202612301477b"
+  "https://magazine.hankyung.com/business/article/202612301477b",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3796843",
+  "https://www.epnc.co.kr/news/articleView.html?idxno=411996",
+  "https://www.newsquest.co.kr/news/articleView.html?idxno=308007",
+  "https://www.metroseoul.co.kr/article/20261230500813",
+  "https://www.gamechosun.co.kr/webzine/article/view.php?no=229821",
+  "https://www.gokorea.kr/news/articleView.html?idxno=891025"
  ],
  "seen_titles": [
-  "화사,얼마나억울했으면...대만공연'4억설'에실제출연료전격공개",
-  "[더in터뷰]'통제'벗어나는AI,의견은?\"연구자들,핵무기다루듯해야...",
-  "북한,도대체무슨짓을한건가…“내년엔더위험”국정원섬뜩경고...",
-  "대구남구,2년연속정보보안우수기관선정…대구시장표창수상",
-  "엔비디아,프리마켓약세…반도체수출규제불확실성주목",
-  "[설왕설래]최태원의‘5년’",
   "iM금융,AX·자금시장외부인재영입…주요계열사대표유임",
   "[AI상보]'실바23점'GS칼텍스,흥국생명3-0완파...선두도로공사추...",
   "앤트분사Robbyant,로봇‘뇌’앞세워설립2년만에1조2,000억원유...",
@@ -6001,17 +5995,15 @@
   "정부,내년AIGPU3만3000장푼다…중소기업이용료38%인하",
   "해외IP해킹시도증가에⋯SKT\"문자서비스해외접속차단\"",
   "KT,'냅냅'고객전용'타임딜'운영-포인트할인혜택",
-  "\"구글너마저\"...빅테크AI'제미나이4'코드해킹당해"
+  "\"구글너마저\"...빅테크AI'제미나이4'코드해킹당해",
+  "[인사]대구광역시국·과장급인사발령내역",
+  "앵커노드-업스테이지,AI기반게임제작기술개발협력",
+  "\"매출4.5조찍고도순이익'반토막'…크래프톤덮친4750억영업외손실...",
+  "AI추론확산에달라진HBM경쟁…삼성·SK,고용량·생산효율확보속...",
+  "네오위즈'피망',5만6,926명개인정보유출…접근차단18일만에공지",
+  "노란우산추가유출…주민등록번호·여권번호·건강상담내역까지확인"
  ],
  "recent_sigs": [
-  [
-   "2026-12-30T10:16:20.192886+09:00",
-   "2027년 3강 하정우가 전략 AI를 그리는 공장과 일상으로 3강의"
-  ],
-  [
-   "2026-12-30T10:16:20.192886+09:00",
-   "펄어비 증가 정보통신 넘게 50곳 영업 NC 업체"
-  ],
   [
    "2026-12-30T10:18:17.873922+09:00",
    "초반 잇달아 터지는 강세 사고에 보안"
@@ -6597,7 +6589,7 @@
    "코드 빅테크 너마저 제미나이4 구글 해킹당해"
   ]
  ],
- "last_run": "2026-12-30T16:14:43.499970+09:00",
+ "last_run": "2026-12-30T16:16:35.695924+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
