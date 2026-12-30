@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.heraldcorp.com/article/10982956",
-  "https://zdnet.co.kr/view/?no=20261229131353",
-  "https://sateconomy.co.kr/news/view/1065580208828498",
-  "https://biz.chosun.com/stock/finance/2026/12/29/EZC4ZKLSMZFEXHKQK5RLUVA6WY/",
-  "https://www.dailian.co.kr/news/view/1733189/?sc=Naver",
-  "https://www.globalepic.co.kr/view.php?ud=20261229131755720148439a4874_29",
   "https://www.sentv.co.kr/article/view/sentv202612290074",
   "https://www.wolyo.co.kr/news/articleView.html?idxno=322884",
   "https://www.busan.com/view/busan/view.php?code=2026122913221693956",
@@ -2999,15 +2993,15 @@
   "https://www.sidae.com/article/2026123008514998501",
   "https://it.chosun.com/news/articleView.html?idxno=3000000004431",
   "https://www.hankyung.com/article/2026123001626",
-  "http://coinreaders.com/281943"
+  "http://coinreaders.com/281943",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451836",
+  "https://www.newspim.com/news/view/20261230000256",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=10186",
+  "http://www.kdfnews.com/news/articleView.html?idxno=192910",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=301759",
+  "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045916"
  ],
  "seen_titles": [
-  "경영난시달리는알뜰폰사업자...전파사용료90%까지감면",
-  "KAIST,자율주행AI로엔비디아국제대회혁신상수상",
-  "삼성갤럭시16년째브랜드1위…바디프랜드·코웨이나란히상승",
-  "금융권해킹위협실시간공유한다…금감원,통합관제시스템고도화",
-  "대한의사협회홈페이지해킹…회원면허·학력·근무정보등유출",
-  "이통3사,AI로새해트래픽폭증대비한다",
   "오뚜기도뚫렸다…콜센터솔루션업체해킹에고객정보유출",
   "오뚜기고객개인정보1621건유출...콜센터대행업체서버해킹",
   "\"폭염에휴가철바뀌나\"9월생활인구26%↑,8월보다증가폭높아",
@@ -6001,7 +5995,13 @@
   "안랩,로봇해킹차단하는전용보안제품출시",
   "'명탐정코난'출판사日쇼가쿠칸해킹…228만명유출",
   "연말까지해킹악재…구글AI기술탈취에보안주'불기둥'",
-  "클라우드플레어AI해킹대응팀호출3,000%급증"
+  "클라우드플레어AI해킹대응팀호출3,000%급증",
+  "'마지막거래일'코스피,1%대하락출발…美증시약보합부담",
+  "[특징주]삼성전자·SK하이닉스,美반도체주약세여파에3%대하락",
+  "노태문144억·곽노정91억자사주취득…전문경영인1·2위",
+  "LG유플러스,'천원의사랑'으로이웃일상회복지원",
+  "[송년뉴스④]시스코·엔비디아,차세대옵티컬모듈·AI팩토리로의기...",
+  "제약사해킹잇따르는데…기술유출대응논의서빠진제약·바이오"
  ],
  "recent_sigs": [
   [
@@ -6495,9 +6495,17 @@
   [
    "2026-12-30T09:30:41.483180+09:00",
    "대응팀 클라우드플레어 호출 급증"
+  ],
+  [
+   "2026-12-30T09:32:21.907901+09:00",
+   "시스코 팩토리로 옵티컬 차세대 의기 모듈"
+  ],
+  [
+   "2026-12-30T09:32:21.907901+09:00",
+   "빠진 대응 바이오 잇따르는데 기술유출 논의서 제약사 제약"
   ]
  ],
- "last_run": "2026-12-30T09:31:06.682963+09:00",
+ "last_run": "2026-12-30T09:32:40.770204+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
