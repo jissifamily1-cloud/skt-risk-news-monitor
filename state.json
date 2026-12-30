@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.todayeconomic.com/news/article.html?no=33505",
-  "https://www.ddaily.co.kr/page/view/2026122917043931304",
-  "https://www.newsis.com/view/NISX20261229_0003928278",
-  "https://www.newspim.com/news/view/20261229001090",
   "https://biz.heraldcorp.com/article/10983354",
   "https://www.hankyung.com/article/2026122991611",
   "https://www.gukjenews.com/news/articleView.html?idxno=3795807",
@@ -2999,13 +2995,13 @@
   "https://biz.heraldcorp.com/article/10984288",
   "https://www.busan.com/view/busan/view.php?code=2026123012401763718",
   "https://www.etnews.com/20261230000337",
-  "https://www.sidae.com/article/2026123013594812787"
+  "https://www.sidae.com/article/2026123013594812787",
+  "https://www.mk.co.kr/article/12246022",
+  "https://www.m-i.kr/news/articleView.html?idxno=2036920",
+  "https://www.jemin.com/news/articleView.html?idxno=856285",
+  "https://www.sisajournal.com/news/articleView.html?idxno=399221"
  ],
  "seen_titles": [
-  "\"일하는방식바꾼다\"…삼성전자,첫업무용AI에이전트'스피카'도입",
-  "SK텔레콤,새해첫날문자13배·통화4배급증예상…AI로통신망관리",
-  "AI해킹시대,책임은기업에만?…국회서국가방어체계재편요구(종합...",
-  "정부,네이버·카카오·NHN등해킹피해클라우드기업현장점검추진...",
   "에이피알,협력사해킹에고객정보유출여부조사",
   "iM금융,AX·자금시장에외부전문가영입…주요계열사대표유임",
   "국내30대그룹대거교체…벽산·동양등20곳밀려나",
@@ -6001,7 +5997,11 @@
   "에프알텍,97억규모중계기공급계약",
   "유료OTT이용자절반은‘남의계정’",
   "박성훈마이닝오천대표“AI가AI를낳는시대연다”…자가진화형AI...",
-  "수출1조달러재계,새해화두는반도체다음먹거리"
+  "수출1조달러재계,새해화두는반도체다음먹거리",
+  "‘비만치료제시장겨냥’인바디,JP모건헬스케어컨퍼런스참석",
+  "LG유플러스임직원,취약계층에기부…올해총4000만원",
+  "브로드컴,오라클에157억달러금융지원설…오픈AI맞춤형반도체공급...",
+  "정점식\"일몰법폐기유도하고책임은야당에…뻔뻔한나몰라라정권\""
  ],
  "recent_sigs": [
   [
@@ -6615,9 +6615,13 @@
   [
    "2026-12-30T14:52:20.005857+09:00",
    "부진에 먹거리 지키던 내수 안전 보안 덮쳤다 고민 식품사들 해킹까지"
+  ],
+  [
+   "2026-12-30T14:56:17.534623+09:00",
+   "금융지원설 맞춤형 브로드컴 공급 반도체 달러 157억 오라클에"
   ]
  ],
- "last_run": "2026-12-30T14:54:34.683977+09:00",
+ "last_run": "2026-12-30T14:56:35.575122+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
