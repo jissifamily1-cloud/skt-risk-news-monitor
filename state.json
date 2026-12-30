@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.irobotnews.com/news/articleView.html?idxno=50288",
-  "https://biz.sbs.co.kr/article_hub/20000355157?division=NAVER",
-  "https://imnews.imbc.com/news/2026/world/article/10003037_36925.html",
-  "https://www.hankyung.com/article/202612213246i",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=308938",
-  "https://view.asiae.co.kr/article/2026122709045095545",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750022.html",
-  "https://www.hellot.net/news/article.html?no=117394",
   "https://www.kmib.co.kr/article/20261222500656",
   "https://www.g-enews.com/view.php?ud=202612261053584887906806b77b_1",
   "https://www.tokenpost.kr/news/insights/460658",
@@ -2999,17 +2991,17 @@
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752048",
   "https://www.news1.kr/it-science/cc-newmedia/6403597",
   "https://www.fnnews.com/news/202612301815571092",
-  "https://www.news1.kr/it-science/cc-newmedia/6403445"
+  "https://www.news1.kr/it-science/cc-newmedia/6403445",
+  "https://www.fnnews.com/news/202612301817170189",
+  "https://www.jemin.com/news/articleView.html?idxno=856322",
+  "https://www.bloter.net/news/articleView.html?idxno=682873",
+  "https://www.mediaus.co.kr/news/articleView.html?idxno=319882",
+  "https://www.dailian.co.kr/news/view/1734060/?sc=Naver",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050365.html",
+  "https://www.mt.co.kr/tech/2026/12/30/2026123017372021154",
+  "https://www.jemin.com/news/articleView.html?idxno=856331"
  ],
  "seen_titles": [
-  "오픈AI사장\"AI코드도개발자책임…정부·민간안보표준마련해야\"",
-  "오픈AI사장\"AI가생성한코드도개발자책임\"",
-  "‘AI둠스데이’대비하는실리콘밸리...현금·총·벙커이어‘로봇군...",
-  "\"AI코드개발자책임…정부·민간안보표준시급\"....오픈AI사장",
-  "오픈AI사장\"내년상장가장유력\"…챗GPT주간이용자12억명",
-  "오픈AI\"정부·기업공동안보표준시급\"…AI산업판바뀐다",
-  "[2026연말결산]올해로봇신문독자가가장많이읽은기사TOP10",
-  "AI재앙대비?…억만장자들잇따라벙커,대피소짓는다",
   "기하급수적'자기개선'‥당겨진인류멸망시계[분석이뉴스]",
   "올해의인물뽑히면안되는데…'타임지의저주'피해갈수있을까?",
   "새해첫토요일사장단소집한이재용…만찬메뉴는'미래먹거리'",
@@ -6001,7 +5993,15 @@
   "[속보]방미통위,유진그룹YTN최대주주승인처분취소",
   "[속보]방미통위,YTN최다액출자자변경승인직권취소…3대2의결",
   "간큰서학개미…SOXL다시폭풍매수",
-  "'닫기'눌러도안사라지는광고…방미통위,17개사업자시정명령"
+  "'닫기'눌러도안사라지는광고…방미통위,17개사업자시정명령",
+  "글로벌M&A,AI열풍에역대두번째호황",
+  "제주창조경제혁신센터바이오·콘텐츠스타트업2곳투자",
+  "4.6조'프론티어AI',오픈소스대신'빗장'…최상위모델'비공개'",
+  "티빙,개인연계정보유출에도안전조치방치'과태료'",
+  "[속보]방미통위,YTN최다액출자자유진이엔티변경승인취소",
+  "[속보]방미통위,유진이엔티YTN최대주주변경승인취소",
+  "[속보]방미통위,前정부YTN최다액출자자변경승인취소결정",
+  "[책마을]60년성장공식의끝…대한민국의다음길은"
  ],
  "recent_sigs": [
   [
@@ -6655,9 +6655,13 @@
   [
    "2026-12-30T18:18:33.138642+09:00",
    "닫기 시정명령 17개 사라지는 사업자 눌러도 광고"
+  ],
+  [
+   "2026-12-30T18:20:29.072558+09:00",
+   "성장 공식의 다음 60년 대한민국의 길은"
   ]
  ],
- "last_run": "2026-12-30T18:18:57.676296+09:00",
+ "last_run": "2026-12-30T18:20:49.517949+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
