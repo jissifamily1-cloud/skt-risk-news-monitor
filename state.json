@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newspim.com/news/view/20261229000777",
-  "https://www.etnews.com/20261229000144",
-  "https://www.bloter.net/news/articleView.html?idxno=682671",
-  "https://www.donga.com/news/It/article/all/20261229/135283069/1",
-  "https://www.g-enews.com/view.php?ud=202612291553256028638475ab2b_1",
   "https://www.dailian.co.kr/news/view/1733325/?sc=Naver",
   "https://www.newsis.com/view/NISX20261229_0003927984",
   "https://www.ytn.co.kr/_ln/0104_202612291559519914",
@@ -2999,14 +2994,14 @@
   "https://www.kbsm.net/news/view.php?idx=547917",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726342",
   "https://www.ajunews.com/view/20261230113848760",
-  "https://www.news1.kr/industry/sb-founded/6402988"
+  "https://www.news1.kr/industry/sb-founded/6402988",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3796482",
+  "https://www.kjdaily.com/article.php?aid=1798599250696732276",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751825",
+  "https://biz.sbs.co.kr/article_hub/20000355842?division=NAVER",
+  "https://www.news1.kr/it-science/security-hacking/6402949"
  ],
  "seen_titles": [
-  "[현장에서]'확인'버튼은누가,어디에다는가",
-  "[기고]'옆방AI'로는살아남지못한다",
-  "NHN해킹신고날보안인증연장한정부…사후점검도손놨다",
-  "가상도로3만번달린KAISTAI,엔비디아대회혁신상",
-  "AI가해킹하고가전노린다…국정원“내년자율형사이버위협현실화...",
   "팔도고객센터외부서버해킹…전화번호225개유출",
   "국정원\"내년자율해킹AI확산전망…연쇄피해우려커져\"",
   "AI해킹에뚫린중국금융망...결제통제·보안투자강화",
@@ -6001,7 +5996,12 @@
   "[시론]AI아포칼립스",
   "1000억달러몰린로봇·피지컬AI…수익성시험대",
   "[2026교육계연말결산]'수시먹통·AI커닝·대학가총궐기'까지…대입...",
-  "주민번호·여권·상담내역까지털렸다…노란우산,개인정보유출범위..."
+  "주민번호·여권·상담내역까지털렸다…노란우산,개인정보유출범위...",
+  "창원제5대시정6개월,막힌현안해결미래성장기반마련",
+  "속슬(SOXL)순매수·속스(SOXS)순매도…반도체주8종목매도우위",
+  "네오위즈‘피망’회원5만7천명정보유출…“신고지연”",
+  "해커에'제미나이'코드뺏긴구글…FBI수사착수",
+  "LGCNS해킹조사중추가침해…투썸개인정보유출등피해확산"
  ],
  "recent_sigs": [
   [
@@ -6753,7 +6753,7 @@
    "독주 흔들리나 속도 빅테크 독립"
   ]
  ],
- "last_run": "2026-12-30T11:56:33.932114+09:00",
+ "last_run": "2026-12-30T11:58:38.003229+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
