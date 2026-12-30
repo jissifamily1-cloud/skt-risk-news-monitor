@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ppss.kr/news/articleView.html?idxno=329202",
-  "https://magazine.hankyung.com/business/article/202612300475b",
-  "http://www.nongaek.com/news/articleView.html?idxno=98085",
-  "https://www.hankyung.com/article/202612300439i",
-  "https://www.edaily.co.kr/News/Read?newsId=02978246645683768&mediaCodeNo=257",
-  "https://www.wsobi.com/news/articleView.html?idxno=400991",
-  "https://www.munhwa.com/article/11642231",
   "https://www.datanet.co.kr/news/articleView.html?idxno=301778",
   "https://www.industrynews.co.kr/news/articleView.html?idxno=92513",
   "http://www.4th.kr/news/articleView.html?idxno=2125194",
@@ -2999,16 +2992,16 @@
   "https://www.ajunews.com/view/20261231080703791",
   "https://www.jasm.co.kr/news/view/329570/?sc=Naver",
   "https://www.theguru.co.kr/news/article.html?no=111745",
-  "https://www.newsway.co.kr/news/view?ud=2026123014574314429"
+  "https://www.newsway.co.kr/news/view?ud=2026123014574314429",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899600",
+  "http://www.bizwnews.com/news/articleView.html?idxno=157074",
+  "http://www.newsprime.co.kr/news/article.html?no=761386",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=892557",
+  "https://www.insightkorea.co.kr/news/articleView.html?idxno=262560",
+  "https://www.sedaily.com/article/20132938",
+  "https://www.cstimes.com/news/articleView.html?idxno=733952"
  ],
  "seen_titles": [
-  "LG유플러스,임직원기부로취약계층에4000만원지원",
-  "LG유플러스,천원의사랑으로이웃에4000만원지원",
-  "국회방송,지역문화토크쇼'우리동네최고'내년1월4일첫방송",
-  "LG유플러스,임직원들'천원의사랑'으로모은4,000만원...이웃에온기...",
-  "[기고]‘모두의AI’에모두가없다",
-  "단꿈e,안현정초등과학오픈…\"아는과학에서설명하는과학으로\"",
-  "호반그룹,아파트커뮤니티에AI조리로봇도입실증…사흘간400인분...",
   "최태원\"수출1조달러성과,AI·인재에재투자\"…성장사다리복원주문",
   "[biz똑똑]'삼전닉스'전문경영인자사주1·2위...노태문144억·곽노정...",
   "머스크·올트먼·저커버그,같은날의회선다…AI거물5명첫동반증...",
@@ -6001,7 +5994,14 @@
   "문체부,국악·전통문화·관광등공공데이터19종개방",
   "수조들인구글AI'설계도'...제미나이2개모델코드해킹",
   "이모션글로벌,'외국인눈높이'UX로iF·웹어워드연이어수상",
-  "새로운판매채널인가경쟁자인가···유통가'AI딜레마'"
+  "새로운판매채널인가경쟁자인가···유통가'AI딜레마'",
+  "[박승룡칼럼]AI는감옥에가지않는다",
+  "[신년사]김정진한국신약개발연구조합이사장\"위기를기회로…산업구...",
+  "[해외시황]뉴욕증시,연준추가긴축·AI불확실성에'하락'…나스닥0...",
+  "'삼전닉스,'내년영업익1000조전망...주가전망은'극과극'",
+  "삼성파운드리점유율5.4%로↓…'1위'TSMC와격차더벌어지나",
+  "4000→9000→5000혼돈의증시…올해상승률1위ETF는?[줍줍리포트]",
+  "하나은행인니법인서14억원이상거래…해킹가능성조사"
  ],
  "recent_sigs": [
   [
@@ -6379,9 +6379,13 @@
   [
    "2026-12-31T08:18:19.098393+09:00",
    "수요 사이버 PQC 보안 종합대책 모의해킹 다중인증"
+  ],
+  [
+   "2026-12-31T08:26:21.340812+09:00",
+   "하나은행 가능성 인니법인서 이상거래 14억원 조사"
   ]
  ],
- "last_run": "2026-12-31T08:24:36.880602+09:00",
+ "last_run": "2026-12-31T08:26:41.384285+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
