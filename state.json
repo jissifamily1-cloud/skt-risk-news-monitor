@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.starnewskorea.com/sports/2026/12/30/2026123010191310390",
-  "https://www.it-b.co.kr/news/articleView.html?idxno=91323",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509917",
-  "https://www.irobotnews.com/news/articleView.html?idxno=50350",
-  "https://www.edaily.co.kr/News/Read?newsId=01397286645683112&mediaCodeNo=257",
   "https://www.newsis.com/view/NISX20261224_0003922986",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612300922354390262",
   "http://www.newskr.kr/news/articleView.html?idxno=109405",
@@ -2999,14 +2994,14 @@
   "https://www.ytn.co.kr/_ln/0104_202612310807031615",
   "https://www.junggi.co.kr/news/articleView.html?idxno=39114",
   "https://www.m-economynews.com/news/article.html?no=74983",
-  "https://www.hankyung.com/article/2026123125526"
+  "https://www.hankyung.com/article/2026123125526",
+  "http://www.osen.co.kr/article/G1112930338",
+  "http://www.joseilbo.com/news/news_read.php?uid=582908&class=53",
+  "https://biz.sbs.co.kr/article_hub/20000356035?division=NAVER",
+  "http://www.4th.kr/news/articleView.html?idxno=2125279",
+  "http://www.breaknews.com/1265747"
  ],
  "seen_titles": [
-  "호반그룹,아파트커뮤니티시설내AI조리로봇시범운영",
-  "[송년뉴스⑧]빅테크AI인프라투자확대···클라우드성장속투자...",
-  "네오위즈'피망'해킹피해…회원5만7000명정보유출",
-  "구글'제미나이'코드해킹으로유출⋯美FBI수사",
-  "구글도해킹에뚫렸다…최신AI모델'제미나이4'코드유출",
   "우리은행,정보유출12시간전공격탐지…서비스중단까지는'40시간'",
   "'SNLMZ오피스'배우김아영,2027년첫소노홈경기뜬다!2일부산KCC전...",
   "사이클해커스,셀사부온라인판매무료특강개최…상품소싱·등록과...",
@@ -6001,7 +5996,12 @@
   "\"스페이스X,앤트로픽AI도용했다가적발\"...머스크,\"쓰레기신문\"해...",
   "[잠든사이월가]연준'추가인상'의사록공개에다우5만선아래로",
   "구글이어앤트로픽도해킹표적...AI기술탈취우려에사이버보안주...",
-  "날로대담해지는'데이터납치·감금'…\"해킹공포에보안株뜬다\""
+  "날로대담해지는'데이터납치·감금'…\"해킹공포에보안株뜬다\"",
+  "혹시나했는데,‘박어게인’끝내불발!100억+60억종신선언→“90트...",
+  "뉴욕증시,'금리인상·AI투자불안'사흘연속하락...다우5만선붕괴",
+  "올해상승률1위ETF는'사이버보안'…가장많이떨어진'곱버스'",
+  "구글제미나이해킹파문…AI핵심기술어디까지털렸나",
+  "국정원\"내년'자율해킹AI'국민일상까지위협힐것\"전망"
  ],
  "recent_sigs": [
   [
@@ -6367,9 +6367,13 @@
   [
    "2026-12-31T08:10:31.510222+09:00",
    "뜬다 납치 감금 데이터 공포에 보안 대담해지는 날로"
+  ],
+  [
+   "2026-12-31T08:14:20.501425+09:00",
+   "전망 국민 위협힐 자율해킹 일상까지 내년 국정원"
   ]
  ],
- "last_run": "2026-12-31T08:12:38.061887+09:00",
+ "last_run": "2026-12-31T08:14:34.541578+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
