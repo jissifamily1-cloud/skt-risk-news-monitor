@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.aitimes.com/news/articleView.html?idxno=218097",
-  "https://zdnet.co.kr/view/?no=20261204081942",
-  "https://www.aitimes.com/news/articleView.html?idxno=218078",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4447923",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720352",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720313",
@@ -2999,12 +2996,12 @@
   "http://www.4th.kr/news/articleView.html?idxno=2125268",
   "https://www.hani.co.kr/arti/society/media/1294395.html",
   "http://www.yonhapnewstv.co.kr/news/AKR20261230182800xIz",
-  "https://www.topdaily.kr/articles/113716"
+  "https://www.topdaily.kr/articles/113716",
+  "https://zdnet.co.kr/view/?no=20261230160546",
+  "https://www.mt.co.kr/tech/2026/12/30/2026123018060272963",
+  "https://www.irobotnews.com/news/articleView.html?idxno=50362"
  ],
  "seen_titles": [
-  "오픈AI\"학교총격범요청1800회거부\"…WSJ\"유해답변도수백건\"",
-  "앤트로픽CEO\"中도멈추면우리도AI개발멈추겠다\"선언",
-  "엔비디아·오픈AI,블루오리진에투자...우주데이터센터경쟁가세",
   "[12월7일]\"시키지않은연구까지했다\"...문제를푸는AI에서문제를찾...",
   "빌게이츠,美의회에AI정책7가지제안…\"입법서둘러야\"",
   "AI에이전트시대주도권잡는다…AWS가이끄는생태계대전환",
@@ -6001,7 +5998,10 @@
   "방미통위,유진그룹YTN인수승인취소…경영권향방촉각",
   "방미통위,YTN최대주주변경승인직권취소…유진법적대응예고",
   "방미통위,'연계정보1,323만건유출'티빙에과태료1,125만원",
-  "티빙,과태료1125만원…개보위제재향방은"
+  "티빙,과태료1125만원…개보위제재향방은",
+  "방미통위,티빙에연계정보관리개선명령",
+  "방미통위\"YTN최다액출자자변경취소\"…유진이엔티의결권제한",
+  "오픈AI인공지능'GPT-Ada',로봇손으로피아노연주"
  ],
  "recent_sigs": [
   [
@@ -6659,9 +6659,13 @@
   [
    "2026-12-30T18:28:25.810424+09:00",
    "피해 하원 총선정보 사이트도 잇따르는 프랑스"
+  ],
+  [
+   "2026-12-30T18:32:19.632914+09:00",
+   "Ada 손으로 피아노 GPT 인공지능 로봇 연주"
   ]
  ],
- "last_run": "2026-12-30T18:30:59.129504+09:00",
+ "last_run": "2026-12-30T18:32:35.087635+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
