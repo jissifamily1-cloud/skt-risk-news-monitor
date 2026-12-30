@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519154",
-  "https://www.polinews.co.kr/news/articleView.html?idxno=751920",
-  "https://www.huffingtonpost.kr/article/263359",
-  "https://www.newsworker.co.kr/news/articleView.html?idxno=522439",
-  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2433088",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=640025",
-  "http://www.rookie.co.kr/news/articleView.html?idxno=133522",
-  "https://www.etnews.com/20261230000189",
   "https://www.gosiweek.com/article/1065577415109586",
   "https://www.safetimes.co.kr/news/articleView.html?idxno=249091",
   "http://www.weeklytoday.com/news/articleView.html?idxno=807317",
@@ -2999,17 +2991,17 @@
   "https://www.news1.kr/world/usa-canada/6403849",
   "https://zdnet.co.kr/view/?no=20261231084934",
   "https://www.nbntv.co.kr/news/articleView.html?idxno=4029932",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519509"
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519509",
+  "https://www.newsis.com/view/NISX20261231_0003930580",
+  "https://www.newspim.com/news/view/20261231000096",
+  "https://www.sentv.co.kr/article/view/sentv202612310003",
+  "https://www.sentv.co.kr/article/view/sentv202612310005",
+  "https://www.news2day.co.kr/article/20261231500028",
+  "https://www.news2day.co.kr/article/20261231500030",
+  "https://kjmbc.co.kr/NewsArticle/1552750",
+  "https://www.itdaily.kr/news/articleView.html?idxno=244070"
  ],
  "seen_titles": [
-  "조인철\"자동차해킹은생명위협\"",
-  "“태어나서18세까지1인당4300만원”…저출산에파격지원책꺼낸대...",
-  "챗GPT·클로드등AI사칭공격1년새3배",
-  "[테크家]HBM⑥ㅣAI서버ASIC용HBM수요35배전망…HBM4E양산·주도...",
-  "삼성전자,CES2027서차세대오디세이게이밍모니터공개",
-  "삼성,'삼성청년SW·AI아카데미'서울캠퍼스에서수료식개최",
-  "보호예수공포비웃듯상한가…제논·인터엑스폭등랠리뒷면",
-  "\"아직축배의시간아니다\"…경제6단체장,신년사서다음성장해법주...",
   "미국민주당AI규제강화나서,올트먼·머스크등빅테크CEO5명2월9일...",
   "충남연구원,'방문자경제'전환제안...15개시군5개유형별전략제...",
   "SK텔레콤·LG유플러스,연말연시AI기반통신특별대책마련",
@@ -6001,7 +5993,15 @@
   "이란국영방송,솔레이마니7주기앞두고'트럼프암살'AI영상공개",
   "삼성SDS·LGCNS,한달새주가50%이상급등…AI보안·로봇수혜기대",
   "[2026유통결산㊦]'4조강남점'의환호와'홈플러스67곳'의비명…2...",
-  "이동철여신금융협회장\"'AI대리결제'인프라검증·공동기준마련\""
+  "이동철여신금융협회장\"'AI대리결제'인프라검증·공동기준마련\"",
+  "미국가안보국,인터넷상거래·통신암호위험경고",
+  "로보티즈,휴머노이드'AI사피엔스'고난도동작공개",
+  "뉴욕증시3거래일연속하락…다우5만선하회",
+  "사이버보안ETF89.71%상승…올해수익률1위",
+  "[2027신년사]이동철여신금융협회장\"스테이블코인·AI결제,새성장...",
+  "“AI해킹에내년보안투자확대…다중인증·모의해킹수요↑”<유안타...",
+  "<2026결산_반도체>'정치적운명'건호남반도체…숨가빴던6개월,갈...",
+  "방미통위,티빙에과태료1125만원…CI안전조치의무위반"
  ],
  "recent_sigs": [
   [
@@ -6431,9 +6431,17 @@
   [
    "2026-12-31T08:48:33.892651+09:00",
    "농축수산물 플랫폼 거래처 계좌번호 통장 계약정보 비굿 거래"
+  ],
+  [
+   "2026-12-31T08:54:18.250625+09:00",
+   "운명 반도체 정치적 6개월 가빴던 호남 2026결산"
+  ],
+  [
+   "2026-12-31T08:54:18.250625+09:00",
+   "위반 티빙에 안전조치 1125만 CI 의무 과태료"
   ]
  ],
- "last_run": "2026-12-31T08:52:34.219743+09:00",
+ "last_run": "2026-12-31T08:54:39.092588+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
