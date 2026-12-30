@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.goodnews1.com/news/articleView.html?idxno=468073",
-  "http://www.paxetv.com/news/articleView.html?idxno=290544",
-  "http://www.segyebiz.com/newsView/20261229514226?OutUrl=naver",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/29/2026122990206.html",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950284.html",
-  "https://news.bizwatch.co.kr/article/mobile/2026/12/29/0025",
   "https://www.ajunews.com/view/20261229163142520",
   "https://www.vegannews.co.kr/news/article.html?no=433023",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726033",
@@ -2999,15 +2993,15 @@
   "https://www.busan.com/view/busan/view.php?code=2026123013031483824",
   "https://www.naeil.com/news/read/614127",
   "http://www.worktoday.co.kr/news/articleView.html?idxno=94650",
-  "https://www.naeil.com/news/read/614149"
+  "https://www.naeil.com/news/read/614149",
+  "https://www.ajunews.com/view/20261228160528493",
+  "https://www.bloter.net/news/articleView.html?idxno=682788",
+  "https://www.ddaily.co.kr/page/view/2026123012522044388",
+  "https://www.econovill.com/news/articleView.html?idxno=762787",
+  "https://www.epnc.co.kr/news/articleView.html?idxno=411930",
+  "https://www.naeil.com/news/read/614123"
  ],
  "seen_titles": [
-  "(작성중)검색에서사라진뉴스…책임도보상도'사각지대'",
-  "[신년사]최태원대한상의회장\"수출성과,기술과사람에재투자…기...",
-  "‘심플리U+’로소비자경험혁신…LG유플러스,브랜드대상장관상수...",
-  "\"AI가소비자대신상품고르는시대\"…공정위,경쟁·소비자우려짚었...",
-  "인구줄어드는지역에사람이몰렸다…추석연휴에생활인구655만명...",
-  "\"AI로트래픽분산\"…이통3사,연말연시통신품질관리",
   "스타링크안테나뚫은대학생2명…스페이스X,신고당일수정",
   "매트릭스클라우드전화번호2만4000여건유출",
   "새로산PC가이상하다면…모니터연결·전원·발열·소음점검필요",
@@ -6001,7 +5995,13 @@
   "네이버·카카오등7개포털불공정면책약관시정",
   "듀오,주민번호수집중단…SKT,유심키암호화",
   "오픈AI,아이폰서iOS앱제작·미리보기지원…엑스코드없이테스트",
-  "오픈AI,험난한상장가도"
+  "오픈AI,험난한상장가도",
+  "[AI선도국가어워드]하성씨앤아이,SK그룹AI사업다수참여…'AI라이...",
+  "[유미의시선]\"속도늦추자더니\"…민낯드러낸빅3AI,보안·신뢰는'...",
+  "\"독과점우려가발목\"…네이버,AI·금융빅픽처흔들리나[IT클로즈업...",
+  "[반도체정산③]마이크론HBM완판·한미반도체반등…TC본더로묶인'...",
+  "이와이엘,양자보안반도체IP사업추진…나스닥상장사와기술공급...",
+  "젠슨황악재에엔비디아AI독주흔들"
  ],
  "recent_sigs": [
   [
@@ -6583,9 +6583,13 @@
   [
    "2026-12-30T13:06:19.195743+09:00",
    "험난한 가도 상장"
+  ],
+  [
+   "2026-12-30T13:08:20.190072+09:00",
+   "흔들 독주 젠슨 악재에"
   ]
  ],
- "last_run": "2026-12-30T13:06:42.729916+09:00",
+ "last_run": "2026-12-30T13:08:41.762898+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
