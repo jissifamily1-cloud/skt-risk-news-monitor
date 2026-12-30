@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.theguru.co.kr/news/article.html?no=110455",
-  "https://zdnet.co.kr/view/?no=20261202070852",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195551",
-  "https://zdnet.co.kr/view/?no=20261202045240",
   "https://zdnet.co.kr/view/?no=20261202044208",
   "http://www.metroseoul.co.kr/article/20261201500453",
   "https://www.aitimes.com/news/articleView.html?idxno=217990",
@@ -2999,13 +2995,13 @@
   "https://www.munhwa.com/article/11642393",
   "https://www.obsnews.co.kr/news/articleView.html?idxno=1548843",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4451977",
-  "http://www.yonhapnewstv.co.kr/news/AKR20261230183353zWt"
+  "http://www.yonhapnewstv.co.kr/news/AKR20261230183353zWt",
+  "https://www.busan.com/view/busan/view.php?code=2026123018353044692",
+  "https://www.edaily.co.kr/News/Read?newsId=05139766645683768&mediaCodeNo=257",
+  "https://www.donga.com/news/Culture/article/all/20261230/135293415/2",
+  "https://www.newsworker.co.kr/news/articleView.html?idxno=522646"
  ],
  "seen_titles": [
-  "[월가톡톡]하루콜라5캔마신버핏…96세까지장수한비결은",
-  "일론머스크·샘알트먼화해했나…오픈AI,스페이스X에모델공급중단...",
-  "안전앞세우는앤트로픽…전연구원\"오히려AI경쟁부추긴다\"",
-  "\"AI가인류멸종시킨다\"…버니샌더스,국가적비상사태선포·개발중단...",
   "샘알트먼\"2027년AI,인류가본가장똑똑한존재될수도…새로운르...",
   "[AI는지금]오픈AI,AI패권경쟁에60조원태운다",
   "오픈AI,AI인프라투자확대에올해현금소진액450억달러전망",
@@ -6001,7 +5997,11 @@
   "[속보]방미통위,유진이엔티‘YTN최대주주’자격직권취소",
   "방미통위,유진그룹YTN최다액출자자변경승인직권취소",
   "하나은행인니법인서14억금융사고…비정상자금이체",
-  "프랑스하원·총선정보사이트도해킹피해"
+  "프랑스하원·총선정보사이트도해킹피해",
+  "방미통위,유진의YTN최대주주승인취소",
+  "방미통위,YTN최다액출자자변경승인취소",
+  "[속보]방미통위,윤석열정부YTN민영화결정뒤집었다",
+  "전남광주통합특별시의회,'교통망·정주여건혁신'...2027년선제대응"
  ],
  "recent_sigs": [
   [
@@ -6659,9 +6659,13 @@
   [
    "2026-12-30T18:34:20.509191+09:00",
    "YTN 유진그룹 최다액출자자 변경승인 직권취소"
+  ],
+  [
+   "2026-12-30T18:38:19.977843+09:00",
+   "2027년 혁신 전남광주통합특별시의회 선제 대응 교통망 정주여건"
   ]
  ],
- "last_run": "2026-12-30T18:36:37.178410+09:00",
+ "last_run": "2026-12-30T18:38:38.591367+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
