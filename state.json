@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261230050200091?input=1195m",
-  "https://www.ilovepc.co.kr/news/articleView.html?idxno=61815",
-  "http://www.iminju.net/news/articleView.html?idxno=174836",
   "http://www.srtimes.kr/news/articleView.html?idxno=221641",
   "https://www.segye.com/newsView/20261230504137?OutUrl=naver",
   "https://www.jasm.co.kr/news/view/329491/?sc=Naver",
@@ -2999,12 +2996,12 @@
   "https://www.newsis.com/view/NISX20261231_0003930400",
   "https://www.globale.co.kr/news/articleView.html?idxno=42561",
   "http://www.yonhapnewstv.co.kr/news/MYH20261231075203Uku",
-  "https://www.raonnews.com/news/article.html?no=64053"
+  "https://www.raonnews.com/news/article.html?no=64053",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16314681",
+  "https://www.newsis.com/view/NISX20261231_0003930386",
+  "https://www.dailybrief.co.kr/news/articleView.html?idxno=7738"
  ],
  "seen_titles": [
-  "[이슈직썰]구글도뚫렸다…최신AI모델2종코드유출",
-  "네오위즈피망해킹…클라우드접근키악용해개인정보유출,탈퇴회원...",
-  "제논,제나연계‘퍼스널에이전트’베타오픈…매주100명모집",
   "안랩,로봇전용보안솔루션출시",
   "구글제미나이코드털렸다…AI핵심기술도해커표적",
   "[2026결산]대작경쟁가속…서브컬처게임의블록버스터화⑧",
@@ -6001,7 +5998,10 @@
   "\"AI,사람이라면처벌될범죄도규제가없다\"-NYT사설",
   "뉴욕증시,AI칩경쟁·옵션수급에일제하락",
   "[3분증시]뉴욕증시,AI불확실성·금리우려에하락",
-  "홍콩,금융권AI해킹대응지침공개…AI에이전트권한제한권고"
+  "홍콩,금융권AI해킹대응지침공개…AI에이전트권한제한권고",
+  "수지'실조찬'·'신병더무비'개봉…한국영화관객10배급증",
+  "스페이스X,앤트로픽AI몰래활용해그록훈련…항의에프로젝트중단",
+  "[금융권해킹⑦]우리은행1.4만유출...정진완의'책임경영'시험대"
  ],
  "recent_sigs": [
   [
@@ -6335,9 +6335,13 @@
   [
    "2026-12-31T07:54:20.048937+09:00",
    "금융권 공개 지침 권고 에이전트 권한 제한 대응 홍콩"
+  ],
+  [
+   "2026-12-31T07:58:20.560487+09:00",
+   "책임경영 4만 유출 시험대 정진완의 우리은행"
   ]
  ],
- "last_run": "2026-12-31T07:56:33.235865+09:00",
+ "last_run": "2026-12-31T07:58:38.315854+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
