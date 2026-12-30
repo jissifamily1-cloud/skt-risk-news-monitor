@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=908532",
-  "https://www.seoulfn.com/news/articleView.html?idxno=647203",
-  "https://www.thefairnews.co.kr/news/articleView.html?idxno=99306",
   "https://www.greened.kr/news/articleView.html?idxno=359002",
   "https://www.ajunews.com/view/20261230092811999",
   "https://www.inthenews.co.kr/news/article.html?no=96530",
@@ -2999,12 +2996,12 @@
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097978",
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097948",
   "https://www.news1.kr/it-science/security-hacking/6396776",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097989"
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097989",
+  "https://www.news1.kr/finance/bank/6403503",
+  "https://www.newsway.co.kr/news/view?ud=2026122916362930865",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/10004343_37012.html"
  ],
  "seen_titles": [
-  "LGU+임직원,취약계층에4000만원지원…올해도‘천원의사랑’이어...",
-  "이강인축구그만두고가수데뷔한다고?…빅뱅뮤비찍더니스페인예능...",
-  "美빅테크CEO5명,AI안전성청문회선다",
   "'5W생성형AI'부터로봇양산기술까지…딥엑스,CES서꺼낼세장의카...",
   "[AI고속도로]AWS,최신GPU할인제외…기업AI비용커지나",
   "삼성전자,CES2027서오디세이게이밍모니터6종선보인다",
@@ -6001,7 +5998,10 @@
   "[2026년한국경제뒤흔든7대사건]부동산쏠림에제동,기업금융확대...",
   "[2026년한국경제뒤흔든7대사건]기준금리인하멈춘한은,하반기...",
   "금융권은AI해킹,클라우드는연쇄유출…공장까지멈춘2026년",
-  "[2026년한국경제뒤흔든7대사건]AI해킹에뚫린금융빗장…은행부..."
+  "[2026년한국경제뒤흔든7대사건]AI해킹에뚫린금융빗장…은행부...",
+  "[기자의눈]산은노조가이기고도잃은것",
+  "[CES프리뷰③]HBM넘어소캠2까지…삼성·SK,엔비디아수주전2라운드",
+  "1부오늘의주요뉴스"
  ],
  "recent_sigs": [
   [
@@ -6159,9 +6159,17 @@
   [
    "2026-12-31T06:04:19.661788+09:00",
    "뚫린 빗장 해킹에 은행부 금융"
+  ],
+  [
+   "2026-12-31T06:06:23.798472+09:00",
+   "2라운드 삼성 소캠2까지 넘어 HBM SK 수주전"
+  ],
+  [
+   "2026-12-31T06:06:23.798472+09:00",
+   "1부 오늘의 주요뉴스"
   ]
  ],
- "last_run": "2026-12-31T06:04:57.021836+09:00",
+ "last_run": "2026-12-31T06:06:43.333093+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
