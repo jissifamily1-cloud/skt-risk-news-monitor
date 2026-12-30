@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://star.ytn.co.kr/_sn/0117_202612300937261598",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726268",
-  "https://www.mk.co.kr/article/12245796",
-  "http://www.the-biz.co.kr/news/articleView.html?idxno=734349",
   "https://www.g-enews.com/view.php?ud=20261230093110213444093b5d4e_1",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726265",
   "https://www.fntoday.co.kr/news/articleView.html?idxno=412900",
@@ -2999,13 +2995,13 @@
   "https://view.asiae.co.kr/article/2026123106232715661",
   "https://www.fnnews.com/news/202612310619177433",
   "https://www.edaily.co.kr/News/Read?newsId=01623606645684096&mediaCodeNo=257",
-  "https://www.newsis.com/view/NISX20261231_0003930366"
+  "https://www.newsis.com/view/NISX20261231_0003930366",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004440",
+  "https://biz.sbs.co.kr/article_hub/20000356002?division=NAVER",
+  "https://www.econovill.com/news/articleView.html?idxno=762984",
+  "http://www.bizwnews.com/news/articleView.html?idxno=156809"
  ],
  "seen_titles": [
-  "삼성전자,2027년형'오디세이게이밍모니터'6종공개",
-  "[특징주]보안주연말'불기둥'…파라택시스이더리움'上'",
-  "[특징주]삼성SDS,로봇·사이버보안기대에5%급등",
-  "LG유플러스,임직원'천원의사랑'기부로취약계층에4000만원지원",
   "소니그룹,채용위탁사해킹으로최대8만8,202명정보유출",
   "'올해투자만139건'오픈AI부터로봇까지…엔비디아가점찍은AI기업들",
   "정경호,조기갱년기걸렸다?…'혹하는로맨스',1차티저공개",
@@ -6001,7 +5997,11 @@
   "[뉴욕증시]Fed추가긴축우려에사흘째하락…다우5만선붕괴",
   "[뉴욕증시]연준추가인상예고속사흘내리하락…엔비디아,2.5%↓",
   "머스크스페이스X,앤트로픽AI도용논란…접속차단에우회까지",
-  "뉴욕증시,기술주약세에하락…다우0.98%↓"
+  "뉴욕증시,기술주약세에하락…다우0.98%↓",
+  "휴대전화쓰는것보다비싼일시정지요금",
+  "오라클,브로드컴서대출받아오픈AI칩구매[외신헤드라인]",
+  "방미통위,유진의YTN최대주주승인직권취소…유진\"즉각소송\"",
+  "LG유플러스,연말연시통신량급증대비...'AI네트워크'비상운영"
  ],
  "recent_sigs": [
   [
@@ -6191,9 +6191,17 @@
   [
    "2026-12-31T06:26:19.596870+09:00",
    "연준 내리 사흘 인상 예고 하락 추가"
+  ],
+  [
+   "2026-12-31T06:30:35.269370+09:00",
+   "연말연시 LG유플러스 네트워크 비상운영 대비 급증 ~LGU 통신량"
+  ],
+  [
+   "2026-12-31T06:30:35.269370+09:00",
+   "오라클 오픈AI칩 대출받아 브로드컴서 구매"
   ]
  ],
- "last_run": "2026-12-31T06:28:36.829190+09:00",
+ "last_run": "2026-12-31T06:31:00.043473+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
