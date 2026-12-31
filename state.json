@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261228098700011?input=1195m",
   "https://www.joongang.co.kr/article/25491312",
   "https://zdnet.co.kr/view/?no=20261228133313",
   "http://www.newstomato.com/ReadNews.aspx?no=1325497&inflow=N",
@@ -2999,10 +2998,10 @@
   "https://www.yna.co.kr/view/AKR20261231148900007?input=1195m",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=197151",
   "https://www.mediapen.com/news/view/1148381",
-  "https://www.yna.co.kr/view/AKR20270101004751099?input=1195m"
+  "https://www.yna.co.kr/view/AKR20270101004751099?input=1195m",
+  "https://www.jemin.com/news/articleView.html?idxno=856655"
  ],
  "seen_titles": [
-  "[연합뉴스이시각헤드라인]-14:30",
   "개보위“AI에예약·쇼핑맡겨도개인정보유출책임은사업자에있어...",
   "김형연의원\"위탁개인정보,감독기준마련해야\"",
   "외주업체서샌고객정보…금융사관리·감독어디까지",
@@ -6001,7 +6000,8 @@
   "◇내일의경기(2·3일)",
   "[AI프리즘]\"2027년AI시장은끝이아닌전환기\"...4가지관전포인트",
   "[美증시특징주]앤트로픽급락…해킹·AI개발속도둔화론·경쟁격화...",
-  "美이란재공격가능성에…중재국카타르군주,트럼프와통화(종합)"
+  "美이란재공격가능성에…중재국카타르군주,트럼프와통화(종합)",
+  "AMD,AI반도체경쟁속기업가치재평가…엔비디아와엇갈린주가흐름"
  ],
  "recent_sigs": [
   [
@@ -6167,9 +6167,13 @@
   [
    "2027-01-01T06:20:26.177302+09:00",
    "경쟁 앤트로픽 속도 AI개발 급락 격화 둔화론"
+  ],
+  [
+   "2027-01-01T06:24:19.027661+09:00",
+   "재평가 엔비디아와 반도체 주가 AMD 엇갈린 흐름 기업가치 경쟁"
   ]
  ],
- "last_run": "2027-01-01T06:22:43.366143+09:00",
+ "last_run": "2027-01-01T06:24:41.102365+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
