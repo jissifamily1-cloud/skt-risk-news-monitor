@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101150",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097978",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097948",
   "https://www.news1.kr/it-science/security-hacking/6396776",
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097989",
   "https://www.news1.kr/finance/bank/6403503",
@@ -2999,12 +2996,12 @@
   "https://www.getnews.co.kr/news/articleView.html?idxno=892665",
   "https://www.banronbodo.com/news/articleView.html?idxno=33632",
   "https://www.hankyung.com/article/2027010146247",
-  "https://zdnet.co.kr/view/?no=20270101073504"
+  "https://zdnet.co.kr/view/?no=20270101073504",
+  "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378774",
+  "https://www.daejonilbo.com/news/articleView.html?idxno=2324385",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519839"
  ],
  "seen_titles": [
-  "[2026년한국경제뒤흔든7대사건]9000뚫고4000대로…롤러코스터탄...",
-  "[2026년한국경제뒤흔든7대사건]부동산쏠림에제동,기업금융확대...",
-  "[2026년한국경제뒤흔든7대사건]기준금리인하멈춘한은,하반기...",
   "금융권은AI해킹,클라우드는연쇄유출…공장까지멈춘2026년",
   "[2026년한국경제뒤흔든7대사건]AI해킹에뚫린금융빗장…은행부...",
   "[기자의눈]산은노조가이기고도잃은것",
@@ -6001,7 +5998,10 @@
   "뉴욕증시,'산타랠리'없이마감…나흘연속하",
   "2027년미디어산업전망...주요관전포인트는?",
   "3대지수나흘연속하락마감…나스닥0.96%↓[뉴욕증시브리핑]",
-  "챗GPT에카드번호못넘긴다…일반·금융에이전트분리한결제표준가..."
+  "챗GPT에카드번호못넘긴다…일반·금융에이전트분리한결제표준가...",
+  "'고척·청라·잠실이어부산에돔구장완공되면'KBO리그절반인5개구...",
+  "세계부자1위는머스크…이재용95위로한국인유일100위권안착",
+  "엔비디아·마이크론에369억달러몰렸다…월가돈의방향은AI반도체"
  ],
  "recent_sigs": [
   [
@@ -6275,9 +6275,13 @@
   [
    "2027-01-01T07:52:14.878121+09:00",
    "주요 2027년 관전 포인트는 전망 미디어산업"
+  ],
+  [
+   "2027-01-01T07:58:15.054757+09:00",
+   "방향은 반도체 돈의 월가 369억달러 몰렸다 마이크론에"
   ]
  ],
- "last_run": "2027-01-01T07:56:33.030211+09:00",
+ "last_run": "2027-01-01T07:58:36.301914+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
