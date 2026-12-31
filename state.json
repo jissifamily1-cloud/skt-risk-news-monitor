@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.bloter.net/news/articleView.html?idxno=681494",
-  "https://news.bizwatch.co.kr/article/mobile/2026/12/14/0022",
-  "https://www.viva100.com/article/20261214500797",
-  "http://www.babytimes.co.kr/news/articleView.html?idxno=75235",
-  "http://www.newsdream.kr/news/articleView.html?idxno=125394",
-  "http://www.newsprime.co.kr/news/article.html?no=761254",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=640019",
-  "https://www.discoverynews.kr/news/articleView.html?idxno=1111210",
   "https://www.dizzotv.com/site/data/html_dir/2026/12/30/2026123080050.html",
   "https://www.ekn.kr/web/view.php?key=20261230021269443",
   "https://www.dizzotv.com/site/data/html_dir/2026/12/30/2026123080048.html",
@@ -2999,17 +2991,17 @@
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519099",
   "https://www.news1.kr/industry/distribution/6403940",
   "https://www.ddaily.co.kr/page/view/2026123108555838879",
-  "https://www.ziksir.com/news/articleView.html?idxno=159147"
+  "https://www.ziksir.com/news/articleView.html?idxno=159147",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3797377",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3797339",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=301738",
+  "https://www.ezyeconomy.com/news/articleView.html?idxno=243394",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=640025",
+  "http://www.ftoday.co.kr/news/articleView.html?idxno=373248",
+  "https://www.newsinside.kr/news/articleView.html?idxno=5083411",
+  "https://www.newspim.com/news/view/20261230001028"
  ],
  "seen_titles": [
-  "[산업계동향]삼성전자ㆍLG전자ㆍ고려아연(12.30)",
-  "삼성전자,내달4일차세대'오디세이게이밍모니터'6종공개",
-  "美국채금리,25년만에5%대서한해마감하나…국채수요위축에추...",
-  "[스타家]손흥민⑮ㅣ메가MGC커피와광고계약종료…A매치최다골·대...",
-  "참여연대\"방미통위,'전광훈알뜰폰'에면죄부\"…무슨얘기?",
-  "'천덕꾸러기'서'귀하신몸'으로…통신사도손내민AI비서'피클'",
-  "통신품질,주파수재할당까지좌우하나…시정명령미이행땐제외추진",
-  "AI안경열풍에도통신사들시큰둥한이유는?",
   "정부·이통3사6G청사진에4000만뿔난사용자“5G나제대로해라”",
   "삼성SDS,양자내성암호기술에로봇제어플랫폼공개예정에주도주가...",
   "호반그룹,아파트커뮤니티에AI조리로봇시범운영",
@@ -6001,7 +5993,15 @@
   "'열흘휴가'부터'영상신년사'까지…키워드로본삼성·SK·LG연말풍경",
   "KT알파쇼핑,새해건강관리특집전…10%할인·10%적립",
   "구글,2027년TPU생산량엔비디아수준근접전망…단일칩연산력'비...",
-  "[이슈직썰]구글이어앤트로픽도해킹표적…AI핵심기술보안비상"
+  "[이슈직썰]구글이어앤트로픽도해킹표적…AI핵심기술보안비상",
+  "새울원자력,간절곶새울파빌리온서신년운세뽑기...새해희망충전",
+  "고려아연·UNIST,해외그린수소국내도입최적화기술개발",
+  "[평가와전망:사이버보안]국가배후공격",
+  "[2026년10대뉴스]게임·e스포츠_GTA6출시부터붉은사막흥행까지…격...",
+  "[테크家]피클①ㅣ아임웹자사몰연동·1천억투자유치…AI에이전트...",
+  "이동철여신금융협회장\"디지털금융혁신,새성장기회\"[신년사]",
+  "SK텔레콤,AI기반네트워크운영으로연말연시통신품질관리",
+  "[AI프리뷰]31일KBL수원KT-고양소노전,'상대승률80%'KT,소노의4..."
  ],
  "recent_sigs": [
   [
@@ -6447,9 +6447,17 @@
   [
    "2026-12-31T08:58:20.813699+09:00",
    "근접 수준 2027년 TPU 단일 전망 생산량 연산력 구글"
+  ],
+  [
+   "2026-12-31T09:00:46.359284+09:00",
+   "~SKT 통신 관리 품질 기반 운영으로 연말연시 네트워크"
+  ],
+  [
+   "2026-12-31T09:00:46.359284+09:00",
+   "수원 소노의 KBL 소노전 31일 승률 고양 ~KT 상대"
   ]
  ],
- "last_run": "2026-12-31T08:58:42.194344+09:00",
+ "last_run": "2026-12-31T09:01:05.968482+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
