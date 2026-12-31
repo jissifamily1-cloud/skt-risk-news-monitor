@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752092",
-  "https://www.gqkorea.co.kr/2026/12/30/%eb%aa%a8%ed%97%98%ec%8b%ac-%ea%b0%95%ed%95%9c-%eb%82%a8%ec%9e%90%eb%a5%bc-%ec%9c%84%ed%95%9c-%ec%83%9d%ec%a1%b4%ec%9a%a9-%ec%8b%9c%ea%b3%84-9/",
-  "https://www.kado.net/news/articleView.html?idxno=2094818",
   "https://www.edaily.co.kr/News/Read?newsId=05280806645683768&mediaCodeNo=257",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=309647",
   "https://www.ekn.kr/web/view.php?key=20261230020239528",
@@ -2999,12 +2996,12 @@
   "http://www.thevaluenews.co.kr/news/view.php?idx=204945",
   "https://www.hankyung.com/article/2026123140531",
   "https://www.mediatoday.co.kr/news/articleView.html?idxno=339487",
-  "https://www.fnnews.com/news/202612311702164331"
+  "https://www.fnnews.com/news/202612311702164331",
+  "https://www.hankyung.com/article/2026123140761",
+  "https://www.boannews.com/news/articleView.html?idxno=148381",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=892641"
  ],
  "seen_titles": [
-  "공정위,포털‘정보유출면책’등불공정약관시정",
-  "모험심강한남자를위한,생존용시계9",
-  "[속보]방미통위,유진이엔티'YTN최대주주'변경승인직권취소",
   "방미통위,항소심선고전YTN최대주주승인취소…유진\"즉각가처분\"",
   "[분석]항소심앞둔직권취소…방미통위,유진이엔티YTN승인철회",
   "[2026증시결산]사상최고에서반토막까지…연간상승률22.9%",
@@ -6001,13 +5998,12 @@
   "[신년사]이동철여신금융협회장“2027년,미래성장동력·리스크관리...",
   "자율차해킹땐'CEO해임'법안논란",
   "3년만의YTN민영화승인취소,'민주당약탈'이라고?",
-  "KFC코리아,외부해킹에개인정보유출..전·현직임직원정보털려"
+  "KFC코리아,외부해킹에개인정보유출..전·현직임직원정보털려",
+  "AI,인간의존재이유를묻다",
+  "구글이어앤트로픽도해킹표적...아모데이CEO\"내년보안을최우선...",
+  "카카오,AI윤리기준새로짰다…자율에이전트통제강화"
  ],
  "recent_sigs": [
-  [
-   "2026-12-31T11:08:20.057325+09:00",
-   "정미년 재계 화두는 핵심 정용진 총수들 구광모"
-  ],
   [
    "2026-12-31T11:12:21.219131+09:00",
    "비활성화된 코어까지 CUDA 해제 봉인 GPU 살려냈다"
@@ -6479,9 +6475,17 @@
   [
    "2026-12-31T17:06:20.509352+09:00",
    "CEO 해임 논란 해킹땐 자율차 법안"
+  ],
+  [
+   "2026-12-31T17:10:26.938714+09:00",
+   "짰다 에이전트 기준 윤리 통제 강화 카카오 새로 자율"
+  ],
+  [
+   "2026-12-31T17:10:26.938714+09:00",
+   "인간의 묻다 존재 이유를"
   ]
  ],
- "last_run": "2026-12-31T17:08:32.925494+09:00",
+ "last_run": "2026-12-31T17:10:48.389755+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
