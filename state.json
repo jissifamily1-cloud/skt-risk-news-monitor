@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050264.html",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752074",
-  "https://www.kwnews.co.kr/article/20261230501858",
-  "https://www.khan.co.kr/article/202612301859001",
   "https://www.yna.co.kr/view/AKR20261230138653017?input=1195m",
   "https://biz.heraldcorp.com/article/10984239",
   "https://www.ddaily.co.kr/page/view/2026123018072345499",
@@ -2999,13 +2995,13 @@
   "https://www.ezyeconomy.com/news/articleView.html?idxno=243422",
   "https://www.newspim.com/news/view/20261231000752",
   "https://www.businesspost.co.kr/BP?command=article_view&num=455694",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726770"
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726770",
+  "https://biz.heraldcorp.com/article/10984618",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3797976",
+  "https://zdnet.co.kr/view/?no=20261231165946",
+  "https://www.koreatimes.com/article/11637390"
  ],
  "seen_titles": [
-  "방미통위,CI유출사고티빙에1125만원과태료부과",
-  "프랑스하원홈페이지해킹피해…접속불가상태",
-  "박정하,국민의힘‘2026국정감사공로의원’상패수상",
-  "방미통위,YTN민영화승인직권취소···유진이엔티법적대응예고",
   "방미통위'YTN최대주주'자격직권취소…유진,법적대응예고(종합)",
   "“우리는저능아”…저커버그영입29세AI천재의충격발언",
   "엘리스그룹,부산에전국첫산단엣지AI데이터센터구축…국산NPU14...",
@@ -6001,7 +5997,11 @@
   "[EZ시선]데스크칼럼_황정일/2027년,기업의경쟁력은성장의숫자가...",
   "깊이가다른글로벌투자정보GAM-맛보기편(12/31)",
   "[채널Who]올트먼·머스크·저커버그한자리에,AI규제는안전장치일까...",
-  "[데일리픽]2027년주목할코인…구글자체AI칩생산량'엔비디아급'"
+  "[데일리픽]2027년주목할코인…구글자체AI칩생산량'엔비디아급'",
+  "오늘로만료된공소청수사유예기간…檢수사권역사속으로",
+  "추경호대구광역시장,치킨무상제공한허정우대표부부에표창...시민...",
+  "안랩,로봇보안시장진출...'EPSforROS'출시",
+  "한국출입국사이트해킹…개인정보털려"
  ],
  "recent_sigs": [
   [
@@ -6479,9 +6479,13 @@
   [
    "2026-12-31T17:00:41.841875+09:00",
    "안전장치일까 저커버그 한자리에 규제는 머스크"
+  ],
+  [
+   "2026-12-31T17:02:18.190131+09:00",
+   "개인정보 출입국 한국 사이트 털려"
   ]
  ],
- "last_run": "2026-12-31T17:01:03.969653+09:00",
+ "last_run": "2026-12-31T17:02:37.433352+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
