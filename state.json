@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/it-science/general-science/6403227",
-  "https://view.asiae.co.kr/article/2026123015220312997",
-  "https://www.koit.co.kr/news/articleView.html?idxno=210726",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=908539",
   "https://www.etnews.com/20261230000267",
   "http://www.inews24.com/view/9993597",
@@ -2999,12 +2996,12 @@
   "https://view.asiae.co.kr/article/2026122919012525774",
   "https://www.hankyung.com/article/202612313346O",
   "https://ditoday.com/%eb%a7%a4%ec%8a%a4%ed%8b%b0%ec%a7%80-ai-%ea%b2%80%ec%83%89-%ec%b5%9c%ec%a0%81%ed%99%94-saas-geo-fix-%eb%a6%ac%eb%89%b4%ec%96%bc-%ec%98%a4%ed%94%88/",
-  "https://zdnet.co.kr/view/?no=20261231124344"
+  "https://zdnet.co.kr/view/?no=20261231124344",
+  "https://mhnse.com/news/articleView.html?idxno=1759902",
+  "https://www.dailyt.co.kr/article/view/dlt202612310007",
+  "https://www.g-enews.com/view.php?ud=202612311259123784153ddfb15a_1"
  ],
  "seen_titles": [
-  "한해마무리한국내증시⋯코스피5170선·코스닥770선서폐장",
-  "정부,4.6조쏟아'프론티어AI'승부수…내년7월주도기업선정",
-  "현빈,팬들과한층더가까워진다…'베리즈'오픈",
   "정부,내년GPU3.3만장푼다…중견기업도지원",
   "챗GPT·클로드잡을‘K-AI’만든다…정부4.6조,GPU8000장지원",
   "정부,내년4.6조출자해프런티어AI개발…GPU3만3000장배분",
@@ -6001,7 +5998,10 @@
   "법무부출입국홈페이지3곳해킹…외국인정보39만8000건노출",
   "흩어진해커톤정보한곳에…네이트,개발자플랫폼‘nPossible’출시",
   "매스티지,AI검색최적화SaaS‘GEOFIX’리뉴얼오픈",
-  "대규모해킹공격받은울워스…1월중온라인쇼핑재개"
+  "대규모해킹공격받은울워스…1월중온라인쇼핑재개",
+  "쥬만지아바타4인방…서울도심랜드마크게임판변신('쥬만지:오픈...",
+  "하나은행인도네시아법인서14억원대금융사고…해외금융망보안관리...",
+  "'AI해킹'이슈에한미보안주'들썩'…\"2027년이진짜시험대\""
  ],
  "recent_sigs": [
   [
@@ -6539,9 +6539,13 @@
   [
    "2026-12-31T13:12:20.379515+09:00",
    "대규모 온라인 재개 울워스 1월 공격 쇼핑 받은"
+  ],
+  [
+   "2026-12-31T13:14:16.213407+09:00",
+   "보안주 들썩 시험대 진짜 한미 이슈에 2027년이"
   ]
  ],
- "last_run": "2026-12-31T13:12:35.894707+09:00",
+ "last_run": "2026-12-31T13:14:38.227372+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
