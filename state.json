@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fnnews.com/news/202612301032416450",
-  "https://biz.heraldcorp.com/article/10983942",
-  "https://zdnet.co.kr/view/?no=20261230110236",
-  "http://www.dailypop.kr/news/articleView.html?idxno=106402",
-  "https://www.mhj21.com/news/articleView.html?idxno=255569",
-  "https://www.mt.co.kr/policy/2026/12/30/2026123009304961537",
-  "https://www.news1.kr/local/seoul/6402601",
-  "https://www.yna.co.kr/view/AKR20261230049700004?input=1195m",
-  "https://www.newspim.com/news/view/20261229000992",
   "https://www.thepublic.kr/news/articleView.html?idxno=333821",
   "http://www.stoo.com/article.php?aid=110603946592",
   "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172797",
@@ -2999,18 +2990,18 @@
   "https://it.chosun.com/news/articleView.html?idxno=3000000004546",
   "https://www.nbntv.co.kr/news/articleView.html?idxno=4029965",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612231643220480108314",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4452037"
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4452037",
+  "http://www.newsfc.co.kr/news/articleView.html?idxno=83526",
+  "http://www.engjournal.co.kr/news/articleView.html?idxno=4122",
+  "https://www.joongangenews.com/news/articleView.html?idxno=574454",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=70557",
+  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005995686",
+  "https://www.slist.kr/news/articleView.html?idxno=793870",
+  "https://www.seoulfn.com/news/articleView.html?idxno=647372",
+  "http://www.engjournal.co.kr/news/articleView.html?idxno=4123",
+  "https://www.etnews.com/20261231000014"
  ],
  "seen_titles": [
-  "강서구,전국지자체최초치매환자'보호자안심서비스'도입…24시간...",
-  "캄보디아사기범135명잡았다…올해경찰성과1위",
-  "\"아파트식당도로봇이조리\"···호반그룹,AI주거서비스실험",
-  "제주창조경제혁신센터·큐네스티,오픈이노베이션펀드2개사투자",
-  "판례에인용된법조문,사건당시법령으로확인…법제처데이터77만건...",
-  "노태문144억·정기선5978억…자사주취득액각각1위",
-  "\"삼성전자급락하자6억어치사더니\"...자사주올해만144억원어치불어...",
-  "SK이노E&S신사업겸직하는SK가스‘LNG전략통’",
-  "오픈AI·앤트로픽,출시일정맞추려AI안전기준완화의혹",
   "SK텔레콤,새해통신혼잡대비전국1280여곳점검",
   "SKT,연말연시AI기반네트워크운영\"통신집중관리\"",
   "서울명동·광화문전광판에'해치×쥬만지'…내년1월미디어아트협업",
@@ -6001,7 +5992,16 @@
   "구글이어앤트로픽도해킹표적…침입시도차단",
   "[2026금융결산]수장교체·AI해킹·금리3연속인상…'3중파고'맞...",
   "[더벨][오너와이사회]최태원은찬성,정지선은미행사…오너의표결법",
-  "[현장칼럼]CXMT명단제외라는불길한신호"
+  "[현장칼럼]CXMT명단제외라는불길한신호",
+  "삼성노태문·SK곽노정,전문경영인올해자사주신규취득1·2위",
+  "'건물속버려지는열의재활용'분산형복합수열에너지기술개발",
+  "\"내년AI가인간통제벗어난다\"…MSAI수장,2027년대형사고경고",
+  "이동철여신협회장\"응변창신'으로돌파...스테이블코인·AI결제선도\"",
+  "증시오늘'핫이슈'…\"다우지수'5만선붕괴'\"",
+  "반크,'모두의AI'재검증…동해표기개선에도김치中기원오류여전",
+  "엔비디아의존도낮추려21조원···오픈AI·오라클·브로드컴뭉쳤다",
+  "기존전용회선에양자암호통신적용…국산패킷전송장비상용화추진",
+  "구글,31일韓인앱결제수수료개편…업계“정부시정명령취지온전..."
  ],
  "recent_sigs": [
   [
@@ -6511,9 +6511,17 @@
   [
    "2026-12-31T09:30:36.435263+09:00",
    "불길한 신호 CXMT 제외라는 명단"
+  ],
+  [
+   "2026-12-31T09:32:17.700642+09:00",
+   "패킷 전송장비 상용화 전용회선에 적용 국산 양자암호통신 기존"
+  ],
+  [
+   "2026-12-31T09:32:17.700642+09:00",
+   "정부 개편 수수료 취지 시정명령 31일 온전 구글 인앱결제 업계"
   ]
  ],
- "last_run": "2026-12-31T09:30:58.685790+09:00",
+ "last_run": "2026-12-31T09:32:39.762445+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
