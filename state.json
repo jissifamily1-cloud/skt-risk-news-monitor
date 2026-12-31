@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.joongangenews.com/news/articleView.html?idxno=574228",
-  "https://it.donga.com/110290/",
-  "https://thetracker.co.kr/View.aspx?No=4380172",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1735426",
-  "http://www.lkp.news/news/articleView.html?idxno=87750",
-  "https://hbnpress.com/news/view/1065589658441079",
-  "https://www.fnnews.com/news/202612301408085774",
-  "https://www.ekn.kr/web/view.php?key=20261230028359381",
   "https://www.newsis.com/view/NISX20261230_0003929416",
   "https://www.newsis.com/view/NISX20261230_0003929548",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000101037",
@@ -2999,17 +2991,17 @@
   "https://biz.sbs.co.kr/article_hub/20000356069?division=NAVER",
   "https://www.news1.kr/it-science/internet-platform/6404245",
   "https://imnews.imbc.com/news/2026/politics/article/10004429_36911.html",
-  "https://www.wikitree.co.kr/articles/1187989"
+  "https://www.wikitree.co.kr/articles/1187989",
+  "https://www.yna.co.kr/view/PYH20261231062400013?input=1196m",
+  "https://ditoday.com/%ea%b3%b5%ea%b3%b5%ec%84%9c%eb%b9%84%ec%8a%a4%eb%8f%84-%ea%b3%a0%ea%b0%9d-%ec%9a%b0%ec%84%a0-%ed%95%9c%ea%b5%ad%ea%b4%80%ea%b4%91%ea%b3%b5%ec%82%ac%ec%9d%98-ai-%ec%b1%97%eb%b4%87-%ec%a0%9c20/",
+  "http://www.newstomato.com/ReadNews.aspx?no=1325828&inflow=N",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4452091",
+  "http://www.newsprime.co.kr/news/article.html?no=761426",
+  "http://www.newsfc.co.kr/news/articleView.html?idxno=83555",
+  "https://www.greened.kr/news/articleView.html?idxno=359143",
+  "https://biz.heraldcorp.com/article/10985208"
  ],
  "seen_titles": [
-  "가입자는늘었는데매출은뒷걸음…IPTV3사,수익모델한계봉착",
-  "[유노유농]'고등부대표팀통합운영전환'동탄베네핏U15대표팀...달...",
-  "대구광역시,공동주택13곳감사...위반314건·조치요구327건",
-  "김제앵커센터3년성과공유회…지역경영체상품18건개발",
-  "대구광역시,야간아스콘추가비용기준확정...내년부터적용",
-  "\"인간은너무어리석다\"…메타AI수장,비공개발언공개에사과",
-  "“검색으론못찾는단계별성장해법,전문가상담으로시행착오줄인...",
-  "폐쇄형AI에도안전지대없었다…구글제미나이4코드유출",
   "LG전자,그램에'AI에이전트'심는다…AIPC경쟁력강화",
   "eSSD·PMIC집중으로반등한파두…차세대'CXL스위치'개화시점촉각",
   "동원F&B·매일유업·오뚜기·팔도,식품업계개인정보유출사태확산",
@@ -6001,7 +5993,15 @@
   "월가의새해투자전략은?…2027년톱픽은'이것'",
   "구글이어앤트로픽도…AI모델노린해킹시도잇따라",
   "YTN최대주주승인취소에여야\"방송장악바로잡아\"·\"사법파괴\"",
-  "몰카사이트해킹한여성해커가한일...\"우리에게필요한영웅\"찬사"
+  "몰카사이트해킹한여성해커가한일...\"우리에게필요한영웅\"찬사",
+  "'우리나라AI니?'",
+  "\"공공서비스도고객우선\"한국관광공사의AI챗봇[제20회과학기술혁...",
+  "대웅제약신임개발본부장에임효영전유한양행부사장",
+  "S&P500선물,매파적FOMC의사록·AI불확실성에하락",
+  "[신년사]은행연합회장\"보안고도화…신사업발굴해야\"",
+  "올해'사이버보안'ETF가장많이올라…'곱버스'는하락률1위",
+  "하나은행인니법인14억비정상이체…\"지급정지·보험반영해손실산...",
+  "구글·앤트로픽까지…빅테크도예외없는해킹"
  ],
  "recent_sigs": [
   [
@@ -6715,9 +6715,13 @@
   [
    "2026-12-31T11:24:17.610842+09:00",
    "여성 찬사 우리에게 해킹한 필요한 해커가 영웅 몰카사이트"
+  ],
+  [
+   "2026-12-31T11:26:21.203645+09:00",
+   "앤트로픽까지 예외없는 구글 빅테크도"
   ]
  ],
- "last_run": "2026-12-31T11:24:39.041006+09:00",
+ "last_run": "2026-12-31T11:26:41.286015+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
