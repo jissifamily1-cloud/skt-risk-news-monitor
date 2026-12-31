@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "http://www.econonews.co.kr/news/articleView.html?idxno=448850",
-  "http://www.00news.co.kr/news/articleView.html?idxno=109121",
-  "https://www.etoday.co.kr/news/view/2666796",
-  "https://www.esgeconomy.com/news/articleView.html?idxno=17955",
-  "https://www.mt.co.kr/world/2026/12/30/2026123010302417558",
-  "http://www.queen.co.kr/news/articleView.html?idxno=468749",
-  "https://www.etoday.co.kr/news/view/2666831",
-  "https://www.boannews.com/news/articleView.html?idxno=148362",
-  "http://www.kdfnews.com/news/articleView.html?idxno=192928",
-  "https://www.mediapen.com/news/view/1147962",
   "https://www.etoday.co.kr/news/view/2659401",
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502588",
   "https://www.g-enews.com/view.php?ud=20261210065137698e250e8e188_1",
@@ -2999,19 +2989,19 @@
   "https://www.munhwa.com/article/11642457",
   "http://www.newsprime.co.kr/news/article.html?no=761391",
   "https://news.mtn.co.kr/article/2026123016574157237",
-  "https://www.dailysecu.com/news/articleView.html?idxno=210626"
+  "https://www.dailysecu.com/news/articleView.html?idxno=210626",
+  "https://www.news1.kr/it-science/cc-newmedia/6386285",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3797395",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3797295",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3797284",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726670",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725636",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725280",
+  "https://www.ekn.kr/web/view.php?key=20261218022005476",
+  "https://www.bloter.net/news/articleView.html?idxno=682670",
+  "https://www.jemin.com/news/articleView.html?idxno=856461"
  ],
  "seen_titles": [
-  "이대통령,순방중모두의AI홍보네차례...\"국가운명달린핵심정...",
-  "LG유플러스,'천원의사랑'으로이웃에온기…올해4000만원지원",
-  "이주영·김승우·고찬유...황금세대의등장?[KBL]",
-  "삼성전자,CES2027서2027년형'오디세이'게이밍모니터6종공개",
-  "로보티즈,CES2027서국산휴머노이드·액추에이터기술공개",
-  "[글로벌마켓리포트12월30일]",
-  "뉴욕증시,반도체주와기술주강세힘입어상승⋯엔비디아·AMD11%대급...",
-  "[공공뉴스-아듀2026]②경제·산업7대뉴스",
-  "BC카드도외부침입시도확인⋯영상수어상담서비스중단",
-  "노태문삼성전자대표,올해자사주144억원취득...전문경영인중1위",
   "알렉산더왕폭탄발언와중에…5대빅테크수장의회청문회",
   "우리은행,해킹징후알고도뚫렸다…서비스차단까지40시간\"늑장대응...",
   "[특징주]美이어국내보안주도급등⋯구글‘제미나이’해킹여파",
@@ -6001,7 +5991,17 @@
   "또미인계?…중국인女변호사,베이징주재美외교관포섭시도",
   "CI1323만건유출한티빙에과태료1125만원",
   "iM금융AX사령탑이상국전KTDS대표,'하이브리드뱅크'정조준",
-  "개인정보보호인증받은RISS도해킹…공공기관개인정보보호수준평가..."
+  "개인정보보호인증받은RISS도해킹…공공기관개인정보보호수준평가...",
+  "80만→20만…알뜰폰가입자순증1년새4분의1토막",
+  "울산동구,2027년첫공공심야약국운영…매일밤9시~자정",
+  "예산교육지원청,직원격려행복나눔행사…떡국떡·컵떡나눔",
+  "대전서구,외부재원171억7200만원확보…전년보다33.8%늘어",
+  "챗봇넘어신약개발…문샷AI,생명과학시장정조준",
+  "화면은제한,AI는함께…빅테크수장들의자녀육아법",
+  "\"AI상한선필요\"…샘알트먼,美연방감독기관신설제안",
+  "엔트로픽도신입줄였다…해고보다먼저닫히는채용문",
+  "개보위,공공부문개인정보보호강화…전담인력두배확충",
+  "오픈AI하드웨어수장\"반도체공장도배제안해\"…수직계열화시사"
  ],
  "recent_sigs": [
   [
@@ -6475,9 +6475,13 @@
   [
    "2026-12-31T09:04:18.573009+09:00",
    "보호수준 공공기관 개인정보보호 인증 RISS도 개인정보 받은 평가"
+  ],
+  [
+   "2026-12-31T09:06:19.482817+09:00",
+   "하드웨어 수직계열화 배제 수장 시사 반도체 공장도"
   ]
  ],
- "last_run": "2026-12-31T09:04:44.486831+09:00",
+ "last_run": "2026-12-31T09:06:38.253847+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
