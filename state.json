@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mydaily.co.kr/page/view/2026123015381583974",
-  "https://www.news1.kr/it-science/cc-newmedia/6402819",
-  "https://www.joongang.co.kr/article/25492106",
   "https://www.news1.kr/it-science/general-science/6403227",
   "https://view.asiae.co.kr/article/2026123015220312997",
   "https://www.koit.co.kr/news/articleView.html?idxno=210726",
@@ -2999,12 +2996,12 @@
   "https://www.naeil.com/news/read/614196",
   "https://www.pdjournal.com/news/articleView.html?idxno=90178",
   "https://biz.chosun.com/stock/stock_general/2026/12/31/5DJTB7PARRFTROI7JGZD7MMY7U/",
-  "https://view.asiae.co.kr/article/2026122919012525774"
+  "https://view.asiae.co.kr/article/2026122919012525774",
+  "https://www.hankyung.com/article/202612313346O",
+  "https://ditoday.com/%eb%a7%a4%ec%8a%a4%ed%8b%b0%ec%a7%80-ai-%ea%b2%80%ec%83%89-%ec%b5%9c%ec%a0%81%ed%99%94-saas-geo-fix-%eb%a6%ac%eb%89%b4%ec%96%bc-%ec%98%a4%ed%94%88/",
+  "https://zdnet.co.kr/view/?no=20261231124344"
  ],
  "seen_titles": [
-  "정부,4.6조출자해'프론티어AI'기업설립…GPU3.3만장푼다",
-  "정부,4.6조지원'프론티어AI'공공지분30%미만제한…독파모'투트...",
-  "정부,4.6조출자‘프론티어AI’시동…내년7월민관합작사출범",
   "한해마무리한국내증시⋯코스피5170선·코스닥770선서폐장",
   "정부,4.6조쏟아'프론티어AI'승부수…내년7월주도기업선정",
   "현빈,팬들과한층더가까워진다…'베리즈'오픈",
@@ -6001,7 +5998,10 @@
   "오라클,21조원빌려오픈AI자체칩산다",
   "결국해넘긴EBS사장임명...\"진정서검증,엄정·신속하게완료해야\"",
   "서학개미,12월엔앤트로픽가장많이샀다…SOXL은4위로‘뚝’",
-  "법무부출입국홈페이지3곳해킹…외국인정보39만8000건노출"
+  "법무부출입국홈페이지3곳해킹…외국인정보39만8000건노출",
+  "흩어진해커톤정보한곳에…네이트,개발자플랫폼‘nPossible’출시",
+  "매스티지,AI검색최적화SaaS‘GEOFIX’리뉴얼오픈",
+  "대규모해킹공격받은울워스…1월중온라인쇼핑재개"
  ],
  "recent_sigs": [
   [
@@ -6535,9 +6535,13 @@
   [
    "2026-12-31T13:08:27.566200+09:00",
    "검증 EBS 엄정 진정서 임명 신속하게 결국 완료해야 사장 넘긴"
+  ],
+  [
+   "2026-12-31T13:12:20.379515+09:00",
+   "대규모 온라인 재개 울워스 1월 공격 쇼핑 받은"
   ]
  ],
- "last_run": "2026-12-31T13:10:45.286522+09:00",
+ "last_run": "2026-12-31T13:12:35.894707+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
