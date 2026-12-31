@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261230_0003928900",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284951",
-  "https://www.the-today.com/news/articleView.html?idxno=95932",
-  "https://www.widedaily.com/news/articleView.html?idxno=307054",
-  "https://www.ddaily.co.kr/page/view/2026123010553641236",
-  "https://www.kfenews.co.kr/news/articleView.html?idxno=670929",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3796401",
-  "https://www.bloter.net/news/articleView.html?idxno=682782",
-  "https://www.seoul.co.kr/news/international/2026/12/30/20261230500099?wlog_tag3=naver",
-  "https://www.irobotnews.com/news/articleView.html?idxno=50356",
   "https://www.forbeskorea.co.kr/news/articleView.html?idxno=403164",
   "https://www.ngetnews.com/news/articleView.html?idxno=557557",
   "https://www.mk.co.kr/article/12245874",
@@ -2999,19 +2989,19 @@
   "https://www.wsobi.com/news/articleView.html?idxno=401038",
   "https://www.thepublic.kr/news/articleView.html?idxno=333975",
   "https://www.koreareport.co.kr/news/articleView.html?idxno=56611",
-  "https://www.dailian.co.kr/news/view/1734222/?sc=Naver"
+  "https://www.dailian.co.kr/news/view/1734222/?sc=Naver",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=455577",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16314775",
+  "https://biz.heraldcorp.com/article/10984889",
+  "https://www.lawissue.co.kr/view.php?ud=202612310914183700204ead0791_12",
+  "https://magazine.hankyung.com/business/article/202612237069b",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004171",
+  "https://www.ablenews.co.kr/news/articleView.html?idxno=235475",
+  "https://www.theguru.co.kr/news/article.html?no=111749",
+  "https://biz.sbs.co.kr/article_hub/20000356042?division=NAVER",
+  "https://www.kizmom.com/news/articleView.html?idxno=115004"
  ],
  "seen_titles": [
-  "페블러스,32억원투자유치···피지컬AI'데이터경쟁력'주목",
-  "[오늘증시]반도체떠난온기'2차전지'로…코스닥,폐장일에도강세",
-  "[SK최태원재산분할딜해부②]매각가한달전못박은'절묘한타이...",
-  "데이터센터짓는데빚까지동원…HD현대일렉트릭·효성중공업눈여겨봐...",
-  "대구시수성구,수성글로벌프렌즈3기해단식·수성빛예술제투어...9개...",
-  "예산군,'우리동네새단장'우수지자체…특별교부세5000만원확보",
-  "안랩,피지컬AI보안시장정조준…로봇주행경로조작막는다",
-  "[개장시황]코스피,반도체한파에1.49%하락개장해5,100선후퇴…코...",
-  "TSMC내년설비투자800억~850억달러전망…최대900억달러상향거론",
-  "E8,2027년'피지컬AI·보안AI'양대축으로사업확장본격화",
   "네오위즈,‘피망’회원번호·연계정보유출…5만7000명규모",
   "LG유플러스,'천원의사랑'4000만원지원",
   "김대권수성구청장,물가안정평가2년연속우수기관...특별교부세500...",
@@ -6001,7 +5991,17 @@
   "제약업계'제7회가산환경사랑어린이미술대회'개최·부사장4인인사...",
   "방미통위의YTN승인취소,법원판단앞둔성급한행정처분논란",
   "YTN인수승인직권취소…유진이엔티\"법적대응\"",
-  "AI에KTX예매맡긴다…KT이음큐브,교통까지생활속으로"
+  "AI에KTX예매맡긴다…KT이음큐브,교통까지생활속으로",
+  "[SK최태원재산분할딜해부②]SK주식매각가격한달전못박은'절...",
+  "티빙·웨이브,농구영신부터'무한상사'까지연말·신년라인업",
+  "대웅,부사장4인전진배치…임효영전유한양행본부장개발총괄영...",
+  "대웅그룹,부사장급4명인사…신약개발·생산·경영관리강화",
+  "2027년에주목되는AI응용전략[이지평의경제돋보기]",
+  "데이터센터이어원전도바다로…조선업계,부유식설비판넓힌다",
+  "[알기쉬운사이버범죄예방4]문자속인터넷주소를누르지마세요",
+  "내계좌는괜찮나…SC제일은행모회사SC은행,세계곳곳서서비스중단",
+  "이동철여신협회장\"스테이블코인업무근거마련…AI결제공동기준수...",
+  "올해AI·삼성그룹ETF웃고곱버스폭락…2027년유망ETF는?"
  ],
  "recent_sigs": [
   [
@@ -6497,7 +6497,7 @@
    "KTX 맡긴다 ~KT 교통까지 생활 AI에 속으로 이음큐브 예매"
   ]
  ],
- "last_run": "2026-12-31T09:16:38.382289+09:00",
+ "last_run": "2026-12-31T09:18:31.973256+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
