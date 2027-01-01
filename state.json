@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004557",
-  "https://www.datanet.co.kr/news/articleView.html?idxno=301797",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004562",
   "https://www.gukjenews.com/news/articleView.html?idxno=3797510",
   "https://www.yna.co.kr/view/AKR20261231056700009?input=1195m",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=309753",
@@ -2999,12 +2996,12 @@
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=900499",
   "https://www.ftimes.kr/news/articleView.html?idxno=42022",
   "https://view.asiae.co.kr/article/2027010115435017854",
-  "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190119.html"
+  "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190119.html",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3798647",
+  "https://nownews.seoul.co.kr/news/newsView.php?id=20270101601009&wlog_tag3=naver",
+  "http://www.bizwnews.com/news/articleView.html?idxno=156831"
  ],
  "seen_titles": [
-  "엔비디아가키운네오클라우드기업들…2027년자금난우려",
-  "[송년뉴스⑮]\"북한,시스템아닌사람'신뢰'해킹한다\"",
-  "[2027신년사]손보협회장\"재무부담·해킹위협커져…대응강화해야\"",
   "조상호세종시장,세종시법개정안처리촉구…\"지방재정공백막아야\"",
   "미국NSA\"암호체계전환시급\"또경고",
   "\"전산멈춰도3시간이면부활\"…NH농협은행,대통령표창",
@@ -6001,7 +5998,10 @@
   "연계정보1323만건유출티빙,안전조치1년넘게방치",
   "'원클럽맨동행계속'김민혁,KBOKT와4년최대20억계약도장",
   "'인간비하'메타AI수장사과했지만…\"불법녹음\"주장에비판역풍",
-  "LG유플러스,'Simply.U+'1주년고객초청행사…1170명참여"
+  "LG유플러스,'Simply.U+'1주년고객초청행사…1170명참여",
+  "새해첫날제주한림항덮친불길…홋줄끊긴화재어선'아찔'",
+  "중국의엔비디아?무어스레드신형그래픽카드‘MTTS180’공개[고든...",
+  "\"지난한해소비자가주목한카드는?…생활비할인부터AI구독까지\""
  ],
  "recent_sigs": [
   [
@@ -6375,9 +6375,17 @@
   [
    "2027-01-01T15:50:23.538871+09:00",
    "비판 사과했지만 주장에 불법녹음 역풍 메타 인간 수장 비하"
+  ],
+  [
+   "2027-01-01T15:54:14.418840+09:00",
+   "S180 중국의 고든 MTT 그래픽 카드 무어 공개 신형 스레드"
+  ],
+  [
+   "2027-01-01T15:54:14.418840+09:00",
+   "소비자가 지난 구독까지 카드는 할인부터 생활비 주목한"
   ]
  ],
- "last_run": "2027-01-01T15:52:30.517129+09:00",
+ "last_run": "2027-01-01T15:54:32.686464+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
