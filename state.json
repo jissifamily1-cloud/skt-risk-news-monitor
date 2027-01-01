@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sentv.co.kr/article/view/sentv202612310022",
-  "https://www.newsis.com/view/NISX20261231_0003930648",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004546",
   "https://www.nbntv.co.kr/news/articleView.html?idxno=4029965",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612231643220480108314",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4452037",
@@ -2999,12 +2996,12 @@
   "https://it.chosun.com/news/articleView.html?idxno=3000000004653",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010022&t=NN",
   "https://weekly.hankooki.com/news/articleView.html?idxno=7201621",
-  "https://www.fnnews.com/news/202701011049500401"
+  "https://www.fnnews.com/news/202701011049500401",
+  "https://www.yna.co.kr/view/AKR20270101035000017?input=1195m",
+  "https://www.econovill.com/news/articleView.html?idxno=763131",
+  "https://www.news1.kr/society/incident-accident/6405247"
  ],
  "seen_titles": [
-  "대웅·한미·녹십자이어삼진제약도해킹…제약업계보안비상",
-  "KTX예매도AI로…KT'이음큐브'서열차조회부터결제까지한번에",
-  "구글이어앤트로픽도해킹표적…침입시도차단",
   "[2026금융결산]수장교체·AI해킹·금리3연속인상…'3중파고'맞...",
   "[더벨][오너와이사회]최태원은찬성,정지선은미행사…오너의표결법",
   "[현장칼럼]CXMT명단제외라는불길한신호",
@@ -6001,7 +5998,10 @@
   "[2027신년사]30주년SK브로드밴드…김성수\"AI로사업구조혁신\"",
   "고점대비43%추락한엔비디아…월가가낙관하는이유",
   "[신년사2027]이민근안산시장\"반월·시화산단엔AI를…안산선철길위...",
-  "\"없던일로하기로했다\"MC몽,결혼하루앞두고파혼설...무슨일?"
+  "\"없던일로하기로했다\"MC몽,결혼하루앞두고파혼설...무슨일?",
+  "[신년사]정재헌SKT사장\"통신AX전환…AI사업화결실맺자\"",
+  "최태원SK회장\"하나의성취를또다른성장의동력으로\"",
+  "서울대메일유지보수업체해킹…이름·소속등개인정보유출"
  ],
  "recent_sigs": [
   [
@@ -6579,9 +6579,13 @@
   [
    "2027-01-01T11:06:14.836764+09:00",
    "월가가 대비 이유 추락한 고점 낙관하는"
+  ],
+  [
+   "2027-01-01T11:10:27.101431+09:00",
+   "유지보수 개인정보 서울대 이름 소속 유출 업체 메일"
   ]
  ],
- "last_run": "2027-01-01T11:08:47.509534+09:00",
+ "last_run": "2027-01-01T11:10:42.779248+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
