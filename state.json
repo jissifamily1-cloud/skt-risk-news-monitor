@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "http://www.srtimes.kr/news/articleView.html?idxno=220418",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=309691",
-  "https://www.tjb.co.kr/news05/bodo/view/id/107831",
-  "https://www.greened.kr/news/articleView.html?idxno=359131",
-  "https://game.donga.com/125804/",
-  "https://www.sidae.com/article/2026123108261972464",
-  "https://zdnet.co.kr/view/?no=20261230104059",
-  "https://www.etoday.co.kr/news/view/2667182",
-  "https://www.ntoday.co.kr/news/articleView.html?idxno=132087",
-  "https://www.dailian.co.kr/news/view/1734157/?sc=Naver",
-  "https://biz.heraldcorp.com/article/10984830",
   "https://biz.sbs.co.kr/article_hub/20000354113?division=NAVER",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723165",
   "https://biz.sbs.co.kr/article_hub/20000356028?division=NAVER",
@@ -2999,20 +2988,20 @@
   "http://www.worktoday.co.kr/news/articleView.html?idxno=94713",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=908867",
   "https://www.edaily.co.kr/News/Read?newsId=02046726648593456&mediaCodeNo=257",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004505"
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004505",
+  "https://www.mydaily.co.kr/page/view/2026123123524603081",
+  "https://zdnet.co.kr/view/?no=20270101080344",
+  "https://www.m-economynews.com/news/article.html?no=74986",
+  "https://www.ddaily.co.kr/page/view/2026123014314791262",
+  "https://zdnet.co.kr/view/?no=20270101084300",
+  "https://www.pointdaily.co.kr/news/articleView.html?idxno=331853",
+  "http://www.legaltimes.co.kr/news/articleView.html?idxno=97543",
+  "https://www.itdaily.kr/news/articleView.html?idxno=244083",
+  "http://www.inews24.com/view/9994152",
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000567074",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=900453"
  ],
  "seen_titles": [
-  "[2026게임결산]넥슨확률오류·위메이드매각등게임업계대형사건...",
-  "올해최고효자ETF'사이버보안'…중국ETF줄줄이부진",
-  "뉴욕증시3거래일연속하락…다우1%↓,5만선아래로",
-  "개인정보1323만건유출된티빙,과태료1125만원…건당1원도안돼",
-  "게임특화AI기업앵커노드,업스테이지와협약..게임제작AI고도화...",
-  "스페이스X,앤트로픽AI로그록훈련…들통나자프로젝트중단",
-  "테슬라이어샤오펑·니오도완성차자율주행반도체내재화속도↑",
-  "BNK證\"NAVER,내년자본회수관건…목표가30만원\"",
-  "[마켓펄스]\"금리더올려야\"…연준매파적기조에뉴욕증시휘청",
-  "구글AI코드털리더니엔트로픽도공격받아…실리콘밸리보안비상",
-  "“새해에건강챙기세요”홈쇼핑,건강·순금집중편성",
   "SK텔레콤이어LG유플러스도…車AI쟁탈전",
   "[2026결산②/통신]5G'단독모드'시대...수익모델고도화숙제로",
   "뉴욕증시,AI규제·추가긴축우려에사흘째하락[굿모닝마켓]",
@@ -6001,7 +5990,18 @@
   "최태원SK그룹회장\"상득익창의지혜로AI시대성장선순환만들자\"",
   "최태원\"상득익창지혜로AI플라이휠성장을\"…SK구성원에'과감함'주...",
   "“AI에엄마의마음을심어라”…성경까지꺼내든과학자들",
-  "[새책]수츠케버리스트"
+  "[새책]수츠케버리스트",
+  "“내정보왜자꾸털리나”…AI해킹이노린건‘본사밖’이었다",
+  "AI에이전트'블랙박스'연다…신정원,판단근거데이터표준화착수",
+  "오라클,오픈AI자체AI칩구매에21조원조달...엔비디아의존도낮춘다",
+  "[CES미리보기]③에이전틱·피지컬AI확산…반도체부터TV까지격전",
+  "[카드뉴스]AI에이전트결제,이런사고막는다",
+  "[AI와휴먼공존시대-식품]제조·인사·R&D전방위확산속인간'리스...",
+  "[Special]2026TMT(Technology,Media&Telecoms)분야리그테이블",
+  "[신년사]정재헌SKT대표\"고객이체감할때까지새롭게바꿔나가자\"",
+  "권남훈산업연구원장\"반도체·AI투자,전력·용수·인허가제때갖춰야...",
+  "세계부자1위머스크·2위베이조스…이재용은95위",
+  "해킹무기서해커표적으로…구글·앤트로픽노리는AI기술탈취"
  ],
  "recent_sigs": [
   [
@@ -6439,9 +6439,17 @@
   [
    "2027-01-01T10:00:53.969958+09:00",
    "리스트 수츠케버"
+  ],
+  [
+   "2027-01-01T10:02:15.315188+09:00",
+   "체감할 새롭게 고객이 ~SKT 나가자 때까지 대표 바꿔"
+  ],
+  [
+   "2027-01-01T10:02:15.315188+09:00",
+   "탈취 기술 앤트로픽 구글 표적으로 노리는 해커 무기서"
   ]
  ],
- "last_run": "2027-01-01T10:01:15.696595+09:00",
+ "last_run": "2027-01-01T10:02:33.544892+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
