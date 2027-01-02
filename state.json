@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.goodmorningcc.com/news/articleView.html?idxno=458429",
-  "https://www.newstnt.com/news/articleView.html?idxno=736019",
   "https://www.g-enews.com/view.php?ud=20261228140959210820ae620e86_1",
   "https://www.insightkorea.co.kr/news/articleView.html?idxno=262243",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=898899",
@@ -2999,11 +2997,11 @@
   "https://kr.aving.net/news/articleView.html?idxno=1818717",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519976",
   "https://www.yna.co.kr/view/AKR20270102059000007?input=1195m",
-  "https://www.boannews.com/news/articleView.html?idxno=148392"
+  "https://www.boannews.com/news/articleView.html?idxno=148392",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=900611",
+  "https://www.newspim.com/news/view/20270102000133"
  ],
  "seen_titles": [
-  "[인사]태안군…2027년1월4일자",
-  "[인사]태안군청(2027.1.4.자)",
   "[명단]태안군2027년상반기정기인사",
   "최태원SK회장,이혼자금9440억주고도경영권강화된까닭은",
   "최태원SK그룹회장,AI전략가속화",
@@ -6001,7 +5999,9 @@
   "에이피그린,CES2027서현장수소생산·발전시스템'APG-5P'공개…분...",
   "다크웹추적부터AI모의해킹까지…에스투더블유사업확장속도",
   "'슈퍼루키'이주영결승득점…프로농구가스공사,4연승질주",
-  "리투아니아전자정부포털해킹...전체인구수준의290만명·법인정보..."
+  "리투아니아전자정부포털해킹...전체인구수준의290만명·법인정보...",
+  "'이주영결승포'한국가스공사,KT잡고4연승질주",
+  "'[AI상보]'이주영결승득점'가스공사,KT꺾고4연승…2위삼성반경..."
  ],
  "recent_sigs": [
   [
@@ -6203,9 +6203,13 @@
   [
    "2027-01-02T16:40:23.796385+09:00",
    "전자정부 포털 290만명 전체 수준의 법인 정보 리투아니아 인구"
+  ],
+  [
+   "2027-01-02T16:42:14.124693+09:00",
+   "득점 4연승 가스공사 삼성 꺾고 결승 2위 이주영 ~KT"
   ]
  ],
- "last_run": "2027-01-02T16:40:43.917694+09:00",
+ "last_run": "2027-01-02T16:42:36.688020+09:00",
  "initialized": true,
  "press_names": {
   "wikileaks-kr.org": "위키리크스한국",
